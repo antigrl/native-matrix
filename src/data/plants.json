@@ -138,6 +138,92 @@
     }
   },
   {
+    "id": "corylus-americana",
+    "name": "American hazelnut",
+    "scientific": "Corylus americana",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Mar–Apr",
+    "months": [
+      3,
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Multistemmed suckering shrub",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "d"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/corylus-americana/",
+      "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/plants-for-privacy-screening"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/corylus-americana/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          9,
+          12
+        ],
+        "spread": [
+          8,
+          13
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/corylus-americana/"
+      },
+      "spacingFt": [
+        8,
+        13
+      ],
+      "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
+      "photos": [],
+      "notes": [
+        "Root suckers can create thickets. Use multiple genetically distinct plants when nuts are desired."
+      ]
+    }
+  },
+  {
     "id": "carpinus-caroliniana",
     "name": "American Hornbeam (Musclewood)",
     "scientific": "Carpinus caroliniana",
@@ -437,6 +523,85 @@
       "photos": [],
       "notes": [
         "Plan for mature canopy width. Fruit production depends on compatible male and female trees."
+      ]
+    }
+  },
+  {
+    "id": "sanguinaria-canadensis",
+    "name": "Bloodroot",
+    "scientific": "Sanguinaria canadensis",
+    "group": "Seasonal",
+    "role": "Spring ephemeral",
+    "bloom": "Mar–Apr",
+    "months": [
+      3,
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Rhizomatous woodland perennial",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "d"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/sanguinaria-canadensis/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284854"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284854"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          0.75
+        ],
+        "spread": [
+          0.25,
+          0.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284854"
+      },
+      "spacingFt": [
+        0.25,
+        0.5
+      ],
+      "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
+      "photos": [],
+      "notes": [
+        "Spreads into colonies over time. Plan companion foliage for later seasons; not a continuous year-round groundcover."
       ]
     }
   },
@@ -988,6 +1153,92 @@
     }
   },
   {
+    "id": "physocarpus-opulifolius",
+    "name": "Common ninebark",
+    "scientific": "Physocarpus opulifolius",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Arching deciduous shrub",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/physocarpus-opulifolius/",
+      "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/plants-for-privacy-screening"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/physocarpus-opulifolius/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          5,
+          8
+        ],
+        "spread": [
+          4,
+          6
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/physocarpus-opulifolius/"
+      },
+      "spacingFt": [
+        4,
+        6
+      ],
+      "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
+      "photos": [],
+      "notes": [
+        "Peeling mature bark adds winter interest. Allow room for the arching stems."
+      ]
+    }
+  },
+  {
     "id": "carex-blanda",
     "name": "Common wood sedge",
     "scientific": "Carex blanda",
@@ -1275,6 +1526,98 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    }
+  },
+  {
+    "id": "dicentra-cucullaria",
+    "name": "Dutchman's breeches",
+    "scientific": "Dicentra cucullaria",
+    "group": "Seasonal",
+    "role": "Spring ephemeral",
+    "bloom": "Mar–May",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Early spring perennial; dormant in summer",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/dicentra-cucullaria/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/dicentra-cucullaria/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.25,
+          0.5
+        ],
+        "spread": [
+          0.5,
+          0.667
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/dicentra-cucullaria/"
+      },
+      "spacingFt": [
+        0.5,
+        0.667
+      ],
+      "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dicentra_cucullaria_Flowers.jpg/330px-Dicentra_cucullaria_Flowers.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Dicentra_cucullaria_Flowers.jpg",
+          "author": "Godpasta",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Dutchman's breeches flower stems"
+        }
+      ],
+      "notes": [
+        "Place amongst later-emerging woodland plants; allow naturalization without relying on it for summer cover."
+      ]
     }
   },
   {
@@ -2467,6 +2810,100 @@
     }
   },
   {
+    "id": "ceanothus-americanus",
+    "name": "New Jersey tea",
+    "scientific": "Ceanothus americanus",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Low deciduous shrub",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+      "https://www.missouribotanicalgarden.org/Portals/0/Shaw%20Nature%20Reserve/PDFs/horticulture/2013%20Spring%20Sale.pdf#page=2"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          3,
+          5
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/"
+      },
+      "spacingFt": [
+        3,
+        5
+      ],
+      "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Ceanothus_americanus_560749069.jpg/250px-Ceanothus_americanus_560749069.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ceanothus_americanus_560749069.jpg",
+          "author": "Alex Abair",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "New Jersey tea growing in its habitat"
+        }
+      ],
+      "notes": [
+        "Allow space for a low flowering shrub among open prairie plants; avoid prolonged saturation."
+      ]
+    }
+  },
+  {
     "id": "chasmanthium-latifolium",
     "name": "Northern sea oats",
     "scientific": "Chasmanthium latifolium",
@@ -2935,6 +3372,91 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    }
+  },
+  {
+    "id": "trillium-recurvatum",
+    "name": "Prairie trillium",
+    "scientific": "Trillium recurvatum",
+    "group": "Seasonal",
+    "role": "Spring ephemeral",
+    "bloom": "Mar–May",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Slowly spreading rhizomatous perennial",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/trillium-recurvatum/",
+      "https://www.missouribotanicalgarden.org/Portals/0/Shaw%20Nature%20Reserve/PDFs/horticulture/2016%20spring%20plant%20list.pdf#page=7"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/trillium-recurvatum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1.5
+        ],
+        "spread": [
+          0.75,
+          1
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/trillium-recurvatum/"
+      },
+      "spacingFt": [
+        0.75,
+        1
+      ],
+      "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
+      "photos": [],
+      "notes": [
+        "Use nursery-propagated plants; slow establishment and summer dormancy require patient, layered design."
+      ]
     }
   },
   {
@@ -3606,6 +4128,84 @@
     }
   },
   {
+    "id": "lindera-benzoin",
+    "name": "Spicebush",
+    "scientific": "Lindera benzoin",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Mar",
+    "months": [
+      3
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Deciduous woodland shrub",
+    "layer": "Shrub",
+    "light": [
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/lindera-benzoin/",
+      "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/gardening-in-heavy-clay-soil"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/gardening-in-heavy-clay-soil"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          8,
+          15
+        ],
+        "spread": [
+          6,
+          15
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/lindera-benzoin/"
+      },
+      "spacingFt": [
+        6,
+        15
+      ],
+      "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
+      "photos": [],
+      "notes": [
+        "Useful along moist woodland edges. Separate male and female plants are needed for fruit; caterpillar host value."
+      ]
+    }
+  },
+  {
     "id": "asclepias-incarnata",
     "name": "Swamp milkweed",
     "scientific": "Asclepias incarnata",
@@ -3755,6 +4355,344 @@
       "photos": [],
       "notes": [
         "Moist soil specialist that can adapt to drier sites."
+      ]
+    }
+  },
+  {
+    "id": "clematis-virginiana",
+    "name": "Virgin's bower",
+    "scientific": "Clematis virginiana",
+    "group": "Woody / vine",
+    "role": "Climbing structure",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Vigorous climbing vine",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/clematis-virginiana/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/clematis-virginiana/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural",
+        "Climber"
+      ],
+      "dimensionsFt": {
+        "height": [
+          15,
+          20
+        ],
+        "spread": [
+          3,
+          6
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/clematis-virginiana/"
+      },
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": [
+        "Provide a trellis or fence; monitor seedlings and growth into nearby plants."
+      ]
+    }
+  },
+  {
+    "id": "mertensia-virginica",
+    "name": "Virginia bluebells",
+    "scientific": "Mertensia virginica",
+    "group": "Seasonal",
+    "role": "Spring ephemeral",
+    "bloom": "Mar–Apr",
+    "months": [
+      3,
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Clump-forming spring perennial; summer dormancy",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/mertensia-virginica/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=277984"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/mertensia-virginica/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/mertensia-virginica/"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mertensia_virginica_%28Flower%29.jpg/330px-Mertensia_virginica_%28Flower%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mertensia_virginica_(Flower).jpg",
+          "author": "Christian Hummert (Ixitixel)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Virginia bluebells flowers"
+        }
+      ],
+      "notes": [
+        "Interplant with later-emerging sedges, ferns or woodland perennials so soil is covered after dormancy."
+      ]
+    }
+  },
+  {
+    "id": "parthenocissus-quinquefolia",
+    "name": "Virginia creeper",
+    "scientific": "Parthenocissus quinquefolia",
+    "group": "Woody / vine",
+    "role": "Climbing structure",
+    "bloom": "May–Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Climbing or trailing vine; adhesive tendrils",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "d"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287536"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural",
+        "Climber"
+      ],
+      "dimensionsFt": {
+        "height": [
+          30,
+          50
+        ],
+        "spread": [
+          5,
+          10
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+      },
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": [
+        "Use a dedicated support or controlled groundcover area, not wood siding or vulnerable structures. Prune to contain."
+      ]
+    }
+  },
+  {
+    "id": "erythronium-albidum",
+    "name": "White trout lily",
+    "scientific": "Erythronium albidum",
+    "group": "Seasonal",
+    "role": "Spring ephemeral",
+    "bloom": "Apr",
+    "months": [
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — published sociability not verified",
+    "habit": "Corm-forming perennial; spreads by stolons",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k230",
+      "https://www.illinoiswildflowers.info/woodland/plants/wh_troutlily.htm"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; other textures remain unverified.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/woodland/plants/wh_troutlily.htm",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k230"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1
+        ],
+        "spread": [
+          0.25,
+          0.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k230"
+      },
+      "spacingFt": [
+        0.3333333333333333,
+        0.4166666666666667
+      ],
+      "spacingBasis": "Published corm spacing; Missouri Botanical Garden.",
+      "photos": [],
+      "notes": [
+        "Establish slowly; use nursery-propagated stock and allow a persistent colony to develop."
       ]
     }
   },
