@@ -86,3 +86,18 @@ export function neighborScreen(a:Plant,b:Plant):string[] {
  if([a,b].some(p=>p.scientific==='Pedicularis canadensis'))notes.push('Wood betony requires a suitable host; this screen does not verify hosts.');
  return notes;
 }
+
+export const wildlifeFilters={all:'All wildlife records',host:'Recorded host relationship',benefit:'Other wildlife benefit or context',unknown:'No wildlife record'} as const;
+export const seasonalFilters={all:'All seasonal records',evergreen:'Evergreen / semi-evergreen foliage',deciduous:'Deciduous foliage',warm:'Warm-season growth',cool:'Cool-season growth',dormancy:'Dormancy described',winter:'Winter characteristics documented',fall:'Fall color documented',unknown:'No seasonal traits recorded'} as const;
+export function matchesWildlife(p:Plant,filter:string):boolean {
+ const w=p.research.wildlifeProfile;
+ switch(filter){case 'all':return true;case 'host':return Boolean(w?.hosts.length);case 'benefit':return Boolean(w?.benefits.length);case 'unknown':return !w||!(w.hosts.length||w.benefits.length);default:return false}
+}
+export function matchesSeasonal(p:Plant,filter:string):boolean {
+ const s=p.research.seasonalProfile;
+ switch(filter){case 'all':return true;case 'evergreen':return Boolean(s?.foliage&&!/not evergreen/i.test(s.foliage)&&/evergreen|remains green/i.test(s.foliage));case 'deciduous':return Boolean(s?.foliage?.startsWith('Deciduous'));case 'warm':return s?.growthSeason==='Warm-season';case 'cool':return s?.growthSeason==='Cool-season';case 'dormancy':return Boolean(s?.dormancy);case 'winter':return Boolean(s?.winter);case 'fall':return Boolean(s?.fallColor);case 'unknown':return !s||![s.foliage,s.dormancy,s.winter,s.growthSeason,s.fallColor].some(Boolean);default:return false}
+}
+export function matchesPlantSearch(p:Plant,query:string):boolean {
+ const w=p.research.wildlifeProfile;
+ return [p.name,p.scientific,...(w?.hosts||[]),...(w?.benefits||[])].join(' ').toLowerCase().includes(query.toLowerCase().trim());
+}

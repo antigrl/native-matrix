@@ -151,3 +151,12 @@ The root filter now includes woody branching roots, surface/shallow rooting, and
 CSV export now includes named wildlife host relationships, other benefits, seasonal foliage, dormancy, winter interest, growth season, fall color, and distinct references for wildlife and seasonality. Unknowns export blank, not false. New filters automatically expose the added root categories.
 
 Next: independently verify shining blue star root morphology; research the remaining 32 wildlife and 76 seasonal profiles; integrate wildlife and seasonal filters, evidence-based competition guidance, licensed photos, local occurrence, browser and accessibility testing. No merge or deployment.
+
+
+### Round 2 — wildlife coverage, seasonal backfill, ecological library filters
+
+**129/129 root records, 129/129 wildlife records, 127/129 seasonal records.** The Ohio State Lower Midwest stormwater guide independently documents shining blue star's taproot, removing its provisional root classification. Wildlife now includes 32 additional records; some report only broadly identified, genus-level or incidental wildlife evidence, explicitly qualified, not confirmed species-specific hosts. Seasonal coverage increased by 74 records; each contains at least one documented trait, not a complete year-round calendar. Aromatic aster and yellow pimpernel retain unknown seasonal profiles rather than extrapolating from a cultivar or weak source. Regional evidence remains 119 exact listings, nine exact names not found and one species-level-only record.
+
+Library filters now distinguish named host relationships from other wildlife benefits/context, and seasonal foliage, growth season, dormancy, winter characteristics, fall color and unknowns. Search includes documented wildlife text. Filters are for browsing, not automatic plant selection. No species, regional status, photo, legacy rating or allocation rules changed. No pairwise compatibility scores are inferred.
+
+Next: resolve remaining seasonal evidence gaps; deepen species-specific wildlife records where only broad evidence exists; verify licensed photos and localized occurrence; improve evidence-based competition guidance and browser/accessibility review. No merge or deployment.

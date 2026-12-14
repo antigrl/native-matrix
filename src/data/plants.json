@@ -73,10 +73,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Colorful fruit can persist after leaves fall; persistence varies.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=beautyberry&isprofile=1&taxonid=287477"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
@@ -431,10 +433,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carpinus+caroliniana&isprofile=1&taxonid=277833"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/carpinus-caroliniana/"
@@ -586,6 +590,15 @@
         "designNote": "Allow a slowly expanding crown in consistently moist soil.",
         "sources": [
           "https://www.muskegoncc.edu/wp-content/uploads/2024/04/Osmunda_regalis.pdf#page=1"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Osmunda borer moth (stem and rhizome feeding)"
+        ],
+        "benefits": [],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/royal_fern.htm"
         ]
       }
     },
@@ -1079,9 +1092,11 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Complete dormancy documented in a Colorado State horticulture trial; timing varies.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://agsci.colostate.edu/landscapeplants/wp-content/uploads/sites/57/2016/02/Perennial_2015_Report.pdf#page=16"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Actaea+racemosa&isprofile=1&taxonid=290627",
@@ -1456,7 +1471,10 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=242377"
+        ],
+        "growthSeason": "Warm-season"
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/bouteloua-gracilis/"
@@ -1571,10 +1589,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/blue-boneset/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
@@ -1702,9 +1722,11 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Winter dormant.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.alabamawildlife.org/uploadedFiles/File/OC_Blue_Vervain_Quick_Facts_Sheet_112922.pdf#page=1"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287444",
@@ -1812,10 +1834,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://conservationgardenpark.jvwcd.gov/plants/3108/blue-wood-aster"
+        ]
       },
       "growingResources": [
         "https://www.prairiemoon.com/symphyotrichum-cordifolium-heart-leaved-aster"
@@ -2085,14 +2109,29 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Fine foliage may persist through winter.",
+        "sources": [
+          "https://grownative.org/native_plants/cedar-sedge/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279734"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Butterflies (not individually identified in the Blue Thumb record)"
+        ],
+        "benefits": [
+          "Seeds provide food for birds."
+        ],
+        "sources": [
+          "https://bluethumb.org/plantfinder/carex-eburnea/",
+          "https://foamadison.org/plant-info-sheets/carex-eburnea-bristleleaf-sedge/",
+          "https://grownative.org/native_plants/cedar-sedge/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -2216,7 +2255,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285854",
         "https://plants.ces.ncsu.edu/plants/phegopteris-hexagonoptera/common-name/southern-beech-fern/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Strongylogaster sawfly larvae were observed on this fern in North Carolina and Maryland; the exact species was not identified."
+        ],
+        "sources": [
+          "https://repository.si.edu/bitstreams/e16b1ca0-1cb2-4651-8968-de7ea776ce23/download#page=19"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -2433,10 +2481,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/butterfly-milkweed/",
@@ -2791,10 +2841,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/lobelia-cardinalis/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/lobelia-cardinalis/",
@@ -2927,9 +2979,11 @@
       ],
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "May become dormant in early summer if its soil dries out.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=tylophorum+diphyllum&isprofile=1&taxonid=284856"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=celandine+poppy&isprofile=1&taxonid=284856",
@@ -3305,10 +3359,12 @@
         "Useful as low woodland edge cover; may self-seed beyond intended boundary."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.rhs.org.uk/plants/46675/viola-sororia/details"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287524",
@@ -3457,9 +3513,11 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Winter dormant.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.fnps.org/plant/eupatorium-perfoliatum"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187"
@@ -3718,14 +3776,25 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Winter dormant.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.fnps.org/plant/helenium-autumnale"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c930",
         "https://plants.ces.ncsu.edu/plants/helenium-autumnale/common-name/common-sneezeweed/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Late-season flowers receive long-tongued bees including bumblebees, long-horned bees and leafcutter bees."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/wetland/plants/sneezeweed.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -3811,10 +3880,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Evergreen",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://grownative.org/native_plants/eastern-woodland-sedge-common-wood-sedge/"
+        ]
       },
       "growingResources": [],
       "rootProfile": {
@@ -3965,8 +4036,10 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Dry brown stems develop in late summer or fall; standing winter retention is not established.",
+        "sources": [
+          "https://cemml.colostate.edu/wp-content/uploads/sites/5/2025/05/Guide-to-Pollinator-Plants-at-Little-Rock-AFB.pdf#page=19"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/compass-plant/"
@@ -4089,10 +4162,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/veronicastrum-virginicum/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287000",
@@ -4218,10 +4293,12 @@
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://pollinatorgarden.asmsa.org/garden-catalog/silphium-perfoliatum-cup-plant"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Silphium+perfoliatum&isprofile=1&taxonid=277471",
@@ -4337,8 +4414,10 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Can form frost flowers during early cold-weather events.",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/dittany"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/dittany/",
@@ -4572,10 +4651,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://mtcubacenter.org/plants/downy-skullcap/"
+        ]
       },
       "growingResources": [
         "https://mdc.mo.gov/discover-nature/field-guide/downy-skullcap",
@@ -4818,7 +4899,10 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.co.sauk.wi.us/sites/default/files/fileattachments/land_conservation/page/126672/nativeplantguide.pdf#page=81"
+        ],
+        "growthSeason": "Most vegetative growth in spring and early summer."
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=286166",
@@ -4940,10 +5024,14 @@
         "Trial dimensions are a specific observed size, not a universal range; useful for a low woodland matrix."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Some foliage persists in colder months.",
+        "sources": [
+          "https://ncwildflower.org/wp-content/uploads/Native-Plant-Booklet_Pages-format_7-24-24-for-WEB-1.pdf#page=33",
+          "https://tnyards.utk.edu/carex-amphibola/"
+        ],
+        "growthSeason": "Cool-season"
       },
       "growingResources": [],
       "rootProfile": {
@@ -4954,6 +5042,18 @@
         "designNote": "Allow established clumps to fill; mature rooting depth is unverified.",
         "sources": [
           "https://www.nrcs.usda.gov/plantmaterials/wvpmcmt9840.pdf"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Some skipper caterpillars (not individually named)"
+        ],
+        "benefits": [
+          "Seeds are reported as food for birds and turtles."
+        ],
+        "sources": [
+          "https://tnyards.utk.edu/carex-amphibola/",
+          "https://ncwildflower.org/wp-content/uploads/Native-Plant-Booklet_Pages-format_7-24-24-for-WEB-1.pdf#page=33"
         ]
       }
     },
@@ -5179,10 +5279,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Evergreen",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Listed as having winter interest.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g881"
+        ]
       },
       "growingResources": [
         "https://www.prairiemoon.com/carex-radiata-eastern-star-sedge"
@@ -5194,6 +5296,15 @@
         ],
         "description": "Fibrous roots with short rhizomes.",
         "designNote": "Primarily recruits from seed; do not assume rapid lateral coverage.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/star_sedge.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Woodland songbirds and gamebirds consume seeds; insects feed on eastern star sedge and other sedges."
+        ],
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/star_sedge.htm"
         ]
@@ -5420,10 +5531,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen (Mid-Atlantic trial; winter persistence varies).",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://mtcubacenter.org/trials/carex-for-the-mid-atlantic-region/carex-vulpinoidea/"
+        ]
       },
       "growingResources": [],
       "rootProfile": {
@@ -5557,10 +5670,13 @@
         "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen basal rosettes",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Seed capsules and basal foliage can provide winter interest.",
+        "sources": [
+          "https://extension.umd.edu/resource/foxglove-beardtongue"
+        ],
+        "fallColor": "Red"
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286985",
@@ -5574,6 +5690,17 @@
         "designNote": "Allow gradual clump expansion and monitor seed recruitment.",
         "sources": [
           "https://tnyards.utk.edu/penstemon-digitalis/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Chalcedony midget moth"
+        ],
+        "benefits": [
+          "Long-tongued bees obtain floral nectar and pollen. Penstemons support specialist mason bees (genus-level)."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/fx_penstemonx.htm"
         ]
       }
     }
@@ -5763,10 +5890,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/zizia-aurea/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/zizia-aurea/"
@@ -6059,7 +6188,17 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c560",
         "https://plants.ces.ncsu.edu/plants/dryopteris-goldieana/common-name/giant-wood-fern/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Genus-level context only: shield ferns (Dryopteris spp.) support the fern aphid Amphorophora ampullata. A species-specific host or food relationship for Goldie’s wood fern remains unconfirmed."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/mshield_fern.htm",
+          "https://mtcubacenter.org/plants/goldies-wood-fern/"
+        ]
+      }
     },
     "grouping": {
       "rank": 1,
@@ -6280,10 +6419,12 @@
         "Moist matrix or rain garden; conspicuous fruit heads persist beyond flowering."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Spiky fruit heads can remain as winter accents.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279804"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279804",
@@ -6408,10 +6549,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/lobelia-siphilitica/common-name/great-blue-lobelia/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/blue-lobelia/",
@@ -6642,14 +6785,25 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.rhs.org.uk/plants/43173/pycnanthemum-pilosum/details"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar attracts diverse bees, wasps, flies, butterflies and skippers. Source uses the synonym Pycnanthemum pilosum."
+        ],
+        "sources": [
+          "https://www.w.illinoiswildflowers.info/prairie/plantx/hm_mintx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -6737,12 +6891,23 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen basal leaves and shoots",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281529"
+        ]
       },
-      "growingResources": []
+      "growingResources": [],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Long-tongued bees including bumblebees, mason bees and leafcutter bees pollinate flowers."
+        ],
+        "sources": [
+          "https://blog.illinoiswildflowers.info/woodland/plants/hairy_mint.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -6865,10 +7030,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
-        "dormancy": null,
+        "foliage": "Deciduous",
+        "dormancy": "Goes dormant in autumn.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/common-name/joe-pye-weed-2/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=257404",
@@ -6982,12 +7149,23 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Dark seed heads can contrast with pale grass foliage in fall and winter.",
+        "sources": [
+          "https://grownative.org/project/illinois-bundleflower/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/project/illinois-bundleflower/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Small bees and flies occasionally visit flowers; quail and other upland gamebirds eat seeds; mammals browse foliage."
+        ],
+        "sources": [
+          "https://www.m.illinoiswildflowers.info/prairie/plantx/il_bundleflowerx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -7208,9 +7386,11 @@
       "notes": [],
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Can go dormant in drought; timing varies with water supply.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
@@ -7582,10 +7762,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286856"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Saururus+cernuus&isprofile=1&taxonid=286856",
@@ -7724,7 +7906,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=285818",
         "https://plants.ces.ncsu.edu/plants/cystopteris-protrusa/common-name/southern-fragile-fern/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Genus-level: fragile ferns are hosts of a fern-associated aphid (Amphophora ampullata); the exact species relationship was not separately established."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/fragile_fern.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -8095,15 +8286,26 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://conservationgardenpark.jvwcd.gov/plants/47/missouri-evening-primrose"
+        ]
       },
       "growingResources": [
         "https://mdc.mo.gov/discover-nature/field-guide/missouri-evening-primrose",
         "https://grownative.org/native_plants/missouri-primrose/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Sphinx moths visit for nectar and pollinate the evening-opening flowers."
+        ],
+        "sources": [
+          "https://lwww.illinoiswildflowers.info/prairie/plantx/ms_primrosex.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -8203,8 +8405,10 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Grow Native lists winter as a season of interest.",
+        "sources": [
+          "https://grownative.org/native_plants/slender-mountain-mint/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/",
@@ -8324,8 +8528,10 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Dry seed clusters can display through fall into winter.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/symphyotrichum-novae-angliae/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Symphyotrichum+novae-angliae&isprofile=1&taxonid=292654",
@@ -8720,10 +8926,13 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Retained dried foliage provides winter interest.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a240",
+          "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/northern-sea-oats/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/northern-sea-oats-river-oats/",
@@ -8851,10 +9060,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://mtcubacenter.org/plants/obedient-plant/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
@@ -8990,7 +9201,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=359550",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?48=&taxonid=285874"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Ostrich fern borer moth (Papaipema sp.)"
+        ],
+        "benefits": [],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/ostrich_fern.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -9115,10 +9335,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/heliopsis-helianthoides/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?20=&taxonid=277204",
@@ -9215,14 +9437,25 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Often remains green through much of winter.",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://grownative.org/native_plants/palm-sedge/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/carex-muskingumensis/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Dense summer colonies offer wildlife cover. Sedge seeds and caterpillar food relationships are documented at the genus level."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/msk_sedge.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -9315,10 +9548,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asimina-triloba/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/asimina-triloba/common-name/pawpaw/",
@@ -9457,16 +9692,30 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://mtcubacenter.org/plants/pennsylvania-sedge/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279721",
         "https://plants.ces.ncsu.edu/plants/carex-pensylvanica/",
         "https://grownative.org/native_plants/pennsylvania-sedge/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Cosmotettix delector (leafhopper)",
+          "Iziphya albipes (aphid)"
+        ],
+        "benefits": [
+          "Several grasshopper species feed on foliage."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/pa_sedge.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -9704,10 +9953,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Evergreen",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Listed as having winter interest.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=32&cv=2&hf=0&ht=1&isprofile=1&taxonid=279807&z=6"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=32&cv=2&hf=0&ht=1&isprofile=1&taxonid=279807",
@@ -9821,12 +10072,27 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Older tan basal foliage is persistent; this describes retained foliage, not live winter growth.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/pov_oatgrass.htm"
+        ]
       },
       "growingResources": [
         "https://www.prairiemoon.com/danthonia-spicata-poverty-oat-grass"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Leonard's skipper",
+          "Indian skipper",
+          "Oat grass midge"
+        ],
+        "benefits": [
+          "Grasshoppers and leafhoppers feed on plants."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/pov_oatgrass.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -10058,10 +10324,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.rhs.org.uk/plants/10063/liatris-pycnostachya/details"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/prairie-blazing-star/"
@@ -10189,14 +10457,25 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Winter dormant",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://louisvillemsd.org/plantguide/tickseed-palmata"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/prairie-coreopsis/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g460"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Accessible flowerheads supply nectar and pollen to diverse insects. Coreopsis supports the specialist bee Melissodes coreopsis (genus-level)."
+        ],
+        "sources": [
+          "https://www.m.illinoiswildflowers.info/prairie/plantx/pr_coreopsisx.htm"
+        ]
+      }
     }
   },
   {
@@ -10320,10 +10599,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/silphium-terebinthinaceum/common-name/prairie-dock/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/prairie-dock/"
@@ -10408,10 +10689,14 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Listed as having winter interest.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=f680"
+        ],
+        "growthSeason": "Warm-season"
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/"
@@ -10526,10 +10811,13 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Sometimes evergreen; persistence varies.",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.butler.k-state.edu/horticulture/agent-articles/perennials/prairie-smoke/"
+        ],
+        "fallColor": "Deep red"
       },
       "growingResources": [],
       "rootProfile": {
@@ -10811,10 +11099,12 @@
         "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/purple-coneflower/",
@@ -10927,14 +11217,25 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://navigate.botanicgardens.org/weboi/oecgi2.exe/INET_ECM_DispPl?NAMENUM=2554"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/callirhoe-involucrata/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers are chiefly bee-pollinated; checkered skipper larvae feed on poppy mallows (genus-level); mammals browse foliage."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/purple_mallowx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -11037,9 +11338,11 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Winter dormant.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://pollinatorgarden.asmsa.org/garden-catalog/dalea-purpurea-purple-prairie-clover"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/dalea-purpurea/common-name/violet-dalea/"
@@ -11298,12 +11601,23 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen (Mid-Atlantic trial; winter persistence varies).",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://mtcubacenter.org/trials/carex-for-the-mid-atlantic-region/carex-rosea/"
+        ]
       },
-      "growingResources": []
+      "growingResources": [],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Sedge fruits/seeds provide food for birds."
+        ],
+        "sources": [
+          "https://scnps.org/plants/carex-rosea/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -11402,14 +11716,25 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://birdgardens.ca/plant/liatris-aspera/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/liatris-aspera/common-name/rough-blazing-star/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract long-tongued bees, skippers and butterflies including monarchs; Liatris spp. support flower and borer moths (genus-level)."
+        ],
+        "sources": [
+          "https://illinoiswildflowers.info/prairie/plantx/rgh_blazingstarx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -11501,14 +11826,26 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.ndsu.edu/agriculture/sites/default/files/2024-09/F2213%20Sandbar%20Willow.pdf#page=1"
+        ],
+        "fallColor": "Yellow"
       },
       "growingResources": [
         "https://mdc.mo.gov/discover-nature/field-guide/sandbar-willow"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Catkins supply pollen and nectar to bees and flies. Willows support specialist bees, mourning cloak and viceroy caterpillars, and food for birds and mammals (genus-level)."
+        ],
+        "sources": [
+          "https://illinoiswildflowers.info/trees/plants/sandbar_willow.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -11880,7 +12217,10 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/a/836/files/2025/02/Native-Plants-for-Stormwater-Management_final3.pdf#page=72"
+        ],
+        "fallColor": "Golden yellow"
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b158"
@@ -11889,11 +12229,21 @@
         "types": [
           "Taproot"
         ],
-        "description": "Provisional horticultural record: a native-plant nursery identifies a taproot; Omaha Plants describes deep roots. Independent botanical confirmation of taproot morphology remains pending.",
+        "description": "The Lower Midwest stormwater plant guide identifies a taproot; municipal horticultural information also describes deep rooting.",
         "designNote": "Choose a long-term planting position; no quantitative rooting depth or spreading rate inferred.",
         "sources": [
+          "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/a/836/files/2025/02/Native-Plants-for-Stormwater-Management_final3.pdf#page=72",
           "https://nativeplantsunlimitedshop.com/products/ozark-bluestar-amsonia-illustris",
           "https://www.omahaplants.org/plant/amsonia-illustris/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "A native plant nursery reports visits by larger bees, butterflies, hummingbirds and hummingbird moths; independent visitor records remain desirable."
+        ],
+        "sources": [
+          "https://nativeplantsunlimitedshop.com/products/ozark-bluestar-amsonia-illustris"
         ]
       }
     },
@@ -11987,8 +12337,10 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Basal leaves wither by flowering; a new winter rosette may develop.",
+        "sources": [
+          "https://www.worldfloraonline.org/taxon/wfo-0000004994"
+        ]
       },
       "growingResources": [],
       "rootProfile": {
@@ -12133,6 +12485,15 @@
         "sources": [
           "https://research.fs.usda.gov/download/treesearch/39871.pdf#page=91"
         ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Genus-level: sunny-site sedges support foliage-feeding insects including grasshoppers; species-specific relationships are not separately documented."
+        ],
+        "sources": [
+          "https://ww.illinoiswildflowers.info/grasses/plants/ploval_sedge.html"
+        ]
       }
     },
     "grouping": {
@@ -12209,10 +12570,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/solidago-speciosa/common-name/showy-goldenrod/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/project/showy-goldenrod/",
@@ -12351,6 +12714,19 @@
         "designNote": "Use repeated tufts rather than assuming a continuous sod.",
         "sources": [
           "https://www.nrcs.usda.gov/plantmaterials/mopmcpgbocuiagerm.pdf"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Flexamia albida",
+          "Flexamia pectinata",
+          "Laevicephalus minimus (leafhoppers)"
+        ],
+        "benefits": [
+          "Granivorous birds consume grama seeds (genus-level)."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/so_grama.htm"
         ]
       }
     },
@@ -12595,9 +12971,11 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Dormant in the fall; divide when dormant.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983",
@@ -12732,13 +13110,24 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Leaves often lie flat in late fall and winter.",
+        "sources": [
+          "https://grownative.org/native_plants/southern-blue-flag/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281166",
         "https://plants.ces.ncsu.edu/plants/iris-virginica/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Bumblebees and long-horned bees pollinate flowers; butterflies and skippers also visit. Source describes I. virginica var. shrevei."
+        ],
+        "sources": [
+          "https://conditions.illinoiswildflowers.info/wetland/plants/blueflag.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -12951,10 +13340,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/swamp-marsh-milkweed/",
@@ -13498,14 +13889,29 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Evergreen",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Listed as having winter interest.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d584"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d584"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Eyed brown",
+          "Appalachian brown",
+          "Tufted sedge moth"
+        ],
+        "benefits": [
+          "Leaf beetles, other insects and sedge grasshoppers also use tussock sedge."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/tussock_sedge.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -13602,10 +14008,12 @@
         "Provide a trellis or fence; monitor seedlings and growth into nearby plants."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://mtcubacenter.org/plants/virgins-bower-clematis-virginiana/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/clematis-virginiana/"
@@ -13619,6 +14027,15 @@
         "designNote": "Use a dedicated support and monitor new shoots; the cited regional management status is not a Missouri invasive-status determination.",
         "sources": [
           "https://peiinvasives.com/wp-content/uploads/2023/06/A%20Guide%20to%20Invasive%20Plant%20Species%20%281st%20Edition%29.pdf#page=84"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Male flowers attract sweat bees, wasps and flies; foliage provides nesting and cover to songbirds. Clematis spp. support gall midges and several moths (genus-level)."
+        ],
+        "sources": [
+          "https://conditions.illinoiswildflowers.info/savanna/plants/virgin_bower.htm"
         ]
       }
     },
@@ -13998,10 +14415,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
-        "dormancy": null,
+        "foliage": "Deciduous",
+        "dormancy": "Dormant in autumn; rhizomes may be divided then.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hydrophyllum-virginianum/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=281059",
@@ -14273,7 +14692,16 @@
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k230"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Spring flowers provide nectar and pollen for a range of bees; Andrena erythronii specializes on trout lilies (genus-level)."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/wh_troutlily.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -14397,8 +14825,10 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Seed heads add winter interest if retained.",
+        "sources": [
+          "https://grownative.org/native_plants/wild-bergamot/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/wild-bergamot/"
@@ -14496,10 +14926,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/canadian-columbine/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/canadian-columbine/"
@@ -14609,10 +15041,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/geranium-maculatum/common-name/spotted-geranium/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/geranium-maculatum/common-name/spotted-geranium/"
@@ -14893,15 +15327,32 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
-        "dormancy": null,
+        "foliage": "Semi-evergreen",
+        "dormancy": "Growth slows or may become dormant in hot summer weather.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/fragaria-virginiana/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=291715"
+        ],
+        "growthSeason": "Cool-season"
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=291715",
         "https://plants.ces.ncsu.edu/plants/fragaria-virginiana/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Grizzled skipper",
+          "Strawberry crown borer",
+          "Strawberry leafroller moth"
+        ],
+        "benefits": [
+          "Flowers supply nectar and pollen to bees, flies and butterflies."
+        ],
+        "sources": [
+          "https://illinoiswildflowers.info/prairie/plantx/wld_strawberryx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -14997,10 +15448,12 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/verbesina-alternifolia/"
+        ]
       },
       "growingResources": [
         "https://www.prairiemoon.com/verbesina-alternifolia-wingstem",
@@ -15103,10 +15556,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/pedicularis-canadensis/common-name/canadian-lousewort/"
+        ]
       },
       "growingResources": [
         "https://mdc.mo.gov/discover-nature/field-guide/wood-betony-common-lousewort",
@@ -15228,9 +15683,11 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Plants may lose leaves and become dormant under persistent dry conditions.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://anps.org/know-your-natives-woodland-phlox/"
+        ]
       },
       "growingResources": [
         "https://mdc.mo.gov/discover-nature/field-guide/blue-phlox-wild-sweet-william",
@@ -15348,14 +15805,26 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Summer dormancy followed by renewed fall growth.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://grownative.org/native_plants/woodland-spiderwort/"
+        ],
+        "fallColor": "Purple"
       },
       "growingResources": [
         "https://grownative.org/native_plants/woodland-spiderwort/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b675"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Missouri Extension’s pollinator plant guide lists butterfly attraction."
+        ],
+        "sources": [
+          "https://extension.missouri.edu/media/wysiwyg/Extensiondata/CountyPages/Webster/Docs/2018-07-19_Missouri_Native_Plants-DebraRainey-screen.pdf#page=91"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -15813,12 +16282,23 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://mtcubacenter.org/plants/broad-leaf-goldenrod/"
+        ]
       },
-      "growingResources": []
+      "growingResources": [],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowerheads support bees, wasps, flies and butterflies."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/zz_goldenrod.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
