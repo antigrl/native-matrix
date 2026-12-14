@@ -810,7 +810,12 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/34871/CCE__Species_guide_and_planting_rationale_2018.pub.pdf?1545419291=#page=9",
+          "https://research.fs.usda.gov/feis/species-reviews/andger",
+          "https://grownative.org/native_plants/big-bluestem/"
+        ],
+        "growthSeason": "Warm-season"
       },
       "growingResources": [
         "https://grownative.org/native_plants/big-bluestem/"
@@ -1722,7 +1727,12 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285237",
+          "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "https://missouriplants.com/Elymus_hystrix_page.html"
+        ],
+        "growthSeason": "Cool-season"
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285237",
@@ -2384,7 +2394,11 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k200",
+          "https://plants.ces.ncsu.edu/plants/elymus-canadensis/"
+        ],
+        "growthSeason": "Cool-season"
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k200",
@@ -6363,7 +6377,13 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/",
+          "https://research.fs.usda.gov/feis/species-reviews/sornut",
+          "https://mdc.mo.gov/discover-nature/field-guide/indian-grass",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Sorghastrum+nutans&isprofile=1&taxonid=285219"
+        ],
+        "growthSeason": "Warm-season"
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/",
@@ -11007,7 +11027,13 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.omahaplants.org/plant/carex-brevior/",
+          "https://tnyards.utk.edu/carex-brevior/",
+          "https://openprairie.sdstate.edu/nativeplant/277/",
+          "https://research.fs.usda.gov/treesearch/download/6196.pdf#page=74"
+        ],
+        "growthSeason": "Cool-season"
       },
       "growingResources": []
     },
@@ -11189,7 +11215,11 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Bouteloua+curtipendula&isprofile=1&taxonid=285228",
+          "https://grownative.org/native_plants/sideoats-grama/"
+        ],
+        "growthSeason": "Warm-season"
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Bouteloua+curtipendula&isprofile=1&taxonid=285228",
@@ -12093,7 +12123,12 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/panicum-virgatum/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=285211",
+          "https://grownative.org/native_plants/switch-grass/"
+        ],
+        "growthSeason": "Warm-season"
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/panicum-virgatum/",
@@ -12791,7 +12826,12 @@
         "foliage": null,
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239",
+          "https://plants.ces.ncsu.edu/plants/elymus-virginicus/",
+          "https://grownative.org/native_plants/virginia-wild-rye/"
+        ],
+        "growthSeason": "Cool-season"
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239",
