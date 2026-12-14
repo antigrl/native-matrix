@@ -54,3 +54,23 @@ Before broad release, validate more species for the target ecoregion, document s
 - Soil type is used in automatic plant selection; the library adds independent texture, drainage/water, pH and fertility filters. Library "Match my site" checks sun, moisture and soil type; the separate sociability filter can include any rank, including unranked.
 - Colorblind-friendly mode changes role, grid and rank colors, adds patterns to planting tiles and preserves the numeric or text labels. Bloom cells have a non-color indicator, and the display preference is stored locally.
 - Planting diagrams, tables and calendars scroll inside their own regions instead of widening the page; the layout can also be expanded in a dialog.
+
+## Round 2: ecoregional database (first research batch)
+
+The initial coverage is EPA Level III **72 — Interior River Valleys and Hills** (CEC 8.3.2). The library's regional evidence filter distinguishes a taxon explicitly found in [bplant's regional native list](https://bplant.org/search.php?region_id=131&status_type_id=1) from one still awaiting confirmation; lack of a match never means non-native. Regional occurrence does not establish county-level nativity or garden suitability. See [EPA ecoregion boundaries](https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states).
+
+This batch retains all 54 original profiles and adds 8 woody species (bur oak, swamp white oak, shingle oak, eastern redbud, silver maple, American sycamore, downy serviceberry, black gum). Mature dimensions and soil facts come from the linked extension profiles. Spacing is a preliminary estimate for non-overlapping mature crowns, not a prescribed installation distance; actual spacing depends on site design, rooting area, infrastructure and establishment needs. Unknown numeric sociability is deliberately null. Seasonal bloom descriptions without verified monthly windows stay out of the monthly calendar. The legacy matrix generator is unchanged; the new regional filter applies to the library only, and woody species remain non-addable until the Round 3 placement engine.
+
+Each plant has a research object with region evidence, review status, functional role, optional dimensions and spacing, notes, and a licensed photo array. Existing ratings retain their original provenance. Images are externally hosted, lazy-loaded Wikimedia Commons thumbnails, individually credited with a link to the source and license; missing images remain empty. A photo failure does not prevent access to plant details or attribution.
+
+### Remaining Round 2 research
+
+- [ ] Resolve the 10 regional review-pending taxa, including synonyms and county records.
+- [ ] Review the original plants' classification, bloom, habit, and sociability provenance; expand dimension, root, tolerance, host, and propagation data.
+- [ ] Extend coverage in researched batches across herbaceous plants, grasses/sedges, ferns, woody plants, vines and spring ephemerals.
+- [ ] Add more individually verified photo licenses; consider local optimized copies with attribution.
+- [ ] Expand functional roles separately from allocation groups, including accents and spring ephemerals.
+- [ ] Add county/Level IV evidence, region-aware generation and enhanced data export.
+- [ ] Confirm full accessibility and responsive behavior in browsers before release.
+
+No whole-site descriptions or maps were copied from bplant. Research citations identify the sources of individual factual claims; unresolved fields remain blank or explicitly unverified.
