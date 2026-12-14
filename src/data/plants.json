@@ -704,7 +704,27 @@
       "growingResources": [
         "https://grownative.org/native_plants/aromatic-aster/",
         "https://plants.ces.ncsu.edu/plants/symphyotrichum-oblongifolium/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots, rhizomes and sometimes a short woody base.",
+        "designNote": "Allow mound expansion; monitor new shoots around lower neighbors.",
+        "sources": [
+          "https://www.m.illinoiswildflowers.info/prairie/plantx/aromatic_asterx.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Bees, butterflies and skippers visit flowers; asters support silvery checkerspot larvae (genus-level)."
+        ],
+        "sources": [
+          "https://www.m.illinoiswildflowers.info/prairie/plantx/aromatic_asterx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -809,17 +829,42 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
+        "winter": "Dry tall stems may lodge over winter; standing structure is not guaranteed.",
         "sources": [
           "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/34871/CCE__Species_guide_and_planting_rationale_2018.pub.pdf?1545419291=#page=9",
           "https://research.fs.usda.gov/feis/species-reviews/andger",
-          "https://grownative.org/native_plants/big-bluestem/"
+          "https://grownative.org/native_plants/big-bluestem/",
+          "https://www.illinoiswildflowers.info/grasses/plants/bigblue.htm"
         ],
         "growthSeason": "Warm-season"
       },
       "growingResources": [
         "https://grownative.org/native_plants/big-bluestem/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots with short underground stems producing dense tufts.",
+        "designNote": "Use as a tall structural grass; leave room around shorter plants.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/bigblue.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Delaware skipper",
+          "Dusted skipper",
+          "Ottoe skipper"
+        ],
+        "benefits": [
+          "Foliage supports grasshoppers; some songbirds eat seeds."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/bigblue.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -1737,7 +1782,28 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285237",
         "https://plants.ces.ncsu.edu/plants/elymus-hystrix/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Fine branching roots; seedlings can establish small groups.",
+        "designNote": "Allow space for seed recruitment in woodland mixes.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/bottlebrush.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Northern pearly-eye caterpillars"
+        ],
+        "benefits": [
+          "Leaf-mining insects; Elymus seeds feed white-footed mice (genus-level)."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/bottlebrush.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -2083,7 +2149,17 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/quercus-macrocarpa/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Saplings develop a substantial taproot alongside lateral roots.",
+        "designNote": "Protect a broad rooting area; do not use root type to predict mature depth.",
+        "sources": [
+          "https://research.fs.usda.gov/silvics/bur-oak"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -2403,7 +2479,28 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k200",
         "https://plants.ces.ncsu.edu/plants/elymus-canadensis/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Fibrous roots documented for the blue form, E. canadensis glaucifolius.",
+        "designNote": "Treat as a clumping grass; monitor seedlings rather than assuming underground spread.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/canada_rye.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Northern corn rootworm (root feeding; blue form)"
+        ],
+        "benefits": [
+          "Young foliage is browsed by rabbits."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/canada_rye.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -2634,7 +2731,26 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=celandine+poppy&isprofile=1&taxonid=284856",
         "https://plants.ces.ncsu.edu/plants/stylophorum-diphyllum/common-name/woods-poppy/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "A woody crown has coarse fibrous roots.",
+        "designNote": "Allow seedling recruitment while protecting established crowns.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/cel_poppy.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Pollen is available to floral visitors; ants disperse seeds and woodland mice consume them."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/cel_poppy.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -2727,7 +2843,27 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Christmas+Fern&isprofile=1&taxonid=285770",
         "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "A thick rhizome bears numerous fibrous roots.",
+        "designNote": "Retain the crown in place; rhizomes do not imply vigorous lateral spread.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/christmas_fern.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "A fern-associated aphid feeds on this species."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/christmas_fern.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -2840,7 +2976,29 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=i570",
         "https://plants.ces.ncsu.edu/plants/osmundastrum-cinnamomeum/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "A crown of fibrous roots can produce lateral rhizomes; source uses the synonym Osmunda cinnamomea.",
+        "designNote": "Allow mature tufts to expand in reliably moist soil.",
+        "sources": [
+          "https://ww.illinoiswildflowers.info/grasses/plants/cinnamon_fern.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Osmunda borer moth"
+        ],
+        "benefits": [
+          "Fern-associated insects feed on fronds and sporangia."
+        ],
+        "sources": [
+          "https://ww.illinoiswildflowers.info/grasses/plants/cinnamon_fern.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -2953,7 +3111,30 @@
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287524",
         "https://plants.ces.ncsu.edu/plants/viola-sororia/",
         "https://grownative.org/native_plants/common-blue-violet/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "The typical form has thick horizontal branching rhizomes.",
+        "designNote": "Use where clonal patches and additional seedlings are welcome.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/savanna/plants/cm_violet.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Variegated fritillary",
+          "Aphrodite fritillary",
+          "Meadow fritillary"
+        ],
+        "benefits": [
+          "Ants disperse seeds; some birds and mice consume them."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/savanna/plants/cm_violet.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -3803,7 +3984,29 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Silphium+perfoliatum&isprofile=1&taxonid=277471",
         "https://plants.ces.ncsu.edu/plants/silphium-perfoliatum/common-name/common-cup-plant/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Rhizomatous"
+        ],
+        "description": "Main taproot plus lateral underground stems capable of forming extensive colonies.",
+        "designNote": "Reserve a generous patch; monitor expansion around smaller forbs.",
+        "sources": [
+          "https://home.illinoiswildflowers.info/prairie/plantx/cupplantx.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Antistrophus gall wasp (stem feeding)"
+        ],
+        "benefits": [
+          "Goldfinches eat seeds; leaves collect water used by birds."
+        ],
+        "sources": [
+          "https://home.illinoiswildflowers.info/prairie/plantx/cupplantx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -3898,7 +4101,28 @@
       "growingResources": [
         "https://grownative.org/native_plants/dittany/",
         "https://plants.ces.ncsu.edu/plants/cunila-origanoides/common-name/american-dittany/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Fibrous roots develop buds that yield next season’s shoots.",
+        "designNote": "Leave the perennial crown undisturbed and monitor local spread.",
+        "sources": [
+          "https://illinoiswildflowers.info/woodland/plants/am_dittany.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Stephensia cunilae (leaf mining)"
+        ],
+        "benefits": [
+          "Autumn nectar can support migrating monarchs."
+        ],
+        "sources": [
+          "https://illinoiswildflowers.info/woodland/plants/am_dittany.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -4092,7 +4316,26 @@
       "growingResources": [
         "https://mdc.mo.gov/discover-nature/field-guide/downy-skullcap",
         "https://plants.ces.ncsu.edu/plants/scutellaria-incana/common-name/skull-cap/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomes may give rise to closely spaced clones.",
+        "designNote": "Allow a patch to fill and monitor spread near smaller plants.",
+        "sources": [
+          "https://www.w.illinoiswildflowers.info/savanna/plants/dwn_skullcap.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Primarily bumblebee-pollinated; skullcap-associated insects feed on foliage."
+        ],
+        "sources": [
+          "https://www.w.illinoiswildflowers.info/savanna/plants/dwn_skullcap.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -4307,7 +4550,27 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=286166",
         "https://plants.ces.ncsu.edu/plants/thalictrum-dioicum/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and rhizomes support vegetative reproduction.",
+        "designNote": "Allow small woodland patches; monitor expansion rather than assuming a fixed rate.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Deer browse sparingly; meadow rues support several moth species (genus-level)."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -4409,7 +4672,17 @@
         "winter": null,
         "sources": []
       },
-      "growingResources": []
+      "growingResources": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "The NRCS propagation protocol describes a dense fibrous root system in transplants.",
+        "designNote": "Allow established clumps to fill; mature rooting depth is unverified.",
+        "sources": [
+          "https://www.nrcs.usda.gov/plantmaterials/wvpmcmt9840.pdf"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -4539,7 +4812,17 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/cercis-canadensis/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "A taproot develops rapidly in young trees where soil permits, with secondary roots.",
+        "designNote": "Choose a permanent site with space for lateral roots; depth depends on soil constraints.",
+        "sources": [
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/silvics_v2.pdf#page=532"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -5667,7 +5950,27 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279804",
         "https://plants.ces.ncsu.edu/plants/carex-grayi/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots accompanied by rhizomes.",
+        "designNote": "Allow widening tufts in wet woodland; no measured spread rate is documented.",
+        "sources": [
+          "https://ww.illinoiswildflowers.info/grasses/plants/gray_sedge.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Sedge seeds support birds (genus-level)."
+        ],
+        "sources": [
+          "https://ww.illinoiswildflowers.info/grasses/plants/gray_sedge.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -7103,7 +7406,27 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=dryopteris+marginalis&isprofile=1&taxonid=285665",
         "https://plants.ces.ncsu.edu/plants/dryopteris-marginalis/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Upright crown bears substantial rhizomes and fibrous roots.",
+        "designNote": "Use as evergreen clumps; occasional offsets are possible.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/mshield_fern.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fern aphid Amphorophora ampullata feeds on this species and other shield ferns."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/mshield_fern.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -7555,7 +7878,27 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Symphyotrichum+novae-angliae&isprofile=1&taxonid=292654",
         "https://plants.ces.ncsu.edu/plants/symphyotrichum-novae-angliae/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "A sturdy crown bears fibrous roots and short rhizomes.",
+        "designNote": "Allow widening clumps and monitor seedlings.",
+        "sources": [
+          "https://illinoiswildflowers.info/prairie/plantx/ne_asterx.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Late flowers provide resources for bees, butterflies and bee flies."
+        ],
+        "sources": [
+          "https://illinoiswildflowers.info/prairie/plantx/ne_asterx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -7677,7 +8020,17 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "A substantial taproot anchors the shrub.",
+        "designNote": "Choose a lasting position and avoid unnecessary disturbance once established.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/nj_teax.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -9038,7 +9391,26 @@
           "https://prairieup.com/lets-design/"
         ]
       },
-      "growingResources": []
+      "growingResources": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Stout crown branches into coarse fibrous roots, documented for the affinis form.",
+        "designNote": "Keep low crowns free of shading from tall neighbors.",
+        "sources": [
+          "https://illinoiswildflowers.info/prairie/plantx/pr_alumrootx.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Small bees obtain nectar and pollen; Colletes aestivalis specializes on alumroots (genus-level)."
+        ],
+        "sources": [
+          "https://illinoiswildflowers.info/prairie/plantx/pr_alumrootx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -9627,7 +9999,27 @@
         "winter": null,
         "sources": []
       },
-      "growingResources": []
+      "growingResources": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and rhizomes may create small clonal patches.",
+        "designNote": "Allow small patches in open ground with limited shading.",
+        "sources": [
+          "https://lwww.illinoiswildflowers.info/prairie/plantx/prairie_smoke.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Bumblebees pollinate flowers; adult Graphops marcassita beetles feed on the plant."
+        ],
+        "sources": [
+          "https://lwww.illinoiswildflowers.info/prairie/plantx/prairie_smoke.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -10787,10 +11179,12 @@
       "seasonalProfile": {
         "foliage": "Deciduous",
         "dormancy": null,
-        "winter": null,
+        "winter": "Dead leaves may remain on branches in winter.",
         "sources": [
-          "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/"
-        ]
+          "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/",
+          "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/list-of-native-trees-for-use-along-roadsides-in-illinois/"
+        ],
+        "fallColor": "Yellow to russet"
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/"
@@ -10999,7 +11393,27 @@
         "winter": null,
         "sources": []
       },
-      "growingResources": []
+      "growingResources": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Rhizomes and fibrous roots can form clones; mature plants may have a woody crown.",
+        "designNote": "Allow woodland-edge patches and watch for encroachment.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/short_aster.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Genus-level: asters support specialist bees and caterpillars of pearl crescent and silvery checkerspot."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/short_aster.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -11112,7 +11526,17 @@
         ],
         "growthSeason": "Cool-season"
       },
-      "growingResources": []
+      "growingResources": [],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Short rhizomes are described in the USDA Forest Service field guide.",
+        "designNote": "Rhizome presence alone does not establish the rate of patch expansion.",
+        "sources": [
+          "https://research.fs.usda.gov/download/treesearch/39871.pdf#page=91"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -11196,7 +11620,27 @@
       "growingResources": [
         "https://grownative.org/project/showy-goldenrod/",
         "https://plants.ces.ncsu.edu/plants/solidago-speciosa/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and rhizomes produce occasional offsets; mature crowns may become woody.",
+        "designNote": "Allow modest patch expansion; avoid assuming all goldenrods spread equally.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/shw_goldenrodx.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar attracts bees and beetles; goldfinches sometimes eat seeds."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/shw_goldenrodx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -11301,7 +11745,17 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Bouteloua+curtipendula&isprofile=1&taxonid=285228",
         "https://grownative.org/native_plants/sideoats-grama/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Short scaly rhizomes; the Missouri NRCS guide describes a predominantly bunch-forming habit.",
+        "designNote": "Use repeated tufts rather than assuming a continuous sod.",
+        "sources": [
+          "https://www.nrcs.usda.gov/plantmaterials/mopmcpgbocuiagerm.pdf"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -11756,11 +12210,13 @@
       "seasonalProfile": {
         "foliage": "Deciduous",
         "dormancy": null,
-        "winter": null,
+        "winter": "Female plants may display red fruit after autumn leaf drop; fruit persistence varies.",
         "sources": [
           "https://plants.ces.ncsu.edu/plants/lindera-benzoin/",
-          "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/gardening-in-heavy-clay-soil"
-        ]
+          "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/gardening-in-heavy-clay-soil",
+          "https://web.extension.illinois.edu/shrubselector/detail_plant.cfm?PlantID=417"
+        ],
+        "fallColor": "Yellow"
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/lindera-benzoin/"
@@ -11876,6 +12332,16 @@
         ],
         "sources": [
           "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/"
+        ]
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Underground stems sometimes produce new clonal plants.",
+        "designNote": "Allow occasional lateral expansion in moist soil.",
+        "sources": [
+          "https://home.illinoiswildflowers.info/wetland/plants/sw_milkweed.htm"
         ]
       }
     },
@@ -12211,7 +12677,18 @@
         "https://plants.ces.ncsu.edu/plants/panicum-virgatum/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=285211",
         "https://grownative.org/native_plants/switch-grass/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and rhizomes allow clonal offsets as well as seed recruitment.",
+        "designNote": "Use as structure with room for mature clumps; monitor offsets.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/switchgrass.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -12558,7 +13035,26 @@
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/mertensia-virginica/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=277984"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Perennial taproot supports seasonal renewal.",
+        "designNote": "Avoid disturbing dormant plants; plan later-season cover separately.",
+        "sources": [
+          "https://illinoiswildflowers.info/woodland/plants/bluebells.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Spring nectar and pollen for long-tongued bees; colonies provide spring cover."
+        ],
+        "sources": [
+          "https://illinoiswildflowers.info/woodland/plants/bluebells.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -12900,13 +13396,14 @@
         "Useful for streambank and woodland edge planting; mix with longer-lived and lower-growing species."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen basal leaves; taller fertile stems die back.",
         "dormancy": null,
         "winter": null,
         "sources": [
           "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239",
           "https://plants.ces.ncsu.edu/plants/elymus-virginicus/",
-          "https://grownative.org/native_plants/virginia-wild-rye/"
+          "https://grownative.org/native_plants/virginia-wild-rye/",
+          "https://www.illinoiswildflowers.info/grasses/plants/va_rye.htm"
         ],
         "growthSeason": "Cool-season"
       },
@@ -12914,7 +13411,26 @@
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239",
         "https://plants.ces.ncsu.edu/plants/elymus-virginicus/",
         "https://grownative.org/native_plants/virginia-wild-rye/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Fibrous roots produce new tillers at the base.",
+        "designNote": "Allow widening clumps; divide established tufts if needed.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/va_rye.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Ducks may eat seed heads near wetlands; Elymus seeds support mice (genus-level)."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/va_rye.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -13179,6 +13695,16 @@
         "sources": [
           "https://conditions.illinoiswildflowers.info/prairie/plantx/wld_bergamotx.htm"
         ]
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Branched roots with shallow rhizomes that give rise to new clustered shoots.",
+        "designNote": "Allow expansion and check boundaries near slow-growing plants.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/wld_bergamotx.htm"
+        ]
       }
     }
   },
@@ -13361,7 +13887,29 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/geranium-maculatum/common-name/spotted-geranium/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous",
+          "Rootstock / storage"
+        ],
+        "description": "A thick perennial rootstock sends out rhizomes.",
+        "designNote": "Allow a spreading woodland clump; avoid frequently disturbing crowns.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/wild_geranium.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Pachyschelus purpureus (leaf mining beetle)"
+        ],
+        "benefits": [
+          "Andrena distans is a specialist pollinator; flowers also feed other bees."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/wild_geranium.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -13813,7 +14361,26 @@
         "https://mdc.mo.gov/discover-nature/field-guide/wood-betony-common-lousewort",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Betony&isprofile=1&taxonid=286979",
         "https://plants.ces.ncsu.edu/plants/pedicularis-canadensis/common-name/canadian-lousewort/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Taproot and lateral roots that can parasitize roots of grasses and potentially other plants.",
+        "designNote": "Include suitable living hosts; avoid treating co-occurrence as proven compatibility.",
+        "sources": [
+          "https://lwww.illinoiswildflowers.info/prairie/plantx/wd_betonyx.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers are visited chiefly by long-tongued bees, including bumblebee queens."
+        ],
+        "sources": [
+          "https://lwww.illinoiswildflowers.info/prairie/plantx/wd_betonyx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -14333,7 +14900,29 @@
         "winter": null,
         "sources": []
       },
-      "growingResources": []
+      "growingResources": [],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "A central taproot supports the perennial.",
+        "designNote": "Favor permanent positions in open woodland; avoid repeated transplanting.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/savanna/plants/yl_pimpernel.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Black swallowtail",
+          "Ozark swallowtail (regional occurrence varies)"
+        ],
+        "benefits": [
+          "Flowers supply nectar to small bees, wasps and flies."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/savanna/plants/yl_pimpernel.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
