@@ -5,7 +5,12 @@ export type PlantGroup = Group | 'Woody / vine';
 export type SoilTexture = 'Clay' | 'Loam / silt' | 'Sand' | 'Rocky / gravelly' | 'Organic-rich';
 export const soilTextures: SoilTexture[] = ['Clay','Loam / silt','Sand','Rocky / gravelly','Organic-rich'];
 export interface SoilProfile {texture: SoilTexture[]; preferred: SoilTexture[]; drainage: string[]; ph: string[]; fertility: string; notes: string; sources: string[]}
-export interface Plant { id: string; name: string; scientific: string; group: PlantGroup; role: string; bloom: string; months: number[]; rank: number | null; published: string | null; evidence: string; habit: string; layer: string; light: Light[]; soil: Soil[]; soilProfile: SoilProfile; sources: string[] }
+export const ecoregion = {id:'epa-72', name:'Interior River Valleys and Hills', level:3, source:'https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states', plantList:'https://bplant.org/search.php?region_id=131&status_type_id=1'} as const;
+export interface RegionEvidence {regionId: string; status: 'listed-native' | 'unverified'; source: string; checked: string}
+export interface PlantPhoto {url:string; source:string; author:string; license:string; licenseUrl:string; alt:string}
+export interface PlantResearch {regions:RegionEvidence[]; reviewStatus:'legacy'|'profile-sourced'; functionalRoles:string[]; dimensionsFt:{height:number[];spread:number[];source:string}|null; spacingFt:number[]|null; spacingBasis:string|null; photos:PlantPhoto[]; notes:string[]}
+export function regionListed(p:Plant):boolean {return p.research.regions.some(r=>r.regionId===ecoregion.id&&r.status==='listed-native')}
+export interface Plant { research: PlantResearch; id: string; name: string; scientific: string; group: PlantGroup; role: string; bloom: string; months: number[]; rank: number | null; published: string | null; evidence: string; habit: string; layer: string; light: Light[]; soil: Soil[]; soilProfile: SoilProfile; sources: string[] }
 export interface Settings { name: string; width: number; length: number; spacing: number; light: Light; soil: Soil; texture: SoilTexture | 'any'; maxRank: number; allowUnknown: boolean; matrixRatio: number; structureRatio: number }
 export interface MixItem { id: string; qty: number }
 export const groups: Group[] = ['Matrix','Structure','Seasonal'];
