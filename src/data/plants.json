@@ -441,6 +441,94 @@
     }
   },
   {
+    "id": "andropogon-gerardii",
+    "name": "Big bluestem",
+    "scientific": "Andropogon gerardii",
+    "group": "Structure",
+    "role": "Structural grass",
+    "bloom": "Aug–Sep",
+    "months": [
+      8,
+      9
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Tall prairie dominant suitable for repeated patches",
+    "habit": "Tall warm-season grass forming dense stands",
+    "layer": "Tall graminoid",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/34871/CCE__Species_guide_and_planting_rationale_2018.pub.pdf?1545419291=#page=9",
+      "https://research.fs.usda.gov/feis/species-reviews/andger",
+      "https://grownative.org/native_plants/big-bluestem/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://research.fs.usda.gov/feis/species-reviews/andger",
+        "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/34871/CCE__Species_guide_and_planting_rationale_2018.pub.pdf?1545419291=#page=9"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          5,
+          8
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/34871/CCE__Species_guide_and_planting_rationale_2018.pub.pdf?1545419291=#page=9"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Use for tall prairie structure or larger sites; may shade low companions."
+      ]
+    }
+  },
+  {
     "id": "nyssa-sylvatica",
     "name": "Black gum",
     "scientific": "Nyssa sylvatica",
@@ -803,6 +891,181 @@
     }
   },
   {
+    "id": "elymus-hystrix",
+    "name": "Bottlebrush grass",
+    "scientific": "Elymus hystrix",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Self-seeding clumps can recur across woodland patches",
+    "habit": "Cool-season clumping grass that self-seeds",
+    "layer": "Mid graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285237",
+      "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+      "https://missouriplants.com/Elymus_hystrix_page.html"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285237"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2.5,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285237"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Elymus_hystrix_kz01.jpg/250px-Elymus_hystrix_kz01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Elymus_hystrix_kz01.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Bottlebrush grass growing in a botanical garden"
+        }
+      ],
+      "notes": [
+        "Use as mid-height matrix with lower sedges; do not count mature seed heads as blooms."
+      ]
+    }
+  },
+  {
+    "id": "carex-eburnea",
+    "name": "Bristleleaf sedge",
+    "scientific": "Carex eburnea",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Apr",
+    "months": [
+      4
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Slow clonal expansion into patches",
+    "habit": "Fine-textured clumps spreading slowly by rhizomes",
+    "layer": "Low graminoid",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279734"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279734"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1
+        ],
+        "spread": [
+          0.5,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279734"
+      },
+      "spacingFt": [
+        0.5,
+        1
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Well-drained shaded rock garden or woodland edge; allow time for cover to fill in."
+      ]
+    }
+  },
+  {
     "id": "quercus-macrocarpa",
     "name": "Bur oak",
     "scientific": "Quercus macrocarpa",
@@ -1020,6 +1283,93 @@
     }
   },
   {
+    "id": "elymus-canadensis",
+    "name": "Canada wild rye",
+    "scientific": "Elymus canadensis",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Can naturalize by seed across patches",
+    "habit": "Cool-season bunchgrass with self-seeding",
+    "layer": "Mid–tall graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k200",
+      "https://plants.ces.ncsu.edu/plants/elymus-canadensis/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/elymus-canadensis/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k200"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          5
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k200"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Early-establishing prairie grass; arching seed spikes add winter texture."
+      ]
+    }
+  },
+  {
     "id": "lobelia-cardinalis",
     "name": "Cardinal Flower",
     "scientific": "Lobelia cardinalis",
@@ -1150,6 +1500,95 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    }
+  },
+  {
+    "id": "viola-sororia",
+    "name": "Common blue violet",
+    "scientific": "Viola sororia",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Mar–Jun",
+    "months": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Seed dispersal creates repeated patches",
+    "habit": "Low perennial with free self-seeding",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287524",
+      "https://plants.ces.ncsu.edu/plants/viola-sororia/",
+      "https://grownative.org/native_plants/common-blue-violet/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/viola-sororia/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287524"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          0.75
+        ],
+        "spread": [
+          0.5,
+          0.75
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287524"
+      },
+      "spacingFt": [
+        0.5,
+        0.75
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Useful as low woodland edge cover; may self-seed beyond intended boundary."
+      ]
     }
   },
   {
@@ -1690,6 +2129,88 @@
     }
   },
   {
+    "id": "carex-amphibola",
+    "name": "Eastern narrowleaf sedge",
+    "scientific": "Carex amphibola",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "May",
+    "months": [
+      5
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Trial-observed clumping habit",
+    "habit": "Fountain-shaped clumping sedge",
+    "layer": "Low–mid graminoid",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://mtcubacenter.org/trials/carex-for-the-mid-atlantic-region/carex-amphibola-eastern-narrow-leaved-sedge/",
+      "https://www.prairienursery.com/creek-sedge-carex-amphibola.html"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://www.prairienursery.com/creek-sedge-carex-amphibola.html",
+        "https://mtcubacenter.org/trials/carex-for-the-mid-atlantic-region/carex-amphibola-eastern-narrow-leaved-sedge/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.4166666666666667,
+          1.4166666666666667
+        ],
+        "spread": [
+          2.6666666666666665,
+          2.6666666666666665
+        ],
+        "source": "https://mtcubacenter.org/trials/carex-for-the-mid-atlantic-region/carex-amphibola-eastern-narrow-leaved-sedge/"
+      },
+      "spacingFt": [
+        2.6666666666666665,
+        2.6666666666666665
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Trial dimensions are a specific observed size, not a universal range; useful for a low woodland matrix."
+      ]
+    }
+  },
+  {
     "id": "cercis-canadensis",
     "name": "Eastern redbud",
     "scientific": "Cercis canadensis",
@@ -2063,6 +2584,97 @@
     }
   },
   {
+    "id": "packera-aurea",
+    "name": "Golden ragwort",
+    "scientific": "Packera aurea",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Apr",
+    "months": [
+      4
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Can naturalize into large continuous colonies",
+    "habit": "Rhizomatous perennial with freely seeding colonies",
+    "layer": "Low–mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l350",
+      "https://plants.ces.ncsu.edu/plants/packera-aurea/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/packera-aurea/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l350"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          2.5
+        ],
+        "spread": [
+          0.5,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l350"
+      },
+      "spacingFt": [
+        0.5,
+        1.5
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Packera_aurea_in_the_Missouri_Botanical_Garden.jpg/330px-Packera_aurea_in_the_Missouri_Botanical_Garden.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Packera_aurea_in_the_Missouri_Botanical_Garden.jpg",
+          "author": "James Steakley",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Golden ragwort at Missouri Botanical Garden"
+        }
+      ],
+      "notes": [
+        "Moist groundcover with spring flowers and persistent basal foliage; allow room for expansion."
+      ]
+    }
+  },
+  {
     "id": "cornus-racemosa",
     "name": "Gray Dogwood",
     "scientific": "Cornus racemosa",
@@ -2133,6 +2745,91 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    }
+  },
+  {
+    "id": "carex-grayi",
+    "name": "Gray's sedge",
+    "scientific": "Carex grayi",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "May",
+    "months": [
+      5
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Clumping habit supports small repeated groups",
+    "habit": "Clumping sedge with distinctive spiky fruit heads",
+    "layer": "Mid graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279804",
+      "https://plants.ces.ncsu.edu/plants/carex-grayi/",
+      "https://www.missouribotanicalgarden.org/Portals/0/Shaw%20Nature%20Reserve/PDFs/horticulture/2013%20Spring%20Sale.pdf#page=2"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/carex-grayi/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279804"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279804"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Moist matrix or rain garden; conspicuous fruit heads persist beyond flowering."
+      ]
     }
   },
   {
@@ -2464,6 +3161,90 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    }
+  },
+  {
+    "id": "sorghastrum-nutans",
+    "name": "Indiangrass",
+    "scientific": "Sorghastrum nutans",
+    "group": "Structure",
+    "role": "Structural grass",
+    "bloom": "Aug–Sep",
+    "months": [
+      8,
+      9
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Can dominate locally and naturalize in patches",
+    "habit": "Warm-season bunchgrass with short rhizomes and seed",
+    "layer": "Tall graminoid",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/",
+      "https://research.fs.usda.gov/feis/species-reviews/sornut",
+      "https://mdc.mo.gov/discover-nature/field-guide/indian-grass",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Sorghastrum+nutans&isprofile=1&taxonid=285219"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://research.fs.usda.gov/feis/species-reviews/sornut",
+        "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          5,
+          7
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Use for late-season height and seed-head structure; avoid overly rich sites where it may flop."
+      ]
     }
   },
   {
@@ -3107,6 +3888,264 @@
     }
   },
   {
+    "id": "carex-pensylvanica",
+    "name": "Pennsylvania sedge",
+    "scientific": "Carex pensylvanica",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "May",
+    "months": [
+      5
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Rhizomatous groundcover intended for continuous patches",
+    "habit": "Low rhizomatous woodland sedge",
+    "layer": "Low graminoid",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279721",
+      "https://plants.ces.ncsu.edu/plants/carex-pensylvanica/",
+      "https://grownative.org/native_plants/pennsylvania-sedge/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Sand",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/carex-pensylvanica/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279721"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1
+        ],
+        "spread": [
+          0.5,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279721"
+      },
+      "spacingFt": [
+        0.5,
+        1
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Carex_pensylvanica_kz1.jpg/330px-Carex_pensylvanica_kz1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carex_pensylvanica_kz1.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Pennsylvania sedge in a botanical garden"
+        }
+      ],
+      "notes": [
+        "Dry shade matrix; use drifts beneath open deciduous canopy."
+      ]
+    }
+  },
+  {
+    "id": "antennaria-plantaginifolia",
+    "name": "Plantain-leaved pussytoes",
+    "scientific": "Antennaria plantaginifolia",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Stolons create connected patches on suitable soils",
+    "habit": "Low stolon-forming perennial mat",
+    "layer": "Low herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291415"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291415"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1
+        ],
+        "spread": [
+          0.75,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291415"
+      },
+      "spacingFt": [
+        0.75,
+        1.5
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "For dry, lean, gritty locations; avoid rich or persistently wet soil."
+      ]
+    }
+  },
+  {
+    "id": "carex-plantaginea",
+    "name": "Plantain-leaved sedge",
+    "scientific": "Carex plantaginea",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Mar–Apr",
+    "months": [
+      3,
+      4
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Clump-forming and modest spread",
+    "habit": "Broad-leaved clump with short rhizomes",
+    "layer": "Low graminoid",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=32&cv=2&hf=0&ht=1&isprofile=1&taxonid=279807",
+      "https://plants.ces.ncsu.edu/plants/carex-plantaginea/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/carex-plantaginea/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=32&cv=2&hf=0&ht=1&isprofile=1&taxonid=279807"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.75,
+          1
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=32&cv=2&hf=0&ht=1&isprofile=1&taxonid=279807"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Rich woodland matrix; growth is slower on dry sites."
+      ]
+    }
+  },
+  {
     "id": "danthonia-spicata",
     "name": "Poverty Oat Grass",
     "scientific": "Danthonia spicata",
@@ -3603,6 +4642,89 @@
     }
   },
   {
+    "id": "carex-rosea",
+    "name": "Rosy sedge",
+    "scientific": "Carex rosea",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Rhizomatous growth may form patches",
+    "habit": "Low woodland sedge; potential rhizomatous spread",
+    "layer": "Low graminoid",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://www.dupageforest.org/hubfs/Native-Plant-Sale-Catalog-51120.pdf#page=22",
+      "https://tnyards.utk.edu/carex-rosea/",
+      "https://missouriplants.com/Carex_rosea_page.html"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://tnyards.utk.edu/carex-rosea/",
+        "https://www.dupageforest.org/hubfs/Native-Plant-Sale-Catalog-51120.pdf#page=22"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1
+        ],
+        "spread": [
+          0.5,
+          1.5
+        ],
+        "source": "https://www.dupageforest.org/hubfs/Native-Plant-Sale-Catalog-51120.pdf#page=22"
+      },
+      "spacingFt": [
+        0.5,
+        1.5
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Use amongst other dry-shade sedges; monitor actual colonization."
+      ]
+    }
+  },
+  {
     "id": "liatris-aspera",
     "name": "Rough blazing star",
     "scientific": "Liatris aspera",
@@ -3977,6 +5099,92 @@
     }
   },
   {
+    "id": "carex-brevior",
+    "name": "Shortbeak sedge",
+    "scientific": "Carex brevior",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — Published accounts differ on rhizome behavior",
+    "habit": "Tufted cool-season sedge; taller flowering stems possible",
+    "layer": "Low–mid graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://www.omahaplants.org/plant/carex-brevior/",
+      "https://tnyards.utk.edu/carex-brevior/",
+      "https://openprairie.sdstate.edu/nativeplant/277/",
+      "https://research.fs.usda.gov/treesearch/download/6196.pdf#page=74"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://tnyards.utk.edu/carex-brevior/",
+        "https://www.omahaplants.org/plant/carex-brevior/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          1.5,
+          1.5
+        ],
+        "source": "https://www.omahaplants.org/plant/carex-brevior/"
+      },
+      "spacingFt": [
+        1.5,
+        1.5
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Useful in variable-moisture prairie or open woodland; flowering stems may exceed garden profile height. Verify spread on site."
+      ]
+    }
+  },
+  {
     "id": "solidago-speciosa",
     "name": "Showy goldenrod",
     "scientific": "Solidago speciosa",
@@ -4038,6 +5246,87 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    }
+  },
+  {
+    "id": "bouteloua-curtipendula",
+    "name": "Sideoats grama",
+    "scientific": "Bouteloua curtipendula",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Repeated clumps form a low sunny matrix",
+    "habit": "Warm-season clumping grass with self-seeding",
+    "layer": "Low–mid graminoid",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Bouteloua+curtipendula&isprofile=1&taxonid=285228",
+      "https://grownative.org/native_plants/sideoats-grama/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Bouteloua+curtipendula&isprofile=1&taxonid=285228"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2.5
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Bouteloua+curtipendula&isprofile=1&taxonid=285228"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Useful alongside shorter prairie forbs and on dry glades."
+      ]
     }
   },
   {
@@ -4359,6 +5648,186 @@
     }
   },
   {
+    "id": "panicum-virgatum",
+    "name": "Switchgrass",
+    "scientific": "Panicum virgatum",
+    "group": "Structure",
+    "role": "Structural grass",
+    "bloom": "Jul–Aug",
+    "months": [
+      7,
+      8
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Clumping habit supports structural groups",
+    "habit": "Warm-season upright clumping grass",
+    "layer": "Tall graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/panicum-virgatum/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=285211",
+      "https://grownative.org/native_plants/switch-grass/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Dry",
+        "Occasional Flooding"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/panicum-virgatum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          7
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/panicum-virgatum/"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Panicum_virgatum_%2821110018501%29.jpg/330px-Panicum_virgatum_%2821110018501%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Panicum_virgatum_(21110018501).jpg",
+          "author": "Matt Lavin",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "Switchgrass in mixed warm-season grasses"
+        }
+      ],
+      "notes": [
+        "Use as repeated vertical structure rather than low groundcover; allow room for mature size. Seed heads persist after bloom."
+      ]
+    }
+  },
+  {
+    "id": "carex-stricta",
+    "name": "Tussock sedge",
+    "scientific": "Carex stricta",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Can create extensive colonies",
+    "habit": "Dense tussocks or rhizomatous colonies depending on water regime",
+    "layer": "Mid graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d584",
+      "https://nrvrc.org/images/pdf/Plant%20SWVA%20Natives%20Guide_web.pdf#page=73",
+      "https://tnyards.utk.edu/carex-stricta/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding",
+        "Frequent Standing Water"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://nrvrc.org/images/pdf/Plant%20SWVA%20Natives%20Guide_web.pdf#page=73",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d584"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d584"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Wetland matrix; accommodate large tussocks and avoid assuming fixed mature footprint."
+      ]
+    }
+  },
+  {
     "id": "clematis-virginiana",
     "name": "Virgin's bower",
     "scientific": "Clematis virginiana",
@@ -4616,6 +6085,89 @@
     }
   },
   {
+    "id": "elymus-virginicus",
+    "name": "Virginia wild rye",
+    "scientific": "Elymus virginicus",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Jun–Jul",
+    "months": [
+      6,
+      7
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Tillering and seed support patch establishment",
+    "habit": "Cool-season grass spreading by tillering and seed",
+    "layer": "Mid–tall graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239",
+      "https://plants.ces.ncsu.edu/plants/elymus-virginicus/",
+      "https://grownative.org/native_plants/virginia-wild-rye/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/elymus-virginicus/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [],
+      "notes": [
+        "Useful for streambank and woodland edge planting; mix with longer-lived and lower-growing species."
+      ]
+    }
+  },
+  {
     "id": "erythronium-albidum",
     "name": "White trout lily",
     "scientific": "Erythronium albidum",
@@ -4833,6 +6385,96 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    }
+  },
+  {
+    "id": "fragaria-virginiana",
+    "name": "Wild strawberry",
+    "scientific": "Fragaria virginiana",
+    "group": "Matrix",
+    "role": "Matrix groundcover",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed grouping estimate — Runners may establish extensive colonies",
+    "habit": "Runner-forming native perennial",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=291715",
+      "https://plants.ces.ncsu.edu/plants/fragaria-virginiana/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Documented soil conditions; unlisted conditions have not been assessed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/fragaria-virginiana/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=291715"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.25,
+          0.75
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=291715"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fragaria_virginiana_-_Virginia_Strawberry.jpg/250px-Fragaria_virginiana_-_Virginia_Strawberry.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Fragaria_virginiana_-_Virginia_Strawberry.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Wild strawberry in flower"
+        }
+      ],
+      "notes": [
+        "Low groundcover beneath taller plants; listed width is an initial garden spread, not a limit to colonies."
+      ]
     }
   },
   {
