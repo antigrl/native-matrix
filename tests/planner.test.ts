@@ -22,3 +22,9 @@ test('regional research is explicit and new dimensions and photos have reference
   for(const photo of p.research.photos){assert.ok(photo.alt&&photo.author&&photo.license);assert.ok([photo.source,photo.url,photo.licenseUrl].every(u=>u.startsWith('https://')))}
  }
 });
+
+test('spring ephemerals are supplementary and not automatically allocated as permanent cover',()=>{
+ const ephemeral=plants.filter(p=>p.research.functionalRoles.includes('Spring ephemeral'));
+ assert.ok(ephemeral.length>=5);assert.ok(ephemeral.every(p=>p.group==='Seasonal'&&p.rank===null));
+ for(const light of ['s','p','h'] as const)assert.ok(generate(plants,{...defaults,light,maxRank:0}).every(x=>!ephemeral.some(p=>p.id===x.id)));
+});
