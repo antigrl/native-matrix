@@ -347,6 +347,109 @@
     }
   },
   {
+    "id": "osmunda-spectabilis",
+    "name": "American royal fern",
+    "scientific": "Osmunda spectabilis",
+    "group": "Structure",
+    "role": "Wet woodland fern accent",
+    "layer": "Tall herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deciduous clumps with upright fertile fronds",
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/osmunda-spectabilis/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285737",
+      "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10687"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Frequent Standing Water"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "American taxon formerly Osmunda regalis var. spectabilis. Prefer shade during St. Louis summers; maintains moisture and may tolerate standing water; check depth and duration.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/osmunda-spectabilis/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285737",
+        "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10687"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Wet woodland fern accent",
+        "Fern",
+        "Deciduous foliage",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          5
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/osmunda-spectabilis/"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Clumping form suits small groups along wet woodland edges.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/osmunda-spectabilis/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285737",
+        "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10687"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Unrated: Clump form does not establish expansion rate.",
+      "sources": []
+    }
+  },
+  {
     "id": "platanus-occidentalis",
     "name": "American sycamore",
     "scientific": "Platanus occidentalis",
@@ -620,6 +723,107 @@
         "https://research.fs.usda.gov/feis/species-reviews/andger",
         "https://grownative.org/native_plants/big-bluestem/"
       ]
+    }
+  },
+  {
+    "id": "actaea-racemosa",
+    "name": "Black cohosh",
+    "scientific": "Actaea racemosa",
+    "group": "Structure",
+    "role": "Tall woodland flower spires",
+    "layer": "Tall herbaceous",
+    "bloom": "Jun\u2013Jul",
+    "months": [
+      6,
+      7
+    ],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Upright plant with fibrous and rhizomatous roots; slow establishment",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Actaea+racemosa&isprofile=1&taxonid=290627",
+      "https://grownative.org/native_plants/black-cohosh/",
+      "https://www.illinoiswildflowers.info/woodland/plants/black_cohosh.htm"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Keep soil moist and sheltered from wind. Missouri Grow Native and Plant Finder bloom table indicate June\u2013July; avoid assigning later months from inconsistent descriptions.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Actaea+racemosa&isprofile=1&taxonid=290627",
+        "https://grownative.org/native_plants/black-cohosh/",
+        "https://www.illinoiswildflowers.info/woodland/plants/black_cohosh.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall woodland flower spires"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          6
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Actaea+racemosa&isprofile=1&taxonid=290627"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence."
+      ]
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design interpretation: Tall isolated flowering spires make strong accents or sparse groups.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Actaea+racemosa&isprofile=1&taxonid=290627",
+        "https://grownative.org/native_plants/black-cohosh/",
+        "https://www.illinoiswildflowers.info/woodland/plants/black_cohosh.htm"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Unrated: Sources describe slow establishment, not quantified lateral spread.",
+      "sources": []
     }
   },
   {
@@ -1362,6 +1566,108 @@
     }
   },
   {
+    "id": "phegopteris-hexagonoptera",
+    "name": "Broad beech fern",
+    "scientific": "Phegopteris hexagonoptera",
+    "group": "Matrix",
+    "role": "Spreading woodland foliage",
+    "layer": "Mid herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deciduous fronds from creeping shallow rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285854",
+      "https://plants.ces.ncsu.edu/plants/phegopteris-hexagonoptera/common-name/southern-beech-fern/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Moist, humus-rich, well-drained slopes and ravines. Missouri populations are concentrated in Ozark woods; confirm local occurrence and room to spread.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285854",
+        "https://plants.ces.ncsu.edu/plants/phegopteris-hexagonoptera/common-name/southern-beech-fern/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Spreading woodland foliage",
+        "Fern",
+        "Deciduous foliage"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285854"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Fronds grow in loose groups and repeated patches.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285854",
+        "https://plants.ces.ncsu.edu/plants/phegopteris-hexagonoptera/common-name/southern-beech-fern/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: NC Extension describes rapid rhizomatous expansion.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285854",
+        "https://plants.ces.ncsu.edu/plants/phegopteris-hexagonoptera/common-name/southern-beech-fern/"
+      ]
+    }
+  },
+  {
     "id": "quercus-macrocarpa",
     "name": "Bur oak",
     "scientific": "Quercus macrocarpa",
@@ -1799,6 +2105,114 @@
     }
   },
   {
+    "id": "stylophorum-diphyllum",
+    "name": "Celandine poppy",
+    "scientific": "Stylophorum diphyllum",
+    "group": "Seasonal",
+    "role": "Spring woodland flowers",
+    "layer": "Low\u2013mid herbaceous",
+    "bloom": "Apr\u2013Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Clumping perennial that readily naturalizes from seed",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=celandine+poppy&isprofile=1&taxonid=284856",
+      "https://plants.ces.ncsu.edu/plants/stylophorum-diphyllum/common-name/woods-poppy/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Native woodland poppy; may become summer dormant if soil dries. Distinguish from non-native greater celandine (Chelidonium majus).",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=celandine+poppy&isprofile=1&taxonid=284856",
+        "https://plants.ces.ncsu.edu/plants/stylophorum-diphyllum/common-name/woods-poppy/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring woodland flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          1.5
+        ],
+        "spread": [
+          0.75,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=celandine+poppy&isprofile=1&taxonid=284856"
+      },
+      "spacingFt": [
+        0.75,
+        1
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Self-sowing can build repeated groups.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=celandine+poppy&isprofile=1&taxonid=284856",
+        "https://plants.ces.ncsu.edu/plants/stylophorum-diphyllum/common-name/woods-poppy/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Ready self-seeding may require editing; not guaranteed to dominate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=celandine+poppy&isprofile=1&taxonid=284856",
+        "https://plants.ces.ncsu.edu/plants/stylophorum-diphyllum/common-name/woods-poppy/"
+      ]
+    }
+  },
+  {
     "id": "polystichum-acrostichoides",
     "name": "Christmas fern",
     "scientific": "Polystichum acrostichoides",
@@ -1852,7 +2266,9 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Matrix"
+        "Matrix",
+        "Fern",
+        "Evergreen foliage"
       ],
       "dimensionsFt": null,
       "spacingFt": null,
@@ -1873,6 +2289,105 @@
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Christmas+Fern&isprofile=1&taxonid=285770"
       ]
+    }
+  },
+  {
+    "id": "osmundastrum-cinnamomeum",
+    "name": "Cinnamon fern",
+    "scientific": "Osmundastrum cinnamomeum",
+    "group": "Structure",
+    "role": "Moist woodland fern accent",
+    "layer": "Mid\u2013tall herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deciduous clumps with distinct rust-colored fertile fronds; slow establishment",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=i570",
+      "https://plants.ces.ncsu.edu/plants/osmundastrum-cinnamomeum/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Boggy soil and moist shaded banks; larger in consistently wet sites; may go dormant if dry.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=i570",
+        "https://plants.ces.ncsu.edu/plants/osmundastrum-cinnamomeum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Moist woodland fern accent",
+        "Fern",
+        "Deciduous foliage"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=i570"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Clumping habit supports small groups or accents.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=i570",
+        "https://plants.ces.ncsu.edu/plants/osmundastrum-cinnamomeum/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Unrated: Slow establishment is documented, but established lateral expansion rate is not verified.",
+      "sources": []
     }
   },
   {
@@ -3405,6 +3920,108 @@
     }
   },
   {
+    "id": "maianthemum-racemosum",
+    "name": "False Solomon's seal",
+    "scientific": "Maianthemum racemosum",
+    "group": "Seasonal",
+    "role": "Spring flowering arching foliage",
+    "layer": "Mid herbaceous",
+    "bloom": "Apr\u2013May",
+    "months": [
+      4,
+      5
+    ],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Arching deciduous stems and thick slow-growing rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418",
+      "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Even moisture; roots dislike disturbance. Terminal plumes distinguish it from true Solomon\u2019s seal.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418",
+        "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring flowering arching foliage"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Can form colonies across woodland floor.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418",
+        "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Slow clonal expansion documented by Missouri Botanical Garden.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418",
+        "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
+      ]
+    }
+  },
+  {
     "id": "carex-vulpinoidea",
     "name": "Fox Sedge",
     "scientific": "Carex vulpinoidea",
@@ -3853,6 +4470,109 @@
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l350",
         "https://plants.ces.ncsu.edu/plants/packera-aurea/"
+      ]
+    }
+  },
+  {
+    "id": "dryopteris-goldieana",
+    "name": "Goldie's wood fern",
+    "scientific": "Dryopteris goldieana",
+    "group": "Structure",
+    "role": "Large woodland fern accent",
+    "layer": "Tall herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Large deciduous crown; short creeping rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c560",
+      "https://plants.ces.ncsu.edu/plants/dryopteris-goldieana/common-name/giant-wood-fern/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Missouri Botanical Garden uses Dryopteris goldiana and describes limited populations; verify county records and use nursery-propagated stock. Keep soil moist in sheltered bright shade.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c560",
+        "https://plants.ces.ncsu.edu/plants/dryopteris-goldieana/common-name/giant-wood-fern/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Large woodland fern accent",
+        "Fern",
+        "Deciduous foliage"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          4
+        ],
+        "spread": [
+          4,
+          6
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c560"
+      },
+      "spacingFt": [
+        4,
+        6
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design interpretation: Large individual specimens have structural value; can be grouped on spacious sites.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c560",
+        "https://plants.ces.ncsu.edu/plants/dryopteris-goldieana/common-name/giant-wood-fern/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Botanical Garden describes gradual rhizome expansion.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c560",
+        "https://plants.ces.ncsu.edu/plants/dryopteris-goldieana/common-name/giant-wood-fern/"
       ]
     }
   },
@@ -5002,6 +5722,208 @@
     }
   },
   {
+    "id": "cystopteris-protrusa",
+    "name": "Lowland fragile fern",
+    "scientific": "Cystopteris protrusa",
+    "group": "Matrix",
+    "role": "Fine low woodland foliage",
+    "layer": "Low herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Small deciduous rhizomatous fern; brittle frond stalks",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=285818",
+      "https://plants.ces.ncsu.edu/plants/cystopteris-protrusa/common-name/southern-fragile-fern/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Rich drained forest floor, shaded banks and slopes; avoid confusing it with other bladder ferns.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=285818",
+        "https://plants.ces.ncsu.edu/plants/cystopteris-protrusa/common-name/southern-fragile-fern/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Fine low woodland foliage",
+        "Fern",
+        "Deciduous foliage"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1.5
+        ],
+        "spread": [
+          0.5,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=285818"
+      },
+      "spacingFt": [
+        0.5,
+        1.5
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Low delicate fronds fit small repeated groups.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=285818",
+        "https://plants.ces.ncsu.edu/plants/cystopteris-protrusa/common-name/southern-fragile-fern/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Unrated: Short rhizome extension is described but expansion rate is unverified.",
+      "sources": []
+    }
+  },
+  {
+    "id": "dryopteris-marginalis",
+    "name": "Marginal wood fern",
+    "scientific": "Dryopteris marginalis",
+    "group": "Matrix",
+    "role": "Evergreen woodland foliage",
+    "layer": "Mid herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Evergreen vase-shaped clump with erect crown",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=dryopteris+marginalis&isprofile=1&taxonid=285665",
+      "https://plants.ces.ncsu.edu/plants/dryopteris-marginalis/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Useful for winter foliage in shaded rocky ledges or drained beds; protect from drying wind.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=dryopteris+marginalis&isprofile=1&taxonid=285665",
+        "https://plants.ces.ncsu.edu/plants/dryopteris-marginalis/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Evergreen woodland foliage",
+        "Fern",
+        "Evergreen foliage"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=dryopteris+marginalis&isprofile=1&taxonid=285665"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Non-spreading clumps suit small groups and individual accents.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=dryopteris+marginalis&isprofile=1&taxonid=285665",
+        "https://plants.ces.ncsu.edu/plants/dryopteris-marginalis/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional design interpretation: Missouri Botanical Garden describes a non-spreading crown.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=dryopteris+marginalis&isprofile=1&taxonid=285665",
+        "https://plants.ces.ncsu.edu/plants/dryopteris-marginalis/"
+      ]
+    }
+  },
+  {
     "id": "caltha-palustris",
     "name": "Marsh marigold",
     "scientific": "Caltha palustris",
@@ -5477,6 +6399,109 @@
     }
   },
   {
+    "id": "adiantum-pedatum",
+    "name": "Northern maidenhair fern",
+    "scientific": "Adiantum pedatum",
+    "group": "Matrix",
+    "role": "Fine-textured woodland foliage",
+    "layer": "Low\u2013mid herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deciduous clumps with slowly creeping rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=maidenhair&isprofile=1&taxonid=285642",
+      "https://www.illinoiswildflowers.info/grasses/plants/maidenhair_fern.htm"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Rich wooded slopes and ravines; maintain moist but well-drained soil; fronds may brown with summer heat or dryness.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=maidenhair&isprofile=1&taxonid=285642",
+        "https://www.illinoiswildflowers.info/grasses/plants/maidenhair_fern.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Fine-textured woodland foliage",
+        "Fern",
+        "Deciduous foliage"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2.5
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=maidenhair&isprofile=1&taxonid=285642"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Slowly expanding woodland colonies make repeated patches.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=maidenhair&isprofile=1&taxonid=285642",
+        "https://www.illinoiswildflowers.info/grasses/plants/maidenhair_fern.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Missouri Botanical Garden describes slow rhizome expansion.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=maidenhair&isprofile=1&taxonid=285642",
+        "https://www.illinoiswildflowers.info/grasses/plants/maidenhair_fern.htm"
+      ]
+    }
+  },
+  {
     "id": "chasmanthium-latifolium",
     "name": "Northern sea oats",
     "scientific": "Chasmanthium latifolium",
@@ -5655,6 +6680,107 @@
       "basis": "Provisional design interpretation: Missouri Botanical Garden describes vigorous spread by rhizomes and seed.",
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
+      ]
+    }
+  },
+  {
+    "id": "matteuccia-struthiopteris",
+    "name": "Ostrich fern",
+    "scientific": "Matteuccia struthiopteris",
+    "group": "Structure",
+    "role": "Large wet-woodland fern colony",
+    "layer": "Tall herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deciduous upright crowns linked by spreading rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=359550",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?48=&taxonid=285874"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Dimensions use the North American subspecies profile; the broader species profile reports 5\u20138 ft spread. Needs constant moisture and prefers cooler summers; check local native occurrence.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=359550",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?48=&taxonid=285874"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Large wet-woodland fern colony",
+        "Fern",
+        "Deciduous foliage",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          6
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=359550"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Rhizomes form extensive dense colonies in favorable conditions.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=359550",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?48=&taxonid=285874"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Dense colony development and underground spread warrant a conservative vigorous-expansion estimate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=359550",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?48=&taxonid=285874"
       ]
     }
   },
@@ -7593,6 +8719,111 @@
     }
   },
   {
+    "id": "onoclea-sensibilis",
+    "name": "Sensitive fern",
+    "scientific": "Onoclea sensibilis",
+    "group": "Matrix",
+    "role": "Moist woodland ground layer",
+    "layer": "Tall herbaceous",
+    "bloom": "Non-flowering (spores)",
+    "months": [],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deciduous creeping rhizomes; persistent brown fertile fronds",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285756",
+      "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Consistent moisture required; frost and drought damage fronds. NC Extension gives smaller 1\u20132 ft typical height; use Missouri garden maximum range for generous spacing.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285756",
+        "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Moist woodland ground layer",
+        "Fern",
+        "Deciduous foliage",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          4
+        ],
+        "spread": [
+          3,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285756"
+      },
+      "spacingFt": [
+        3,
+        4
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence.",
+        "Ferns reproduce by spores and have no flowering months; foliage labels describe seasonal habit, not a monthly foliage calendar."
+      ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Can form dense continuous ground cover.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285756",
+        "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Spreads by rhizomes and spores and can be aggressive in suitable moisture.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285756",
+        "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
+      ]
+    }
+  },
+  {
     "id": "quercus-imbricaria",
     "name": "Shingle oak",
     "scientific": "Quercus imbricaria",
@@ -8230,6 +9461,107 @@
       "rank": null,
       "basis": "Review pending; habit does not establish rate of spread.",
       "sources": []
+    }
+  },
+  {
+    "id": "polygonatum-biflorum",
+    "name": "Smooth Solomon's seal",
+    "scientific": "Polygonatum biflorum",
+    "group": "Seasonal",
+    "role": "Spring woodland architecture",
+    "layer": "Mid herbaceous",
+    "bloom": "Apr\u2013May",
+    "months": [
+      4,
+      5
+    ],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Upright arching stems on slowly spreading rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983",
+      "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Dimensions for the smaller straight species profile; some treatments include the considerably larger great Solomon\u2019s seal. Berries are not for consumption.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983",
+        "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring woodland architecture"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Rhizomatous colonies form repeated architectural patches.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983",
+        "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Source describes slow rhizomatous expansion.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983",
+        "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
+      ]
     }
   },
   {
@@ -9208,6 +10540,110 @@
     }
   },
   {
+    "id": "hydrophyllum-virginianum",
+    "name": "Virginia waterleaf",
+    "scientific": "Hydrophyllum virginianum",
+    "group": "Matrix",
+    "role": "Moist woodland groundcover",
+    "layer": "Mid herbaceous",
+    "bloom": "May\u2013Jun",
+    "months": [
+      5,
+      6
+    ],
+    "light": [
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Rhizomes and seed form large colonies",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=281059",
+      "https://plants.ces.ncsu.edu/plants/hydrophyllum-virginianum/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Best on moist, drained woodland floor and ravine margins; reserve room and monitor spread in small gardens.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=281059",
+        "https://plants.ces.ncsu.edu/plants/hydrophyllum-virginianum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Moist woodland groundcover"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=281059"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence."
+      ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Can cover broad connected areas in moist woods.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=281059",
+        "https://plants.ces.ncsu.edu/plants/hydrophyllum-virginianum/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: NC Extension reports rapid growth and aggressive spread under suitable conditions.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=281059",
+        "https://plants.ces.ncsu.edu/plants/hydrophyllum-virginianum/"
+      ]
+    }
+  },
+  {
     "id": "elymus-virginicus",
     "name": "Virginia wild rye",
     "scientific": "Elymus virginicus",
@@ -9677,6 +11113,111 @@
     }
   },
   {
+    "id": "asarum-canadense",
+    "name": "Wild ginger",
+    "scientific": "Asarum canadense",
+    "group": "Matrix",
+    "role": "Low shade groundcover",
+    "layer": "Low herbaceous",
+    "bloom": "Apr\u2013May",
+    "months": [
+      4,
+      5
+    ],
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deciduous heart-shaped leaves, slow rhizome growth",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757",
+      "https://plants.ces.ncsu.edu/plants/asarum-canadense/common-name/common-wild-ginger/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Moist, rich shade; low flowers are largely hidden below leaves. Not culinary ginger; do not ingest.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757",
+        "https://plants.ces.ncsu.edu/plants/asarum-canadense/common-name/common-wild-ginger/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Low shade groundcover"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence."
+      ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Connected groundcover can develop over time.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757",
+        "https://plants.ces.ncsu.edu/plants/asarum-canadense/common-name/common-wild-ginger/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Sources describe slow rhizomatous expansion.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757",
+        "https://plants.ces.ncsu.edu/plants/asarum-canadense/common-name/common-wild-ginger/"
+      ]
+    }
+  },
+  {
     "id": "fragaria-virginiana",
     "name": "Wild strawberry",
     "scientific": "Fragaria virginiana",
@@ -10104,6 +11645,110 @@
       "rank": null,
       "basis": "Review pending; habit does not establish rate of spread.",
       "sources": []
+    }
+  },
+  {
+    "id": "sedum-ternatum",
+    "name": "Woodland stonecrop",
+    "scientific": "Sedum ternatum",
+    "group": "Matrix",
+    "role": "Low rocky woodland groundcover",
+    "layer": "Low herbaceous",
+    "bloom": "Apr\u2013May",
+    "months": [
+      4,
+      5
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Creeping stems root at nodes; detached rooted shoots survive winter",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473",
+      "https://plants.ces.ncsu.edu/plants/sedum-ternatum/common-name/wild-stonecrop/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Well-drained stony ledges, banks and bright woodland edges; not a submerged or saturated soil plant.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473",
+        "https://plants.ces.ncsu.edu/plants/sedum-ternatum/common-name/wild-stonecrop/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Low rocky woodland groundcover"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.25,
+          0.5
+        ],
+        "spread": [
+          0.5,
+          0.75
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473"
+      },
+      "spacingFt": [
+        0.5,
+        0.75
+      ],
+      "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional listing does not confirm county-level native occurrence."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Mat-forming growth fills repeated low patches.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473",
+        "https://plants.ces.ncsu.edu/plants/sedum-ternatum/common-name/wild-stonecrop/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Rooting stems extend patches and are documented as easy to remove; speed is a provisional judgment.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473",
+        "https://plants.ces.ncsu.edu/plants/sedum-ternatum/common-name/wild-stonecrop/"
+      ]
     }
   },
   {
