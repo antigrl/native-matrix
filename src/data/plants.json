@@ -80,7 +80,26 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "US Forest Service describes a well-developed branching root network.",
+        "designNote": "Allow space for the shrub at maturity; root depth and erosion performance are not quantified.",
+        "sources": [
+          "https://www.fs.usda.gov/nsl/Wpsm/Callicarpa.pdf#page=1"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Berries feed robins, thrashers and other songbirds; deer browse foliage."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -172,15 +191,26 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/common-name/american-bladdernut/",
         "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/common-name/bladdernut/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flower nectar attracts bees and butterflies; small mammals browse leaves."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -293,15 +323,28 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Male catkins may bloom in late winter or early spring; local timing varies.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/corylus-americana/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/corylus-americana/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277820"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Silk moth caterpillars (Saturniidae; family-level)"
+        ],
+        "benefits": [
+          "Nuts support birds and small mammals; deer browse twigs and leaves."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/corylus-americana/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -395,7 +438,29 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/carpinus-caroliniana/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering"
+        ],
+        "description": "Root suckers have been documented during forest regeneration following harvest; mature root architecture is not described in Silvics.",
+        "designNote": "Suckering after disturbance is possible; do not assume extensive routine clonal spread.",
+        "sources": [
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/silvics_v2.pdf#page=374"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Eastern tiger swallowtail",
+          "Red-spotted purple"
+        ],
+        "benefits": [
+          "Seeds and buds feed birds and mammals; foliage provides shelter."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/carpinus-caroliniana/common-name/ironwood/"
+        ]
+      }
     },
     "grouping": {
       "rank": 1,
@@ -512,7 +577,17 @@
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/osmunda-spectabilis/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285737"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Ascending rhizomes form a substantial perennial base; source uses the synonym Osmunda regalis var. spectabilis.",
+        "designNote": "Allow a slowly expanding crown in consistently moist soil.",
+        "sources": [
+          "https://www.muskegoncc.edu/wp-content/uploads/2024/04/Osmunda_regalis.pdf#page=1"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -618,7 +693,26 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Surface / shallow roots"
+        ],
+        "description": "Surface roots can occur and conflict with pavement or mowing.",
+        "designNote": "Provide a substantial unpaved rooting area; whole-root architecture is undocumented here.",
+        "sources": [
+          "https://hort.ifas.ufl.edu/trees/PLAOCCA.pdf#page=3"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Seed-eating songbirds use the tree; wood-boring insects and leafhoppers also feed on it."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -992,7 +1086,17 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Actaea+racemosa&isprofile=1&taxonid=290627",
         "https://grownative.org/native_plants/black-cohosh/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Spring azure",
+          "Appalachian azure (Appalachian range; not a local Missouri prediction)"
+        ],
+        "benefits": [],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/actaea-racemosa/common-name/black-snakeroot/"
+        ]
+      }
     },
     "grouping": {
       "rank": 1,
@@ -1103,7 +1207,26 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "A long taproot makes moving mature specimens difficult.",
+        "designNote": "Choose a permanent location and avoid moving established trees.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279346"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit supports migrating and resident songbirds; natural cavities shelter wildlife."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/common-name/nyssa/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -1218,7 +1341,16 @@
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/sanguinaria-canadensis/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284854"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract bees, including specialist bees listed by Extension."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/sanguinaria-canadensis/common-name/bloodroot/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -1328,7 +1460,16 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/bouteloua-gracilis/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Listed as attracting songbirds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/bouteloua-gracilis/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -1437,7 +1578,16 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar attracts butterflies and other insects; birds consume seeds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -1559,7 +1709,19 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287444",
         "https://plants.ces.ncsu.edu/plants/verbena-hastata/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Verbena moth",
+          "Common buckeye"
+        ],
+        "benefits": [
+          "Nectar and pollen for many bees, including a verbena specialist; birds consume seeds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/verbena-hastata/common-name/swamp-verbena/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -1657,7 +1819,18 @@
       },
       "growingResources": [
         "https://www.prairiemoon.com/symphyotrichum-cordifolium-heart-leaved-aster"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Pearl crescent"
+        ],
+        "benefits": [
+          "Autumn flowers attract bees and butterflies; seeds feed birds and mammals."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/symphyotrichum-cordifolium/common-name/heart-leaved-aster/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -2159,6 +2332,15 @@
         "sources": [
           "https://research.fs.usda.gov/silvics/bur-oak"
         ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Acorns feed a variety of birds and mammals; mature trees provide nesting and shelter. Oaks support diverse caterpillars (genus-level)."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-macrocarpa/"
+        ]
       }
     },
     "grouping": {
@@ -2360,15 +2542,36 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cephalanthus-occidentalis/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/buttonbush/",
         "https://plants.ces.ncsu.edu/plants/cephalanthus-occidentalis/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers provide nectar to hummingbirds, butterflies and bees; seeds feed waterfowl and songbirds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cephalanthus-occidentalis/"
+        ]
+      },
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Kansas Forest Service describes fibrous roots in its conservation planting guidance.",
+        "designNote": "Allow space for an established wetland shrub; root type alone is not an erosion-control guarantee.",
+        "sources": [
+          "https://kansas-forest-service-3749.myshopify.com/products/button-bush"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -3260,7 +3463,18 @@
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Various moths (not individually named by source)"
+        ],
+        "benefits": [
+          "Flowers attract bees and butterflies; birds eat seeds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/eupatorium-perfoliatum/common-name/thoroughwort/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -3374,7 +3588,26 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/physocarpus-opulifolius/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Surface / shallow roots"
+        ],
+        "description": "The NRCS engineering handbook identifies shallow lateral roots for common ninebark.",
+        "designNote": "Keep nearby soil disturbance minimal; this does not establish bank stability.",
+        "sources": [
+          "https://efotg.sc.egov.usda.gov/references/Public/LA/EFH-Ch16.pdf#page=118"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Attracts bees and birds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/physocarpus-opulifolius/common-name/nine-bark/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -3864,7 +4097,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287000",
         "https://plants.ces.ncsu.edu/plants/veronicastrum-virginicum/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers provide pollen and nectar for diverse bees and attract flies, wasps and butterflies."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/veronicastrum-virginicum/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -4226,7 +4468,29 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering"
+        ],
+        "description": "Shoots can arise from roots, yielding a multistemmed habit if left in place.",
+        "designNote": "Allow a shrub-form colony or selectively remove suckers for a tree form.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Amelanchier&isprofile=1&taxonid=286375"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Red-spotted purple",
+          "Viceroy (reported infrequent in NC)"
+        ],
+        "benefits": [
+          "Early flowers support pollinating insects; fruits are consumed by birds and mammals."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/common-name/service-tree/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -4461,7 +4725,16 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/dicentra-cucullaria/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract bees and butterflies."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/dicentra-cucullaria/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -4822,6 +5095,17 @@
         "sources": [
           "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/silvics_v2.pdf#page=532"
         ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Henry's elfin"
+        ],
+        "benefits": [
+          "Flowers support nectar-seeking insects; leafcutter bees use the plant."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cercis-canadensis/"
+        ]
       }
     },
     "grouping": {
@@ -5037,7 +5321,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418",
         "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit supports birds and small mammals; flowers attract flies, beetles and bees."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -5272,7 +5565,17 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286985",
         "https://grownative.org/project/foxglove-beard-tongue/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Short rhizomes contribute to spread alongside seedlings.",
+        "designNote": "Allow gradual clump expansion and monitor seed recruitment.",
+        "sources": [
+          "https://tnyards.utk.edu/penstemon-digitalis/"
+        ]
+      }
     }
   },
   {
@@ -5361,13 +5664,24 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Retained seed heads can feed seed-eating birds in winter.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/echinacea-simulata/common-name/wavy-leaf-purple-coneflower/"
+        ]
       },
       "growingResources": [
         "https://mdc.mo.gov/discover-nature/field-guide/glade-coneflower",
         "https://plants.ces.ncsu.edu/plants/echinacea-simulata/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract bees and butterflies; finches consume seeds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/echinacea-simulata/common-name/wavy-leaf-purple-coneflower/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -5597,15 +5911,28 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Evergreen to semi-evergreen; persistence varies with conditions.",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/packera-aurea/common-name/butterweed/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l350",
         "https://plants.ces.ncsu.edu/plants/packera-aurea/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Northern metalmark"
+        ],
+        "benefits": [
+          "Flowers attract pollinating insects; birds eat seeds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/packera-aurea/common-name/butterweed/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -5833,15 +6160,26 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cornus-racemosa/common-name/gray-dogwood/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/gray-dogwood/",
         "https://plants.ces.ncsu.edu/plants/cornus-racemosa/common-name/panicled-dogwood/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit and seeds feed birds; flowers provide nectar and pollen; shrub structure offers nesting and shelter."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cornus-racemosa/common-name/gray-dogwood/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -6172,14 +6510,35 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/penstemon-hirsutus/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/penstemon-hirsutus/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Several stems can arise from a common rhizome; self-seeding is also documented.",
+        "designNote": "Leave room for modest clump development without assuming aggressive underground spread.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/penstemon-hirsutus/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers provide food for bees, wasps, butterflies and moths."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/penstemon-hirsutus/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -6514,7 +6873,18 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=257404",
         "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/common-name/purple-thoroughwort/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Pearl crescent (reported by NC Extension)"
+        ],
+        "benefits": [
+          "Flower nectar attracts insects; seeds feed songbirds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/common-name/purple-thoroughwort/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -6745,7 +7115,16 @@
         "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/",
         "https://mdc.mo.gov/discover-nature/field-guide/indian-grass",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Sorghastrum+nutans&isprofile=1&taxonid=285219"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Seeds support songbirds and small mammals; grasshoppers feed on foliage; standing vegetation provides cover."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/common-name/indian-grass/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -6845,6 +7224,15 @@
         "sources": [
           "https://home.illinoiswildflowers.info/woodland/plants/jacob_ladder.htm"
         ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Attracts bumblebees."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
+        ]
       }
     },
     "grouping": {
@@ -6931,14 +7319,35 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/amorpha-canescens/common-name/false-indigo/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/amorpha-canescens/common-name/leadplant-amorpha/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "NRCS describes a deep, branched woody root system.",
+        "designNote": "Select a lasting position; depth varies with soil and is not quantified here.",
+        "sources": [
+          "https://plants.sc.egov.usda.gov/DocumentLibrary/factsheet/pdf/fs_amca6.pdf#page=1"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Native bees and butterflies visit; deer and other mammals browse foliage."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/amorpha-canescens/common-name/false-indigo/"
+        ]
+      }
     },
     "grouping": {
       "rank": 1,
@@ -7037,14 +7446,28 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/common-name/prairie-beardgrass/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Common wood-nymph",
+          "Various skippers"
+        ],
+        "benefits": [
+          "Seeds feed songbirds and small mammals; grass provides cover."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -7167,7 +7590,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Saururus+cernuus&isprofile=1&taxonid=286856",
         "https://plants.ces.ncsu.edu/plants/saururus-cernuus/common-name/american-swamp-lily/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Wetland foliage offers cover for wood ducks and young fish."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/saururus-cernuus/common-name/lizards-tail/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -7558,7 +7990,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=marigold&isprofile=0&taxonid=286073",
         "https://plants.ces.ncsu.edu/plants/caltha-palustris/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract bees."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/caltha-palustris/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -7768,7 +8209,18 @@
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/",
         "https://plants.ces.ncsu.edu/plants/pycnanthemum/common-name/mountain-mint/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Wavy-lined emerald"
+        ],
+        "benefits": [
+          "Flowers support bees, including sweat bees, and butterflies."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leaf-mountain-mint/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -8030,6 +8482,19 @@
         "sources": [
           "https://www.illinoiswildflowers.info/prairie/plantx/nj_teax.htm"
         ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Mottled duskywing",
+          "Spring azure",
+          "Summer azure"
+        ],
+        "benefits": [
+          "Nectar attracts diverse insects; seeds feed songbirds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/common-name/new-jersey-tea/"
+        ]
       }
     },
     "grouping": {
@@ -8150,7 +8615,16 @@
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=maidenhair&isprofile=1&taxonid=285642"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Provides ground cover; plant material is used in bird nests."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/common-name/northern-maidenhair/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -8255,7 +8729,16 @@
         "https://grownative.org/native_plants/northern-sea-oats-river-oats/",
         "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/wild-oats/",
         "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/inland-sea-oats/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Northern pearly-eye"
+        ],
+        "benefits": [],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/northern-sea-oats/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -8375,7 +8858,16 @@
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract bees, butterflies and hummingbirds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/physostegia-virginiana/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -8631,7 +9123,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?20=&taxonid=277204",
         "https://grownative.org/native_plants/ox-eye-sunflower/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract pollinators; songbirds may eat seeds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/heliopsis-helianthoides/common-name/heliopsis/"
+        ]
+      }
     }
   },
   {
@@ -9076,14 +9577,25 @@
         ]
       },
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Semi-evergreen",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/antennaria-plantaginifolia/common-name/mouse-ear/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291415"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "American lady"
+        ],
+        "benefits": [],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/antennaria-plantaginifolia/common-name/mouse-ear/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -9200,7 +9712,18 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=32&cv=2&hf=0&ht=1&isprofile=1&taxonid=279807",
         "https://plants.ces.ncsu.edu/plants/carex-plantaginea/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Certain satyrine butterflies (subfamily-level)"
+        ],
+        "benefits": [
+          "Seeds feed birds and small mammals; foliage provides cover."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/carex-plantaginea/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -9804,7 +10327,16 @@
       },
       "growingResources": [
         "https://grownative.org/native_plants/prairie-dock/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract bees; birds consume seeds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/silphium-terebinthinaceum/common-name/prairie-rosinweed/"
+        ]
+      }
     }
   },
   {
@@ -10141,7 +10673,19 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/trillium-recurvatum/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Black-patched clepsis moth",
+          "American angle shades moth"
+        ],
+        "benefits": [
+          "Small mammals eat fruits."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/trillium-recurvatum/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -10285,6 +10829,17 @@
         "designNote": "Allow for local vegetative expansion where rhizomes occur; no quantitative depth or competition rating established.",
         "sources": [
           "https://www.m.illinoiswildflowers.info/prairie/plantx/pur_coneflowerx.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Silvery checkerspot"
+        ],
+        "benefits": [
+          "Flowers attract bees, butterflies and other insects."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/"
         ]
       }
     }
@@ -10488,7 +11043,19 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/dalea-purpurea/common-name/violet-dalea/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Southern dogface",
+          "Reakirt's blue"
+        ],
+        "benefits": [
+          "Nectar supports pollinators; foliage is browsed by mammals."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/dalea-purpurea/common-name/violet-dalea/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -11068,7 +11635,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285756",
         "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Ground cover provides shelter for wildlife."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -11201,6 +11777,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/"
         ]
+      },
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Illinois Extension identifies a taproot, while noting relative ease of transplanting compared with other taprooted oaks.",
+        "designNote": "Provide sufficient rooting space; root architecture does not establish a fixed depth.",
+        "sources": [
+          "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=262&PlantTypeID=7"
+        ]
       }
     },
     "grouping": {
@@ -11298,7 +11884,18 @@
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b158"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Provisional horticultural record: a native-plant nursery identifies a taproot; Omaha Plants describes deep roots. Independent botanical confirmation of taproot morphology remains pending.",
+        "designNote": "Choose a long-term planting position; no quantitative rooting depth or spreading rate inferred.",
+        "sources": [
+          "https://nativeplantsunlimitedshop.com/products/ozark-bluestar-amsonia-illustris",
+          "https://www.omahaplants.org/plant/amsonia-illustris/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -11869,7 +12466,27 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/acer-saccharinum/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Surface / shallow roots"
+        ],
+        "description": "USDA Silvics characterizes the roots as shallow and fibrous.",
+        "designNote": "Plan substantial unpaved rooting space and avoid frequent soil disruption.",
+        "sources": [
+          "https://research.fs.usda.gov/silvics/silver-maple"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Early nectar for bees; seeds feed birds and small mammals. Imperial moths use maples (genus-level)."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/acer-saccharinum/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -11985,7 +12602,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983",
         "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruits attract birds; mammals consume underground parts."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -12231,6 +12857,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/lindera-benzoin/"
         ]
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous",
+          "Root suckering"
+        ],
+        "description": "Missouri flora documents colonies arising through rhizomes or suckers.",
+        "designNote": "Allow room for potential patch formation; actual expansion varies.",
+        "sources": [
+          "https://www.missouriplants.com/Lindera_benzoin_page.html"
+        ]
       }
     },
     "grouping": {
@@ -12445,15 +13082,37 @@
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Dead stems can provide nesting sites for bees.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hibiscus-moscheutos/common-name/swamp-rose-mallow/"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=282590",
         "https://plants.ces.ncsu.edu/plants/muenchhusia-moscheutos/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract hummingbirds and insects; dead stems provide nesting sites for stem-nesting bees. Extension documents caterpillar use without naming species."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hibiscus-moscheutos/common-name/swamp-rose-mallow/"
+        ]
+      },
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rootstock / storage"
+        ],
+        "description": "Canadian status assessment describes numerous shoots emerging from a fibrous perennial crown; clumps expand without lateral clonal spread in the populations reviewed.",
+        "designNote": "Reserve enough room for mature clumps and avoid treating the plant as a rhizomatous spreader.",
+        "sources": [
+          "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/swamp-rose-mallow/chapter-6.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 1,
@@ -12559,7 +13218,26 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/quercus-bicolor/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "The NRCS native plant guide describes a comparatively fibrous root system relative to many other oaks.",
+        "designNote": "Provide generous rooting space; transplantability does not guarantee success.",
+        "sources": [
+          "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=116"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Acorns feed jays, woodpeckers, turkeys and mammals; oaks support diverse caterpillars (genus-level)."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-bicolor/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -12687,6 +13365,18 @@
         "designNote": "Use as structure with room for mature clumps; monitor offsets.",
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/switchgrass.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Common wood-nymph",
+          "Various skippers"
+        ],
+        "benefits": [
+          "Seeds support winter songbirds and small mammals; foliage offers cover."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/panicum-virgatum/common-name/panic-grasses/"
         ]
       }
     },
@@ -12919,7 +13609,18 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/clematis-virginiana/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous",
+          "Stoloniferous"
+        ],
+        "description": "A Prince Edward Island management guide describes above-ground runners and rhizome nodes as vegetative pathways.",
+        "designNote": "Use a dedicated support and monitor new shoots; the cited regional management status is not a Missouri invasive-status determination.",
+        "sources": [
+          "https://peiinvasives.com/wp-content/uploads/2023/06/A%20Guide%20to%20Invasive%20Plant%20Species%20%281st%20Edition%29.pdf#page=84"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -13176,6 +13877,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
         ]
+      },
+      "rootProfile": {
+        "types": [
+          "Stem rooting"
+        ],
+        "description": "Trailing stems can form roots when they contact soil; adhesive tendrils used for climbing are not roots.",
+        "designNote": "Keep trailing stems away from areas where new plants are unwanted.",
+        "sources": [
+          "https://extension.umd.edu/resource/virginia-creeper"
+        ]
       }
     },
     "grouping": {
@@ -13295,7 +14006,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=281059",
         "https://plants.ces.ncsu.edu/plants/hydrophyllum-virginianum/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract bumblebees, small carpenter bees and other bees."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hydrophyllum-virginianum/common-name/johns-cabbage/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -13794,6 +14514,15 @@
         "sources": [
           "https://www.illinoiswildflowers.info/woodland/plants/wild_columbine.htm"
         ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar supports hummingbirds, bumblebees and butterflies; birds may consume seeds."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/eastern-red-columnbine/"
+        ]
       }
     },
     "grouping": {
@@ -14036,7 +14765,16 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757",
         "https://plants.ces.ncsu.edu/plants/asarum-canadense/common-name/common-wild-ginger/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flies and beetles pollinate flowers."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asarum-canadense/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -14267,7 +15005,20 @@
       "growingResources": [
         "https://www.prairiemoon.com/verbesina-alternifolia-wingstem",
         "https://plants.ces.ncsu.edu/plants/verbesina-alternifolia/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Gold moth",
+          "Summer azure",
+          "Silvery checkerspot"
+        ],
+        "benefits": [
+          "Bees visit flowers."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/verbesina-alternifolia/common-name/yellow-ironweed/"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -14485,7 +15236,16 @@
         "https://mdc.mo.gov/discover-nature/field-guide/blue-phlox-wild-sweet-william",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=285428",
         "https://plants.ces.ncsu.edu/plants/phlox-divaricata/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract hummingbirds, bees and butterflies; rabbits browse foliage."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/phlox-divaricata/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -14702,13 +15462,36 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Parent connecting stems may die and separate rooted daughter plants in winter.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473",
         "https://plants.ces.ncsu.edu/plants/sedum-ternatum/common-name/wild-stonecrop/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Stem rooting",
+          "Surface / shallow roots"
+        ],
+        "description": "Creeping stems develop roots at nodes and rooted sections may separate after winter dieback; Mt. Cuba notes shallow roots.",
+        "designNote": "Allow low patches to establish on suitable soil; avoid burying them beneath competing foliage.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473",
+          "https://mtcubacenter.org/plants/three-leaf-stonecrop/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract butterflies."
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/sedum-ternatum/common-name/wild-stonecrop/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -14794,9 +15577,11 @@
       "notes": [],
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Above-ground shoots are annual; perennial underground structures survive.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242416955"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/passion-flower/"
@@ -14812,6 +15597,16 @@
         ],
         "sources": [
           "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/eastern-yellow-passionflower/"
+        ]
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "NC Extension documents underground rhizomes that allow expansion beyond the initial planting.",
+        "designNote": "Provide a climbing support and monitor new shoots outside the original location.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/passion-flower/"
         ]
       }
     },

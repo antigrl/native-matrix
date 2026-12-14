@@ -85,9 +85,9 @@ test('Reviewed regional evidence does not overstate exact listing; auto-selectio
  assert.equal(normalize({...defaults,includeUnverifiedRegion:undefined as unknown as boolean}).includeUnverifiedRegion,false)
 });
 test('Root profiles are documented, filterable, and separate from grouping and spreading',()=>{
- const profiles=plants.filter(p=>p.research.rootProfile);assert.equal(profiles.length,108);
+ const profiles=plants.filter(p=>p.research.rootProfile);assert.equal(profiles.length,129);
  for(const p of profiles){const root=p.research.rootProfile!;assert.ok(root.types.length&&root.types.every(t=>rootTypes.includes(t)));assert.ok(root.description&&root.designNote&&root.sources.length&&root.sources.every(u=>u.startsWith('https://')));assert.ok(matchesRoot(p,root.types[0]));assert.ok(!matchesRoot(p,'unknown'))}
- const unknown=plants.find(p=>!p.research.rootProfile)!;assert.ok(matchesRoot(unknown,'unknown'));assert.ok(!matchesRoot(unknown,'Taproot'));
+ const unknown={...plants[0],research:{...plants[0].research,rootProfile:undefined}};assert.ok(matchesRoot(unknown,'unknown'));assert.ok(!matchesRoot(unknown,'Taproot'));
  const csv=exportPlan(plants,[{id:profiles[0].id,qty:1}],defaults);assert.ok(csv.includes('Root sources')&&csv.includes('Regional evidence')&&csv.includes(profiles[0].research.rootProfile!.description));
 });
 test('Grouping preview preserves scaled counts, blank spots and deterministic seeds',()=>{
@@ -100,10 +100,20 @@ test('Grouping preview preserves scaled counts, blank spots and deterministic se
  assert.ok(indices.every(i=>indices.some(j=>i!==j&&(Math.abs(i-j)===4||Math.floor(i/4)===Math.floor(j/4)&&Math.abs(i-j)===1))));
 });
 
-test('Ecological profile backfill and neighbor screening',()=>{const profiles=plants.filter(p=>p.research.wildlifeProfile);assert.equal(profiles.length,41);assert.equal(plants.filter(p=>p.research.seasonalProfile?.foliage||p.research.seasonalProfile?.dormancy||p.research.seasonalProfile?.winter||p.research.seasonalProfile?.growthSeason||p.research.seasonalProfile?.fallColor).length,40);const a={...plants[0],spreading:{...plants[0].spreading,rank:1}},b={...plants[1],spreading:{...plants[1].spreading,rank:4}};assert.ok(neighborScreen(a,b).some(n=>n.startsWith('Contrasting')));for(const p of plants)assert.ok(p.research.growingResources?.every(u=>u.startsWith('https://')));});
+test('Ecological profile backfill and neighbor screening',()=>{const profiles=plants.filter(p=>p.research.wildlifeProfile);assert.equal(profiles.length,97);assert.equal(plants.filter(p=>p.research.seasonalProfile?.foliage||p.research.seasonalProfile?.dormancy||p.research.seasonalProfile?.winter||p.research.seasonalProfile?.growthSeason||p.research.seasonalProfile?.fallColor).length,53);const a={...plants[0],spreading:{...plants[0].spreading,rank:1}},b={...plants[1],spreading:{...plants[1].spreading,rank:4}};assert.ok(neighborScreen(a,b).some(n=>n.startsWith('Contrasting')));for(const p of plants)assert.ok(p.research.growingResources?.every(u=>u.startsWith('https://')));});
 
  test('Wildlife profiles distinguish documented benefits from named host records',()=>{
  for(const p of plants){const w=p.research.wildlifeProfile;if(!w)continue;assert.ok(w.hosts.length||w.benefits.length);assert.ok(w.sources.length&&w.sources.every(u=>u.startsWith('https://')));}
  const betony=plants.find(p=>p.id==='pedicularis-canadensis')!;assert.ok(betony.research.rootProfile?.description.includes('parasitize'));
  const cup=plants.find(p=>p.id==='silphium-perfoliatum')!;assert.deepEqual(cup.research.rootProfile?.types,['Taproot','Rhizomatous']);
  });
+
+test('Extended root filters and ecological CSV include sourced, separately labelled traits',()=>{
+ const stone=plants.find(p=>p.id==='sedum-ternatum')!;
+ assert.ok(matchesRoot(stone,'Stem rooting'));
+ assert.ok(matchesRoot(stone,'Surface / shallow roots'));
+ assert.ok(!matchesRoot(stone,'Stoloniferous'));
+ const csv=exportPlan(plants,[{id:stone.id,qty:1}],defaults);
+ for(const v of ['Wildlife hosts','Wildlife benefits','Wildlife sources','Seasonal foliage','Dormancy','Winter interest','Growth season','Fall color','Seasonal sources',stone.research.wildlifeProfile!.benefits[0],stone.research.seasonalProfile!.winter!])assert.ok(csv.includes(v),v);
+ for(const plant of plants){const s=plant.research.seasonalProfile;if(s&&(s.foliage||s.dormancy||s.winter||s.growthSeason||s.fallColor))assert.ok(s.sources.length&&s.sources.every(u=>u.startsWith('https://')),plant.id);}
+});
