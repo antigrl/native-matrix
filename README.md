@@ -74,3 +74,9 @@ Each plant has a research object with region evidence, review status, functional
 - [ ] Confirm full accessibility and responsive behavior in browsers before release.
 
 No whole-site descriptions or maps were copied from bplant. Research citations identify the sources of individual factual claims; unresolved fields remain blank or explicitly unverified.
+
+### Round 2 — second research batch
+
+Added 11 regional-native profiles (73 total; 63 explicitly listed native, 10 still pending): four shrubs, two vines and five spring ephemerals. Research links include NC State Extension, Missouri Botanical Garden, Shaw Nature Reserve and Illinois Wildflowers. Plant statuses describe occurrence somewhere in EPA Level III 72, not local county certainty. Seasonal bloom windows are approximate, and existing sociability scores are unchanged; new species remain unrated pending published evidence or defensible research-based estimates. Three further Commons photographs have individual attribution (six images across five species total).
+
+New spring ephemerals have a distinct research role and are excluded from automatic permanent matrix allocation; users can still browse and manually select them as seasonal plants, but the current quantity/grid model cannot represent true interplanting. Dedicated vertical placement, vine supports and summer-dormant overlays are deferred to Round 3. Vine dimensions describe growth on support, not planting distances; spacing remains unspecified. Continue with sedge/grass, prairie and wetland batches, expanded photography, taxonomic verification and regional planner filtering.
