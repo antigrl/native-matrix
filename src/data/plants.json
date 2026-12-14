@@ -1,0 +1,1526 @@
+[
+  {
+    "id": "callicarpa-americana",
+    "name": "American Beautyberry",
+    "scientific": "Callicarpa americana",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Jun–Jul",
+    "months": [
+      6,
+      7
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Arching shrub; seedlings possible",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://sfyl.ifas.ufl.edu/media/sfylifasufledu/santa-rosa/docs/pdfs/demo-garden/American-Beautyberry.pdf#page=1"
+    ]
+  },
+  {
+    "id": "staphylea-trifolia",
+    "name": "American Bladdernut",
+    "scientific": "Staphylea trifolia",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Suckering shrub; forms patches",
+    "layer": "Shrub / understory tree",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/common-name/american-bladdernut/"
+    ]
+  },
+  {
+    "id": "carpinus-caroliniana",
+    "name": "American Hornbeam (Musclewood)",
+    "scientific": "Carpinus caroliniana",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Apr–May (catkins)",
+    "months": [
+      4,
+      5
+    ],
+    "rank": 1,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Slow-growing tree; largely solitary",
+    "layer": "Understory tree",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/carcara.pdf#page=2"
+    ]
+  },
+  {
+    "id": "symphyotrichum-oblongifolium",
+    "name": "Aromatic aster",
+    "scientific": "Symphyotrichum oblongifolium",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Sep–Nov",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "rank": 2,
+    "published": "2",
+    "evidence": "Published example",
+    "habit": "Branching mound",
+    "layer": "Seasonal",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/aromatic-aster/",
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+    ]
+  },
+  {
+    "id": "bouteloua-gracilis",
+    "name": "Blue grama",
+    "scientific": "Bouteloua gracilis",
+    "group": "Matrix",
+    "role": "Matrix",
+    "bloom": "Jun–Sep (grass flowers)",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": 2,
+    "published": "1–2; also 2",
+    "evidence": "Published example + local estimate",
+    "habit": "Low bunchgrass; slow spread",
+    "layer": "Low graminoid",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://prairieup.com/lets-design/",
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+    ]
+  },
+  {
+    "id": "conoclinium-coelestinum",
+    "name": "Blue Mistflower",
+    "scientific": "Conoclinium coelestinum",
+    "group": "Seasonal",
+    "role": "Fall seasonal",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": 4,
+    "published": "3",
+    "evidence": "Published example + local estimate",
+    "habit": "Vigorous rhizomes; prolific colonies",
+    "layer": "Low–mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+      "https://deeproots.org/understanding-native-plant-sociability/"
+    ]
+  },
+  {
+    "id": "symphyotrichum-cordifolium",
+    "name": "Blue wood aster",
+    "scientific": "Symphyotrichum cordifolium",
+    "group": "Seasonal",
+    "role": "Fall seasonal",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Rhizomes plus prolific self-seeding; may dominate",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://www.prairiemoon.com/symphyotrichum-cordifolium-heart-leaved-aster"
+    ]
+  },
+  {
+    "id": "asclepias-tuberosa",
+    "name": "Butterfly milkweed",
+    "scientific": "Asclepias tuberosa",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Jun–Jul",
+    "months": [
+      6,
+      7
+    ],
+    "rank": 2,
+    "published": "2",
+    "evidence": "Published example",
+    "habit": "Clumping",
+    "layer": "Seasonal",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/butterfly-milkweed/",
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+    ]
+  },
+  {
+    "id": "cephalanthus-occidentalis",
+    "name": "Buttonbush",
+    "scientific": "Cephalanthus occidentalis",
+    "group": "Woody / vine",
+    "role": "Structural",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Branching shrub",
+    "layer": "Structural",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/buttonbush/"
+    ]
+  },
+  {
+    "id": "lobelia-cardinalis",
+    "name": "Cardinal Flower",
+    "scientific": "Lobelia cardinalis",
+    "group": "Seasonal",
+    "role": "Summer seasonal",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Short-lived clumps; reseeds in damp sites",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://extension.psu.edu/rain-garden-plants-cardinal-flower"
+    ]
+  },
+  {
+    "id": "polystichum-acrostichoides",
+    "name": "Christmas fern",
+    "scientific": "Polystichum acrostichoides",
+    "group": "Matrix",
+    "role": "Groundcover",
+    "bloom": "No flowers (spores)",
+    "months": [],
+    "rank": 1,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Evergreen clumping fern",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Christmas+Fern&isprofile=1&taxonid=285770"
+    ]
+  },
+  {
+    "id": "carex-blanda",
+    "name": "Common wood sedge",
+    "scientific": "Carex blanda",
+    "group": "Matrix",
+    "role": "Matrix",
+    "bloom": "Apr–Jun (sedge flowers)",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Tufted sedge; modest reseeding",
+    "layer": "Low graminoid",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
+    ]
+  },
+  {
+    "id": "cunila-origanoides",
+    "name": "Dittany",
+    "scientific": "Cunila origanoides",
+    "group": "Matrix",
+    "role": "Ground",
+    "bloom": "Sep–Oct",
+    "months": [
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Bushy mound",
+    "layer": "Ground",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/dittany/"
+    ]
+  },
+  {
+    "id": "scutellaria-incana",
+    "name": "Downy skullcap",
+    "scientific": "Scutellaria incana",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Upright perennial",
+    "layer": "Seasonal",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/downy-skullcap"
+    ]
+  },
+  {
+    "id": "thalictrum-dioicum",
+    "name": "Early meadow rue",
+    "scientific": "Thalictrum dioicum",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": 1,
+    "published": "1",
+    "evidence": "Published example",
+    "habit": "Clumping",
+    "layer": "Seasonal",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=286166",
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+    ]
+  },
+  {
+    "id": "carex-radiata",
+    "name": "Eastern star sedge",
+    "scientific": "Carex radiata",
+    "group": "Matrix",
+    "role": "Matrix",
+    "bloom": "May–Jun (sedge flowers)",
+    "months": [
+      5,
+      6
+    ],
+    "rank": 1,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Tufted sedge; modest reseeding",
+    "layer": "Low graminoid",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://www.prairiemoon.com/carex-radiata-eastern-star-sedge"
+    ]
+  },
+  {
+    "id": "carex-vulpinoidea",
+    "name": "Fox Sedge",
+    "scientific": "Carex vulpinoidea",
+    "group": "Matrix",
+    "role": "Matrix",
+    "bloom": "May–Jun (sedge flowers)",
+    "months": [
+      5,
+      6
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Dense tuft; colonizes by seed",
+    "layer": "Low–mid graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
+    ]
+  },
+  {
+    "id": "echinacea-simulata",
+    "name": "Glade coneflower",
+    "scientific": "Echinacea simulata",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Early summer",
+    "months": [
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Upright clump",
+    "layer": "Seasonal",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/glade-coneflower"
+    ]
+  },
+  {
+    "id": "zizia-aurea",
+    "name": "Golden Alexander",
+    "scientific": "Zizia aurea",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": 2,
+    "published": "2",
+    "evidence": "Published example",
+    "habit": "Clumping; self-seeds",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+    ]
+  },
+  {
+    "id": "cornus-racemosa",
+    "name": "Gray Dogwood",
+    "scientific": "Cornus racemosa",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Suckering shrub forms dense thickets",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/gray-dogwood/"
+    ]
+  },
+  {
+    "id": "lobelia-siphilitica",
+    "name": "Great blue lobelia",
+    "scientific": "Lobelia siphilitica",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Upright perennial",
+    "layer": "Seasonal",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/blue-lobelia/"
+    ]
+  },
+  {
+    "id": "penstemon-hirsutus",
+    "name": "Hairy Beardtongue",
+    "scientific": "Penstemon hirsutus",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Small clumps; moderate reseeding",
+    "layer": "Low–mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://www.etobicokemastergardeners.ca/uploads/4/4/8/1/44817739/plant_of_the_month_july_2024_hairy_beardtongue.pdf#page=1"
+    ]
+  },
+  {
+    "id": "pycnanthemum-verticillatum-var-pilosum",
+    "name": "Hairy mountain mint",
+    "scientific": "Pycnanthemum verticillatum var. pilosum",
+    "group": "Seasonal",
+    "role": "Summer seasonal",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Rhizomatous patches; reseeds",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/"
+    ]
+  },
+  {
+    "id": "blephilia-hirsuta",
+    "name": "Hairy Wood Mint",
+    "scientific": "Blephilia hirsuta",
+    "group": "Seasonal",
+    "role": "Summer seasonal",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Slow rhizomatous expansion into dense colonies",
+    "layer": "Mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://bluethumb.org/plantfinder/blephilia-hirsuta/"
+    ]
+  },
+  {
+    "id": "desmanthus-illinoensis",
+    "name": "Illinois bundleflower",
+    "scientific": "Desmanthus illinoensis",
+    "group": "Structure",
+    "role": "Structural",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Upright clumps; reseeds",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/project/illinois-bundleflower/"
+    ]
+  },
+  {
+    "id": "polemonium-reptans",
+    "name": "Jacob's Ladder",
+    "scientific": "Polemonium reptans",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Low clumps; moderate reseeding",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
+    ]
+  },
+  {
+    "id": "amorpha-canescens",
+    "name": "Leadplant",
+    "scientific": "Amorpha canescens",
+    "group": "Structure",
+    "role": "Structural",
+    "bloom": "Jun–Jul",
+    "months": [
+      6,
+      7
+    ],
+    "rank": 1,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Slow-growing deep-rooted subshrub",
+    "layer": "Mid subshrub",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://arboretum.wisc.edu/content/uploads/2015/03/PI_Leadplant.pdf#page=1"
+    ]
+  },
+  {
+    "id": "schizachyrium-scoparium",
+    "name": "Little Bluestem",
+    "scientific": "Schizachyrium scoparium",
+    "group": "Matrix",
+    "role": "Structural",
+    "bloom": "Aug–Oct (grass flowers)",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": 3,
+    "published": "3",
+    "evidence": "Published example",
+    "habit": "Upright bunchgrass; published rank 3 reflects overall spread",
+    "layer": "Mid–tall graminoid",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+    ]
+  },
+  {
+    "id": "oenothera-macrocarpa",
+    "name": "Missouri evening primrose",
+    "scientific": "Oenothera macrocarpa",
+    "group": "Matrix",
+    "role": "Ground",
+    "bloom": "May–Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Trailing perennial",
+    "layer": "Ground",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/missouri-evening-primrose"
+    ]
+  },
+  {
+    "id": "pycnanthemum-tenuifolium",
+    "name": "Narrowleaf Mountain Mint",
+    "scientific": "Pycnanthemum tenuifolium",
+    "group": "Seasonal",
+    "role": "Summer seasonal",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Rhizomatous spreading patches",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/",
+      "https://plants.ces.ncsu.edu/plants/pycnanthemum/common-name/mountain-mint/"
+    ]
+  },
+  {
+    "id": "chasmanthium-latifolium",
+    "name": "Northern sea oats",
+    "scientific": "Chasmanthium latifolium",
+    "group": "Matrix",
+    "role": "Structural",
+    "bloom": "Aug–Sep (grass flowers)",
+    "months": [
+      8,
+      9
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Rhizomatous, very prolific reseeder in moist soil",
+    "layer": "Mid–tall graminoid",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/northern-sea-oats-river-oats/",
+      "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/wild-oats/"
+    ]
+  },
+  {
+    "id": "carex-muskingumensis",
+    "name": "Palm sedge",
+    "scientific": "Carex muskingumensis",
+    "group": "Matrix",
+    "role": "Matrix",
+    "bloom": "Not verified",
+    "months": [],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Grassy clump",
+    "layer": "Matrix",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/missouri-native-ground-covers"
+    ]
+  },
+  {
+    "id": "asimina-triloba",
+    "name": "Pawpaw",
+    "scientific": "Asimina triloba",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Root suckers form groves",
+    "layer": "Understory tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/pawpaw-asimina-triloba"
+    ]
+  },
+  {
+    "id": "danthonia-spicata",
+    "name": "Poverty Oat Grass",
+    "scientific": "Danthonia spicata",
+    "group": "Matrix",
+    "role": "Matrix",
+    "bloom": "May–Jul (grass flowers)",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Bunchgrass with short rhizomes; spreads locally",
+    "layer": "Low graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d"
+    ],
+    "sources": [
+      "https://www.prairiemoon.com/danthonia-spicata-poverty-oat-grass"
+    ]
+  },
+  {
+    "id": "heuchera-richardsonii",
+    "name": "Prairie alumroot",
+    "scientific": "Heuchera richardsonii",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": 1,
+    "published": "1",
+    "evidence": "Published example",
+    "habit": "Basal evergreen/semi-evergreen clump",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://prairieup.com/lets-design/"
+    ]
+  },
+  {
+    "id": "sporobolus-heterolepis",
+    "name": "Prairie Dropseed",
+    "scientific": "Sporobolus heterolepis",
+    "group": "Matrix",
+    "role": "Matrix",
+    "bloom": "Aug–Oct (grass flowers)",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": 1,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Dense bunchgrass; slow expansion",
+    "layer": "Low graminoid",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://deeproots.org/sweet-sixteen/",
+      "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/"
+    ]
+  },
+  {
+    "id": "geum-triflorum",
+    "name": "Prairie Smoke",
+    "scientific": "Geum triflorum",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": 1,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Low clumps; slow expansion",
+    "layer": "Low herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d"
+    ],
+    "sources": [
+      "https://www.prairiemoon.com/catalogs/2022.winter-Prairie.Moon.Nursery.Catalog-with-links.pdf#page=14"
+    ]
+  },
+  {
+    "id": "callirhoe-involucrata",
+    "name": "Purple poppy mallow",
+    "scientific": "Callirhoe involucrata",
+    "group": "Seasonal",
+    "role": "Summer seasonal",
+    "bloom": "May–Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": 2,
+    "published": "2",
+    "evidence": "Published example",
+    "habit": "Trailing stems from deep taproot",
+    "layer": "Low herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+      "https://deeproots.org/sweet-sixteen/"
+    ]
+  },
+  {
+    "id": "dalea-purpurea",
+    "name": "Purple prairie clover",
+    "scientific": "Dalea purpurea",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "May–Sep",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": 2,
+    "published": "2",
+    "evidence": "Published example",
+    "habit": "Upright clump",
+    "layer": "Seasonal",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/trees-plants/native-plants-your-landscape/native-plants-sunny-areas",
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+    ]
+  },
+  {
+    "id": "liatris-aspera",
+    "name": "Rough blazing star",
+    "scientific": "Liatris aspera",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Late summer–early fall",
+    "months": [
+      8,
+      9
+    ],
+    "rank": 1,
+    "published": "1",
+    "evidence": "Published example",
+    "habit": "Upright clump",
+    "layer": "Seasonal",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/learn/beautify-your-surroundings/labeled-native-plant-gardens/",
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+    ]
+  },
+  {
+    "id": "salix-interior",
+    "name": "Sandbar Willow",
+    "scientific": "Salix interior",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Apr–May (catkins)",
+    "months": [
+      4,
+      5
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Fast rhizomatous thickets; root shoots",
+    "layer": "Shrub / small tree",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/sandbar-willow"
+    ]
+  },
+  {
+    "id": "amsonia-illustris",
+    "name": "Shining Blue Star",
+    "scientific": "Amsonia illustris",
+    "group": "Structure",
+    "role": "Structural",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Clumping perennial; regional reports of prolific seed/root spread",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://deeproots.org/understanding-native-plant-sociability/",
+      "https://www.rhs.org.uk/plants/25698/amsonia-illustris/details"
+    ]
+  },
+  {
+    "id": "symphyotrichum-shortii",
+    "name": "Short's aster",
+    "scientific": "Symphyotrichum shortii",
+    "group": "Seasonal",
+    "role": "Fall seasonal",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Clumps and readily self-sows",
+    "layer": "Mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://tnyards.utk.edu/symphyotrichum-shortii-aster-shortii/"
+    ]
+  },
+  {
+    "id": "solidago-speciosa",
+    "name": "Showy goldenrod",
+    "scientific": "Solidago speciosa",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Aug–Nov",
+    "months": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Upright perennial",
+    "layer": "Seasonal",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/project/showy-goldenrod/"
+    ]
+  },
+  {
+    "id": "asclepias-incarnata",
+    "name": "Swamp milkweed",
+    "scientific": "Asclepias incarnata",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Summer–early fall",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Upright perennial",
+    "layer": "Seasonal",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/swamp-marsh-milkweed/"
+    ]
+  },
+  {
+    "id": "aquilegia-canadensis",
+    "name": "Wild Columbine",
+    "scientific": "Aquilegia canadensis",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": 2,
+    "published": "2",
+    "evidence": "Published example",
+    "habit": "Self-seeds among neighbors",
+    "layer": "Low–mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://prairieup.com/lets-design/"
+    ]
+  },
+  {
+    "id": "geranium-maculatum",
+    "name": "Wild Geranium",
+    "scientific": "Geranium maculatum",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": 2,
+    "published": "2",
+    "evidence": "Published example",
+    "habit": "Clumps and modest reseeding",
+    "layer": "Low–mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://prairieup.com/lets-design/"
+    ]
+  },
+  {
+    "id": "verbesina-alternifolia",
+    "name": "Wingstem",
+    "scientific": "Verbesina alternifolia",
+    "group": "Seasonal",
+    "role": "Late summer seasonal",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": 4,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Fast seed and rhizome colonization in suitable moist sites",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://www.prairiemoon.com/verbesina-alternifolia-wingstem"
+    ]
+  },
+  {
+    "id": "pedicularis-canadensis",
+    "name": "Wood betony",
+    "scientific": "Pedicularis canadensis",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": 3,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Host-dependent forb; may form colonies by seeding",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/wood-betony-common-lousewort",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Betony&isprofile=1&taxonid=286979"
+    ]
+  },
+  {
+    "id": "phlox-divaricata",
+    "name": "Woodland phlox",
+    "scientific": "Phlox divaricata",
+    "group": "Matrix",
+    "role": "Ground",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Spreading mat",
+    "layer": "Ground",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/blue-phlox-wild-sweet-william"
+    ]
+  },
+  {
+    "id": "tradescantia-ernestiana",
+    "name": "Woodland spiderwort",
+    "scientific": "Tradescantia ernestiana",
+    "group": "Seasonal",
+    "role": "Seasonal",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Not numerically rated",
+    "habit": "Clumping",
+    "layer": "Seasonal",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/woodland-spiderwort/"
+    ]
+  },
+  {
+    "id": "passiflora-lutea",
+    "name": "Yellow Passionflower",
+    "scientific": "Passiflora lutea",
+    "group": "Woody / vine",
+    "role": "Climbing layer",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": 2,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Twining perennial vine; reseeds",
+    "layer": "Climber",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/passion-flower/"
+    ]
+  },
+  {
+    "id": "taenidia-integerrima",
+    "name": "Yellow Pimpernel",
+    "scientific": "Taenidia integerrima",
+    "group": "Seasonal",
+    "role": "Spring seasonal",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": 1,
+    "published": null,
+    "evidence": "Research-informed estimate",
+    "habit": "Upright, generally non-colonizing clumps",
+    "layer": "Mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://arboretum.wisc.edu/content/uploads/2015/03/PI_Yellow-Pimpernel.pdf#page=1"
+    ]
+  },
+  {
+    "id": "solidago-flexicaulis",
+    "name": "Zig Zag Goldenrod",
+    "scientific": "Solidago flexicaulis",
+    "group": "Seasonal",
+    "role": "Fall seasonal",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": 3,
+    "published": "2–3",
+    "evidence": "Published example + local estimate",
+    "habit": "Rhizomatous shade colonies",
+    "layer": "Mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://prairieup.com/lets-design/",
+      "https://deeproots.org/kc-keystones/"
+    ]
+  }
+]
