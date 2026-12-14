@@ -301,6 +301,9 @@ test('height-band arrangement preserves quantities, persists, and carries to the
  const before=await page.locator('input.qty').evaluateAll(els=>els.map(el=>(el as HTMLInputElement).value));
  await page.getByRole('checkbox',{name:'Group plants by estimated sociability'}).check();
  const height=page.getByRole('checkbox',{name:'Taller plants at the back'});
+ for(const control of [height,page.getByRole('checkbox',{name:'Group plants by estimated sociability'})]){
+   const box=await control.boundingBox();expect(box?.width).toBeGreaterThanOrEqual(24);expect(box?.height).toBeGreaterThanOrEqual(24);
+ }
  await height.check();
  await expect(page.getByRole('checkbox',{name:'Group plants by estimated sociability'})).not.toBeChecked();
  await expect(page.getByRole('button',{name:'Shuffle layout'})).toBeDisabled();
