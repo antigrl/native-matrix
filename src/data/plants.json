@@ -2174,7 +2174,18 @@
         "https://grownative.org/native_plants/butterfly-milkweed/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276924",
         "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Monarch"
+        ],
+        "benefits": [
+          "Nectar for butterflies and other insects"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -8311,8 +8322,20 @@
         "sources": []
       },
       "growingResources": [
-        "https://plants.ces.ncsu.edu/plants/asimina-triloba/common-name/pawpaw/"
-      ]
+        "https://plants.ces.ncsu.edu/plants/asimina-triloba/common-name/pawpaw/",
+        "https://plants.ces.ncsu.edu/plants/asimina-triloba/"
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Zebra swallowtail"
+        ],
+        "benefits": [
+          "Fruit for birds and mammals; flowers visited by flies and beetles"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asimina-triloba/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -11515,7 +11538,18 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/lindera-benzoin/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Spicebush swallowtail"
+        ],
+        "benefits": [
+          "Fruit for songbirds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/lindera-benzoin/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -11606,7 +11640,18 @@
       "growingResources": [
         "https://grownative.org/native_plants/swamp-marsh-milkweed/",
         "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Monarch"
+        ],
+        "benefits": [
+          "Nectar for pollinators"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
