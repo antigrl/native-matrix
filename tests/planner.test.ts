@@ -166,8 +166,8 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,36);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),37);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,42);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),43);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
@@ -225,4 +225,16 @@ test('Species fit preserves proportions approximately and never adds or silently
  assert.equal(suggestFit(plants.map(p=>p.id===a.id?{...p,research:{...p.research,spacingFt:null}}:p),mix,defaults),null);
  const none=suggestFit(plants,[{id:b.id,qty:1}],{...defaults,width:1,length:1})!;
  assert.equal(none.total,0);assert.deepEqual(none.omitted,[b.id]);
+});
+
+test('Spacing assumptions use range endpoints and midpoint; exported basis records applied choice',()=>{
+ const p=plants.find(p=>p.id==='lobelia-cardinalis')!;
+ const mix=[{id:p.id,qty:16}],s={...defaults,width:4,length:4};
+ const close=suggestFit(plants,mix,s,'close')!,mid=suggestFit(plants,mix,s)!,wide=suggestFit(plants,mix,s,'wide')!;
+ assert.equal(close.total,16);
+ assert.equal(mid.total,7);
+ assert.equal(wide.total,4);
+ assert.ok([close,mid,wide].every(r=>r.area<=16));
+ assert.deepEqual(mix,[{id:p.id,qty:16}]);
+ assert.ok(exportMvpPlan(plants,wide.mix,s,'species','wide').includes('wider spacing (upper range)'));
 });

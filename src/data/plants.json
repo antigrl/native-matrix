@@ -1505,7 +1505,16 @@
         0.5
       ],
       "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Sanguinaria_canadensis_flower_with_insect.jpg/330px-Sanguinaria_canadensis_flower_with_insect.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sanguinaria_canadensis_flower_with_insect.jpg",
+          "author": "Terry.grignon",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Bloodroot flower with an insect"
+        }
+      ],
       "notes": [
         "Spreads into colonies over time. Plan companion foliage for later seasons; not a continuous year-round groundcover."
       ],
@@ -3401,7 +3410,16 @@
         1
       ],
       "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Stylophorum_diphyllum_1.jpg/250px-Stylophorum_diphyllum_1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Stylophorum_diphyllum_1.jpg",
+          "author": "Nadiatalent",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Cultivated celandine poppy with an unopened flower bud"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional listing does not confirm county-level native occurrence."
@@ -3828,7 +3846,16 @@
         0.75
       ],
       "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/ViolaSor7.jpg/330px-ViolaSor7.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:ViolaSor7.jpg",
+          "author": "Douglas Goldman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Common blue violet photographed in North Carolina"
+        }
+      ],
       "notes": [
         "Useful as low woodland edge cover; may self-seed beyond intended boundary."
       ],
@@ -6422,7 +6449,16 @@
         2
       ],
       "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Penstemon_digitalis,_2023-06-10,_South_Side,_01.jpg/330px-Penstemon_digitalis,_2023-06-10,_South_Side,_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Penstemon_digitalis,_2023-06-10,_South_Side,_01.jpg",
+          "author": "Cbaile19",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Foxglove beardtongue in bloom at South Side Riverfront Park"
+        }
+      ],
       "notes": [
         "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
       ],
@@ -9991,7 +10027,16 @@
         1.5
       ],
       "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Adiantum_pedatum_facing_the_sky.jpg/330px-Adiantum_pedatum_facing_the_sky.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Adiantum_pedatum_facing_the_sky.jpg",
+          "author": "SHIRAS WC",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Northern maidenhair fern viewed toward the sky"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional listing does not confirm county-level native occurrence.",
@@ -10134,7 +10179,16 @@
         2.5
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Chasmanthium_latifolium_kz3.jpg/330px-Chasmanthium_latifolium_kz3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Chasmanthium_latifolium_kz3.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Northern sea oats at Olbrich Botanical Gardens"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [

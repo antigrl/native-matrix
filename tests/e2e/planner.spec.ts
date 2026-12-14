@@ -33,7 +33,7 @@ test('simplified library exposes only MVP filters and photo browsing', async ({ 
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('36 of 129 species');
+  await expect(page.locator('.result-count')).toHaveText('42 of 129 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -245,4 +245,36 @@ test('320px quantity editing and removal do not require horizontal table scrolli
  const count=await page.locator('input.qty').count();
  await page.getByRole('button',{name:/Remove /}).first().click();
  await expect(page.locator('input.qty')).toHaveCount(count-1);
+});
+
+test('spacing choice previews and printable plan reflect applied quantities',async({page},testInfo)=>{
+ const qty=()=>page.locator('input.qty').evaluateAll(els=>els.reduce((sum,el)=>sum+Number((el as HTMLInputElement).value),0));
+ const before=await qty();
+ await page.getByRole('button',{name:'Suggest quantities for this bed'}).click();
+ const choice=page.getByLabel('Spacing assumption');
+ await choice.selectOption('wide');
+ await expect(page.locator('#fit-preview')).toContainText('wider spacing (upper range)');
+ expect(await qty()).toBe(before);
+ await scan(page,testInfo,'.mix-panel');
+ await page.getByRole('button',{name:'Apply suggested quantities'}).click();
+ const after=await qty();expect(after).toBeLessThan(before);
+ await expect(page.locator('.mix-total')).toContainText('wider spacing (upper range)');
+ await page.reload();await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+ await expect(page.locator('.mix-total')).toContainText('wider spacing (upper range)');
+ await page.getByRole('button',{name:'Suggest quantities for this bed'}).click();
+ await choice.selectOption('close');
+ expect(await qty()).toBe(after);
+ await expect(page.locator('.mix-total')).toContainText('wider spacing (upper range)');
+ await page.evaluate(()=>{window.print=()=>{document.body.dataset.printCalled='yes'}});
+ await expect(page.locator('.print-plan')).toBeHidden();
+ await page.getByRole('button',{name:'Print plan'}).click();
+ await expect(page.locator('body')).toHaveAttribute('data-print-called','yes');
+ await page.emulateMedia({media:'print'});
+ await expect(page.locator('.print-plan')).toBeVisible();
+ await expect(page.locator('#planner')).toBeHidden();
+ await expect(page.locator('#library')).toBeHidden();
+ await expect(page.locator('.print-plan')).toContainText(after+' plants');
+ await expect(page.locator('.print-plan')).toContainText('wider spacing (upper range)');
+ await expect(page.locator('.print-plan tbody tr').first()).toBeVisible();
+ await page.emulateMedia({media:'screen'});
 });

@@ -103,3 +103,30 @@ dialog figure{margin:16px 0}dialog figure .plant-photo{display:block;max-width:1
  .mix-table .plant-button{min-height:44px;text-align:left}
  .mix-table .soil-match{overflow-wrap:anywhere}
 }
+
+/* The dedicated planting sheet stays out of the screen and keyboard flow. */
+.print-plan{display:none}
+.export-actions{display:flex;flex-wrap:wrap;gap:8px}
+#fit-preview select{display:block;max-width:100%;margin:4px 0}
+@media print{
+ @page{margin:14mm}
+ body{background:white!important;color:black!important}
+ body>.skip,body>header,body>footer,main>.intro,#planner,#library,#method,dialog,#toast{display:none!important}
+ main{max-width:none!important;padding:0!important;margin:0!important}
+ .print-plan{display:block;color:black;font-size:11pt}
+ .print-plan h1{font-size:22pt;margin:0 0 8px}
+ .print-plan h2{font-size:14pt;margin:14px 0 6px;break-after:avoid}
+ .print-plan .layout-scroll{overflow:visible;break-inside:avoid}
+ .print-plan .garden-grid{min-width:0!important;max-width:128mm;margin:auto}
+ .print-plan .tile{font-size:8pt;border:1px solid #777;color:black}
+ .print-plan .grid-legend{break-inside:avoid}
+ .print-plan .legend-key{border:1px solid #777;color:black}
+ .print-plan table{width:100%;border-collapse:collapse}
+ .print-plan th,.print-plan td{padding:5px;border-bottom:1px solid #aaa;text-align:left}
+ .print-plan tr{break-inside:avoid}
+}
+@media(max-width:600px){
+ .mix-total{flex-wrap:wrap}
+ .export-actions{width:100%}
+ .export-actions button{min-height:44px}
+}

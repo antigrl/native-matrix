@@ -72,15 +72,17 @@ export function spacingEstimate(plants:Plant[],mix:MixItem[]) {
  }
  return {minSqFt,maxSqFt,knownCount,unknownCount};
 }
-/** Fit the current proportions to a square-grid area budget using midpoint documented spacing.
+/** Fit the current proportions to a square-grid area budget using a chosen point within documented spacing ranges.
  * Reduces quantities only; floors proportional counts, then restores at most one per species
  * in descending fractional order when the remaining area permits. Unknown spacing blocks the suggestion.
  * This is not physical packing and can leave a small bed without a selected species. */
-export function suggestFit(plants:Plant[],mix:MixItem[],s:Settings) {
+export type SpacingChoice = 'close'|'midpoint'|'wide';
+export const spacingChoices:Record<SpacingChoice,string>={close:'closer spacing (lower range)',midpoint:'midpoint spacing',wide:'wider spacing (upper range)'};
+export function suggestFit(plants:Plant[],mix:MixItem[],s:Settings,choice:SpacingChoice='midpoint') {
  const map=new Map(plants.map(p=>[p.id,p])),c=normalize(s),budget=c.width*c.length;
  const rows=mix.map(x=>{const p=map.get(x.id),d=p?.research.spacingFt;
   const valid=!!p&&p.group!=='Woody / vine'&&!!d&&d.length===2&&d.every(n=>Number.isFinite(n)&&n>0)&&d[0]<=d[1];
-  return {...x,cost:valid?((d![0]+d![1])/2)**2:0};
+  return {...x,cost:valid?(choice==='close'?d![0]:choice==='wide'?d![1]:(d![0]+d![1])/2)**2:0};
  });
  if(rows.some(x=>x.qty>0&&(!x.cost||!Number.isInteger(x.qty))))return null;
  const originalArea=rows.reduce((sum,x)=>sum+x.qty*x.cost,0);
@@ -92,9 +94,9 @@ export function suggestFit(plants:Plant[],mix:MixItem[],s:Settings) {
  for(const {i} of order){if(next[i].qty<rows[i].qty&&used+rows[i].cost<=budget+1e-8){next[i].qty++;used+=rows[i].cost}}
  return {mix:next,area:used,originalArea,budget,total:next.reduce((sum,x)=>sum+x.qty,0),omitted:next.filter((x,i)=>x.qty===0&&rows[i].qty>0).map(x=>x.id)};
 }
-export function exportMvpPlan(plants:Plant[],mix:MixItem[],s:Settings,quantityMode:'average'|'species'='average'):string {
+export function exportMvpPlan(plants:Plant[],mix:MixItem[],s:Settings,quantityMode:'average'|'species'='average',choice:SpacingChoice='midpoint'):string {
  const c=normalize(s),map=new Map(plants.map(p=>[p.id,p])),estimate=spacingEstimate(plants,mix);
- const rows:unknown[][]=[['Garden',c.name],['Width (ft)',c.width],['Length (ft)',c.length],['Average spacing (in)',c.spacing],['Sun',lightNames[c.light]],['Moisture',soilNames[c.soil]],['Soil texture',c.texture],['Drainage / water',c.drainage],['Estimated planting spots',capacity(c)],['Quantity basis',quantityMode==='species'?'Species spacing suggestion applied; quantities may be edited':'Average spacing reference; quantities may be edited'],['Known spacing quantity',estimate.knownCount],['Unknown spacing quantity',estimate.unknownCount],['Indicative square-grid area (sq ft, known plants only)',estimate.knownCount?estimate.minSqFt+'–'+estimate.maxSqFt:'Not documented'],['Spacing area basis','Square-grid estimate using indicative spacing; not a measured mixed planting layout'],[],['Common name','Scientific name','Role','Quantity','Bloom','Sun','Moisture','Height','Mature width','Indicative spacing','Grouping estimate','Regional evidence','Regional source','Dimensions source','Plant references'],...mix.flatMap(x=>{const p=map.get(x.id);return p?[[p.name,p.scientific,p.group,x.qty,p.bloom,p.light.map(l=>lightNames[l]).join(' / '),p.soil.map(m=>soilNames[m]).join(' / '),formatFeet(p.research.dimensionsFt?.height),formatFeet(p.research.dimensionsFt?.spread),formatFeet(p.research.spacingFt??undefined),p.grouping.rank===null?'Unknown':groupingNames[p.grouping.rank],regionLabels[regionStatus(p)],p.research.regions.find(r=>r.regionId===ecoregion.id)?.source??'',p.research.dimensionsFt?.source??'',p.sources.join(' ; ')]]:[]})];return rows.map(r=>r.map(csvCell).join(',')).join('\r\n')
+ const rows:unknown[][]=[['Garden',c.name],['Width (ft)',c.width],['Length (ft)',c.length],['Average spacing (in)',c.spacing],['Sun',lightNames[c.light]],['Moisture',soilNames[c.soil]],['Soil texture',c.texture],['Drainage / water',c.drainage],['Estimated planting spots',capacity(c)],['Quantity basis',quantityMode==='species'?'Species spacing suggestion applied; quantities may be edited ('+spacingChoices[choice]+')':'Average spacing reference; quantities may be edited'],['Known spacing quantity',estimate.knownCount],['Unknown spacing quantity',estimate.unknownCount],['Indicative square-grid area (sq ft, known plants only)',estimate.knownCount?estimate.minSqFt+'–'+estimate.maxSqFt:'Not documented'],['Spacing area basis','Square-grid estimate using indicative spacing; not a measured mixed planting layout'],[],['Common name','Scientific name','Role','Quantity','Bloom','Sun','Moisture','Height','Mature width','Indicative spacing','Grouping estimate','Regional evidence','Regional source','Dimensions source','Plant references'],...mix.flatMap(x=>{const p=map.get(x.id);return p?[[p.name,p.scientific,p.group,x.qty,p.bloom,p.light.map(l=>lightNames[l]).join(' / '),p.soil.map(m=>soilNames[m]).join(' / '),formatFeet(p.research.dimensionsFt?.height),formatFeet(p.research.dimensionsFt?.spread),formatFeet(p.research.spacingFt??undefined),p.grouping.rank===null?'Unknown':groupingNames[p.grouping.rank],regionLabels[regionStatus(p)],p.research.regions.find(r=>r.regionId===ecoregion.id)?.source??'',p.research.dimensionsFt?.source??'',p.sources.join(' ; ')]]:[]})];return rows.map(r=>r.map(csvCell).join(',')).join('\r\n')
 }
 export function makeGrid(mix:MixItem[],spots:number,seed:number,max=192):(string|null)[] {const total=mix.reduce((a,x)=>a+x.qty,0);const size=Math.min(Math.max(spots,total),max);const counts=allocate(size,[...mix.map(x=>x.qty),Math.max(0,spots-total)]);const out:(string|null)[]=mix.flatMap((x,i)=>Array<string>(counts[i]).fill(x.id));out.push(...Array<null>(counts[mix.length]||0).fill(null));for(let i=out.length-1;i>0;i--){seed=(seed*1664525+1013904223)>>>0;const j=Math.floor(seed/4294967296*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out}
 // Illustrative grouping, not a measured plant spacing or competition simulation.
