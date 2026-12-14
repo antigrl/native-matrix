@@ -7,7 +7,9 @@ async function openPlanner(page: Page) {
   // Tests do not depend on the availability of third-party images.
   await page.route('**/*', route => {
     const url = new URL(route.request().url());
-    return url.hostname === '127.0.0.1' ? route.continue() : route.abort();
+    if (url.hostname === '127.0.0.1') return route.continue();
+    if (route.request().resourceType()==='image') return route.fulfill({contentType:'image/gif',body:Buffer.from('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7','base64')});
+    return route.abort();
   });
   await page.goto('/native-matrix/');
   await expect(page.getByRole('heading', { name: 'Your garden' })).toBeVisible();
@@ -24,28 +26,22 @@ async function scan(page: Page, testInfo: TestInfo, selector?: string) {
 
 test.beforeEach(async ({ page }) => { await openPlanner(page); });
 
-test('regional, local, search and ecological filters are independent', async ({ page }) => {
+test('simplified library exposes only MVP filters and photo browsing', async ({ page }) => {
   await page.getByRole('checkbox', { name: 'Match my site', exact:false }).uncheck();
   await expect(page.locator('.result-count')).toHaveText('129 of 129 species');
-  await page.getByLabel('St. Louis area occurrence').selectOption('st-louis');
-  await expect(page.locator('.result-count')).toHaveText('73 of 129 species');
-  await expect(page.locator('.plant-card')).toHaveCount(73);
-  await expect(page.locator('.plant-card').first()).toContainText('St. Louis County evidence');
-  await page.getByLabel('Search plants or wildlife').fill('Amsonia illustris');
+  for (const label of ['St. Louis area occurrence','Wildlife relationships','Spreading behavior','Root / underground structure','Seasonal characteristics','Maximum spreading behavior']) {
+    await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
+  }
+  await page.getByRole('checkbox',{name:'With photographs'}).check();
+  await expect(page.locator('.result-count')).toHaveText('22 of 129 species');
+  await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
   await expect(page.locator('.plant-card')).toHaveCount(0);
-  await page.getByLabel('Regional evidence').selectOption('all');
-  await page.getByLabel('St. Louis area occurrence').selectOption('all');
-  await page.getByLabel('Search plants or wildlife').clear();
-  await page.getByLabel('Wildlife relationships').selectOption('host');
-  const count = await page.locator('.plant-card').count();
-  expect(count).toBeGreaterThan(0);
-  expect(count).toBeLessThan(129);
-  await page.getByLabel('Wildlife relationships').selectOption('all');
-  await page.getByLabel('Seasonal characteristics').selectOption('evergreen');
-  expect(await page.locator('.plant-card').count()).toBeGreaterThan(0);
-  expect(await page.locator('.plant-card').count()).toBeLessThan(129);
+  await page.getByRole('button',{name:'Reset filters'}).click();
+  await expect(page.getByLabel('Search plants')).toHaveValue('');
+  await expect(page.getByRole('checkbox',{name:'With photographs'})).not.toBeChecked();
+  await expect(page.getByRole('checkbox',{name:/Match my site/})).toBeChecked();
 });
 
 test('generate, shuffle, group, persist, clear and export a planting mix', async ({ page }) => {
@@ -66,7 +62,9 @@ test('generate, shuffle, group, persist, clear and export a planting mix', async
   const csv = await readFile(await download.path(), 'utf8');
   expect(csv).toContain('Browser test garden');
   expect(csv).toContain('Scientific name');
-  expect(csv).toContain('Occurrence sources');
+  expect(csv).toContain('Mature width');
+  expect(csv).not.toContain('Wildlife hosts');
+  expect(csv).not.toContain('Spreading estimate');
   await page.reload();
   await expect(page.getByLabel('Garden name')).toHaveValue('Browser test garden');
   await expect(page.getByRole('checkbox', {name:'Group plants by estimated sociability'})).toBeChecked();
@@ -77,13 +75,13 @@ test('generate, shuffle, group, persist, clear and export a planting mix', async
 
 test('keyboard opens and closes plant details and preserves focus', async ({ page }, testInfo) => {
   await page.getByRole('checkbox', {name:'Match my site',exact:false}).uncheck();
-  await page.getByLabel('Search plants or wildlife').fill('Amsonia illustris');
-  const trigger = page.locator('.plant-card').getByRole('button',{name:'Shining Blue Star'});
+  await page.getByLabel('Search plants').fill('Amsonia illustris');
+  const trigger = page.locator('.plant-card').getByRole('button',{name:'Shining Blue Star',exact:true});
   await trigger.focus();
   await trigger.press('Enter');
   const dialog = page.getByRole('dialog', { name:'Shining Blue Star' });
   await expect(dialog).toBeVisible();
-  await expect(dialog.getByText('St. Louis County evidence', {exact:false})).toBeVisible();
+  await expect(dialog.getByText('Mature height',{exact:true})).toBeVisible();
   await expect(dialog.getByRole('img', {name:'Shining blue star at Dresden Botanical Garden'})).toBeAttached();
   await scan(page,testInfo,'dialog[open]');
   await page.keyboard.press('Escape');
@@ -108,11 +106,11 @@ test('empty mix and no-result library remain accessible and recoverable', async 
   await page.getByRole('button', {name:'Clear',exact:true}).click();
   await expect(page.getByText('No plants selected. Generate a mix or add candidates from the library.')).toBeVisible();
   await expect(page.getByRole('button',{name:'Download CSV'})).toBeDisabled();
-  await page.getByLabel('Search plants or wildlife').fill('zzzz-no-such-plant');
+  await page.getByLabel('Search plants').fill('zzzz-no-such-plant');
   await expect(page.locator('.result-count')).toHaveText('0 of 129 species');
   await expect(page.getByText('No plants match these filters.')).toBeVisible();
   await scan(page,testInfo);
-  await page.getByLabel('Search plants or wildlife').clear();
+  await page.getByLabel('Search plants').clear();
   await page.getByRole('button',{name:'Generate planting mix'}).click();
   await expect(page.getByRole('status').filter({hasText:'Planting mix generated'})).toHaveText('Planting mix generated');
   await expect(page.getByRole('button',{name:'Download CSV'})).toBeEnabled();
@@ -151,16 +149,33 @@ test('keyboard skip navigation, labelled quantity controls and live count', asyn
   await scan(page,testInfo,'.mix-panel');
 });
 
-test('local evidence is visible in filtered results and detail sources are accessible', async ({ page }, testInfo) => {
+test('photo cards and concise plant details remain accessible', async ({ page }, testInfo) => {
   await page.getByRole('checkbox',{name:'Match my site',exact:false}).uncheck();
-  await page.getByLabel('Search plants or wildlife').fill('Carex rosea');
+  await page.getByLabel('Search plants').fill('Lobelia cardinalis');
   const card=page.locator('.plant-card').first();
-  await expect(card).toContainText('St. Louis County evidence');
+  await expect(card).toContainText('Height');
+  await expect(card.getByRole('img',{name:'Cardinal flower in bloom at River Bend Park'})).toBeVisible();
+  await expect(card.getByRole('link',{name:'CC BY-SA 3.0'})).toBeVisible();
   await scan(page,testInfo,'.library');
   await card.getByRole('button',{name:'View sources & details'}).click();
   const dialog=page.getByRole('dialog');
-  await expect(dialog).toContainText('Babler State Park');
-  await expect(dialog).toContainText('not an individually verified voucher');
-  await expect(dialog.getByRole('link',{name:'monativeplants.org occurrence reference'})).toHaveCount(2);
+  await expect(dialog).toContainText('Mature height');
+  await expect(dialog).toContainText('Plant references');
+  await expect(dialog.getByText('Wildlife relationships',{exact:true})).toHaveCount(0);
   await scan(page,testInfo,'dialog[open]');
+});
+
+test('manual addition preserves edited mix and missing photo has an honest fallback',async ({page})=>{
+  await page.getByRole('button',{name:'Clear',exact:true}).click();
+  await page.getByRole('checkbox',{name:'Match my site',exact:false}).uncheck();
+  await page.getByLabel('Search plants').fill('Carex rosea');
+  await expect(page.locator('.plant-card')).toContainText('Photo not yet available');
+  await page.locator('.plant-card').getByRole('button',{name:/Add plant:/}).click();
+  const qty=page.getByRole('spinbutton',{name:/Quantity of /}).first();
+  await qty.fill('6');await qty.press('Tab');
+  await page.getByLabel('Search plants').fill('Lobelia cardinalis');
+  await page.locator('.plant-card').getByRole('button',{name:/Add plant:/}).click();
+  await expect(qty).toHaveValue('6');
+  await expect(page.getByRole('spinbutton',{name:/Quantity of /}).last()).toHaveValue('1');
+  await expect(page.locator('.mix-total')).toContainText('7 / ');
 });

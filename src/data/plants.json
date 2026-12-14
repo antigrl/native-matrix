@@ -2695,7 +2695,16 @@
       "dimensionsFt": null,
       "spacingFt": null,
       "spacingBasis": null,
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Asclepias_tuberosa_-_Butterfly_Weed.jpg/330px-Asclepias_tuberosa_-_Butterfly_Weed.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asclepias_tuberosa_-_Butterfly_Weed.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Butterfly weed in bloom at River Bend Park"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -3109,7 +3118,16 @@
       "dimensionsFt": null,
       "spacingFt": null,
       "spacingBasis": null,
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lobelia_cardinalis_-_Red_Cardinal_Flower.jpg/250px-Lobelia_cardinalis_-_Red_Cardinal_Flower.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Lobelia_cardinalis_-_Red_Cardinal_Flower.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Cardinal flower in bloom at River Bend Park"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",
@@ -11527,7 +11545,16 @@
       "dimensionsFt": null,
       "spacingFt": null,
       "spacingBasis": null,
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sporobolus_heterolepis_at_Bell_Bowl_Prairie.jpg/330px-Sporobolus_heterolepis_at_Bell_Bowl_Prairie.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sporobolus_heterolepis_at_Bell_Bowl_Prairie.jpg",
+          "author": "cassi saari",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Prairie dropseed growing at Bell Bowl Prairie"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",
@@ -11965,7 +11992,16 @@
         2
       ],
       "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Echinacea_purpurea_flower.jpg/330px-Echinacea_purpurea_flower.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Echinacea_purpurea_flower.jpg",
+          "author": "Stan Shebs",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Purple coneflower flower"
+        }
+      ],
       "notes": [
         "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
       ],
@@ -16023,7 +16059,16 @@
         3
       ],
       "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Monarda_fistulosa_flowers1.jpg/330px-Monarda_fistulosa_flowers1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Monarda_fistulosa_flowers1.jpg",
+          "author": "Hardyplants",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Wild bergamot flowers"
+        }
+      ],
       "notes": [
         "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
       ],
@@ -16138,7 +16183,16 @@
       "dimensionsFt": null,
       "spacingFt": null,
       "spacingBasis": null,
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Aquilegia_canadensis_-_Wild_Columbine.jpg/250px-Aquilegia_canadensis_-_Wild_Columbine.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Aquilegia_canadensis_-_Wild_Columbine.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Wild columbine flowering at Great Falls Park"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",

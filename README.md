@@ -218,3 +218,17 @@ CI investigation: both previous hosted runs failed in checkout with a missing re
 Browser suite expanded from 8 to 16 cases across desktop/mobile Chromium. New coverage: empty plan and no-match library, keyboard skip link, quantity editing and associated warning, expanded layout text alternative and modal focus, local-evidence cards and source links, and live status feedback. The skip target is focusable and the status region stays mounted for assistive technologies. Axe scans cover these additional states, with no rule exclusions. Automated testing remains distinct from manual assistive-technology validation and remote photo delivery.
 
 Next: remaining 17 county records, species-specific wildlife and photo evidence, deeper competitive placement/propagation guidance, real-device/manual accessibility and CI checkout status. No merge/deploy.
+
+### Round 2 — simplified practical MVP
+
+Scope reset: pause new spreading behavior, wildlife relationship, root/competition, compatibility and detailed occurrence research. Preserve the 129 species and existing research records and source links; retain the research-specific planner APIs for future use. The primary interface no longer presents those advanced fields, filters, warnings or export columns. Existing regional and site-fit choices remain, including explicit wet-site and cultivation limitations. Saved legacy spread preferences cannot influence the simplified generator. Existing saved mixes are not automatically replaced.
+
+The MVP prioritizes bed dimensions and spacing, sunlight, moisture, plant grouping, seasonal bloom, editable quantities, a visual planting layout and a compact CSV export. Plant cards show garden-relevant dimensions, site needs, bloom, grouping, and source-linked regional evidence; the library supports a photo-only filter and one-click reset. Adding a plant adds one individual without reallocating other edited quantities; use Rebalance explicitly when desired. Woody plants and vines remain informational rather than being automatically placed in the herbaceous layout.
+
+Six additional Wikimedia Commons plant photographs (wild bergamot, purple coneflower, cardinal flower, butterfly weed, prairie dropseed and wild columbine) have verified species descriptions, creators, licenses and thumbnail responses. The library now has **23 photos across 22 of 129 species**; missing images are labelled rather than substituted. Attribution and license links are displayed. Image hosting remains external.
+
+CI: the latest two hosted runs failed before tests, because checkout initialized SHA-1 against the SHA-256 repository. The test-only workflow now derives the Git object format from the triggering full SHA and exports GIT_DEFAULT_HASH before checkout; a local SHA-256 initialization check passed. The existing revision guard remains. No deployment workflow changes.
+
+Verification: 26 unit tests, Astro type checking, build and 18 desktop/mobile browser cases (including axe-core scans of primary and interactive states) passed locally, with zero detected axe violations in the scanned states. Browser tests use a deterministic image response rather than checking live third-party delivery; physical devices, screen readers and full WCAG conformance are not yet verified. The hosted workflow must still be checked after pushing.
+
+Next: more verified plant photos, practical spacing and design workflow refinement, and manual/automated accessibility checks; avoid expanding deferred ecological research until explicitly reprioritized. No merge or deploy.

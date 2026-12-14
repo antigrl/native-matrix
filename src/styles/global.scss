@@ -53,3 +53,18 @@ $focus-gap: 3px;
 // Source links need a 24px minimum target, including when wrapped.
 dialog li > a { display: inline-block; min-height: 24px; line-height: 1.5; overflow-wrap: anywhere; }
 dialog li:has(> a) { margin-block: 4px; }
+
+/* MVP plant cards: real photos where available, concise growing information. */
+.mvp-filters .filter-actions{grid-column:1/-1;display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+.mvp-filters .filter-actions .check{margin:0;min-height:32px;align-items:center}
+.plant-card .plant-photo,.detail-photo,.detail-list + figure .plant-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#f2f4ee;border-radius:8px}
+.photo-empty{min-height:36px;display:flex;align-items:center;justify-content:center;background:#f2f4ee;color:#526156;font-size:12px;border-radius:8px;padding:8px}
+.photo-credit{font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.card-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;margin:0}
+.card-facts dt{font-size:11px;font-weight:700;color:var(--muted)}
+.card-facts dd{margin:2px 0 0;font-size:13px;overflow-wrap:anywhere}
+.plant-card .card-attrs{margin:0}
+.plant-card .card-bottom{flex-wrap:wrap}
+.plant-card .detail-link{min-height:40px;text-align:left}
+dialog figure{margin:16px 0}dialog figure .plant-photo{display:block;max-width:100%;height:auto;max-height:320px;object-fit:contain}
+@media(max-width:390px){.card-facts{grid-template-columns:1fr}.mvp-filters .filter-actions{align-items:flex-start;flex-direction:column}}

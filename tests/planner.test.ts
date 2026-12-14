@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, localOccurrenceStatus, matchesLocalOccurrence, matchesRoot, matchesWildlife, matchesSeasonal, matchesPlantSearch, rootTypes, groupedGrid, neighborScreen, exportPlan, type Plant } from '../src/lib/planner.ts';
+import { generateMvp, exportMvpPlan, formatFeet, allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, localOccurrenceStatus, matchesLocalOccurrence, matchesRoot, matchesWildlife, matchesSeasonal, matchesPlantSearch, rootTypes, groupedGrid, neighborScreen, exportPlan, type Plant } from '../src/lib/planner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
@@ -166,8 +166,8 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,16);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),17);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,22);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),23);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
@@ -184,4 +184,17 @@ test('Historical field-checklist evidence is distinguishable from voucher eviden
  assert.ok(joe.research.localOccurrence!.note.includes('non-wild origin'));
  assert.equal(localOccurrenceStatus(get('Callirhoe involucrata')),'origin-uncertain');
  assert.equal(plants.filter(p=>regionListed(p)).length,119);
+});
+
+test('MVP generation does not depend on hidden spreading or wildlife research',()=>{
+ const settings={...defaults,maxSpread:1,allowUnknownSpread:false};
+ const original=generateMvp(plants,settings);
+ const changed=plants.map(p=>({...p,spreading:{...p.spreading,rank:4},research:{...p.research,wildlifeProfile:undefined}}));
+ assert.deepEqual(generateMvp(changed,settings),original);
+ assert.deepEqual(generateMvp(plants,{...settings,maxSpread:0,allowUnknownSpread:true}),original);
+ const csv=exportMvpPlan(plants,original,settings);
+ assert.ok(csv.includes('Mature width')&&csv.includes('Grouping estimate')&&csv.includes('Plant references'));
+ assert.ok(!csv.includes('Spreading estimate')&&!csv.includes('Wildlife hosts')&&!csv.includes('Occurrence sources'));
+ assert.equal(formatFeet(undefined),'Not documented');
+ assert.equal(formatFeet([1,2]),'1–2 ft');
 });
