@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, exportPlan, type Plant } from '../src/lib/planner.ts';
+import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, matchesRoot, rootTypes, groupedGrid, exportPlan, type Plant } from '../src/lib/planner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
@@ -21,7 +21,7 @@ test('All soil profiles have a documented type and source',()=>{for(const p of p
 test('regional research is explicit and new dimensions and photos have references',()=>{
  for(const p of plants){
   assert.ok(p.research.regions.length);
-  assert.ok(p.research.regions.every(r=>['listed-native','unverified'].includes(r.status)&&r.source.startsWith('https://')));
+  assert.ok(p.research.regions.every(r=>['listed-native','unverified','not-in-list','species-level-only'].includes(r.status)&&r.source.startsWith('https://')));
   const d=p.research.dimensionsFt;
   if(d){for(const range of [d.height,d.spread])assert.ok(range.length===2&&range[0]>0&&range[0]<=range[1]);assert.ok(d.source.startsWith('https://'))}
   if(p.research.spacingFt)assert.ok(p.research.spacingBasis);
@@ -72,4 +72,30 @@ test('Ferns are selectable foliage plants and never mistaken for missing bloom d
  const fern=ferns.find(p=>p.scientific==='Dryopteris marginalis')!;
  const settings={...defaults,light:'h' as const,soil:'m' as const};assert.ok(selectPlants([fern],settings).includes(fern.id));
  const csv=exportPlan(plants,[{id:fern.id,qty:1}],settings);assert.ok(csv.includes('Non-flowering (spores)')&&csv.includes('Evergreen')&&csv.includes('Foliage habit'));
+});
+
+test('Reviewed regional evidence does not overstate exact listing; auto-selection is opt-in',()=>{
+ const reviewed=plants.filter(p=>!regionListed(p));assert.equal(reviewed.length,10);
+ assert.equal(reviewed.filter(p=>regionStatus(p)==='not-in-list').length,9);assert.equal(reviewed.filter(p=>regionStatus(p)==='species-level-only').length,1);
+ for(const p of reviewed){const r=p.research.regions[0];assert.ok(r.note&&r.supplementalSources?.length);assert.ok(r.supplementalSources.every(u=>u.startsWith('https://')))}
+ const candidate=reviewed.find(p=>p.scientific==='Conoclinium coelestinum')!;
+ const s={...defaults,light:candidate.light[0],soil:candidate.soil[0],maxSpread:0};
+ assert.equal(selectPlants([candidate],s).length,0);
+ assert.ok(selectPlants([candidate],{...s,includeUnverifiedRegion:true}).includes(candidate.id));
+ assert.equal(normalize({...defaults,includeUnverifiedRegion:undefined as unknown as boolean}).includeUnverifiedRegion,false)
+});
+test('Root profiles are documented, filterable, and separate from grouping and spreading',()=>{
+ const profiles=plants.filter(p=>p.research.rootProfile);assert.equal(profiles.length,20);
+ for(const p of profiles){const root=p.research.rootProfile!;assert.ok(root.types.length&&root.types.every(t=>rootTypes.includes(t)));assert.ok(root.description&&root.designNote&&root.sources.length&&root.sources.every(u=>u.startsWith('https://')));assert.ok(matchesRoot(p,root.types[0]));assert.ok(!matchesRoot(p,'unknown'))}
+ const unknown=plants.find(p=>!p.research.rootProfile)!;assert.ok(matchesRoot(unknown,'unknown'));assert.ok(!matchesRoot(unknown,'Taproot'));
+ const csv=exportPlan(plants,[{id:profiles[0].id,qty:1}],defaults);assert.ok(csv.includes('Root sources')&&csv.includes('Regional evidence')&&csv.includes(profiles[0].research.rootProfile!.description));
+});
+test('Grouping preview preserves scaled counts, blank spots and deterministic seeds',()=>{
+ const mix=[{id:plants[0].id,qty:10},{id:plants[1].id,qty:6},{id:plants[2].id,qty:3}];const grid=makeGrid(mix,24,81);const g=groupedGrid(grid,5,plants,81);
+ assert.deepEqual(g.slice().sort(),grid.slice().sort());assert.deepEqual(groupedGrid(grid,5,plants,81),g);
+ assert.deepEqual(groupedGrid([],5,plants,81),[]);
+ const p={...plants[0],grouping:{...plants[0].grouping,rank:4}};
+ const patch=groupedGrid(makeGrid([{id:p.id,qty:4}],16,17),4,[p],17);
+ const indices=patch.flatMap((id,i)=>id?[i]:[]);assert.equal(indices.length,4);
+ assert.ok(indices.every(i=>indices.some(j=>i!==j&&(Math.abs(i-j)===4||Math.floor(i/4)===Math.floor(j/4)&&Math.abs(i-j)===1))));
 });
