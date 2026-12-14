@@ -1261,12 +1261,14 @@
       ],
       "rootProfile": {
         "types": [
-          "Taproot"
+          "Taproot",
+          "Root suckering"
         ],
-        "description": "A long taproot makes moving mature specimens difficult.",
-        "designNote": "Choose a permanent location and avoid moving established trees.",
+        "description": "A long taproot makes moving mature specimens difficult. US Forest Service documents prolific root suckers around some trees.",
+        "designNote": "Choose a permanent location and avoid moving established trees. Monitor suckering, especially where conditions favor regeneration.",
         "sources": [
-          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279346"
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279346",
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/silvics_v2.pdf#page=950"
         ]
       },
       "wildlifeProfile": {
@@ -1287,9 +1289,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: US Forest Service reports substantial natural seedling recruitment after canopy removal and sometimes abundant root suckers. Recruitment depends on disturbance, moisture and seed availability; not a measured garden spread rate.",
+      "sources": [
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/silvics_v2.pdf#page=950"
+      ]
     }
   },
   {
@@ -3760,8 +3764,10 @@
     },
     "spreading": {
       "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "basis": "Reviewed, unrated: Missouri Department of Conservation describes thickets and arching branches but does not distinguish new plant recruitment from crown expansion or provide a rate.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/ninebark"
+      ]
     }
   },
   {
@@ -5015,10 +5021,11 @@
           "Fibrous",
           "Rhizomatous"
         ],
-        "description": "Fibrous roots and rhizomes support vegetative reproduction.",
+        "description": "Fibrous roots and rhizomes support vegetative reproduction. Iowa State restoration guidance instead reports fibrous roots without vegetative spread; rhizomatous behavior is disputed.",
         "designNote": "Allow small woodland patches; monitor expansion rather than assuming a fixed rate.",
         "sources": [
-          "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm"
+          "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm",
+          "https://understory.nrem.iastate.edu/species/thalictrum-dioicum"
         ]
       },
       "wildlifeProfile": {
@@ -7204,8 +7211,10 @@
     },
     "spreading": {
       "rank": null,
-      "basis": "Unrated: Occasional rhizomes and wind-dispersed seed are described, but expansion rate is not established.",
-      "sources": []
+      "basis": "Reviewed, unrated: South Carolina Native Plant Society describes mature clumps, wind dispersal and low seed germination; natural recruitment and clonal expansion rates remain unquantified.",
+      "sources": [
+        "https://scnps.org/plants/eutrochium-fistulosum/"
+      ]
     }
   },
   {
@@ -10373,8 +10382,10 @@
     },
     "spreading": {
       "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "basis": "Reviewed, unrated: Iowa prairie seedling guide describes very slow maturation over several years; this does not establish the frequency of natural seedling recruitment or clonal expansion.",
+      "sources": [
+        "https://secure.iowadot.gov/lrtf/docs/prairieseedlingguide.pdf#page=15"
+      ]
     }
   },
   {
@@ -10507,6 +10518,15 @@
         "sources": [
           "https://www.m.illinoiswildflowers.info/prairie/plantx/pr_blazingstarx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Botanical Garden 2017 Index Seminum records seed accession US-0-MO-2015-1702 collected 2015-10-13 in Franklin County. The catalog describes seed collections from naturally occurring populations; this is historical county-level evidence, not a current population, precise ecoregion, or provenance certification.",
+        "sources": [
+          "https://www.missouribotanicalgarden.org/Portals/0/Gardening/MBG%20Index%20Seminum%202017.pdf#page=5"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -11813,9 +11833,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Mississippi State Extension reports very gradual rhizome expansion and eventual naturalization; Mt. Cuba trial documents a clumping habit. Expect slow space occupation, not a guaranteed rate.",
+      "sources": [
+        "https://extension.msstate.edu/sites/default/files/publications/p3320.pdf#page=9",
+        "https://mtcubacenter.org/trials/carex-for-the-mid-atlantic-region/carex-rosea/"
+      ]
     }
   },
   {
@@ -11918,6 +11941,15 @@
         "sources": [
           "https://illinoiswildflowers.info/prairie/plantx/rgh_blazingstarx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Botanical Garden 2017 Index Seminum records seed accession US-0-MO-2016-2293 collected 2016-11-09 in Franklin County. The catalog describes seed collections from naturally occurring populations; this is historical county-level evidence, not a current population, precise ecoregion, or provenance certification.",
+        "sources": [
+          "https://www.missouribotanicalgarden.org/Portals/0/Gardening/MBG%20Index%20Seminum%202017.pdf#page=5"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -11930,8 +11962,10 @@
     },
     "spreading": {
       "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "basis": "Reviewed, unrated: Tallgrass Prairie Center documents wind-dispersed seed and corm development during propagation but not spontaneous recruitment frequency in an established planting.",
+      "sources": [
+        "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/LIAASP_02202025.pdf#page=1"
+      ]
     }
   },
   {
@@ -12319,8 +12353,10 @@
     },
     "spreading": {
       "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "basis": "Reviewed, unrated: UF/IFAS describes slow tree growth, acorn production and wildlife consumption; these do not establish the rate of new establishment in gardens.",
+      "sources": [
+        "https://ask.ifas.ufl.edu/publication/ST548/pdf#page=1"
+      ]
     }
   },
   {

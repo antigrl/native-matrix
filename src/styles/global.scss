@@ -45,3 +45,11 @@ $focus-gap: 3px;
   .detail-list{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:390px){.filters{grid-template-columns:minmax(0,1fr)}.search-field{grid-column:auto}.brand{font-size:20px}.plan-header h2{font-size:24px}.grid-legend{gap:6px 10px}}
+
+// Keep visually hidden table headings inside their scroll container.
+.table-scroll,.bloom-calendar,.layout-scroll { position: relative; }
+// Darken the small legend lettering without changing the ecological palette.
+.legend-key { color: #17291f; }
+// Source links need a 24px minimum target, including when wrapped.
+dialog li > a { display: inline-block; min-height: 24px; line-height: 1.5; overflow-wrap: anywhere; }
+dialog li:has(> a) { margin-block: 4px; }

@@ -184,3 +184,25 @@ Six additional individually attributed and openly licensed Wikimedia Commons thu
 Next: review eight remaining unknown spreading estimates, extend county evidence to the rest of the library, deepen wildlife and competition evidence, add more licensed photographs, and continue accessibility review. No merge or deployment.
 
 Verification: 24 automated tests, Astro type check and production build pass. Static generated HTML contains labelled regional, local occurrence, wildlife and seasonal controls. A Playwright browser smoke test was attempted but Chromium could not launch because its executable is absent in the execution environment; interactive accessibility and image rendering in the built application remain unverified.
+
+### Round 2 — desktop/mobile browser verification and spread review
+
+The project now has a Playwright Chromium suite for desktop and emulated Pixel 7 mobile, with axe-core checks tagged WCAG 2.0, 2.1 and 2.2 A/AA (including WCAG 2.2 AA target size). It exercises site-independent search and regional/local/wildlife/seasonal filters, mix generation and allocation, shuffle and grouping, CSV download, saved settings and clearing, keyboard dialog access and focus return, viewport overflow and the alternate color palette. The first run identified and corrected small legend text contrast, source link target sizes and mobile overflow from a visually hidden table heading. Third-party image requests are blocked for reproducibility; alt text is checked, not remote image delivery. Automated checks do not constitute manual WCAG conformance or physical device testing.
+
+Run locally on Node 22.13+:
+
+```bash
+npm ci
+npx playwright install chromium
+npm test
+npm run check
+npm run test:e2e
+# optional interactive runner
+npm run test:e2e:ui
+```
+
+The test workflow is read-only and runs unit tests, Astro checking, a production build and browser tests for pull requests to main and Round 2 branch pushes. It uploads the Playwright report, has no deployment step, and is independent of the existing main-only deploy workflow. The test configuration accepts an optional PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH solely for environments that cannot download Playwright's bundled browser.
+
+Reviewed all eight previously unrated spread records. Added two site-dependent provisional assessments (rosy sedge, rank 1, from Mississippi State Extension and Mt. Cuba trials; black tupelo, rank 3, from US Forest Service recruitment/suckering observations after disturbance). **123/129 spread estimates; six remain explicitly unrated, with supporting sources and limitations.** Crown size, growth rate of existing individuals and seed production alone are not treated as spread. Early meadow rue retains conflicting root evidence with both sources recorded. Added historical Franklin County accession records from the Missouri Botanical Garden 2017 Index Seminum for rough and prairie blazing stars: **13 local occurrence reviews (two St. Louis, six nearby, three state-only, two uncertain)**. No exact regional listing was changed (119/129), and there are still 129 plants and 17 licensed photographs across 16 species.
+
+Next: expand species-specific county occurrence and wildlife evidence, verify additional photo licenses, deepen competition/placement evidence, and add further browser coverage for generated states and manual keyboard/screen reader review. Do not merge or deploy.

@@ -134,7 +134,7 @@ test('Ecological filters preserve unknowns and distinguish host evidence from ot
 
 test('Research-backed garden grouping is complete; spreading unknowns stay explicit',()=>{
  assert.equal(plants.filter(p=>p.grouping.rank!==null).length,129);
- assert.equal(plants.filter(p=>p.spreading.rank!==null).length,121);
+ assert.equal(plants.filter(p=>p.spreading.rank!==null).length,123);
  for(const p of plants){assert.ok(p.grouping.basis&&p.grouping.sources.length);if(p.spreading.rank!==null)assert.ok(p.spreading.basis&&p.spreading.sources.length);}
  const tree=plants.find(p=>p.scientific==='Platanus occidentalis')!;
  assert.equal(tree.grouping.rank,1);assert.equal(tree.spreading.rank,3);
@@ -157,9 +157,9 @@ test('Neighbor height screen uses documented size ranges and full-sun-only evide
 test('County evidence has explicit scope and does not promote unmatched regional records',()=>{
  const get=(n:string)=>plants.find(p=>p.scientific===n)!;
  const blue=get('Amsonia illustris'),coneflower=get('Echinacea simulata'),smoke=get('Geum triflorum');
- assert.equal(plants.filter(p=>p.research.localOccurrence).length,11);
+ assert.equal(plants.filter(p=>p.research.localOccurrence).length,13);
  assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'st-louis')).length,2);
- assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'nearby')).length,4);
+ assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'nearby')).length,6);
  assert.equal(localOccurrenceStatus(blue),'st-louis');assert.equal(regionStatus(blue),'not-in-list');
  assert.equal(localOccurrenceStatus(coneflower),'nearby');assert.equal(localOccurrenceStatus(smoke),'origin-uncertain');
  assert.ok(!regionListed(coneflower));assert.ok(matchesLocalOccurrence(blue,'all'));
