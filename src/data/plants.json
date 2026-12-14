@@ -3369,7 +3369,28 @@
         "winter": null,
         "sources": []
       },
-      "growingResources": []
+      "growingResources": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots with short rhizomes.",
+        "designNote": "Can expand aggressively on exposed disturbed soil; monitor gaps in the matrix.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Genus-level: sedge foliage supports caterpillars; seeds feed birds.",
+          "Species-specific: Mormidea lugens feeds on this sedge."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -4553,7 +4574,18 @@
       },
       "growingResources": [
         "https://www.prairiemoon.com/carex-radiata-eastern-star-sedge"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots with short rhizomes.",
+        "designNote": "Primarily recruits from seed; do not assume rapid lateral coverage.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/star_sedge.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -4772,7 +4804,27 @@
         "winter": null,
         "sources": []
       },
-      "growingResources": []
+      "growingResources": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots with short rhizomes.",
+        "designNote": "Dense tufts can colonize disturbed wet ground; temporary flooding tolerance does not establish scour resistance.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Large colonies provide wetland cover and nesting habitat for Sedge Wren."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -9375,7 +9427,30 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots with short rhizomes.",
+        "designNote": "Dense long-lived tufts; recruitment primarily by seed rather than long runners.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/pr_dropseed.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Aflexia rubranura (obligate leafhopper host)",
+          "Memnonia panzeri (obligate leafhopper host)"
+        ],
+        "benefits": [
+          "Seeds feed granivorous songbirds; dense tufts provide small-mammal cover."
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/pr_dropseed.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
