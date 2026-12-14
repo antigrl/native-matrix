@@ -342,6 +342,7 @@ test('custom placement swaps tiles without changing quantities, supports keyboar
  await page.getByRole('button',{name:'Customize placement'}).click();
  const tiles=grid.locator('button.placement-tile');
  await expect(tiles).toHaveCount(initial.length);
+ expect(await tiles.evaluateAll(els=>els.every(el=>(el.getAttribute('aria-label')??'').startsWith(el.textContent?.trim()??'')))).toBe(true);
  const size=await tiles.first().boundingBox();expect(size?.width).toBeGreaterThanOrEqual(44);expect(size?.height).toBeGreaterThanOrEqual(44);
  await tiles.first().focus();await tiles.first().press('ArrowRight');await expect(tiles.nth(1)).toBeFocused();
  await tiles.first().focus();await tiles.first().press('Space');await expect(tiles.first()).toHaveAttribute('aria-pressed','true');
