@@ -5,7 +5,7 @@
     "scientific": "Callicarpa americana",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Jun\u2013Jul",
+    "bloom": "Jun–Jul",
     "months": [
       6,
       7
@@ -23,7 +23,8 @@
       "m"
     ],
     "sources": [
-      "https://sfyl.ifas.ufl.edu/media/sfylifasufledu/santa-rosa/docs/pdfs/demo-garden/American-Beautyberry.pdf#page=1"
+      "https://sfyl.ifas.ufl.edu/media/sfylifasufledu/santa-rosa/docs/pdfs/demo-garden/American-Beautyberry.pdf#page=1",
+      "https://www.missouriplants.com/Callicarpa_americana_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -53,9 +54,13 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
+          "status": "not-in-list",
           "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "checked": "2026-12-14",
+          "note": "Missouri Plants describes wild populations as rare at the southern edge of Missouri. Verify local provenance before restoration.",
+          "supplementalSources": [
+            "https://www.missouriplants.com/Callicarpa_americana_page.html"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -87,7 +92,7 @@
     "scientific": "Staphylea trifolia",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -169,14 +174,14 @@
     "scientific": "Corylus americana",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Mar\u2013Apr",
+    "bloom": "Mar–Apr",
     "months": [
       3,
       4
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Multistemmed suckering shrub",
     "layer": "Shrub",
     "light": [
@@ -190,7 +195,8 @@
     ],
     "sources": [
       "https://plants.ces.ncsu.edu/plants/corylus-americana/",
-      "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/plants-for-privacy-screening"
+      "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/plants-for-privacy-screening",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277820"
     ],
     "soilProfile": {
       "texture": [
@@ -246,7 +252,17 @@
       "photos": [],
       "notes": [
         "Root suckers can create thickets. Use multiple genetically distinct plants when nuts are desired."
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering"
+        ],
+        "description": "Root suckers can create thickets.",
+        "designNote": "Allow woody-layer expansion and prune unwanted suckers if maintaining a narrow footprint.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277820"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -257,9 +273,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix estimate: Root suckers can form thickets; actual rate depends on conditions.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277820"
+      ]
     }
   },
   {
@@ -268,7 +286,7 @@
     "scientific": "Carpinus caroliniana",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Apr\u2013May (catkins)",
+    "bloom": "Apr–May (catkins)",
     "months": [
       4,
       5
@@ -459,7 +477,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 no published sociability verified",
+    "evidence": "Unrated — no published sociability verified",
     "habit": "Very large deciduous canopy",
     "layer": "Canopy tree",
     "light": [
@@ -546,7 +564,7 @@
     "scientific": "Symphyotrichum oblongifolium",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Sep\u2013Nov",
+    "bloom": "Sep–Nov",
     "months": [
       9,
       10,
@@ -625,14 +643,14 @@
     "scientific": "Andropogon gerardii",
     "group": "Structure",
     "role": "Structural grass",
-    "bloom": "Aug\u2013Sep",
+    "bloom": "Aug–Sep",
     "months": [
       8,
       9
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Tall prairie dominant suitable for repeated patches",
+    "evidence": "Research-informed grouping estimate — Tall prairie dominant suitable for repeated patches",
     "habit": "Tall warm-season grass forming dense stands",
     "layer": "Tall graminoid",
     "light": [
@@ -732,7 +750,7 @@
     "group": "Structure",
     "role": "Tall woodland flower spires",
     "layer": "Tall herbaceous",
-    "bloom": "Jun\u2013Jul",
+    "bloom": "Jun–Jul",
     "months": [
       6,
       7
@@ -768,7 +786,7 @@
       ],
       "ph": [],
       "fertility": "Rich preferred",
-      "notes": "Keep soil moist and sheltered from wind. Missouri Grow Native and Plant Finder bloom table indicate June\u2013July; avoid assigning later months from inconsistent descriptions.",
+      "notes": "Keep soil moist and sheltered from wind. Missouri Grow Native and Plant Finder bloom table indicate June–July; avoid assigning later months from inconsistent descriptions.",
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Actaea+racemosa&isprofile=1&taxonid=290627",
         "https://grownative.org/native_plants/black-cohosh/",
@@ -832,14 +850,14 @@
     "scientific": "Nyssa sylvatica",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "May\u2013Jun",
+    "bloom": "May–Jun",
     "months": [
       5,
       6
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 no published sociability verified",
+    "evidence": "Unrated — no published sociability verified",
     "habit": "Deciduous tree with variable crown",
     "layer": "Canopy tree",
     "light": [
@@ -928,14 +946,14 @@
     "scientific": "Sanguinaria canadensis",
     "group": "Seasonal",
     "role": "Spring ephemeral",
-    "bloom": "Mar\u2013Apr",
+    "bloom": "Mar–Apr",
     "months": [
       3,
       4
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Rhizomatous woodland perennial",
     "layer": "Low herbaceous",
     "light": [
@@ -948,7 +966,8 @@
     ],
     "sources": [
       "https://plants.ces.ncsu.edu/plants/sanguinaria-canadensis/",
-      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284854"
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284854",
+      "https://www.illinoiswildflowers.info/woodland/plants/bloodroot.htm"
     ],
     "soilProfile": {
       "texture": [
@@ -998,7 +1017,18 @@
       "photos": [],
       "notes": [
         "Spreads into colonies over time. Plan companion foliage for later seasons; not a continuous year-round groundcover."
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous",
+          "Fibrous"
+        ],
+        "description": "Thick rhizomes and coarse fibrous roots.",
+        "designNote": "Allow small woodland patches and supplementary seasonal planting; can form clonal colonies.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/bloodroot.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -1009,9 +1039,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: Rhizomes form vegetative colonies; no rate measurement, gradual patching assumed for design.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/woodland/plants/bloodroot.htm"
+      ]
     }
   },
   {
@@ -1020,7 +1052,7 @@
     "scientific": "Bouteloua gracilis",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "Jun\u2013Sep (grass flowers)",
+    "bloom": "Jun–Sep (grass flowers)",
     "months": [
       6,
       7,
@@ -1028,7 +1060,7 @@
       9
     ],
     "rank": 2,
-    "published": "1\u20132; also 2",
+    "published": "1–2; also 2",
     "evidence": "Published example + local estimate",
     "habit": "Low bunchgrass; slow spread",
     "layer": "Low graminoid",
@@ -1041,7 +1073,10 @@
     ],
     "sources": [
       "https://prairieup.com/lets-design/",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+      "https://www.missouriplants.com/Bouteloua_gracilis_page.html",
+      "https://research.fs.usda.gov/feis/species-reviews/bougra",
+      "https://extension.usu.edu/rangeplants/grasses-and-grasslikes/blue-grama"
     ],
     "soilProfile": {
       "texture": [
@@ -1066,9 +1101,13 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
+          "status": "not-in-list",
           "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "checked": "2026-12-14",
+          "note": "Missouri Plants records only a few scattered Missouri counties; primarily a Great Plains species. Confirm an appropriate local population.",
+          "supplementalSources": [
+            "https://www.missouriplants.com/Bouteloua_gracilis_page.html"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -1079,7 +1118,18 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Dense fibrous rooting; tillering may produce open sod. Reports of rhizomes conflict.",
+        "designNote": "Low plants can be shaded by taller neighbors. Rooting depth and sod habit vary by environment.",
+        "sources": [
+          "https://research.fs.usda.gov/feis/species-reviews/bougra",
+          "https://extension.usu.edu/rangeplants/grasses-and-grasslikes/blue-grama"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -1104,7 +1154,7 @@
     "scientific": "Conoclinium coelestinum",
     "group": "Seasonal",
     "role": "Fall seasonal",
-    "bloom": "Aug\u2013Oct",
+    "bloom": "Aug–Oct",
     "months": [
       8,
       9,
@@ -1114,7 +1164,7 @@
     "published": "3",
     "evidence": "Published example + local estimate",
     "habit": "Vigorous rhizomes; prolific colonies",
-    "layer": "Low\u2013mid herbaceous",
+    "layer": "Low–mid herbaceous",
     "light": [
       "s",
       "p"
@@ -1125,7 +1175,10 @@
     ],
     "sources": [
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-      "https://deeproots.org/understanding-native-plant-sociability/"
+      "https://deeproots.org/understanding-native-plant-sociability/",
+      "https://www.missouriplants.com/Conoclinium_coelestinum_page.html",
+      "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+      "https://www.illinoiswildflowers.info/wetland/plants/mistflower.htm"
     ],
     "soilProfile": {
       "texture": [
@@ -1148,9 +1201,14 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
+          "status": "not-in-list",
           "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "checked": "2026-12-14",
+          "note": "Missouri Plants documents this native in southern Missouri, including a St. Louis County observation. The exact name and older Eupatorium coelestinum name were not found on the EPA 72 list; county observations do not establish a specific ecoregion.",
+          "supplementalSources": [
+            "https://www.missouriplants.com/Conoclinium_coelestinum_page.html",
+            "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -1161,7 +1219,17 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Strongly rhizomatous; recruits from wind-dispersed seeds as well.",
+        "designNote": "Allow a separate patch or monitor edges in moist ground; avoid assuming it will coexist evenly with slower neighbors.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/wetland/plants/mistflower.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 4,
@@ -1186,8 +1254,8 @@
     "scientific": "Verbena hastata",
     "group": "Seasonal",
     "role": "Summer vertical wet-meadow flowers",
-    "layer": "Mid\u2013tall herbaceous",
-    "bloom": "Jul\u2013Sep",
+    "layer": "Mid–tall herbaceous",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -1287,7 +1355,7 @@
     "scientific": "Symphyotrichum cordifolium",
     "group": "Seasonal",
     "role": "Fall seasonal",
-    "bloom": "Aug\u2013Oct",
+    "bloom": "Aug–Oct",
     "months": [
       8,
       9,
@@ -1297,7 +1365,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Rhizomes plus prolific self-seeding; may dominate",
-    "layer": "Mid\u2013tall herbaceous",
+    "layer": "Mid–tall herbaceous",
     "light": [
       "p",
       "h"
@@ -1364,7 +1432,7 @@
     "scientific": "Elymus hystrix",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Jun\u2013Aug",
+    "bloom": "Jun–Aug",
     "months": [
       6,
       7,
@@ -1372,7 +1440,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Self-seeding clumps can recur across woodland patches",
+    "evidence": "Research-informed grouping estimate — Self-seeding clumps can recur across woodland patches",
     "habit": "Cool-season clumping grass that self-seeds",
     "layer": "Mid graminoid",
     "light": [
@@ -1484,7 +1552,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Slow clonal expansion into patches",
+    "evidence": "Research-informed grouping estimate — Slow clonal expansion into patches",
     "habit": "Fine-textured clumps spreading slowly by rhizomes",
     "layer": "Low graminoid",
     "light": [
@@ -1677,7 +1745,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 no published sociability verified",
+    "evidence": "Unrated — no published sociability verified",
     "habit": "Wide rounded deciduous crown",
     "layer": "Canopy tree",
     "light": [
@@ -1762,7 +1830,7 @@
     "scientific": "Asclepias tuberosa",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Jun\u2013Jul",
+    "bloom": "Jun–Jul",
     "months": [
       6,
       7
@@ -1781,7 +1849,9 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/butterfly-milkweed/",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+      "https://extension.illinois.edu/flowers/butterfly-weed",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276924"
     ],
     "soilProfile": {
       "texture": [
@@ -1820,7 +1890,18 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Taproot makes established plants difficult to divide or transplant.",
+        "designNote": "Plant in place; watch seedling recruitment independently of root spread.",
+        "sources": [
+          "https://extension.illinois.edu/flowers/butterfly-weed",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276924"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -1831,9 +1912,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: Slow establishment, but mature plants may freely self-seed. Taproot does not rule out seed recruitment.",
+      "sources": [
+        "https://extension.illinois.edu/flowers/butterfly-weed",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276924"
+      ]
     }
   },
   {
@@ -1842,7 +1926,7 @@
     "scientific": "Cephalanthus occidentalis",
     "group": "Woody / vine",
     "role": "Structural",
-    "bloom": "Jun\u2013Aug",
+    "bloom": "Jun–Aug",
     "months": [
       6,
       7,
@@ -1923,7 +2007,7 @@
     "scientific": "Elymus canadensis",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -1931,9 +2015,9 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Can naturalize by seed across patches",
+    "evidence": "Research-informed grouping estimate — Can naturalize by seed across patches",
     "habit": "Cool-season bunchgrass with self-seeding",
-    "layer": "Mid\u2013tall graminoid",
+    "layer": "Mid–tall graminoid",
     "light": [
       "s",
       "p"
@@ -2026,7 +2110,7 @@
     "scientific": "Lobelia cardinalis",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -2036,7 +2120,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Short-lived clumps; reseeds in damp sites",
-    "layer": "Mid\u2013tall herbaceous",
+    "layer": "Mid–tall herbaceous",
     "light": [
       "s",
       "p"
@@ -2110,8 +2194,8 @@
     "scientific": "Stylophorum diphyllum",
     "group": "Seasonal",
     "role": "Spring woodland flowers",
-    "layer": "Low\u2013mid herbaceous",
-    "bloom": "Apr\u2013Jun",
+    "layer": "Low–mid herbaceous",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -2297,7 +2381,7 @@
     "scientific": "Osmundastrum cinnamomeum",
     "group": "Structure",
     "role": "Moist woodland fern accent",
-    "layer": "Mid\u2013tall herbaceous",
+    "layer": "Mid–tall herbaceous",
     "bloom": "Non-flowering (spores)",
     "months": [],
     "light": [
@@ -2396,7 +2480,7 @@
     "scientific": "Viola sororia",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Mar\u2013Jun",
+    "bloom": "Mar–Jun",
     "months": [
       3,
       4,
@@ -2405,7 +2489,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Seed dispersal creates repeated patches",
+    "evidence": "Research-informed grouping estimate — Seed dispersal creates repeated patches",
     "habit": "Low perennial with free self-seeding",
     "layer": "Low herbaceous",
     "light": [
@@ -2504,7 +2588,7 @@
     "group": "Seasonal",
     "role": "Late summer wetland flowers",
     "layer": "Tall herbaceous",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -2606,14 +2690,14 @@
     "scientific": "Physocarpus opulifolius",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "May\u2013Jun",
+    "bloom": "May–Jun",
     "months": [
       5,
       6
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Arching deciduous shrub",
     "layer": "Shrub",
     "light": [
@@ -2702,8 +2786,8 @@
     "scientific": "Helenium autumnale",
     "group": "Seasonal",
     "role": "Late summer wet-meadow flowers",
-    "layer": "Mid\u2013tall herbaceous",
-    "bloom": "Aug\u2013Oct",
+    "layer": "Mid–tall herbaceous",
+    "bloom": "Aug–Oct",
     "months": [
       8,
       9,
@@ -2802,7 +2886,7 @@
     "scientific": "Carex blanda",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "Apr\u2013Jun (sedge flowers)",
+    "bloom": "Apr–Jun (sedge flowers)",
     "months": [
       4,
       5,
@@ -2886,7 +2970,7 @@
     "scientific": "Silphium laciniatum",
     "group": "Structure",
     "role": "Tall architectural accent",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -2986,7 +3070,7 @@
     "group": "Structure",
     "role": "Vertical wet-meadow accent",
     "layer": "Tall herbaceous",
-    "bloom": "Jun\u2013Aug",
+    "bloom": "Jun–Aug",
     "months": [
       6,
       7,
@@ -3096,7 +3180,7 @@
     "group": "Structure",
     "role": "Tall moisture-loving structural colony",
     "layer": "Tall herbaceous",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -3203,7 +3287,7 @@
     "scientific": "Cunila origanoides",
     "group": "Matrix",
     "role": "Ground",
-    "bloom": "Sep\u2013Oct",
+    "bloom": "Sep–Oct",
     "months": [
       9,
       10
@@ -3288,7 +3372,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 no published sociability verified",
+    "evidence": "Unrated — no published sociability verified",
     "habit": "Small deciduous tree or multistemmed shrub",
     "layer": "Small tree / understory",
     "light": [
@@ -3375,7 +3459,7 @@
     "scientific": "Scutellaria incana",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Jun\u2013Sep",
+    "bloom": "Jun–Sep",
     "months": [
       6,
       7,
@@ -3455,7 +3539,7 @@
     "scientific": "Dicentra cucullaria",
     "group": "Seasonal",
     "role": "Spring ephemeral",
-    "bloom": "Mar\u2013May",
+    "bloom": "Mar–May",
     "months": [
       3,
       4,
@@ -3463,7 +3547,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Early spring perennial; dormant in summer",
     "layer": "Low herbaceous",
     "light": [
@@ -3474,7 +3558,8 @@
       "m"
     ],
     "sources": [
-      "https://plants.ces.ncsu.edu/plants/dicentra-cucullaria/"
+      "https://plants.ces.ncsu.edu/plants/dicentra-cucullaria/",
+      "https://www.missouriplants.com/Dicentra_cucullaria_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -3538,7 +3623,18 @@
       ],
       "notes": [
         "Place amongst later-emerging woodland plants; allow naturalization without relying on it for summer cover."
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous",
+          "Rootstock / storage"
+        ],
+        "description": "Underground stock bears small bulblets; rhizomatous.",
+        "designNote": "Use as supplementary early-season layer, not year-round groundcover.",
+        "sources": [
+          "https://www.missouriplants.com/Dicentra_cucullaria_page.html"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -3557,7 +3653,7 @@
     "scientific": "Thalictrum dioicum",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -3645,9 +3741,9 @@
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Trial-observed clumping habit",
+    "evidence": "Research-informed grouping estimate — Trial-observed clumping habit",
     "habit": "Fountain-shaped clumping sedge",
-    "layer": "Low\u2013mid graminoid",
+    "layer": "Low–mid graminoid",
     "light": [
       "s",
       "p",
@@ -3737,7 +3833,7 @@
     "scientific": "Cercis canadensis",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Mar\u2013May",
+    "bloom": "Mar–May",
     "months": [
       3,
       4,
@@ -3745,7 +3841,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 no published sociability verified",
+    "evidence": "Unrated — no published sociability verified",
     "habit": "Small rounded deciduous understory tree",
     "layer": "Small tree / understory",
     "light": [
@@ -3850,7 +3946,7 @@
     "scientific": "Carex radiata",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "May\u2013Jun (sedge flowers)",
+    "bloom": "May–Jun (sedge flowers)",
     "months": [
       5,
       6
@@ -3926,7 +4022,7 @@
     "group": "Seasonal",
     "role": "Spring flowering arching foliage",
     "layer": "Mid herbaceous",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -3962,7 +4058,7 @@
       ],
       "ph": [],
       "fertility": "Rich preferred",
-      "notes": "Even moisture; roots dislike disturbance. Terminal plumes distinguish it from true Solomon\u2019s seal.",
+      "notes": "Even moisture; roots dislike disturbance. Terminal plumes distinguish it from true Solomon’s seal.",
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418",
         "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
@@ -4027,7 +4123,7 @@
     "scientific": "Carex vulpinoidea",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "May\u2013Jun (sedge flowers)",
+    "bloom": "May–Jun (sedge flowers)",
     "months": [
       5,
       6
@@ -4036,7 +4132,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Dense tuft; colonizes by seed",
-    "layer": "Low\u2013mid graminoid",
+    "layer": "Low–mid graminoid",
     "light": [
       "s",
       "p"
@@ -4113,7 +4209,7 @@
     "scientific": "Penstemon digitalis",
     "group": "Seasonal",
     "role": "Late spring flowering clusters",
-    "bloom": "May\u2013Jul",
+    "bloom": "May–Jul",
     "months": [
       5,
       6,
@@ -4225,7 +4321,8 @@
       "d"
     ],
     "sources": [
-      "https://mdc.mo.gov/discover-nature/field-guide/glade-coneflower"
+      "https://mdc.mo.gov/discover-nature/field-guide/glade-coneflower",
+      "https://www.missouriplants.com/Echinacea_simulata_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -4256,9 +4353,13 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
-          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "status": "not-in-list",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Missouri Plants places most Missouri occurrence in the southeast, on calcareous glades and bluffs. Verify county and ecoregion records; do not substitute E. purpurea.",
+          "supplementalSources": [
+            "https://www.missouriplants.com/Echinacea_simulata_page.html"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -4269,7 +4370,18 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage",
+          "Rhizomatous"
+        ],
+        "description": "Usually vertical rootstock and somewhat tuberous main roots; short rhizomes sometimes present.",
+        "designNote": "Use in suitable glade-like conditions. Short rhizomes alone do not establish a spread rate.",
+        "sources": [
+          "https://www.missouriplants.com/Echinacea_simulata_page.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -4290,7 +4402,7 @@
     "scientific": "Zizia aurea",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr\u2013Jun",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -4378,9 +4490,9 @@
     ],
     "rank": 4,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Can naturalize into large continuous colonies",
+    "evidence": "Research-informed grouping estimate — Can naturalize into large continuous colonies",
     "habit": "Rhizomatous perennial with freely seeding colonies",
-    "layer": "Low\u2013mid herbaceous",
+    "layer": "Low–mid herbaceous",
     "light": [
       "s",
       "p"
@@ -4582,7 +4694,7 @@
     "scientific": "Cornus racemosa",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "May\u2013Jun",
+    "bloom": "May–Jun",
     "months": [
       5,
       6
@@ -4675,7 +4787,7 @@
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Clumping habit supports small repeated groups",
+    "evidence": "Research-informed grouping estimate — Clumping habit supports small repeated groups",
     "habit": "Clumping sedge with distinctive spiky fruit heads",
     "layer": "Mid graminoid",
     "light": [
@@ -4772,7 +4884,7 @@
     "scientific": "Lobelia siphilitica",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Aug\u2013Oct",
+    "bloom": "Aug–Oct",
     "months": [
       8,
       9,
@@ -4792,7 +4904,9 @@
       "w"
     ],
     "sources": [
-      "https://grownative.org/native_plants/blue-lobelia/"
+      "https://grownative.org/native_plants/blue-lobelia/",
+      "https://missouriplants.com/Lobelia_siphilitica_page.html",
+      "https://extension.psu.edu/rain-garden-plants-great-blue-lobelia"
     ],
     "soilProfile": {
       "texture": [
@@ -4830,17 +4944,34 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Fibrous roots; clumps can establish seedlings in favorable moist settings.",
+        "designNote": "Provide moisture and space for seedling colonies; not a dry-site filler.",
+        "sources": [
+          "https://missouriplants.com/Lobelia_siphilitica_page.html",
+          "https://extension.psu.edu/rain-garden-plants-great-blue-lobelia"
+        ]
+      }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix estimate: Clumps and seedling colonies suggest repeated patches in moist sites.",
+      "sources": [
+        "https://missouriplants.com/Lobelia_siphilitica_page.html",
+        "https://extension.psu.edu/rain-garden-plants-great-blue-lobelia"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: Self-seeds and forms colonies under optimum moisture; spread rate not measured.",
+      "sources": [
+        "https://missouriplants.com/Lobelia_siphilitica_page.html",
+        "https://extension.psu.edu/rain-garden-plants-great-blue-lobelia"
+      ]
     }
   },
   {
@@ -4849,7 +4980,7 @@
     "scientific": "Penstemon hirsutus",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "May\u2013Jul",
+    "bloom": "May–Jul",
     "months": [
       5,
       6,
@@ -4859,7 +4990,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Small clumps; moderate reseeding",
-    "layer": "Low\u2013mid herbaceous",
+    "layer": "Low–mid herbaceous",
     "light": [
       "s",
       "p"
@@ -4930,7 +5061,7 @@
     "scientific": "Pycnanthemum verticillatum var. pilosum",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -4950,7 +5081,9 @@
       "m"
     ],
     "sources": [
-      "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/"
+      "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/",
+      "https://missouriplants.com/Pycnanthemum_verticillatum_page.html",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A923751-1"
     ],
     "soilProfile": {
       "texture": [
@@ -4978,9 +5111,14 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
-          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "status": "species-level-only",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "The list includes Pycnanthemum verticillatum at species level, not the pilosum variety. Missouri Plants documents var. pilosum in most of Missouri and at Klondike County Park. Kew accepts the variety; exact infraspecific ecoregion evidence remains unresolved.",
+          "supplementalSources": [
+            "https://missouriplants.com/Pycnanthemum_verticillatum_page.html",
+            "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A923751-1"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -4991,7 +5129,18 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots with short woody rhizomes.",
+        "designNote": "Allow room for patch growth; the short rhizomes do not establish how rapidly it expands.",
+        "sources": [
+          "https://missouriplants.com/Pycnanthemum_verticillatum_page.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -5014,7 +5163,7 @@
     "scientific": "Blephilia hirsuta",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "Jun\u2013Aug",
+    "bloom": "Jun–Aug",
     "months": [
       6,
       7,
@@ -5091,7 +5240,7 @@
     "group": "Structure",
     "role": "Tall wet-meadow accent",
     "layer": "Tall herbaceous",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -5198,7 +5347,7 @@
     "scientific": "Desmanthus illinoensis",
     "group": "Structure",
     "role": "Structural",
-    "bloom": "Jun\u2013Aug",
+    "bloom": "Jun–Aug",
     "months": [
       6,
       7,
@@ -5218,7 +5367,8 @@
       "m"
     ],
     "sources": [
-      "https://grownative.org/project/illinois-bundleflower/"
+      "https://grownative.org/project/illinois-bundleflower/",
+      "https://www.missouriplants.com/Desmanthus_illinoensis_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -5241,9 +5391,13 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
+          "status": "not-in-list",
           "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "checked": "2026-12-14",
+          "note": "Missouri Plants documents occurrence in much of Missouri, including St. Charles County. EPA 72 list lacks the exact name; county records are not direct ecoregion evidence.",
+          "supplementalSources": [
+            "https://www.missouriplants.com/Desmanthus_illinoensis_page.html"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -5254,7 +5408,17 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Thick woody taproot.",
+        "designNote": "Plan permanent placement; root architecture does not quantify recruitment by seed.",
+        "sources": [
+          "https://www.missouriplants.com/Desmanthus_illinoensis_page.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -5277,14 +5441,14 @@
     "scientific": "Sorghastrum nutans",
     "group": "Structure",
     "role": "Structural grass",
-    "bloom": "Aug\u2013Sep",
+    "bloom": "Aug–Sep",
     "months": [
       8,
       9
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Can dominate locally and naturalize in patches",
+    "evidence": "Research-informed grouping estimate — Can dominate locally and naturalize in patches",
     "habit": "Warm-season bunchgrass with short rhizomes and seed",
     "layer": "Tall graminoid",
     "light": [
@@ -5381,7 +5545,7 @@
     "scientific": "Polemonium reptans",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -5456,7 +5620,7 @@
     "scientific": "Amorpha canescens",
     "group": "Structure",
     "role": "Structural",
-    "bloom": "Jun\u2013Jul",
+    "bloom": "Jun–Jul",
     "months": [
       6,
       7
@@ -5540,7 +5704,7 @@
     "scientific": "Schizachyrium scoparium",
     "group": "Matrix",
     "role": "Structural",
-    "bloom": "Aug\u2013Oct (grass flowers)",
+    "bloom": "Aug–Oct (grass flowers)",
     "months": [
       8,
       9,
@@ -5550,7 +5714,7 @@
     "published": "3",
     "evidence": "Published example",
     "habit": "Upright bunchgrass; published rank 3 reflects overall spread",
-    "layer": "Mid\u2013tall graminoid",
+    "layer": "Mid–tall graminoid",
     "light": [
       "s"
     ],
@@ -5559,7 +5723,8 @@
       "m"
     ],
     "sources": [
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+      "https://www.illinoiswildflowers.info/grasses/plants/little_bluestem.htm"
     ],
     "soilProfile": {
       "texture": [
@@ -5602,7 +5767,18 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and short rhizomes; tufted above ground.",
+        "designNote": "Use repeated bunches in sunny dry-to-mesic settings; short rhizomes do not imply vigorous spread.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/little_bluestem.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -5612,9 +5788,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: Tufted habit, short rhizomes and wind dispersal suggest gradual spread; seed recruitment varies.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/grasses/plants/little_bluestem.htm"
+      ]
     }
   },
   {
@@ -5624,7 +5802,7 @@
     "group": "Matrix",
     "role": "Shallow-water ground layer",
     "layer": "Low herbaceous",
-    "bloom": "Jun\u2013Sep",
+    "bloom": "Jun–Sep",
     "months": [
       6,
       7,
@@ -5930,7 +6108,7 @@
     "group": "Seasonal",
     "role": "Early spring wetland flowers",
     "layer": "Low herbaceous",
-    "bloom": "Apr\u2013Jun",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -5950,7 +6128,8 @@
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=marigold&isprofile=0&taxonid=286073",
       "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
-      "https://www.illinoiswildflowers.info/wetland/plants/marsh_marigold.htm"
+      "https://www.illinoiswildflowers.info/wetland/plants/marsh_marigold.htm",
+      "https://www.missouriplants.com/Caltha_palustris_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -6010,7 +6189,17 @@
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Thick fleshy roots documented; existing horticultural profile also describes rhizomatous growth.",
+        "designNote": "Maintain consistently wet habitat; do not infer bank stabilization or flood-scour resistance from root shape.",
+        "sources": [
+          "https://www.missouriplants.com/Caltha_palustris_page.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -6033,7 +6222,7 @@
     "scientific": "Oenothera macrocarpa",
     "group": "Matrix",
     "role": "Ground",
-    "bloom": "May\u2013Aug",
+    "bloom": "May–Aug",
     "months": [
       5,
       6,
@@ -6052,7 +6241,8 @@
       "d"
     ],
     "sources": [
-      "https://mdc.mo.gov/discover-nature/field-guide/missouri-evening-primrose"
+      "https://mdc.mo.gov/discover-nature/field-guide/missouri-evening-primrose",
+      "https://www.missouriplants.com/Oenothera_macrocarpa_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -6092,12 +6282,25 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage",
+          "Root suckering"
+        ],
+        "description": "Stout vertical woody stock; sometimes lateral roots produce new shoots.",
+        "designNote": "Reserve room for trailing stems and possible lateral shoots.",
+        "sources": [
+          "https://www.missouriplants.com/Oenothera_macrocarpa_page.html"
+        ]
+      }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: One or several trailing stems from woody rootstock suggest individual or small-group use; provisional small-group design.",
+      "sources": [
+        "https://www.missouriplants.com/Oenothera_macrocarpa_page.html"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -6111,7 +6314,7 @@
     "scientific": "Pycnanthemum tenuifolium",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -6201,7 +6404,7 @@
     "group": "Seasonal",
     "role": "Late summer and fall nectar",
     "layer": "Tall herbaceous",
-    "bloom": "Aug\u2013Sep",
+    "bloom": "Aug–Sep",
     "months": [
       8,
       9
@@ -6300,7 +6503,7 @@
     "scientific": "Ceanothus americanus",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Jun\u2013Aug",
+    "bloom": "Jun–Aug",
     "months": [
       6,
       7,
@@ -6308,7 +6511,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Low deciduous shrub",
     "layer": "Shrub",
     "light": [
@@ -6404,7 +6607,7 @@
     "scientific": "Adiantum pedatum",
     "group": "Matrix",
     "role": "Fine-textured woodland foliage",
-    "layer": "Low\u2013mid herbaceous",
+    "layer": "Low–mid herbaceous",
     "bloom": "Non-flowering (spores)",
     "months": [],
     "light": [
@@ -6507,7 +6710,7 @@
     "scientific": "Chasmanthium latifolium",
     "group": "Matrix",
     "role": "Structural",
-    "bloom": "Aug\u2013Sep (grass flowers)",
+    "bloom": "Aug–Sep (grass flowers)",
     "months": [
       8,
       9
@@ -6516,7 +6719,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Rhizomatous, very prolific reseeder in moist soil",
-    "layer": "Mid\u2013tall graminoid",
+    "layer": "Mid–tall graminoid",
     "light": [
       "p",
       "h"
@@ -6590,8 +6793,8 @@
     "scientific": "Physostegia virginiana",
     "group": "Seasonal",
     "role": "Summer flowering colonies",
-    "layer": "Mid\u2013tall herbaceous",
-    "bloom": "Jun\u2013Sep",
+    "layer": "Mid–tall herbaceous",
+    "bloom": "Jun–Sep",
     "months": [
       6,
       7,
@@ -6721,7 +6924,7 @@
       ],
       "ph": [],
       "fertility": "Rich preferred",
-      "notes": "Dimensions use the North American subspecies profile; the broader species profile reports 5\u20138 ft spread. Needs constant moisture and prefers cooler summers; check local native occurrence.",
+      "notes": "Dimensions use the North American subspecies profile; the broader species profile reports 5–8 ft spread. Needs constant moisture and prefers cooler summers; check local native occurrence.",
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=359550",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?48=&taxonid=285874"
@@ -6790,7 +6993,7 @@
     "scientific": "Heliopsis helianthoides",
     "group": "Seasonal",
     "role": "Summer flowering groups",
-    "bloom": "Jun\u2013Aug",
+    "bloom": "Jun–Aug",
     "months": [
       6,
       7,
@@ -6811,7 +7014,8 @@
     ],
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?20=&taxonid=277204",
-      "https://grownative.org/native_plants/ox-eye-sunflower/"
+      "https://grownative.org/native_plants/ox-eye-sunflower/",
+      "https://www.missouriplants.com/Heliopsis_helianthoides_page.html"
     ],
     "grouping": {
       "rank": 2,
@@ -6876,7 +7080,18 @@
       "photos": [],
       "notes": [
         "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots, sometimes with short stout rhizome.",
+        "designNote": "Upright clumps can occupy upper canopy; root description alone does not establish recruitment rate.",
+        "sources": [
+          "https://www.missouriplants.com/Heliopsis_helianthoides_page.html"
+        ]
+      }
     }
   },
   {
@@ -6901,7 +7116,8 @@
       "w"
     ],
     "sources": [
-      "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/missouri-native-ground-covers"
+      "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/missouri-native-ground-covers",
+      "https://www.illinoiswildflowers.info/grasses/plants/msk_sedge.htm"
     ],
     "soilProfile": {
       "texture": [
@@ -6945,7 +7161,18 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots with rhizomes that form new shoots.",
+        "designNote": "Allow expansion in moist soil; monitor patch boundaries.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/grasses/plants/msk_sedge.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -6955,9 +7182,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: Rhizomes produce offshoots, allowing patch expansion; no measured rate.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/grasses/plants/msk_sedge.htm"
+      ]
     }
   },
   {
@@ -6966,7 +7195,7 @@
     "scientific": "Asimina triloba",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -7053,7 +7282,7 @@
     ],
     "rank": 4,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Rhizomatous groundcover intended for continuous patches",
+    "evidence": "Research-informed grouping estimate — Rhizomatous groundcover intended for continuous patches",
     "habit": "Low rhizomatous woodland sedge",
     "layer": "Low graminoid",
     "light": [
@@ -7160,7 +7389,7 @@
     "scientific": "Antennaria plantaginifolia",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Apr\u2013Jun",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -7168,7 +7397,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Stolons create connected patches on suitable soils",
+    "evidence": "Research-informed grouping estimate — Stolons create connected patches on suitable soils",
     "habit": "Low stolon-forming perennial mat",
     "layer": "Low herbaceous",
     "light": [
@@ -7255,14 +7484,14 @@
     "scientific": "Carex plantaginea",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Mar\u2013Apr",
+    "bloom": "Mar–Apr",
     "months": [
       3,
       4
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Clump-forming and modest spread",
+    "evidence": "Research-informed grouping estimate — Clump-forming and modest spread",
     "habit": "Broad-leaved clump with short rhizomes",
     "layer": "Low graminoid",
     "light": [
@@ -7353,7 +7582,7 @@
     "scientific": "Danthonia spicata",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "May\u2013Jul (grass flowers)",
+    "bloom": "May–Jul (grass flowers)",
     "months": [
       5,
       6,
@@ -7435,7 +7664,7 @@
     "scientific": "Heuchera richardsonii",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "May\u2013Jul",
+    "bloom": "May–Jul",
     "months": [
       5,
       6,
@@ -7512,7 +7741,7 @@
     "scientific": "Liatris pycnostachya",
     "group": "Seasonal",
     "role": "Summer vertical flowering accent",
-    "bloom": "Jul\u2013Aug",
+    "bloom": "Jul–Aug",
     "months": [
       7,
       8
@@ -7612,7 +7841,7 @@
     "scientific": "Coreopsis palmata",
     "group": "Seasonal",
     "role": "Early summer drift",
-    "bloom": "Jun\u2013Jul",
+    "bloom": "Jun–Jul",
     "months": [
       6,
       7
@@ -7711,7 +7940,7 @@
     "scientific": "Silphium terebinthinaceum",
     "group": "Structure",
     "role": "Tall architectural accent",
-    "bloom": "Jul\u2013Oct",
+    "bloom": "Jul–Oct",
     "months": [
       7,
       8,
@@ -7820,7 +8049,7 @@
     "scientific": "Sporobolus heterolepis",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "Aug\u2013Oct (grass flowers)",
+    "bloom": "Aug–Oct (grass flowers)",
     "months": [
       8,
       9,
@@ -7906,7 +8135,7 @@
     "scientific": "Geum triflorum",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr\u2013Jun",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -7924,7 +8153,8 @@
       "d"
     ],
     "sources": [
-      "https://www.prairiemoon.com/catalogs/2022.winter-Prairie.Moon.Nursery.Catalog-with-links.pdf#page=14"
+      "https://www.prairiemoon.com/catalogs/2022.winter-Prairie.Moon.Nursery.Catalog-with-links.pdf#page=14",
+      "https://missouriplants.com/Geum_triflorum_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -7949,9 +8179,13 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
-          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "status": "not-in-list",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Missouri Plants reports a single far northwestern Missouri site with uncertain wild versus garden-escape origin. Not a verified local restoration choice.",
+          "supplementalSources": [
+            "https://missouriplants.com/Geum_triflorum_page.html"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -7985,7 +8219,7 @@
     "scientific": "Trillium recurvatum",
     "group": "Seasonal",
     "role": "Spring ephemeral",
-    "bloom": "Mar\u2013May",
+    "bloom": "Mar–May",
     "months": [
       3,
       4,
@@ -7993,7 +8227,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Slowly spreading rhizomatous perennial",
     "layer": "Low herbaceous",
     "light": [
@@ -8086,7 +8320,7 @@
     "scientific": "Echinacea purpurea",
     "group": "Seasonal",
     "role": "Summer flowering clusters",
-    "bloom": "May\u2013Aug",
+    "bloom": "May–Aug",
     "months": [
       5,
       6,
@@ -8194,7 +8428,7 @@
     "scientific": "Callirhoe involucrata",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "May\u2013Aug",
+    "bloom": "May–Aug",
     "months": [
       5,
       6,
@@ -8215,7 +8449,8 @@
     ],
     "sources": [
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-      "https://deeproots.org/sweet-sixteen/"
+      "https://deeproots.org/sweet-sixteen/",
+      "https://missouriplants.com/Callirhoe_involucrata_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -8241,9 +8476,13 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
+          "status": "not-in-list",
           "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "checked": "2026-12-14",
+          "note": "Missouri Plants records scattered Missouri populations and notes that cultivation obscures the natural range. Confirm provenance; other Callirhoe species on the list do not prove this species occurs in EPA 72.",
+          "supplementalSources": [
+            "https://missouriplants.com/Callirhoe_involucrata_page.html"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -8254,12 +8493,24 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Thickened taproot with trailing above-ground shoots.",
+        "designNote": "Reserve surface space for stems; a wide canopy does not mean a wide clonal root system.",
+        "sources": [
+          "https://missouriplants.com/Callirhoe_involucrata_page.html"
+        ]
+      }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: Trailing shoots from individual thickened taproots suggest small groups in design, not measured occurrence.",
+      "sources": [
+        "https://missouriplants.com/Callirhoe_involucrata_page.html"
+      ]
     },
     "spreading": {
       "rank": 1,
@@ -8276,7 +8527,7 @@
     "scientific": "Dalea purpurea",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "May\u2013Sep",
+    "bloom": "May–Sep",
     "months": [
       5,
       6,
@@ -8298,7 +8549,8 @@
     ],
     "sources": [
       "https://mdc.mo.gov/trees-plants/native-plants-your-landscape/native-plants-sunny-areas",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+      "https://www.missouriplants.com/Dalea_purpurea_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -8341,7 +8593,17 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Thick woody rootstock, sometimes with knotted caudex.",
+        "designNote": "Use permanent sunny prairie placement; do not assume nitrogen transfer to neighbors or root-depth separation.",
+        "sources": [
+          "https://www.missouriplants.com/Dalea_purpurea_page.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -8363,7 +8625,7 @@
     "scientific": "Eryngium yuccifolium",
     "group": "Structure",
     "role": "Architectural accent",
-    "bloom": "Jul\u2013Aug",
+    "bloom": "Jul–Aug",
     "months": [
       7,
       8
@@ -8462,7 +8724,7 @@
     "scientific": "Carex rosea",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Apr\u2013Jun",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -8470,7 +8732,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Rhizomatous growth may form patches",
+    "evidence": "Research-informed grouping estimate — Rhizomatous growth may form patches",
     "habit": "Low woodland sedge; potential rhizomatous spread",
     "layer": "Low graminoid",
     "light": [
@@ -8559,7 +8821,7 @@
     "scientific": "Liatris aspera",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Late summer\u2013early fall",
+    "bloom": "Late summer–early fall",
     "months": [
       8,
       9
@@ -8578,7 +8840,8 @@
     ],
     "sources": [
       "https://grownative.org/learn/beautify-your-surroundings/labeled-native-plant-gardens/",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+      "https://missouriplants.com/Liatris_aspera_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -8622,7 +8885,17 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Rounded underground corm.",
+        "designNote": "Use upright flowering accents; corm presence does not determine seed recruitment.",
+        "sources": [
+          "https://missouriplants.com/Liatris_aspera_page.html"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -8644,7 +8917,7 @@
     "scientific": "Salix interior",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Apr\u2013May (catkins)",
+    "bloom": "Apr–May (catkins)",
     "months": [
       4,
       5
@@ -8760,7 +9033,7 @@
         "Acid"
       ],
       "fertility": "Rich preferred",
-      "notes": "Consistent moisture required; frost and drought damage fronds. NC Extension gives smaller 1\u20132 ft typical height; use Missouri garden maximum range for generous spacing.",
+      "notes": "Consistent moisture required; frost and drought damage fronds. NC Extension gives smaller 1–2 ft typical height; use Missouri garden maximum range for generous spacing.",
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285756",
         "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
@@ -8833,7 +9106,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 no published sociability verified",
+    "evidence": "Unrated — no published sociability verified",
     "habit": "Broad deciduous crown",
     "layer": "Canopy tree",
     "light": [
@@ -8930,7 +9203,7 @@
     "scientific": "Amsonia illustris",
     "group": "Structure",
     "role": "Structural",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -8950,7 +9223,8 @@
     ],
     "sources": [
       "https://deeproots.org/understanding-native-plant-sociability/",
-      "https://www.rhs.org.uk/plants/25698/amsonia-illustris/details"
+      "https://www.rhs.org.uk/plants/25698/amsonia-illustris/details",
+      "https://missouriplants.com/Amsonia_illustris_page.html"
     ],
     "soilProfile": {
       "texture": [
@@ -8981,9 +9255,13 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
+          "status": "not-in-list",
           "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "checked": "2026-12-14",
+          "note": "Missouri Plants distinguishes this species from A. tabernaemontana, despite past varietal treatment. Reports include gravel bars in St. Louis County. Exact EPA 72 status remains unresolved.",
+          "supplementalSources": [
+            "https://missouriplants.com/Amsonia_illustris_page.html"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -9019,7 +9297,7 @@
     "scientific": "Symphyotrichum shortii",
     "group": "Seasonal",
     "role": "Fall seasonal",
-    "bloom": "Aug\u2013Oct",
+    "bloom": "Aug–Oct",
     "months": [
       8,
       9,
@@ -9105,7 +9383,7 @@
     "scientific": "Carex brevior",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "May\u2013Jul",
+    "bloom": "May–Jul",
     "months": [
       5,
       6,
@@ -9113,9 +9391,9 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 Published accounts differ on rhizome behavior",
+    "evidence": "Unrated — Published accounts differ on rhizome behavior",
     "habit": "Tufted cool-season sedge; taller flowering stems possible",
-    "layer": "Low\u2013mid graminoid",
+    "layer": "Low–mid graminoid",
     "light": [
       "s",
       "p"
@@ -9201,7 +9479,7 @@
     "scientific": "Solidago speciosa",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Aug\u2013Nov",
+    "bloom": "Aug–Nov",
     "months": [
       8,
       9,
@@ -9275,7 +9553,7 @@
     "scientific": "Bouteloua curtipendula",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -9283,9 +9561,9 @@
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Repeated clumps form a low sunny matrix",
+    "evidence": "Research-informed grouping estimate — Repeated clumps form a low sunny matrix",
     "habit": "Warm-season clumping grass with self-seeding",
-    "layer": "Low\u2013mid graminoid",
+    "layer": "Low–mid graminoid",
     "light": [
       "s"
     ],
@@ -9376,7 +9654,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 no published sociability verified",
+    "evidence": "Unrated — no published sociability verified",
     "habit": "Fast-growing wide deciduous crown",
     "layer": "Canopy tree",
     "light": [
@@ -9470,7 +9748,7 @@
     "group": "Seasonal",
     "role": "Spring woodland architecture",
     "layer": "Mid herbaceous",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -9505,7 +9783,7 @@
       ],
       "ph": [],
       "fertility": "Rich preferred",
-      "notes": "Dimensions for the smaller straight species profile; some treatments include the considerably larger great Solomon\u2019s seal. Berries are not for consumption.",
+      "notes": "Dimensions for the smaller straight species profile; some treatments include the considerably larger great Solomon’s seal. Berries are not for consumption.",
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983",
         "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
@@ -9570,8 +9848,8 @@
     "scientific": "Iris virginica",
     "group": "Matrix",
     "role": "Wetland foliage and spring flowers",
-    "layer": "Low\u2013mid herbaceous",
-    "bloom": "May\u2013Jun",
+    "layer": "Low–mid herbaceous",
+    "bloom": "May–Jun",
     "months": [
       5,
       6
@@ -9682,7 +9960,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Deciduous woodland shrub",
     "layer": "Shrub",
     "light": [
@@ -9764,7 +10042,7 @@
     "scientific": "Asclepias incarnata",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Summer\u2013early fall",
+    "bloom": "Summer–early fall",
     "months": [
       7,
       8,
@@ -9846,7 +10124,7 @@
     "group": "Structure",
     "role": "Large summer wetland accent",
     "layer": "Tall herbaceous",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -9952,7 +10230,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 no published sociability verified",
+    "evidence": "Unrated — no published sociability verified",
     "habit": "Broad deciduous crown",
     "layer": "Canopy tree",
     "light": [
@@ -10040,14 +10318,14 @@
     "scientific": "Panicum virgatum",
     "group": "Structure",
     "role": "Structural grass",
-    "bloom": "Jul\u2013Aug",
+    "bloom": "Jul–Aug",
     "months": [
       7,
       8
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Clumping habit supports structural groups",
+    "evidence": "Research-informed grouping estimate — Clumping habit supports structural groups",
     "habit": "Warm-season upright clumping grass",
     "layer": "Tall graminoid",
     "light": [
@@ -10150,14 +10428,14 @@
     "scientific": "Carex stricta",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "May\u2013Jun",
+    "bloom": "May–Jun",
     "months": [
       5,
       6
     ],
     "rank": 4,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Can create extensive colonies",
+    "evidence": "Research-informed grouping estimate — Can create extensive colonies",
     "habit": "Dense tussocks or rhizomatous colonies depending on water regime",
     "layer": "Mid graminoid",
     "light": [
@@ -10256,7 +10534,7 @@
     "scientific": "Clematis virginiana",
     "group": "Woody / vine",
     "role": "Climbing structure",
-    "bloom": "Jul\u2013Sep",
+    "bloom": "Jul–Sep",
     "months": [
       7,
       8,
@@ -10264,7 +10542,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Vigorous climbing vine",
     "layer": "Woody vine",
     "light": [
@@ -10345,14 +10623,14 @@
     "scientific": "Mertensia virginica",
     "group": "Seasonal",
     "role": "Spring ephemeral",
-    "bloom": "Mar\u2013Apr",
+    "bloom": "Mar–Apr",
     "months": [
       3,
       4
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Clump-forming spring perennial; summer dormancy",
     "layer": "Low herbaceous",
     "light": [
@@ -10446,7 +10724,7 @@
     "scientific": "Parthenocissus quinquefolia",
     "group": "Woody / vine",
     "role": "Climbing structure",
-    "bloom": "May\u2013Aug",
+    "bloom": "May–Aug",
     "months": [
       5,
       6,
@@ -10455,7 +10733,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Climbing or trailing vine; adhesive tendrils",
     "layer": "Woody vine",
     "light": [
@@ -10546,7 +10824,7 @@
     "group": "Matrix",
     "role": "Moist woodland groundcover",
     "layer": "Mid herbaceous",
-    "bloom": "May\u2013Jun",
+    "bloom": "May–Jun",
     "months": [
       5,
       6
@@ -10649,16 +10927,16 @@
     "scientific": "Elymus virginicus",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Jun\u2013Jul",
+    "bloom": "Jun–Jul",
     "months": [
       6,
       7
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Tillering and seed support patch establishment",
+    "evidence": "Research-informed grouping estimate — Tillering and seed support patch establishment",
     "habit": "Cool-season grass spreading by tillering and seed",
-    "layer": "Mid\u2013tall graminoid",
+    "layer": "Mid–tall graminoid",
     "light": [
       "s",
       "p"
@@ -10756,7 +11034,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated \u2014 published sociability not verified",
+    "evidence": "Unrated — published sociability not verified",
     "habit": "Corm-forming perennial; spreads by stolons",
     "layer": "Low herbaceous",
     "light": [
@@ -10847,7 +11125,7 @@
     "scientific": "Monarda fistulosa",
     "group": "Seasonal",
     "role": "Summer pollinator drift",
-    "bloom": "Jun\u2013Aug",
+    "bloom": "Jun–Aug",
     "months": [
       6,
       7,
@@ -10951,7 +11229,7 @@
     "scientific": "Aquilegia canadensis",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr\u2013Jun",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -10961,7 +11239,7 @@
     "published": "2",
     "evidence": "Published example",
     "habit": "Self-seeds among neighbors",
-    "layer": "Low\u2013mid herbaceous",
+    "layer": "Low–mid herbaceous",
     "light": [
       "p",
       "h"
@@ -11034,7 +11312,7 @@
     "scientific": "Geranium maculatum",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr\u2013Jun",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -11044,7 +11322,7 @@
     "published": "2",
     "evidence": "Published example",
     "habit": "Clumps and modest reseeding",
-    "layer": "Low\u2013mid herbaceous",
+    "layer": "Low–mid herbaceous",
     "light": [
       "p",
       "h"
@@ -11119,7 +11397,7 @@
     "group": "Matrix",
     "role": "Low shade groundcover",
     "layer": "Low herbaceous",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -11223,14 +11501,14 @@
     "scientific": "Fragaria virginiana",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
     ],
     "rank": 4,
     "published": null,
-    "evidence": "Research-informed grouping estimate \u2014 Runners may establish extensive colonies",
+    "evidence": "Research-informed grouping estimate — Runners may establish extensive colonies",
     "habit": "Runner-forming native perennial",
     "layer": "Low herbaceous",
     "light": [
@@ -11329,7 +11607,7 @@
     "scientific": "Verbesina alternifolia",
     "group": "Seasonal",
     "role": "Late summer seasonal",
-    "bloom": "Aug\u2013Oct",
+    "bloom": "Aug–Oct",
     "months": [
       8,
       9,
@@ -11411,7 +11689,7 @@
     "scientific": "Pedicularis canadensis",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr\u2013Jun",
+    "bloom": "Apr–Jun",
     "months": [
       4,
       5,
@@ -11493,7 +11771,7 @@
     "scientific": "Phlox divaricata",
     "group": "Matrix",
     "role": "Ground",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -11511,7 +11789,9 @@
       "m"
     ],
     "sources": [
-      "https://mdc.mo.gov/discover-nature/field-guide/blue-phlox-wild-sweet-william"
+      "https://mdc.mo.gov/discover-nature/field-guide/blue-phlox-wild-sweet-william",
+      "https://www.illinoiswildflowers.info/woodland/plants/woodland_phlox.htm",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=285428"
     ],
     "soilProfile": {
       "texture": [
@@ -11552,7 +11832,18 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Stoloniferous"
+        ],
+        "description": "Stems root at nodes and produce clonal mats.",
+        "designNote": "Allow room for gradually enlarging groundcover patches; distinguish creeping stems from underground rhizomes.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/woodland_phlox.htm",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=285428"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -11562,9 +11853,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: Ground-level stems root at nodes and can form large colonies over time.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/woodland/plants/woodland_phlox.htm",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=285428"
+      ]
     }
   },
   {
@@ -11573,7 +11867,7 @@
     "scientific": "Tradescantia ernestiana",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -11592,7 +11886,9 @@
       "m"
     ],
     "sources": [
-      "https://grownative.org/native_plants/woodland-spiderwort/"
+      "https://grownative.org/native_plants/woodland-spiderwort/",
+      "https://www.missouriplants.com/Tradescantia_ernestiana_page.html",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b675"
     ],
     "soilProfile": {
       "texture": [
@@ -11619,9 +11915,13 @@
       "regions": [
         {
           "regionId": "epa-72",
-          "status": "unverified",
-          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
-          "checked": "2026-12-13"
+          "status": "not-in-list",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Missouri Plants reports a handful of southern Ozark counties. Do not assume a listed related spiderwort is the same species.",
+          "supplementalSources": [
+            "https://www.missouriplants.com/Tradescantia_ernestiana_page.html"
+          ]
         }
       ],
       "reviewStatus": "legacy",
@@ -11632,7 +11932,18 @@
       "spacingFt": null,
       "spacingBasis": null,
       "photos": [],
-      "notes": []
+      "notes": [],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Thick fleshy roots.",
+        "designNote": "Choose moist shade; botanical garden observations report gradual naturalization, not a measured expansion rate.",
+        "sources": [
+          "https://www.missouriplants.com/Tradescantia_ernestiana_page.html",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b675"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -11642,9 +11953,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix estimate: Botanical garden describes naturalization over time and division of crowded clumps.",
+      "sources": [
+        "https://www.missouriplants.com/Tradescantia_ernestiana_page.html",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b675"
+      ]
     }
   },
   {
@@ -11654,7 +11968,7 @@
     "group": "Matrix",
     "role": "Low rocky woodland groundcover",
     "layer": "Low herbaceous",
-    "bloom": "Apr\u2013May",
+    "bloom": "Apr–May",
     "months": [
       4,
       5
@@ -11757,7 +12071,7 @@
     "scientific": "Passiflora lutea",
     "group": "Woody / vine",
     "role": "Climbing layer",
-    "bloom": "May\u2013Jul",
+    "bloom": "May–Jul",
     "months": [
       5,
       6,
@@ -11836,7 +12150,7 @@
     "scientific": "Taenidia integerrima",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "May\u2013Jun",
+    "bloom": "May–Jun",
     "months": [
       5,
       6
@@ -11918,14 +12232,14 @@
     "scientific": "Solidago flexicaulis",
     "group": "Seasonal",
     "role": "Fall seasonal",
-    "bloom": "Aug\u2013Oct",
+    "bloom": "Aug–Oct",
     "months": [
       8,
       9,
       10
     ],
     "rank": 3,
-    "published": "2\u20133",
+    "published": "2–3",
     "evidence": "Published example + local estimate",
     "habit": "Rhizomatous shade colonies",
     "layer": "Mid herbaceous",
