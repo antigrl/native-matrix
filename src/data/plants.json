@@ -101,6 +101,15 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
         ]
+      },
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Southern Missouri",
+        "note": "State conservation agency documents scarce natural populations in southern Missouri and widespread ornamental cultivation; no St. Louis area wild record established in this review.",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/american-beautyberry"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -739,9 +748,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: USFS documents pioneer recruitment on newly deposited river bars and abundant young plants on disturbed open sites in Illinois. Active seed recruitment under those conditions is a provisional estimate, not canopy growth.",
+      "sources": [
+        "https://research.fs.usda.gov/feis/species-reviews/plaocc",
+        "https://research.fs.usda.gov/silvics/sycamore"
+      ]
     }
   },
   {
@@ -1085,7 +1097,16 @@
         4
       ],
       "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Actaea_racemosa_-_Black_Cohosh.jpg/330px-Actaea_racemosa_-_Black_Cohosh.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Actaea_racemosa_-_Black_Cohosh.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Black cohosh in flower along the Potomac Heritage Trail"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional listing does not confirm county-level native occurrence."
@@ -1136,9 +1157,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Unrated: Sources describe slow establishment, not quantified lateral spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Anoka County Master Gardeners describe gradual expansion by rhizomes and seed in garden conditions.",
+      "sources": [
+        "https://anokamastergardeners.org/plant-of-the-week/black-cohosh"
+      ]
     }
   },
   {
@@ -1502,6 +1525,15 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/bouteloua-gracilis/"
         ]
+      },
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Scattered Missouri counties",
+        "note": "Missouri flora describes a few scattered counties and a largely Great Plains distribution; no St. Louis area wild occurrence verified.",
+        "sources": [
+          "https://www.missouriplants.com/Bouteloua_gracilis_page.html"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -1591,7 +1623,16 @@
       "dimensionsFt": null,
       "spacingFt": null,
       "spacingBasis": null,
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Conoclinium_coelestinum_2026.jpg/330px-Conoclinium_coelestinum_2026.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Conoclinium_coelestinum_2026.jpg",
+          "author": "MealycupSage",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Blue mistflower"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -1622,6 +1663,15 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Plants field observation along Al Foster Trail near Glencoe, 2021-09-09. Photographic field evidence; not a specimen voucher or a site-level EPA polygon check.",
+        "sources": [
+          "https://www.missouriplants.com/Conoclinium_coelestinum_page.html"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2414,9 +2464,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: USFS silvics describes late onset of seed production, intermittent good crops and acorn dispersal by gravity and squirrels. Limited recruitment is a conservative garden-timescale estimate, not an estimate of crown spread.",
+      "sources": [
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/macrocarpa.htm"
+      ]
     }
   },
   {
@@ -2606,7 +2658,16 @@
       "dimensionsFt": null,
       "spacingFt": null,
       "spacingBasis": null,
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Cephalanthus_occidentalis_flower_UMFS.jpg/250px-Cephalanthus_occidentalis_flower_UMFS.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cephalanthus_occidentalis_flower_UMFS.jpg",
+          "author": "Fredlyfish4",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Buttonbush flower heads at University of Mississippi Field Station"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",
@@ -2648,9 +2709,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Penn State Extension describes possible colonies from natural seedlings and root sprouts. Gradual local occupation is a provisional estimate; rate and water regime matter.",
+      "sources": [
+        "https://extension.psu.edu/rain-garden-plants-buttonbush"
+      ]
     }
   },
   {
@@ -5258,9 +5321,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: USFS documents bird-dispersed seed, alternate-year good crops, hard-seed dormancy and root-crown sprouting after topkill. Gradual recruitment is an estimate; disturbance can increase abundance.",
+      "sources": [
+        "https://research.fs.usda.gov/feis/species-reviews/cercan"
+      ]
     }
   },
   {
@@ -5852,6 +5917,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/echinacea-simulata/common-name/wavy-leaf-purple-coneflower/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "USDA GRIN PI 631251 is documented wild material collected in 1995 at Shaw Arboretum. Missouri Botanical Garden lists a separate Franklin County collection dated 2016-07-27 (US-0-MO-2016-1491).",
+        "sources": [
+          "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1518741",
+          "https://www.missouribotanicalgarden.org/Portals/0/Gardening/MBG%20Index%20Seminum%202017.pdf#page=4"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -6849,6 +6924,16 @@
         "sources": [
           "https://www.w.illinoiswildflowers.info/prairie/plantx/hm_mintx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "St. Charles and Franklin counties, Missouri",
+        "note": "Missouri Plants explicitly assigns Missouri material to var. pilosum and documents field photographs at Klondike County Park (2014-08-04) and Shaw Nature Reserve (2020/2021). USDA GRIN treats the varietal name as a synonym of P. pilosum; ecoregion list is species-level only.",
+        "sources": [
+          "https://missouriplants.com/Pycnanthemum_verticillatum_page.html",
+          "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=466859"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7097,6 +7182,15 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/common-name/purple-thoroughwort/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Botanical Garden Index Seminum lists accession XX-0-MO-2017-0408 collected 2014-10-07 in Franklin County. Collection context is not fully specified; this is county collection evidence, not current population or provenance certification.",
+        "sources": [
+          "https://www.missouribotanicalgarden.org/Portals/0/Gardening/MBG%20Index%20Seminum%202017.pdf#page=4"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7211,6 +7305,15 @@
         "sources": [
           "https://www.m.illinoiswildflowers.info/prairie/plantx/il_bundleflowerx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "St. Charles and Franklin counties, Missouri",
+        "note": "Missouri Plants documents field photos at Marais Temps Clair Conservation Area (2020-07-05) and Shaw Nature Reserve (2007-07-24); no St. Louis County voucher located.",
+        "sources": [
+          "https://missouriplants.com/Desmanthus_illinoensis_page.html"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7972,9 +8075,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Unrated: Short rhizome extension is described but expansion rate is unverified.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: University of Georgia Extension describes strong growth and freely branching rhizomes forming colonies in moist shade. Active clonal expansion is inferred, not measured.",
+      "sources": [
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/B%20987-2_4.PDF#page=45"
+      ]
     }
   },
   {
@@ -8763,9 +8868,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: USDA NRCS describes slow seed-driven spread, with relatively weak seedling vigor; vigorous resprouting after fire is not new-space expansion.",
+      "sources": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/factsheet/pdf/fs_ceam.pdf#page=2"
+      ]
     }
   },
   {
@@ -10895,6 +11002,15 @@
         "sources": [
           "https://lwww.illinoiswildflowers.info/prairie/plantx/prairie_smoke.html"
         ]
+      },
+      "localOccurrence": {
+        "status": "origin-uncertain",
+        "location": "Far northwestern Missouri",
+        "note": "Missouri Plants reports a single state location; natural origin versus escape from horticulture is unresolved. No St. Louis area wild occurrence verified.",
+        "sources": [
+          "https://missouriplants.com/Geum_triflorum_page.html"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -11291,6 +11407,15 @@
         "sources": [
           "https://www.illinoiswildflowers.info/prairie/plantx/purple_mallowx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "origin-uncertain",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Plants documents photographs at Shaw Nature Reserve in 2007 and 2013 but notes cultivation obscures the natural range. These photos alone do not establish wild local provenance.",
+        "sources": [
+          "https://missouriplants.com/Callirhoe_involucrata_page.html"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -12272,7 +12397,16 @@
       "dimensionsFt": null,
       "spacingFt": null,
       "spacingBasis": null,
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Amsonia_illustris_IMG_1966.jpg/250px-Amsonia_illustris_IMG_1966.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsonia_illustris_IMG_1966.jpg",
+          "author": "Michael Wolf",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Shining blue star at Dresden Botanical Garden"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": null,
@@ -12306,6 +12440,16 @@
         "sources": [
           "https://nativeplantsunlimitedshop.com/products/ozark-bluestar-amsonia-illustris"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "University of Minnesota Bell Museum MIN:Plants specimen 297129, Louis O. Williams 1474, collected 1934-05-13 on Meramec River gravel bars. Historical voucher, not proof of current population or exact EPA 72 occurrence.",
+        "sources": [
+          "https://bellatlas.umn.edu/collections/list.php?comingFrom=newsearch&db=1&page=36&taxa=Apocynaceae&taxontype=3",
+          "https://mdc.mo.gov/discover-nature/field-guide/shining-blue-star"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -12942,9 +13086,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: USDA ecological site description documents ready regeneration by seed on moist soils; active recruitment is a site-dependent estimate, not rapid trunk/crown growth.",
+      "sources": [
+        "https://edit.sc.egov.usda.gov/services/descriptions/esd/097X/F097XA030MI.pdf#page=24",
+        "https://research.fs.usda.gov/silvics/silver-maple"
+      ]
     }
   },
   {
@@ -13413,7 +13560,16 @@
       "dimensionsFt": null,
       "spacingFt": null,
       "spacingBasis": null,
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Asclepias_incarnata_01.jpg/330px-Asclepias_incarnata_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asclepias_incarnata_01.jpg",
+          "author": "Andrey Zharkikh",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Swamp milkweed at Bear River Migratory Bird Refuge"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",
@@ -13457,9 +13613,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: South Dakota State Extension recommends swamp milkweed when aggressive spread is a concern; other sources document wind-borne seeds and rhizomes. Gradual recruitment is a conservative estimate.",
+      "sources": [
+        "https://extension.sdstate.edu/five-range-management-principles-3-ecosystem-biodiversity",
+        "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=151"
+      ]
     }
   },
   {
@@ -13545,7 +13704,16 @@
         4
       ],
       "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hibiscus_moscheutos_flower.jpg/250px-Hibiscus_moscheutos_flower.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hibiscus_moscheutos_flower.jpg",
+          "author": "Willow Coville",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Swamp rose mallow flower with contrasting center"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
@@ -13592,9 +13760,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Unrated: Vigorous vertical growth is documented; lateral spread rate is not established.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Tennessee Extension describes slow seed spread; Canadian status assessment describes clonal propagation as uncommon in natural populations reviewed.",
+      "sources": [
+        "https://tnyards.utk.edu/hibiscus-moscheutos/",
+        "https://wildlife-species.canada.ca/species-risk-registry/virtual_sara/files/cosewic/sr_swamp_rose_mallow_e.pdf#page=20"
+      ]
     }
   },
   {
@@ -13716,9 +13887,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: USFS reports intermittent good acorn crops, insect losses and slow seedling growth. Limited garden-timescale recruitment is a provisional estimate rather than crown growth or absence of natural regeneration.",
+      "sources": [
+        "https://research.fs.usda.gov/feis/species-reviews/quebic"
+      ]
     }
   },
   {
@@ -15918,6 +16091,15 @@
         "sources": [
           "https://extension.missouri.edu/media/wysiwyg/Extensiondata/CountyPages/Webster/Docs/2018-07-19_Missouri_Native_Plants-DebraRainey-screen.pdf#page=91"
         ]
+      },
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Howell County, Missouri",
+        "note": "Missouri Plants reports limited southern Ozark distribution and photos from Howell County in 2019. No St. Louis area wild record verified.",
+        "sources": [
+          "https://missouriplants.com/Tradescantia_ernestiana_page.html"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {

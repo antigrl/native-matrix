@@ -171,3 +171,16 @@ Grouping is explicitly a provisional garden-design recommendation (including ind
 The neighbor screen now exposes incompatible documented light/moisture categories and a conservative height-contrast placement reminder when both heights are documented and the shorter species is full-sun-only. This is not a measured interaction or predicted shade model. No quantitative competition scores are assigned.
 
 Next: research remaining 19 unknown spread estimates (particularly woody recruitment and contradictory evidence), verify local occurrence and licensed photographs, deepen wildlife sources, and perform browser/accessibility review. Draft only.
+
+
+### Round 2 — recruitment evidence, county occurrence and licensed photographs
+
+Added eleven further provisional spreading estimates based on species-specific recruitment evidence, not mature crown width or growth rate. **121/129 spreading estimates; eight remain unknown.** Sources include USDA Forest Service regeneration accounts, USDA NRCS, university Extension profiles, and Canadian status research. Tree recruitment estimates are conditional on appropriate sites and garden timescales; stump resprouting is distinguished from occupation of new space. Early meadow rue's conflicting evidence remains unresolved.
+
+A separate St. Louis area occurrence review covers all ten regional-list exceptions and hollow Joe-Pye weed (11 records). Two have St. Louis County evidence (a historical herbarium voucher and a dated field photograph), four have nearby county collection/field evidence, three have state-only evidence, and two have uncertain occurrence origin. Local occurrence fields record the actual county, evidence caveat, checked date and source links. Historical records, field photographs, seed accessions and cultivated records are not equivalent; none changes the 119 exact EPA 72 listings or the default auto-selection requirement. Local occurrence is now independently filterable in the library and exported with its evidence and sources. Unreviewed plants are not treated as absent. No parcel-level provenance or current population is claimed.
+
+Six additional individually attributed and openly licensed Wikimedia Commons thumbnails (shining blue star, swamp rose mallow, swamp milkweed, black cohosh, buttonbush and blue mistflower) bring the gallery to **17 photos across 16 species**. Source pages, creator, license and actual thumbnail response were verified; external images may still fail independently and these images do not establish regional provenance.
+
+Next: review eight remaining unknown spreading estimates, extend county evidence to the rest of the library, deepen wildlife and competition evidence, add more licensed photographs, and continue accessibility review. No merge or deployment.
+
+Verification: 24 automated tests, Astro type check and production build pass. Static generated HTML contains labelled regional, local occurrence, wildlife and seasonal controls. A Playwright browser smoke test was attempted but Chromium could not launch because its executable is absent in the execution environment; interactive accessibility and image rendering in the built application remain unverified.

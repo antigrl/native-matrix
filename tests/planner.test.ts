@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, matchesRoot, matchesWildlife, matchesSeasonal, matchesPlantSearch, rootTypes, groupedGrid, neighborScreen, exportPlan, type Plant } from '../src/lib/planner.ts';
+import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, localOccurrenceStatus, matchesLocalOccurrence, matchesRoot, matchesWildlife, matchesSeasonal, matchesPlantSearch, rootTypes, groupedGrid, neighborScreen, exportPlan, type Plant } from '../src/lib/planner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
@@ -134,10 +134,10 @@ test('Ecological filters preserve unknowns and distinguish host evidence from ot
 
 test('Research-backed garden grouping is complete; spreading unknowns stay explicit',()=>{
  assert.equal(plants.filter(p=>p.grouping.rank!==null).length,129);
- assert.equal(plants.filter(p=>p.spreading.rank!==null).length,110);
+ assert.equal(plants.filter(p=>p.spreading.rank!==null).length,121);
  for(const p of plants){assert.ok(p.grouping.basis&&p.grouping.sources.length);if(p.spreading.rank!==null)assert.ok(p.spreading.basis&&p.spreading.sources.length);}
  const tree=plants.find(p=>p.scientific==='Platanus occidentalis')!;
- assert.equal(tree.grouping.rank,1);assert.equal(tree.spreading.rank,null);
+ assert.equal(tree.grouping.rank,1);assert.equal(tree.spreading.rank,3);
  const sedge=plants.find(p=>p.scientific==='Carex brevior')!;
  assert.equal(sedge.grouping.rank,2);assert.equal(sedge.spreading.rank,1);
  const conflict=plants.find(p=>p.scientific==='Thalictrum dioicum')!;
@@ -152,4 +152,20 @@ test('Neighbor height screen uses documented size ranges and full-sun-only evide
  assert.ok(neighborScreen(b,a).some(n=>n.startsWith('Height contrast')));
  assert.ok(!neighborScreen(a,{...b,light:['s','p']}).some(n=>n.startsWith('Height contrast')));
  assert.ok(!neighborScreen(a,{...b,research:{...b.research,dimensionsFt:null}}).some(n=>n.startsWith('Height contrast')));
+});
+
+test('County evidence has explicit scope and does not promote unmatched regional records',()=>{
+ const get=(n:string)=>plants.find(p=>p.scientific===n)!;
+ const blue=get('Amsonia illustris'),coneflower=get('Echinacea simulata'),smoke=get('Geum triflorum');
+ assert.equal(plants.filter(p=>p.research.localOccurrence).length,11);
+ assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'st-louis')).length,2);
+ assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'nearby')).length,4);
+ assert.equal(localOccurrenceStatus(blue),'st-louis');assert.equal(regionStatus(blue),'not-in-list');
+ assert.equal(localOccurrenceStatus(coneflower),'nearby');assert.equal(localOccurrenceStatus(smoke),'origin-uncertain');
+ assert.ok(!regionListed(coneflower));assert.ok(matchesLocalOccurrence(blue,'all'));
+ assert.ok(blue.research.localOccurrence!.note.includes('297129'));
+ for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
+ const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
+ assert.equal(plants.filter(p=>p.research.photos.length).length,16);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),17);
 });
