@@ -130,3 +130,13 @@ dialog figure{margin:16px 0}dialog figure .plant-photo{display:block;max-width:1
  .export-actions{width:100%}
  .export-actions button{min-height:44px}
 }
+
+.layout-edge{font-size:.82rem;font-weight:650;color:var(--muted);text-align:center;margin:6px 0}
+.library-more{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px}
+.library-more p{margin:0}
+.library-more button{min-height:44px}
+@media print{
+ .print-plan .layout-edge{color:black;font-size:9pt}
+ .print-plan thead{display:table-header-group}
+ .print-plan th,.print-plan td{overflow-wrap:break-word}
+}

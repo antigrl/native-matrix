@@ -33,7 +33,7 @@ test('simplified library exposes only MVP filters and photo browsing', async ({ 
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('42 of 129 species');
+  await expect(page.locator('.result-count')).toHaveText('50 of 129 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -277,4 +277,56 @@ test('spacing choice previews and printable plan reflect applied quantities',asy
  await expect(page.locator('.print-plan')).toContainText('wider spacing (upper range)');
  await expect(page.locator('.print-plan tbody tr').first()).toBeVisible();
  await page.emulateMedia({media:'screen'});
+});
+
+test('progressive plant library renders 12 at a time, moves focus and resets on filtering',async({page},testInfo)=>{
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ await expect(page.locator('.result-count')).toHaveText('129 of 129 species');
+ const cards=page.locator('.plant-card');
+ await expect(cards).toHaveCount(12);
+ await page.getByRole('button',{name:'Show more plants'}).click();
+ await expect(cards).toHaveCount(24);
+ await expect(cards.nth(12).getByRole('heading').getByRole('button')).toBeFocused();
+ await expect(page.locator('.library-more')).toContainText('Showing 24 of 129 matching plants');
+ await scan(page,testInfo,'.library');
+ await page.getByRole('checkbox',{name:'With photographs'}).check();
+ await expect(cards).toHaveCount(12);
+ await expect(page.locator('.result-count')).toHaveText('50 of 129 species');
+ await page.getByLabel('Search plants').fill('Symphyotrichum oblongifolium');
+ await expect(cards).toHaveCount(1);
+ await expect(cards.first()).toContainText('stlmark');
+});
+
+test('height-band arrangement preserves quantities, persists, and carries to the printable plan',async({page},testInfo)=>{
+ const before=await page.locator('input.qty').evaluateAll(els=>els.map(el=>(el as HTMLInputElement).value));
+ await page.getByRole('checkbox',{name:'Group plants by estimated sociability'}).check();
+ const height=page.getByRole('checkbox',{name:'Taller plants at the back'});
+ await height.check();
+ await expect(page.getByRole('checkbox',{name:'Group plants by estimated sociability'})).not.toBeChecked();
+ await expect(page.getByRole('button',{name:'Shuffle layout'})).toBeDisabled();
+ await expect(page.locator('#planner .layout-edge').first()).toContainText('Back edge');
+ expect(await page.locator('input.qty').evaluateAll(els=>els.map(el=>(el as HTMLInputElement).value))).toEqual(before);
+ await scan(page,testInfo,'.plan-panel');
+ await page.reload();await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+ await expect(height).toBeChecked();
+ await page.emulateMedia({media:'print'});
+ await expect(page.locator('.print-plan')).toContainText('Height bands');
+ await expect(page.locator('.print-plan')).toContainText('Mature height / width');
+ await page.emulateMedia({media:'screen'});
+ await page.getByRole('checkbox',{name:'Group plants by estimated sociability'}).check();
+ await expect(height).not.toBeChecked();
+ await expect(page.getByRole('button',{name:'Shuffle layout'})).toBeEnabled();
+});
+
+test('long narrow bed diagram rewraps for print without losing tiles',async({page})=>{
+ await page.getByLabel('Width (ft)').fill('1');
+ await page.getByLabel('Length (ft)').fill('500');
+ await page.getByRole('button',{name:'Generate planting mix'}).click();
+ const screenCount=await page.locator('#planner .garden-grid .tile').count();
+ await page.emulateMedia({media:'print'});
+ const printGrid=page.locator('.print-plan .garden-grid');
+ await expect(printGrid.locator('.tile')).toHaveCount(screenCount);
+ await expect(page.locator('.print-plan')).toContainText('Diagram rows rewrapped for paper');
+ const rows=await printGrid.evaluate(el=>new Set(Array.from(el.children).map(child=>Math.round(child.getBoundingClientRect().top))).size);
+ expect(rows).toBeLessThanOrEqual(24);
 });

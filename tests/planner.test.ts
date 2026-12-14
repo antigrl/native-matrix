@@ -166,8 +166,8 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,42);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),43);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,50);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),51);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
@@ -237,4 +237,31 @@ test('Spacing assumptions use range endpoints and midpoint; exported basis recor
  assert.ok([close,mid,wide].every(r=>r.area<=16));
  assert.deepEqual(mix,[{id:p.id,qty:16}]);
  assert.ok(exportMvpPlan(plants,wide.mix,s,'species','wide').includes('wider spacing (upper range)'));
+});
+
+test('Height bands preserve grid counts and blank positions without changing the input', async()=>{
+ const {heightGrid}=await import('../src/lib/planner.ts');
+ const low=plants.find(p=>p.id==='lobelia-cardinalis')!,high=plants.find(p=>p.id==='silphium-laciniatum')!;
+ const grid=[low.id,null,high.id,low.id,high.id];
+ assert.deepEqual(heightGrid(grid,plants),[high.id,null,high.id,low.id,low.id]);
+ assert.deepEqual(grid,[low.id,null,high.id,low.id,high.id]);
+ assert.deepEqual(heightGrid([],plants),[]);
+});
+
+test('MVP data projection preserves source data, plan generation, and export without deferred profiles',async()=>{
+ const {projectMvpData}=await import('../src/lib/mvpData.mjs');
+ const before=JSON.stringify(plants),projected=projectMvpData(plants) as Plant[];
+ for(const [i,p] of projected.entries()){
+   assert.equal(p.id,plants[i].id);
+   assert.ok(!p.research.localOccurrence&&!p.research.rootProfile&&!p.research.wildlifeProfile&&!p.research.seasonalProfile);
+   assert.deepEqual(p.research.photos,plants[i].research.photos);
+   assert.deepEqual(p.research.dimensionsFt,plants[i].research.dimensionsFt);
+ }
+ for(const light of ['s','p','h'] as const){
+   const s={...defaults,light};const mix=generateMvp(plants,s);
+   assert.deepEqual(generateMvp(projected,s),mix);
+   assert.equal(exportMvpPlan(projected,mix,s),exportMvpPlan(plants,mix,s));
+ }
+ assert.equal(JSON.stringify(plants),before);
+ assert.ok(JSON.stringify(projected).length<before.length*0.8);
 });

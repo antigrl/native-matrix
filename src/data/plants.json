@@ -83,7 +83,16 @@
         6
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Callicarpa_americana.jpg/330px-Callicarpa_americana.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Callicarpa_americana.jpg",
+          "author": "Korall",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Beautyberry at Manatee Park in Florida"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",
@@ -912,7 +921,16 @@
         3
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Symphyotrichum_oblongifolium_99857187.jpg/330px-Symphyotrichum_oblongifolium_99857187.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Symphyotrichum_oblongifolium_99857187.jpg",
+          "author": "stlmark",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Aromatic aster photographed in the St. Louis area"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": null,
@@ -1953,7 +1971,16 @@
         2.5
       ],
       "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Blue_Vervain.jpg/250px-Blue_Vervain.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Blue_Vervain.jpg",
+          "author": "HLWolfe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Blue vervain in northeastern Ohio"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
@@ -3111,7 +3138,16 @@
         3
       ],
       "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Elymus_canadensis_kz01.jpg/330px-Elymus_canadensis_kz01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Elymus_canadensis_kz01.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Canada wild rye in Arches National Park"
+        }
+      ],
       "notes": [
         "Early-establishing prairie grass; arching seed spikes add winter texture."
       ],
@@ -3705,7 +3741,16 @@
         3
       ],
       "spacingBasis": "Preliminary spacing from reported mature garden breadth. Rhizomatous stands can extend farther; adjust to site, companions, and establishment goals.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Osmundastrum_cinnamomeum_01.jpg/330px-Osmundastrum_cinnamomeum_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Osmundastrum_cinnamomeum_01.jpg",
+          "author": "Ushakaron",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Cinnamon fern with fertile frond in late spring"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional listing does not confirm county-level native occurrence.",
@@ -4294,7 +4339,16 @@
         3
       ],
       "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Common_Sneezeweed_(Helenium_autumnale)_4829.jpg/330px-Common_Sneezeweed_(Helenium_autumnale)_4829.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Common_Sneezeweed_(Helenium_autumnale)_4829.jpg",
+          "author": "Chris Light",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Common sneezeweed"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
@@ -4592,7 +4646,16 @@
         3
       ],
       "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Silphium_laciniatum_Arkansas.jpg/330px-Silphium_laciniatum_Arkansas.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Silphium_laciniatum_Arkansas.jpg",
+          "author": "Eric Hunt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Compass plant at Camp Robinson Wildlife Management Area in Arkansas"
+        }
+      ],
       "notes": [
         "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
       ],
@@ -8443,7 +8506,16 @@
         1.5
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Polemonium_reptans_kz05.jpg/330px-Polemonium_reptans_kz05.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Polemonium_reptans_kz05.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Jacob’s ladder at Warsaw University Botanical Garden"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": null,

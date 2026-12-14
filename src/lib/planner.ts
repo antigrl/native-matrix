@@ -150,3 +150,11 @@ export function matchesPlantSearch(p:Plant,query:string):boolean {
  const w=p.research.wildlifeProfile;
  return [p.name,p.scientific,...(w?.hosts||[]),...(w?.benefits||[])].join(' ').toLowerCase().includes(query.toLowerCase().trim());
 }
+
+// Illustrative front-to-back bands: order occupied tiles by upper mature height.
+// Unallocated cells remain in place; quantities and the input grid are unchanged.
+export function heightGrid(grid:(string|null)[],plants:Plant[]):(string|null)[] {
+ const heights=new Map(plants.map(p=>[p.id,Math.max(0,...(p.research.dimensionsFt?.height??[]))]));
+ const occupied=grid.filter((id):id is string=>id!==null).sort((a,b)=>(heights.get(b)??0)-(heights.get(a)??0)||a.localeCompare(b));
+ let i=0;return grid.map(id=>id===null?null:occupied[i++]);
+}
