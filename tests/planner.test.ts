@@ -1,16 +1,22 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesRank, matchesSite, soilMatches, soilTextures, exportPlan, type Plant } from '../src/lib/planner.ts';
+import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, exportPlan, type Plant } from '../src/lib/planner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
-test('sun and shade mixes match conditions, allocation and rank',()=>{for(const light of ['s','p','h'] as const){const s={...defaults,light};const mix=generate(plants,s);assert.equal(mix.reduce((a,b)=>a+b.qty,0),capacity(s));assert.ok(mix.every(x=>suitable(plants.find(p=>p.id===x.id)!,s)));assert.ok(mix.every(x=>plants.find(p=>p.id===x.id)?.group!=='Woody / vine'))}});
+test('sun and shade mixes match conditions, allocation and spread',()=>{for(const light of ['s','p','h'] as const){const s={...defaults,light};const mix=generate(plants,s);assert.equal(mix.reduce((a,b)=>a+b.qty,0),capacity(s));assert.ok(mix.every(x=>suitable(plants.find(p=>p.id===x.id)!,s)));assert.ok(mix.every(x=>plants.find(p=>p.id===x.id)?.group!=='Woody / vine'))}});
 test('grid counts preserve small exact allocation; scale and blank spots',()=>{const mix=[{id:'a',qty:3},{id:'b',qty:2}];const grid=makeGrid(mix,7,17);assert.equal(grid.length,7);assert.equal(grid.filter(x=>x==='a').length,3);assert.equal(grid.filter(x=>x===null).length,2);assert.equal(makeGrid(mix,1000,17).length,192);assert.deepEqual(makeGrid(mix,7,17),grid)});
 test('CSV includes source data and safely quotes formula-like names',()=>{const mix=generate(plants,defaults);const csv=exportPlan(plants,mix,{...defaults,name:'=1+1'});assert.ok(csv.includes("'=1+1"));assert.ok(csv.includes('Published rating'));assert.ok(csv.includes('https://'))});
 
-test('Any sociability includes every rank including unknown',()=>{assert.ok(plants.every(p=>matchesRank(p,{...defaults,maxRank:0,allowUnknown:false})));assert.ok(plants.filter(p=>p.rank===null).every(p=>!matchesRank(p,{...defaults,allowUnknown:false}))) });
-test('All soil profiles have a documented type and source',()=>{for(const p of plants){assert.ok(p.soilProfile.texture.length,p.name);assert.ok(p.soilProfile.texture.every(t=>soilTextures.includes(t)));assert.ok(p.soilProfile.preferred.every(t=>p.soilProfile.texture.includes(t)));assert.ok(p.soilProfile.sources.length);assert.ok(p.soilProfile.sources.every(s=>s.startsWith('https://')));assert.ok(soilMatches(p,'any'));assert.equal(soilMatches(p,'Clay'),p.soilProfile.texture.includes('Clay'))}const settings={...defaults,texture:'Clay' as const,maxRank:0};assert.ok(generate(plants,settings).every(x=>matchesSite(plants.find(p=>p.id===x.id)!,settings))) });
+test('Independent grouping and spread filters include unknowns only as configured',()=>{
+ assert.ok(plants.every(p=>matchesGrouping(p,{...defaults,grouping:0})&&matchesSpread(p,{...defaults,maxSpread:0,allowUnknownSpread:false})));
+ assert.ok(plants.filter(p=>p.spreading.rank===null).every(p=>!matchesSpread(p,{...defaults,allowUnknownSpread:false})));
+ const differing=plants.find(p=>p.grouping.rank===3&&p.spreading.rank===2)!;
+ assert.ok(differing);assert.ok(matchesGrouping(differing,{...defaults,grouping:3}));assert.ok(matchesSpread(differing,{...defaults,maxSpread:2}));assert.ok(!matchesSpread(differing,{...defaults,maxSpread:1}));
+ for(const p of plants)for(const t of [p.grouping,p.spreading]){assert.ok(t.rank===null||[1,2,3,4].includes(t.rank));assert.ok(t.basis);if(t.rank!==null)assert.ok(t.sources.length&&t.sources.every(s=>s.startsWith('https://')))}
+});
+test('All soil profiles have a documented type and source',()=>{for(const p of plants){assert.ok(p.soilProfile.texture.length,p.name);assert.ok(p.soilProfile.texture.every(t=>soilTextures.includes(t)));assert.ok(p.soilProfile.preferred.every(t=>p.soilProfile.texture.includes(t)));assert.ok(p.soilProfile.sources.length);assert.ok(p.soilProfile.sources.every(s=>s.startsWith('https://')));assert.ok(soilMatches(p,'any'));assert.equal(soilMatches(p,'Clay'),p.soilProfile.texture.includes('Clay'))}const settings={...defaults,texture:'Clay' as const,maxSpread:0};assert.ok(generate(plants,settings).every(x=>matchesSite(plants.find(p=>p.id===x.id)!,settings))) });
 
 test('regional research is explicit and new dimensions and photos have references',()=>{
  for(const p of plants){
@@ -26,5 +32,12 @@ test('regional research is explicit and new dimensions and photos have reference
 test('spring ephemerals are supplementary and not automatically allocated as permanent cover',()=>{
  const ephemeral=plants.filter(p=>p.research.functionalRoles.includes('Spring ephemeral'));
  assert.ok(ephemeral.length>=5);assert.ok(ephemeral.every(p=>p.group==='Seasonal'&&p.rank===null));
- for(const light of ['s','p','h'] as const)assert.ok(generate(plants,{...defaults,light,maxRank:0}).every(x=>!ephemeral.some(p=>p.id===x.id)));
+ for(const light of ['s','p','h'] as const)assert.ok(generate(plants,{...defaults,light,maxSpread:0}).every(x=>!ephemeral.some(p=>p.id===x.id)));
+});
+
+test('Prairie batch has nine distinct regionally listed profiles and legacy ratings are not substituted for grouping',()=>{
+ const names=['Coreopsis palmata','Eryngium yuccifolium','Echinacea purpurea','Liatris pycnostachya','Monarda fistulosa','Silphium laciniatum','Silphium terebinthinaceum','Penstemon digitalis','Heliopsis helianthoides'];
+ for(const name of names){const p=plants.find(p=>p.scientific===name)!;assert.ok(p,name);assert.ok(p.research.regions.some(r=>r.status==='listed-native'));assert.equal(p.published,null);assert.ok(p.research.dimensionsFt);assert.ok(p.grouping.rank!==null);}
+ const csv=exportPlan(plants,generate(plants,defaults),defaults);
+ assert.ok(csv.includes('Grouping estimate')&&csv.includes('Spreading estimate')&&csv.includes('Legacy rating'));
 });
