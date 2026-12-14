@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, exportPlan, type Plant } from '../src/lib/planner.ts';
+import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, exportPlan, type Plant } from '../src/lib/planner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
@@ -58,4 +58,18 @@ test('Drainage filter distinguishes moist soil from standing water, preserves le
  assert.ok(selectPlants([iris,lizard],wet).length>0);
  assert.equal(selectPlants([iris,lizard],{...wet,drainage:'Occasionally Wet'}).length,0);
  assert.ok(exportPlan(plants,mix,wet).includes('"Drainage / water","Frequent Standing Water"'));
+});
+
+test('Woodland batch adds sixteen regionally listed plants with sourced dimensions',()=>{
+ const names=['Adiantum pedatum','Dryopteris marginalis','Dryopteris goldieana','Matteuccia struthiopteris','Onoclea sensibilis','Osmundastrum cinnamomeum','Osmunda spectabilis','Phegopteris hexagonoptera','Cystopteris protrusa','Asarum canadense','Actaea racemosa','Sedum ternatum','Stylophorum diphyllum','Maianthemum racemosum','Polygonatum biflorum','Hydrophyllum virginianum'];
+ for(const name of names){const p=plants.find(p=>p.scientific===name)!;assert.ok(p,name);assert.ok(p.research.regions.some(r=>r.status==='listed-native'));assert.ok(p.research.dimensionsFt&&p.soilProfile.drainage.length&&p.grouping.rank!==null);assert.equal(p.published,null);}
+});
+test('Ferns are selectable foliage plants and never mistaken for missing bloom data',()=>{
+ const ferns=plants.filter(isFern);assert.equal(ferns.length,10);
+ assert.equal(ferns.filter(p=>foliageHabit(p)==='Evergreen').length,2);
+ for(const p of ferns){assert.ok(p.months.length===0);assert.ok(matchesBloom(p,'all'));assert.ok(matchesBloom(p,'nonflowering'));assert.ok(!matchesBloom(p,'unknown'));for(let m=1;m<=12;m++)assert.ok(!matchesBloom(p,String(m)));}
+ const unknown=plants.find(p=>!isFern(p)&&p.months.length===0)!;assert.ok(unknown);assert.ok(matchesBloom(unknown,'unknown'));assert.ok(!matchesBloom(unknown,'nonflowering'));
+ const fern=ferns.find(p=>p.scientific==='Dryopteris marginalis')!;
+ const settings={...defaults,light:'h' as const,soil:'m' as const};assert.ok(selectPlants([fern],settings).includes(fern.id));
+ const csv=exportPlan(plants,[{id:fern.id,qty:1}],settings);assert.ok(csv.includes('Non-flowering (spores)')&&csv.includes('Evergreen')&&csv.includes('Foliage habit'));
 });
