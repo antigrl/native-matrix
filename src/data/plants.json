@@ -5,7 +5,7 @@
     "scientific": "Callicarpa americana",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Jun–Jul",
+    "bloom": "Jun\u2013Jul",
     "months": [
       6,
       7
@@ -67,6 +67,18 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Arching shrub; seedlings possible.",
+      "sources": [
+        "https://sfyl.ifas.ufl.edu/media/sfylifasufledu/santa-rosa/docs/pdfs/demo-garden/American-Beautyberry.pdf#page=1"
+      ]
     }
   },
   {
@@ -75,7 +87,7 @@
     "scientific": "Staphylea trifolia",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Apr–May",
+    "bloom": "Apr\u2013May",
     "months": [
       4,
       5
@@ -135,6 +147,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Suckering shrub; forms patches.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/common-name/american-bladdernut/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Suckering shrub; forms patches.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/common-name/american-bladdernut/"
+      ]
     }
   },
   {
@@ -143,14 +169,14 @@
     "scientific": "Corylus americana",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Mar–Apr",
+    "bloom": "Mar\u2013Apr",
     "months": [
       3,
       4
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Multistemmed suckering shrub",
     "layer": "Shrub",
     "light": [
@@ -221,6 +247,19 @@
       "notes": [
         "Root suckers can create thickets. Use multiple genetically distinct plants when nuts are desired."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Multistemmed suckering shrub.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/corylus-americana/",
+        "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/plants-for-privacy-screening"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -229,7 +268,7 @@
     "scientific": "Carpinus caroliniana",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Apr–May (catkins)",
+    "bloom": "Apr\u2013May (catkins)",
     "months": [
       4,
       5
@@ -291,6 +330,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Slow-growing tree; largely solitary.",
+      "sources": [
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/carcara.pdf#page=2"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Slow-growing tree; largely solitary.",
+      "sources": [
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/carcara.pdf#page=2"
+      ]
     }
   },
   {
@@ -303,7 +356,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — no published sociability verified",
+    "evidence": "Unrated \u2014 no published sociability verified",
     "habit": "Very large deciduous canopy",
     "layer": "Canopy tree",
     "light": [
@@ -372,6 +425,16 @@
       "notes": [
         "Large site needed; moist well-drained soil preferred."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -380,7 +443,7 @@
     "scientific": "Symphyotrichum oblongifolium",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Sep–Nov",
+    "bloom": "Sep\u2013Nov",
     "months": [
       9,
       10,
@@ -438,6 +501,19 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Branching mound.",
+      "sources": [
+        "https://grownative.org/native_plants/aromatic-aster/",
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -446,14 +522,14 @@
     "scientific": "Andropogon gerardii",
     "group": "Structure",
     "role": "Structural grass",
-    "bloom": "Aug–Sep",
+    "bloom": "Aug\u2013Sep",
     "months": [
       8,
       9
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Tall prairie dominant suitable for repeated patches",
+    "evidence": "Research-informed grouping estimate \u2014 Tall prairie dominant suitable for repeated patches",
     "habit": "Tall warm-season grass forming dense stands",
     "layer": "Tall graminoid",
     "light": [
@@ -526,6 +602,24 @@
       "notes": [
         "Use for tall prairie structure or larger sites; may shade low companions."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Tall warm-season grass forming dense stands.",
+      "sources": [
+        "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/34871/CCE__Species_guide_and_planting_rationale_2018.pub.pdf?1545419291=#page=9",
+        "https://research.fs.usda.gov/feis/species-reviews/andger",
+        "https://grownative.org/native_plants/big-bluestem/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Tall warm-season grass forming dense stands.",
+      "sources": [
+        "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/34871/CCE__Species_guide_and_planting_rationale_2018.pub.pdf?1545419291=#page=9",
+        "https://research.fs.usda.gov/feis/species-reviews/andger",
+        "https://grownative.org/native_plants/big-bluestem/"
+      ]
     }
   },
   {
@@ -534,14 +628,14 @@
     "scientific": "Nyssa sylvatica",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "May–Jun",
+    "bloom": "May\u2013Jun",
     "months": [
       5,
       6
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — no published sociability verified",
+    "evidence": "Unrated \u2014 no published sociability verified",
     "habit": "Deciduous tree with variable crown",
     "layer": "Canopy tree",
     "light": [
@@ -612,6 +706,16 @@
       "notes": [
         "Plan for mature canopy width. Fruit production depends on compatible male and female trees."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -620,14 +724,14 @@
     "scientific": "Sanguinaria canadensis",
     "group": "Seasonal",
     "role": "Spring ephemeral",
-    "bloom": "Mar–Apr",
+    "bloom": "Mar\u2013Apr",
     "months": [
       3,
       4
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Rhizomatous woodland perennial",
     "layer": "Low herbaceous",
     "light": [
@@ -691,6 +795,19 @@
       "notes": [
         "Spreads into colonies over time. Plan companion foliage for later seasons; not a continuous year-round groundcover."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous woodland perennial.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/sanguinaria-canadensis/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284854"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -699,7 +816,7 @@
     "scientific": "Bouteloua gracilis",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "Jun–Sep (grass flowers)",
+    "bloom": "Jun\u2013Sep (grass flowers)",
     "months": [
       6,
       7,
@@ -707,7 +824,7 @@
       9
     ],
     "rank": 2,
-    "published": "1–2; also 2",
+    "published": "1\u20132; also 2",
     "evidence": "Published example + local estimate",
     "habit": "Low bunchgrass; slow spread",
     "layer": "Low graminoid",
@@ -759,6 +876,22 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Low bunchgrass; slow spread.",
+      "sources": [
+        "https://prairieup.com/lets-design/",
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Low bunchgrass; slow spread.",
+      "sources": [
+        "https://prairieup.com/lets-design/",
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
     }
   },
   {
@@ -767,7 +900,7 @@
     "scientific": "Conoclinium coelestinum",
     "group": "Seasonal",
     "role": "Fall seasonal",
-    "bloom": "Aug–Oct",
+    "bloom": "Aug\u2013Oct",
     "months": [
       8,
       9,
@@ -777,7 +910,7 @@
     "published": "3",
     "evidence": "Published example + local estimate",
     "habit": "Vigorous rhizomes; prolific colonies",
-    "layer": "Low–mid herbaceous",
+    "layer": "Low\u2013mid herbaceous",
     "light": [
       "s",
       "p"
@@ -825,6 +958,22 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Vigorous rhizomes; prolific colonies.",
+      "sources": [
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+        "https://deeproots.org/understanding-native-plant-sociability/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Vigorous rhizomes; prolific colonies.",
+      "sources": [
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+        "https://deeproots.org/understanding-native-plant-sociability/"
+      ]
     }
   },
   {
@@ -833,7 +982,7 @@
     "scientific": "Symphyotrichum cordifolium",
     "group": "Seasonal",
     "role": "Fall seasonal",
-    "bloom": "Aug–Oct",
+    "bloom": "Aug\u2013Oct",
     "months": [
       8,
       9,
@@ -843,7 +992,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Rhizomes plus prolific self-seeding; may dominate",
-    "layer": "Mid–tall herbaceous",
+    "layer": "Mid\u2013tall herbaceous",
     "light": [
       "p",
       "h"
@@ -888,6 +1037,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomes plus prolific self-seeding; may dominate.",
+      "sources": [
+        "https://www.prairiemoon.com/symphyotrichum-cordifolium-heart-leaved-aster"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomes plus prolific self-seeding; may dominate.",
+      "sources": [
+        "https://www.prairiemoon.com/symphyotrichum-cordifolium-heart-leaved-aster"
+      ]
     }
   },
   {
@@ -896,7 +1059,7 @@
     "scientific": "Elymus hystrix",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Jun–Aug",
+    "bloom": "Jun\u2013Aug",
     "months": [
       6,
       7,
@@ -904,7 +1067,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Self-seeding clumps can recur across woodland patches",
+    "evidence": "Research-informed grouping estimate \u2014 Self-seeding clumps can recur across woodland patches",
     "habit": "Cool-season clumping grass that self-seeds",
     "layer": "Mid graminoid",
     "light": [
@@ -984,6 +1147,24 @@
       "notes": [
         "Use as mid-height matrix with lower sedges; do not count mature seed heads as blooms."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Cool-season clumping grass that self-seeds.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285237",
+        "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+        "https://missouriplants.com/Elymus_hystrix_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Cool-season clumping grass that self-seeds.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285237",
+        "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+        "https://missouriplants.com/Elymus_hystrix_page.html"
+      ]
     }
   },
   {
@@ -998,7 +1179,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Slow clonal expansion into patches",
+    "evidence": "Research-informed grouping estimate \u2014 Slow clonal expansion into patches",
     "habit": "Fine-textured clumps spreading slowly by rhizomes",
     "layer": "Low graminoid",
     "light": [
@@ -1063,6 +1244,20 @@
       "notes": [
         "Well-drained shaded rock garden or woodland edge; allow time for cover to fill in."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Fine-textured clumps spreading slowly by rhizomes.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279734"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Fine-textured clumps spreading slowly by rhizomes.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279734"
+      ]
     }
   },
   {
@@ -1075,7 +1270,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — no published sociability verified",
+    "evidence": "Unrated \u2014 no published sociability verified",
     "habit": "Wide rounded deciduous crown",
     "layer": "Canopy tree",
     "light": [
@@ -1142,6 +1337,16 @@
       "notes": [
         "Large canopy; allow space for crown and roots. Tolerates clay and drier ground."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -1150,7 +1355,7 @@
     "scientific": "Asclepias tuberosa",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Jun–Jul",
+    "bloom": "Jun\u2013Jul",
     "months": [
       6,
       7
@@ -1209,6 +1414,19 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping.",
+      "sources": [
+        "https://grownative.org/native_plants/butterfly-milkweed/",
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -1217,7 +1435,7 @@
     "scientific": "Cephalanthus occidentalis",
     "group": "Woody / vine",
     "role": "Structural",
-    "bloom": "Jun–Aug",
+    "bloom": "Jun\u2013Aug",
     "months": [
       6,
       7,
@@ -1280,6 +1498,16 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -1288,7 +1516,7 @@
     "scientific": "Elymus canadensis",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Jul–Sep",
+    "bloom": "Jul\u2013Sep",
     "months": [
       7,
       8,
@@ -1296,9 +1524,9 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Can naturalize by seed across patches",
+    "evidence": "Research-informed grouping estimate \u2014 Can naturalize by seed across patches",
     "habit": "Cool-season bunchgrass with self-seeding",
-    "layer": "Mid–tall graminoid",
+    "layer": "Mid\u2013tall graminoid",
     "light": [
       "s",
       "p"
@@ -1367,6 +1595,22 @@
       "notes": [
         "Early-establishing prairie grass; arching seed spikes add winter texture."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Cool-season bunchgrass with self-seeding.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k200",
+        "https://plants.ces.ncsu.edu/plants/elymus-canadensis/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Cool-season bunchgrass with self-seeding.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k200",
+        "https://plants.ces.ncsu.edu/plants/elymus-canadensis/"
+      ]
     }
   },
   {
@@ -1375,7 +1619,7 @@
     "scientific": "Lobelia cardinalis",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "Jul–Sep",
+    "bloom": "Jul\u2013Sep",
     "months": [
       7,
       8,
@@ -1385,7 +1629,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Short-lived clumps; reseeds in damp sites",
-    "layer": "Mid–tall herbaceous",
+    "layer": "Mid\u2013tall herbaceous",
     "light": [
       "s",
       "p"
@@ -1437,6 +1681,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Short-lived clumps; reseeds in damp sites.",
+      "sources": [
+        "https://extension.psu.edu/rain-garden-plants-cardinal-flower"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Short-lived clumps; reseeds in damp sites.",
+      "sources": [
+        "https://extension.psu.edu/rain-garden-plants-cardinal-flower"
+      ]
     }
   },
   {
@@ -1500,6 +1758,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Evergreen clumping fern.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Christmas+Fern&isprofile=1&taxonid=285770"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Evergreen clumping fern.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Christmas+Fern&isprofile=1&taxonid=285770"
+      ]
     }
   },
   {
@@ -1508,7 +1780,7 @@
     "scientific": "Viola sororia",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Mar–Jun",
+    "bloom": "Mar\u2013Jun",
     "months": [
       3,
       4,
@@ -1517,7 +1789,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Seed dispersal creates repeated patches",
+    "evidence": "Research-informed grouping estimate \u2014 Seed dispersal creates repeated patches",
     "habit": "Low perennial with free self-seeding",
     "layer": "Low herbaceous",
     "light": [
@@ -1589,6 +1861,24 @@
       "notes": [
         "Useful as low woodland edge cover; may self-seed beyond intended boundary."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Low perennial with free self-seeding.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287524",
+        "https://plants.ces.ncsu.edu/plants/viola-sororia/",
+        "https://grownative.org/native_plants/common-blue-violet/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Low perennial with free self-seeding.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287524",
+        "https://plants.ces.ncsu.edu/plants/viola-sororia/",
+        "https://grownative.org/native_plants/common-blue-violet/"
+      ]
     }
   },
   {
@@ -1597,14 +1887,14 @@
     "scientific": "Physocarpus opulifolius",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "May–Jun",
+    "bloom": "May\u2013Jun",
     "months": [
       5,
       6
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Arching deciduous shrub",
     "layer": "Shrub",
     "light": [
@@ -1675,6 +1965,16 @@
       "notes": [
         "Peeling mature bark adds winter interest. Allow room for the arching stems."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -1683,7 +1983,7 @@
     "scientific": "Carex blanda",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "Apr–Jun (sedge flowers)",
+    "bloom": "Apr\u2013Jun (sedge flowers)",
     "months": [
       4,
       5,
@@ -1745,6 +2045,119 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Tufted sedge; modest reseeding.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Tufted sedge; modest reseeding.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
+      ]
+    }
+  },
+  {
+    "id": "silphium-laciniatum",
+    "name": "Compass plant",
+    "scientific": "Silphium laciniatum",
+    "group": "Structure",
+    "role": "Tall architectural accent",
+    "bloom": "Jul\u2013Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deep woody taproot; slow establishment; large individual basal leaves",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/compass-plant/",
+      "https://tnyards.utk.edu/silphium-laciniatum/"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Deep woody taproot; slow establishment; large individual basal leaves.",
+      "sources": [
+        "https://grownative.org/native_plants/compass-plant/",
+        "https://tnyards.utk.edu/silphium-laciniatum/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Deep woody taproot; slow establishment; large individual basal leaves.",
+      "sources": [
+        "https://grownative.org/native_plants/compass-plant/",
+        "https://tnyards.utk.edu/silphium-laciniatum/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Clay"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Allow deep rooting and room for mature leaves.",
+      "sources": [
+        "https://grownative.org/native_plants/compass-plant/",
+        "https://tnyards.utk.edu/silphium-laciniatum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall architectural accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          9
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://grownative.org/native_plants/compass-plant/"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
     }
   },
   {
@@ -1753,7 +2166,7 @@
     "scientific": "Cunila origanoides",
     "group": "Matrix",
     "role": "Ground",
-    "bloom": "Sep–Oct",
+    "bloom": "Sep\u2013Oct",
     "months": [
       9,
       10
@@ -1814,6 +2227,18 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Bushy mound.",
+      "sources": [
+        "https://grownative.org/native_plants/dittany/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -1826,7 +2251,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — no published sociability verified",
+    "evidence": "Unrated \u2014 no published sociability verified",
     "habit": "Small deciduous tree or multistemmed shrub",
     "layer": "Small tree / understory",
     "light": [
@@ -1895,6 +2320,16 @@
       "notes": [
         "Root suckers may create a shrub-like form; plan for spread if retained."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -1903,7 +2338,7 @@
     "scientific": "Scutellaria incana",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Jun–Sep",
+    "bloom": "Jun\u2013Sep",
     "months": [
       6,
       7,
@@ -1965,6 +2400,16 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -1973,7 +2418,7 @@
     "scientific": "Dicentra cucullaria",
     "group": "Seasonal",
     "role": "Spring ephemeral",
-    "bloom": "Mar–May",
+    "bloom": "Mar\u2013May",
     "months": [
       3,
       4,
@@ -1981,7 +2426,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Early spring perennial; dormant in summer",
     "layer": "Low herbaceous",
     "light": [
@@ -2057,6 +2502,16 @@
       "notes": [
         "Place amongst later-emerging woodland plants; allow naturalization without relying on it for summer cover."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -2065,7 +2520,7 @@
     "scientific": "Thalictrum dioicum",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Apr–May",
+    "bloom": "Apr\u2013May",
     "months": [
       4,
       5
@@ -2126,6 +2581,19 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=286166",
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -2140,9 +2608,9 @@
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Trial-observed clumping habit",
+    "evidence": "Research-informed grouping estimate \u2014 Trial-observed clumping habit",
     "habit": "Fountain-shaped clumping sedge",
-    "layer": "Low–mid graminoid",
+    "layer": "Low\u2013mid graminoid",
     "light": [
       "s",
       "p",
@@ -2208,6 +2676,22 @@
       "notes": [
         "Trial dimensions are a specific observed size, not a universal range; useful for a low woodland matrix."
       ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Fountain-shaped clumping sedge.",
+      "sources": [
+        "https://mtcubacenter.org/trials/carex-for-the-mid-atlantic-region/carex-amphibola-eastern-narrow-leaved-sedge/",
+        "https://www.prairienursery.com/creek-sedge-carex-amphibola.html"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Fountain-shaped clumping sedge.",
+      "sources": [
+        "https://mtcubacenter.org/trials/carex-for-the-mid-atlantic-region/carex-amphibola-eastern-narrow-leaved-sedge/",
+        "https://www.prairienursery.com/creek-sedge-carex-amphibola.html"
+      ]
     }
   },
   {
@@ -2216,7 +2700,7 @@
     "scientific": "Cercis canadensis",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Mar–May",
+    "bloom": "Mar\u2013May",
     "months": [
       3,
       4,
@@ -2224,7 +2708,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — no published sociability verified",
+    "evidence": "Unrated \u2014 no published sociability verified",
     "habit": "Small rounded deciduous understory tree",
     "layer": "Small tree / understory",
     "light": [
@@ -2311,6 +2795,16 @@
       "notes": [
         "Plant in a permanent position to avoid root disturbance; avoid persistently wet ground."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -2319,7 +2813,7 @@
     "scientific": "Carex radiata",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "May–Jun (sedge flowers)",
+    "bloom": "May\u2013Jun (sedge flowers)",
     "months": [
       5,
       6
@@ -2372,6 +2866,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Tufted sedge; modest reseeding.",
+      "sources": [
+        "https://www.prairiemoon.com/carex-radiata-eastern-star-sedge"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Tufted sedge; modest reseeding.",
+      "sources": [
+        "https://www.prairiemoon.com/carex-radiata-eastern-star-sedge"
+      ]
     }
   },
   {
@@ -2380,7 +2888,7 @@
     "scientific": "Carex vulpinoidea",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "May–Jun (sedge flowers)",
+    "bloom": "May\u2013Jun (sedge flowers)",
     "months": [
       5,
       6
@@ -2389,7 +2897,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Dense tuft; colonizes by seed",
-    "layer": "Low–mid graminoid",
+    "layer": "Low\u2013mid graminoid",
     "light": [
       "s",
       "p"
@@ -2444,6 +2952,116 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Dense tuft; colonizes by seed.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Dense tuft; colonizes by seed.",
+      "sources": [
+        "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
+      ]
+    }
+  },
+  {
+    "id": "penstemon-digitalis",
+    "name": "Foxglove beardtongue",
+    "scientific": "Penstemon digitalis",
+    "group": "Seasonal",
+    "role": "Late spring flowering clusters",
+    "bloom": "May\u2013Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Clump-forming perennial that establishes readily from seed",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286985",
+      "https://grownative.org/project/foxglove-beard-tongue/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clump-forming perennial that establishes readily from seed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286985",
+        "https://grownative.org/project/foxglove-beard-tongue/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Clump-forming perennial that establishes readily from seed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286985",
+        "https://grownative.org/project/foxglove-beard-tongue/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Average",
+      "notes": "Drained clay tolerated; occasional inundation is not continuous wet soil.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286985",
+        "https://grownative.org/project/foxglove-beard-tongue/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late spring flowering clusters"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          5
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286985"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
     }
   },
   {
@@ -2513,6 +3131,18 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright clump.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/glade-coneflower"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -2521,7 +3151,7 @@
     "scientific": "Zizia aurea",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr–Jun",
+    "bloom": "Apr\u2013Jun",
     "months": [
       4,
       5,
@@ -2581,6 +3211,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping; self-seeds.",
+      "sources": [
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping; self-seeds.",
+      "sources": [
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
     }
   },
   {
@@ -2595,9 +3239,9 @@
     ],
     "rank": 4,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Can naturalize into large continuous colonies",
+    "evidence": "Research-informed grouping estimate \u2014 Can naturalize into large continuous colonies",
     "habit": "Rhizomatous perennial with freely seeding colonies",
-    "layer": "Low–mid herbaceous",
+    "layer": "Low\u2013mid herbaceous",
     "light": [
       "s",
       "p"
@@ -2672,6 +3316,22 @@
       "notes": [
         "Moist groundcover with spring flowers and persistent basal foliage; allow room for expansion."
       ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous perennial with freely seeding colonies.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l350",
+        "https://plants.ces.ncsu.edu/plants/packera-aurea/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous perennial with freely seeding colonies.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l350",
+        "https://plants.ces.ncsu.edu/plants/packera-aurea/"
+      ]
     }
   },
   {
@@ -2680,7 +3340,7 @@
     "scientific": "Cornus racemosa",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "May–Jun",
+    "bloom": "May\u2013Jun",
     "months": [
       5,
       6
@@ -2745,6 +3405,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Suckering shrub forms dense thickets.",
+      "sources": [
+        "https://grownative.org/native_plants/gray-dogwood/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Suckering shrub forms dense thickets.",
+      "sources": [
+        "https://grownative.org/native_plants/gray-dogwood/"
+      ]
     }
   },
   {
@@ -2759,7 +3433,7 @@
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Clumping habit supports small repeated groups",
+    "evidence": "Research-informed grouping estimate \u2014 Clumping habit supports small repeated groups",
     "habit": "Clumping sedge with distinctive spiky fruit heads",
     "layer": "Mid graminoid",
     "light": [
@@ -2830,6 +3504,24 @@
       "notes": [
         "Moist matrix or rain garden; conspicuous fruit heads persist beyond flowering."
       ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping sedge with distinctive spiky fruit heads.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279804",
+        "https://plants.ces.ncsu.edu/plants/carex-grayi/",
+        "https://www.missouribotanicalgarden.org/Portals/0/Shaw%20Nature%20Reserve/PDFs/horticulture/2013%20Spring%20Sale.pdf#page=2"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping sedge with distinctive spiky fruit heads.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279804",
+        "https://plants.ces.ncsu.edu/plants/carex-grayi/",
+        "https://www.missouribotanicalgarden.org/Portals/0/Shaw%20Nature%20Reserve/PDFs/horticulture/2013%20Spring%20Sale.pdf#page=2"
+      ]
     }
   },
   {
@@ -2838,7 +3530,7 @@
     "scientific": "Lobelia siphilitica",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Aug–Oct",
+    "bloom": "Aug\u2013Oct",
     "months": [
       8,
       9,
@@ -2897,6 +3589,16 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -2905,7 +3607,7 @@
     "scientific": "Penstemon hirsutus",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "May–Jul",
+    "bloom": "May\u2013Jul",
     "months": [
       5,
       6,
@@ -2915,7 +3617,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Small clumps; moderate reseeding",
-    "layer": "Low–mid herbaceous",
+    "layer": "Low\u2013mid herbaceous",
     "light": [
       "s",
       "p"
@@ -2964,6 +3666,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Small clumps; moderate reseeding.",
+      "sources": [
+        "https://www.etobicokemastergardeners.ca/uploads/4/4/8/1/44817739/plant_of_the_month_july_2024_hairy_beardtongue.pdf#page=1"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Small clumps; moderate reseeding.",
+      "sources": [
+        "https://www.etobicokemastergardeners.ca/uploads/4/4/8/1/44817739/plant_of_the_month_july_2024_hairy_beardtongue.pdf#page=1"
+      ]
     }
   },
   {
@@ -2972,7 +3688,7 @@
     "scientific": "Pycnanthemum verticillatum var. pilosum",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "Jul–Sep",
+    "bloom": "Jul\u2013Sep",
     "months": [
       7,
       8,
@@ -3034,6 +3750,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous patches; reseeds.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous patches; reseeds.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/"
+      ]
     }
   },
   {
@@ -3042,7 +3772,7 @@
     "scientific": "Blephilia hirsuta",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "Jun–Aug",
+    "bloom": "Jun\u2013Aug",
     "months": [
       6,
       7,
@@ -3096,6 +3826,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Slow rhizomatous expansion into dense colonies.",
+      "sources": [
+        "https://bluethumb.org/plantfinder/blephilia-hirsuta/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Slow rhizomatous expansion into dense colonies.",
+      "sources": [
+        "https://bluethumb.org/plantfinder/blephilia-hirsuta/"
+      ]
     }
   },
   {
@@ -3104,7 +3848,7 @@
     "scientific": "Desmanthus illinoensis",
     "group": "Structure",
     "role": "Structural",
-    "bloom": "Jun–Aug",
+    "bloom": "Jun\u2013Aug",
     "months": [
       6,
       7,
@@ -3161,6 +3905,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright clumps; reseeds.",
+      "sources": [
+        "https://grownative.org/project/illinois-bundleflower/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright clumps; reseeds.",
+      "sources": [
+        "https://grownative.org/project/illinois-bundleflower/"
+      ]
     }
   },
   {
@@ -3169,14 +3927,14 @@
     "scientific": "Sorghastrum nutans",
     "group": "Structure",
     "role": "Structural grass",
-    "bloom": "Aug–Sep",
+    "bloom": "Aug\u2013Sep",
     "months": [
       8,
       9
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Can dominate locally and naturalize in patches",
+    "evidence": "Research-informed grouping estimate \u2014 Can dominate locally and naturalize in patches",
     "habit": "Warm-season bunchgrass with short rhizomes and seed",
     "layer": "Tall graminoid",
     "light": [
@@ -3245,6 +4003,26 @@
       "notes": [
         "Use for late-season height and seed-head structure; avoid overly rich sites where it may flop."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Warm-season bunchgrass with short rhizomes and seed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/",
+        "https://research.fs.usda.gov/feis/species-reviews/sornut",
+        "https://mdc.mo.gov/discover-nature/field-guide/indian-grass",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Sorghastrum+nutans&isprofile=1&taxonid=285219"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Warm-season bunchgrass with short rhizomes and seed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/",
+        "https://research.fs.usda.gov/feis/species-reviews/sornut",
+        "https://mdc.mo.gov/discover-nature/field-guide/indian-grass",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Sorghastrum+nutans&isprofile=1&taxonid=285219"
+      ]
     }
   },
   {
@@ -3253,7 +4031,7 @@
     "scientific": "Polemonium reptans",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr–May",
+    "bloom": "Apr\u2013May",
     "months": [
       4,
       5
@@ -3306,6 +4084,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Low clumps; moderate reseeding.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Low clumps; moderate reseeding.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
+      ]
     }
   },
   {
@@ -3314,7 +4106,7 @@
     "scientific": "Amorpha canescens",
     "group": "Structure",
     "role": "Structural",
-    "bloom": "Jun–Jul",
+    "bloom": "Jun\u2013Jul",
     "months": [
       6,
       7
@@ -3376,6 +4168,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Slow-growing deep-rooted subshrub.",
+      "sources": [
+        "https://arboretum.wisc.edu/content/uploads/2015/03/PI_Leadplant.pdf#page=1"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Slow-growing deep-rooted subshrub.",
+      "sources": [
+        "https://arboretum.wisc.edu/content/uploads/2015/03/PI_Leadplant.pdf#page=1"
+      ]
     }
   },
   {
@@ -3384,7 +4190,7 @@
     "scientific": "Schizachyrium scoparium",
     "group": "Matrix",
     "role": "Structural",
-    "bloom": "Aug–Oct (grass flowers)",
+    "bloom": "Aug\u2013Oct (grass flowers)",
     "months": [
       8,
       9,
@@ -3394,7 +4200,7 @@
     "published": "3",
     "evidence": "Published example",
     "habit": "Upright bunchgrass; published rank 3 reflects overall spread",
-    "layer": "Mid–tall graminoid",
+    "layer": "Mid\u2013tall graminoid",
     "light": [
       "s"
     ],
@@ -3447,6 +4253,18 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright bunchgrass; published rank 3 reflects overall spread.",
+      "sources": [
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -3455,7 +4273,7 @@
     "scientific": "Oenothera macrocarpa",
     "group": "Matrix",
     "role": "Ground",
-    "bloom": "May–Aug",
+    "bloom": "May\u2013Aug",
     "months": [
       5,
       6,
@@ -3515,6 +4333,16 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -3523,7 +4351,7 @@
     "scientific": "Pycnanthemum tenuifolium",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "Jul–Sep",
+    "bloom": "Jul\u2013Sep",
     "months": [
       7,
       8,
@@ -3588,6 +4416,22 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous spreading patches.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/",
+        "https://plants.ces.ncsu.edu/plants/pycnanthemum/common-name/mountain-mint/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous spreading patches.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/",
+        "https://plants.ces.ncsu.edu/plants/pycnanthemum/common-name/mountain-mint/"
+      ]
     }
   },
   {
@@ -3596,7 +4440,7 @@
     "scientific": "Ceanothus americanus",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Jun–Aug",
+    "bloom": "Jun\u2013Aug",
     "months": [
       6,
       7,
@@ -3604,7 +4448,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Low deciduous shrub",
     "layer": "Shrub",
     "light": [
@@ -3682,6 +4526,16 @@
       "notes": [
         "Allow space for a low flowering shrub among open prairie plants; avoid prolonged saturation."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -3690,7 +4544,7 @@
     "scientific": "Chasmanthium latifolium",
     "group": "Matrix",
     "role": "Structural",
-    "bloom": "Aug–Sep (grass flowers)",
+    "bloom": "Aug\u2013Sep (grass flowers)",
     "months": [
       8,
       9
@@ -3699,7 +4553,7 @@
     "published": null,
     "evidence": "Research-informed estimate",
     "habit": "Rhizomatous, very prolific reseeder in moist soil",
-    "layer": "Mid–tall graminoid",
+    "layer": "Mid\u2013tall graminoid",
     "light": [
       "p",
       "h"
@@ -3749,6 +4603,117 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous, very prolific reseeder in moist soil.",
+      "sources": [
+        "https://grownative.org/native_plants/northern-sea-oats-river-oats/",
+        "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/wild-oats/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous, very prolific reseeder in moist soil.",
+      "sources": [
+        "https://grownative.org/native_plants/northern-sea-oats-river-oats/",
+        "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/wild-oats/"
+      ]
+    }
+  },
+  {
+    "id": "heliopsis-helianthoides",
+    "name": "Oxeye sunflower",
+    "scientific": "Heliopsis helianthoides",
+    "group": "Seasonal",
+    "role": "Summer flowering groups",
+    "bloom": "Jun\u2013Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Upright short-lived clumps",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?20=&taxonid=277204",
+      "https://grownative.org/native_plants/ox-eye-sunflower/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright short-lived clumps.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?20=&taxonid=277204",
+        "https://grownative.org/native_plants/ox-eye-sunflower/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Low (tolerated)",
+      "notes": "Tolerates low-fertility clay and shallow rocky soil; rate of spread awaits review.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?20=&taxonid=277204",
+        "https://grownative.org/native_plants/ox-eye-sunflower/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Summer flowering groups"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          6
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?20=&taxonid=277204"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
     }
   },
   {
@@ -3818,6 +4783,18 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Grassy clump.",
+      "sources": [
+        "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/missouri-native-ground-covers"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -3826,7 +4803,7 @@
     "scientific": "Asimina triloba",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Apr–May",
+    "bloom": "Apr\u2013May",
     "months": [
       4,
       5
@@ -3885,6 +4862,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Root suckers form groves.",
+      "sources": [
+        "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/pawpaw-asimina-triloba"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Root suckers form groves.",
+      "sources": [
+        "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/pawpaw-asimina-triloba"
+      ]
     }
   },
   {
@@ -3899,7 +4890,7 @@
     ],
     "rank": 4,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Rhizomatous groundcover intended for continuous patches",
+    "evidence": "Research-informed grouping estimate \u2014 Rhizomatous groundcover intended for continuous patches",
     "habit": "Low rhizomatous woodland sedge",
     "layer": "Low graminoid",
     "light": [
@@ -3980,6 +4971,24 @@
       "notes": [
         "Dry shade matrix; use drifts beneath open deciduous canopy."
       ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Low rhizomatous woodland sedge.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279721",
+        "https://plants.ces.ncsu.edu/plants/carex-pensylvanica/",
+        "https://grownative.org/native_plants/pennsylvania-sedge/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Low rhizomatous woodland sedge.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279721",
+        "https://plants.ces.ncsu.edu/plants/carex-pensylvanica/",
+        "https://grownative.org/native_plants/pennsylvania-sedge/"
+      ]
     }
   },
   {
@@ -3988,7 +4997,7 @@
     "scientific": "Antennaria plantaginifolia",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Apr–Jun",
+    "bloom": "Apr\u2013Jun",
     "months": [
       4,
       5,
@@ -3996,7 +5005,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Stolons create connected patches on suitable soils",
+    "evidence": "Research-informed grouping estimate \u2014 Stolons create connected patches on suitable soils",
     "habit": "Low stolon-forming perennial mat",
     "layer": "Low herbaceous",
     "light": [
@@ -4061,6 +5070,20 @@
       "notes": [
         "For dry, lean, gritty locations; avoid rich or persistently wet soil."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Low stolon-forming perennial mat.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291415"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Low stolon-forming perennial mat.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=291415"
+      ]
     }
   },
   {
@@ -4069,14 +5092,14 @@
     "scientific": "Carex plantaginea",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Mar–Apr",
+    "bloom": "Mar\u2013Apr",
     "months": [
       3,
       4
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Clump-forming and modest spread",
+    "evidence": "Research-informed grouping estimate \u2014 Clump-forming and modest spread",
     "habit": "Broad-leaved clump with short rhizomes",
     "layer": "Low graminoid",
     "light": [
@@ -4143,6 +5166,22 @@
       "notes": [
         "Rich woodland matrix; growth is slower on dry sites."
       ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Broad-leaved clump with short rhizomes.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=32&cv=2&hf=0&ht=1&isprofile=1&taxonid=279807",
+        "https://plants.ces.ncsu.edu/plants/carex-plantaginea/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Broad-leaved clump with short rhizomes.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=32&cv=2&hf=0&ht=1&isprofile=1&taxonid=279807",
+        "https://plants.ces.ncsu.edu/plants/carex-plantaginea/"
+      ]
     }
   },
   {
@@ -4151,7 +5190,7 @@
     "scientific": "Danthonia spicata",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "May–Jul (grass flowers)",
+    "bloom": "May\u2013Jul (grass flowers)",
     "months": [
       5,
       6,
@@ -4211,6 +5250,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Bunchgrass with short rhizomes; spreads locally.",
+      "sources": [
+        "https://www.prairiemoon.com/danthonia-spicata-poverty-oat-grass"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Bunchgrass with short rhizomes; spreads locally.",
+      "sources": [
+        "https://www.prairiemoon.com/danthonia-spicata-poverty-oat-grass"
+      ]
     }
   },
   {
@@ -4219,7 +5272,7 @@
     "scientific": "Heuchera richardsonii",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "May–Jul",
+    "bloom": "May\u2013Jul",
     "months": [
       5,
       6,
@@ -4276,6 +5329,326 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Basal evergreen/semi-evergreen clump.",
+      "sources": [
+        "https://prairieup.com/lets-design/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
+    }
+  },
+  {
+    "id": "liatris-pycnostachya",
+    "name": "Prairie blazing star",
+    "scientific": "Liatris pycnostachya",
+    "group": "Seasonal",
+    "role": "Summer vertical flowering accent",
+    "bloom": "Jul\u2013Aug",
+    "months": [
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Corm-forming with occasional nearby offsets and wind-dispersed seed",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/prairie-blazing-star/",
+      "https://www.m.illinoiswildflowers.info/prairie/plantx/pr_blazingstarx.htm"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Corm-forming with occasional nearby offsets and wind-dispersed seed.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-blazing-star/",
+        "https://www.m.illinoiswildflowers.info/prairie/plantx/pr_blazingstarx.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Corm-forming with occasional nearby offsets and wind-dispersed seed.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-blazing-star/",
+        "https://www.m.illinoiswildflowers.info/prairie/plantx/pr_blazingstarx.htm"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Clay"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Rich clay loam or loam; moist but drained, not standing water.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-blazing-star/",
+        "https://www.m.illinoiswildflowers.info/prairie/plantx/pr_blazingstarx.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Summer vertical flowering accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2.5,
+          4.17
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://grownative.org/native_plants/prairie-blazing-star/"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
+    }
+  },
+  {
+    "id": "coreopsis-palmata",
+    "name": "Prairie coreopsis",
+    "scientific": "Coreopsis palmata",
+    "group": "Seasonal",
+    "role": "Early summer drift",
+    "bloom": "Jun\u2013Jul",
+    "months": [
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Rhizomatous and self-seeding; can form patches",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/prairie-coreopsis/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g460"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous and self-seeding; can form patches.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-coreopsis/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g460"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous and self-seeding; can form patches.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-coreopsis/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g460"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Loam with good drainage; drought tolerant.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-coreopsis/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g460"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early summer drift"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2.5
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://grownative.org/native_plants/prairie-coreopsis/"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
+    }
+  },
+  {
+    "id": "silphium-terebinthinaceum",
+    "name": "Prairie dock",
+    "scientific": "Silphium terebinthinaceum",
+    "group": "Structure",
+    "role": "Tall architectural accent",
+    "bloom": "Jul\u2013Oct",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Deep taproot, large basal clump and occasional nearby offsets",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/prairie-dock/",
+      "https://tnyards.utk.edu/silphium-terebinthinaceum/",
+      "https://lwww.illinoiswildflowers.info/prairie/plantx/pr_dockx.htm",
+      "https://illinoisgroundwork.org/plant-finder/prairie-dock/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Deep taproot, large basal clump and occasional nearby offsets.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-dock/",
+        "https://tnyards.utk.edu/silphium-terebinthinaceum/",
+        "https://lwww.illinoiswildflowers.info/prairie/plantx/pr_dockx.htm",
+        "https://illinoisgroundwork.org/plant-finder/prairie-dock/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Deep taproot, large basal clump and occasional nearby offsets.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-dock/",
+        "https://tnyards.utk.edu/silphium-terebinthinaceum/",
+        "https://lwww.illinoiswildflowers.info/prairie/plantx/pr_dockx.htm",
+        "https://illinoisgroundwork.org/plant-finder/prairie-dock/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Slow to mature; allow ample root and leaf space.",
+      "sources": [
+        "https://grownative.org/native_plants/prairie-dock/",
+        "https://tnyards.utk.edu/silphium-terebinthinaceum/",
+        "https://lwww.illinoiswildflowers.info/prairie/plantx/pr_dockx.htm",
+        "https://illinoisgroundwork.org/plant-finder/prairie-dock/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall architectural accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          6,
+          8
+        ],
+        "spread": [
+          1.5,
+          2.5
+        ],
+        "source": "https://grownative.org/native_plants/prairie-dock/"
+      },
+      "spacingFt": [
+        1.5,
+        2.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
     }
   },
   {
@@ -4284,7 +5657,7 @@
     "scientific": "Sporobolus heterolepis",
     "group": "Matrix",
     "role": "Matrix",
-    "bloom": "Aug–Oct (grass flowers)",
+    "bloom": "Aug\u2013Oct (grass flowers)",
     "months": [
       8,
       9,
@@ -4346,6 +5719,22 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Dense bunchgrass; slow expansion.",
+      "sources": [
+        "https://deeproots.org/sweet-sixteen/",
+        "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Dense bunchgrass; slow expansion.",
+      "sources": [
+        "https://deeproots.org/sweet-sixteen/",
+        "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/"
+      ]
     }
   },
   {
@@ -4354,7 +5743,7 @@
     "scientific": "Geum triflorum",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr–Jun",
+    "bloom": "Apr\u2013Jun",
     "months": [
       4,
       5,
@@ -4411,6 +5800,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Low clumps; slow expansion.",
+      "sources": [
+        "https://www.prairiemoon.com/catalogs/2022.winter-Prairie.Moon.Nursery.Catalog-with-links.pdf#page=14"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Low clumps; slow expansion.",
+      "sources": [
+        "https://www.prairiemoon.com/catalogs/2022.winter-Prairie.Moon.Nursery.Catalog-with-links.pdf#page=14"
+      ]
     }
   },
   {
@@ -4419,7 +5822,7 @@
     "scientific": "Trillium recurvatum",
     "group": "Seasonal",
     "role": "Spring ephemeral",
-    "bloom": "Mar–May",
+    "bloom": "Mar\u2013May",
     "months": [
       3,
       4,
@@ -4427,7 +5830,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Slowly spreading rhizomatous perennial",
     "layer": "Low herbaceous",
     "light": [
@@ -4496,6 +5899,130 @@
       "notes": [
         "Use nursery-propagated plants; slow establishment and summer dormancy require patient, layered design."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Slowly spreading rhizomatous perennial.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/trillium-recurvatum/",
+        "https://www.missouribotanicalgarden.org/Portals/0/Shaw%20Nature%20Reserve/PDFs/horticulture/2016%20spring%20plant%20list.pdf#page=7"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Slowly spreading rhizomatous perennial.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/trillium-recurvatum/",
+        "https://www.missouribotanicalgarden.org/Portals/0/Shaw%20Nature%20Reserve/PDFs/horticulture/2016%20spring%20plant%20list.pdf#page=7"
+      ]
+    }
+  },
+  {
+    "id": "echinacea-purpurea",
+    "name": "Purple coneflower",
+    "scientific": "Echinacea purpurea",
+    "group": "Seasonal",
+    "role": "Summer flowering clusters",
+    "bloom": "May\u2013Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Upright perennial that reseeds around parent plants",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/purple-coneflower/",
+      "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/",
+      "https://u.osu.edu/plants/echinacea-purpurea/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright perennial that reseeds around parent plants.",
+      "sources": [
+        "https://grownative.org/native_plants/purple-coneflower/",
+        "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/",
+        "https://u.osu.edu/plants/echinacea-purpurea/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright perennial that reseeds around parent plants.",
+      "sources": [
+        "https://grownative.org/native_plants/purple-coneflower/",
+        "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/",
+        "https://u.osu.edu/plants/echinacea-purpurea/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Clay",
+        "Sand",
+        "Rocky / gravelly",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Prefer moist well-drained loam; tolerates drought once established.",
+      "sources": [
+        "https://grownative.org/native_plants/purple-coneflower/",
+        "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/",
+        "https://u.osu.edu/plants/echinacea-purpurea/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Summer flowering clusters"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://grownative.org/native_plants/purple-coneflower/"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
     }
   },
   {
@@ -4504,7 +6031,7 @@
     "scientific": "Callirhoe involucrata",
     "group": "Seasonal",
     "role": "Summer seasonal",
-    "bloom": "May–Aug",
+    "bloom": "May\u2013Aug",
     "months": [
       5,
       6,
@@ -4565,6 +6092,19 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Trailing stems from deep taproot.",
+      "sources": [
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
+        "https://deeproots.org/sweet-sixteen/"
+      ]
     }
   },
   {
@@ -4573,7 +6113,7 @@
     "scientific": "Dalea purpurea",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "May–Sep",
+    "bloom": "May\u2013Sep",
     "months": [
       5,
       6,
@@ -4639,6 +6179,118 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright clump.",
+      "sources": [
+        "https://mdc.mo.gov/trees-plants/native-plants-your-landscape/native-plants-sunny-areas",
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
+    }
+  },
+  {
+    "id": "eryngium-yuccifolium",
+    "name": "Rattlesnake master",
+    "scientific": "Eryngium yuccifolium",
+    "group": "Structure",
+    "role": "Architectural accent",
+    "bloom": "Jul\u2013Aug",
+    "months": [
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Taprooted upright specimen; can reseed under favorable conditions",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Eryngium+yuccifolium&isprofile=1&taxonid=276023",
+      "https://grownative.org/native_plants/rattlesnake-master/"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Taprooted upright specimen; can reseed under favorable conditions.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Eryngium+yuccifolium&isprofile=1&taxonid=276023",
+        "https://grownative.org/native_plants/rattlesnake-master/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Taprooted upright specimen; can reseed under favorable conditions.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Eryngium+yuccifolium&isprofile=1&taxonid=276023",
+        "https://grownative.org/native_plants/rattlesnake-master/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Average",
+      "notes": "Avoid excess fertility; mature plants transplant poorly.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Eryngium+yuccifolium&isprofile=1&taxonid=276023",
+        "https://grownative.org/native_plants/rattlesnake-master/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Architectural accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          5
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Eryngium+yuccifolium&isprofile=1&taxonid=276023"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
     }
   },
   {
@@ -4647,7 +6299,7 @@
     "scientific": "Carex rosea",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Apr–Jun",
+    "bloom": "Apr\u2013Jun",
     "months": [
       4,
       5,
@@ -4655,7 +6307,7 @@
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Rhizomatous growth may form patches",
+    "evidence": "Research-informed grouping estimate \u2014 Rhizomatous growth may form patches",
     "habit": "Low woodland sedge; potential rhizomatous spread",
     "layer": "Low graminoid",
     "light": [
@@ -4722,6 +6374,20 @@
       "notes": [
         "Use amongst other dry-shade sedges; monitor actual colonization."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Low woodland sedge; potential rhizomatous spread.",
+      "sources": [
+        "https://www.dupageforest.org/hubfs/Native-Plant-Sale-Catalog-51120.pdf#page=22",
+        "https://tnyards.utk.edu/carex-rosea/",
+        "https://missouriplants.com/Carex_rosea_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -4730,7 +6396,7 @@
     "scientific": "Liatris aspera",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Late summer–early fall",
+    "bloom": "Late summer\u2013early fall",
     "months": [
       8,
       9
@@ -4794,6 +6460,19 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright clump.",
+      "sources": [
+        "https://grownative.org/learn/beautify-your-surroundings/labeled-native-plant-gardens/",
+        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -4802,7 +6481,7 @@
     "scientific": "Salix interior",
     "group": "Woody / vine",
     "role": "Woody structure",
-    "bloom": "Apr–May (catkins)",
+    "bloom": "Apr\u2013May (catkins)",
     "months": [
       4,
       5
@@ -4860,6 +6539,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Fast rhizomatous thickets; root shoots.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/sandbar-willow"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Fast rhizomatous thickets; root shoots.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/sandbar-willow"
+      ]
     }
   },
   {
@@ -4872,7 +6565,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — no published sociability verified",
+    "evidence": "Unrated \u2014 no published sociability verified",
     "habit": "Broad deciduous crown",
     "layer": "Canopy tree",
     "light": [
@@ -4951,6 +6644,16 @@
       "notes": [
         "Upland tree; prefers drainage. Size may exceed the garden reference range."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -4959,7 +6662,7 @@
     "scientific": "Amsonia illustris",
     "group": "Structure",
     "role": "Structural",
-    "bloom": "Apr–May",
+    "bloom": "Apr\u2013May",
     "months": [
       4,
       5
@@ -5024,6 +6727,22 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping perennial; regional reports of prolific seed/root spread.",
+      "sources": [
+        "https://deeproots.org/understanding-native-plant-sociability/",
+        "https://www.rhs.org.uk/plants/25698/amsonia-illustris/details"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping perennial; regional reports of prolific seed/root spread.",
+      "sources": [
+        "https://deeproots.org/understanding-native-plant-sociability/",
+        "https://www.rhs.org.uk/plants/25698/amsonia-illustris/details"
+      ]
     }
   },
   {
@@ -5032,7 +6751,7 @@
     "scientific": "Symphyotrichum shortii",
     "group": "Seasonal",
     "role": "Fall seasonal",
-    "bloom": "Aug–Oct",
+    "bloom": "Aug\u2013Oct",
     "months": [
       8,
       9,
@@ -5096,6 +6815,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Clumps and readily self-sows.",
+      "sources": [
+        "https://tnyards.utk.edu/symphyotrichum-shortii-aster-shortii/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Clumps and readily self-sows.",
+      "sources": [
+        "https://tnyards.utk.edu/symphyotrichum-shortii-aster-shortii/"
+      ]
     }
   },
   {
@@ -5104,7 +6837,7 @@
     "scientific": "Carex brevior",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "May–Jul",
+    "bloom": "May\u2013Jul",
     "months": [
       5,
       6,
@@ -5112,9 +6845,9 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — Published accounts differ on rhizome behavior",
+    "evidence": "Unrated \u2014 Published accounts differ on rhizome behavior",
     "habit": "Tufted cool-season sedge; taller flowering stems possible",
-    "layer": "Low–mid graminoid",
+    "layer": "Low\u2013mid graminoid",
     "light": [
       "s",
       "p"
@@ -5182,6 +6915,16 @@
       "notes": [
         "Useful in variable-moisture prairie or open woodland; flowering stems may exceed garden profile height. Verify spread on site."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -5190,7 +6933,7 @@
     "scientific": "Solidago speciosa",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Aug–Nov",
+    "bloom": "Aug\u2013Nov",
     "months": [
       8,
       9,
@@ -5246,6 +6989,16 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -5254,7 +7007,7 @@
     "scientific": "Bouteloua curtipendula",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Jul–Sep",
+    "bloom": "Jul\u2013Sep",
     "months": [
       7,
       8,
@@ -5262,9 +7015,9 @@
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Repeated clumps form a low sunny matrix",
+    "evidence": "Research-informed grouping estimate \u2014 Repeated clumps form a low sunny matrix",
     "habit": "Warm-season clumping grass with self-seeding",
-    "layer": "Low–mid graminoid",
+    "layer": "Low\u2013mid graminoid",
     "light": [
       "s"
     ],
@@ -5327,6 +7080,22 @@
       "notes": [
         "Useful alongside shorter prairie forbs and on dry glades."
       ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Warm-season clumping grass with self-seeding.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Bouteloua+curtipendula&isprofile=1&taxonid=285228",
+        "https://grownative.org/native_plants/sideoats-grama/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Warm-season clumping grass with self-seeding.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Bouteloua+curtipendula&isprofile=1&taxonid=285228",
+        "https://grownative.org/native_plants/sideoats-grama/"
+      ]
     }
   },
   {
@@ -5339,7 +7108,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — no published sociability verified",
+    "evidence": "Unrated \u2014 no published sociability verified",
     "habit": "Fast-growing wide deciduous crown",
     "layer": "Canopy tree",
     "light": [
@@ -5414,6 +7183,16 @@
       "notes": [
         "Allow generous rooting and canopy space; evaluate utility and pavement conflicts before planting."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -5428,7 +7207,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Deciduous woodland shrub",
     "layer": "Shrub",
     "light": [
@@ -5492,6 +7271,16 @@
       "notes": [
         "Useful along moist woodland edges. Separate male and female plants are needed for fruit; caterpillar host value."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -5500,7 +7289,7 @@
     "scientific": "Asclepias incarnata",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Summer–early fall",
+    "bloom": "Summer\u2013early fall",
     "months": [
       7,
       8,
@@ -5563,6 +7352,16 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -5575,7 +7374,7 @@
     "months": [],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — no published sociability verified",
+    "evidence": "Unrated \u2014 no published sociability verified",
     "habit": "Broad deciduous crown",
     "layer": "Canopy tree",
     "light": [
@@ -5645,6 +7444,16 @@
       "notes": [
         "Moist soil specialist that can adapt to drier sites."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -5653,14 +7462,14 @@
     "scientific": "Panicum virgatum",
     "group": "Structure",
     "role": "Structural grass",
-    "bloom": "Jul–Aug",
+    "bloom": "Jul\u2013Aug",
     "months": [
       7,
       8
     ],
     "rank": 2,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Clumping habit supports structural groups",
+    "evidence": "Research-informed grouping estimate \u2014 Clumping habit supports structural groups",
     "habit": "Warm-season upright clumping grass",
     "layer": "Tall graminoid",
     "light": [
@@ -5737,6 +7546,24 @@
       "notes": [
         "Use as repeated vertical structure rather than low groundcover; allow room for mature size. Seed heads persist after bloom."
       ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Warm-season upright clumping grass.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/panicum-virgatum/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=285211",
+        "https://grownative.org/native_plants/switch-grass/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Warm-season upright clumping grass.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/panicum-virgatum/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=285211",
+        "https://grownative.org/native_plants/switch-grass/"
+      ]
     }
   },
   {
@@ -5745,14 +7572,14 @@
     "scientific": "Carex stricta",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "May–Jun",
+    "bloom": "May\u2013Jun",
     "months": [
       5,
       6
     ],
     "rank": 4,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Can create extensive colonies",
+    "evidence": "Research-informed grouping estimate \u2014 Can create extensive colonies",
     "habit": "Dense tussocks or rhizomatous colonies depending on water regime",
     "layer": "Mid graminoid",
     "light": [
@@ -5825,6 +7652,24 @@
       "notes": [
         "Wetland matrix; accommodate large tussocks and avoid assuming fixed mature footprint."
       ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Dense tussocks or rhizomatous colonies depending on water regime.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d584",
+        "https://nrvrc.org/images/pdf/Plant%20SWVA%20Natives%20Guide_web.pdf#page=73",
+        "https://tnyards.utk.edu/carex-stricta/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Dense tussocks or rhizomatous colonies depending on water regime.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=d584",
+        "https://nrvrc.org/images/pdf/Plant%20SWVA%20Natives%20Guide_web.pdf#page=73",
+        "https://tnyards.utk.edu/carex-stricta/"
+      ]
     }
   },
   {
@@ -5833,7 +7678,7 @@
     "scientific": "Clematis virginiana",
     "group": "Woody / vine",
     "role": "Climbing structure",
-    "bloom": "Jul–Sep",
+    "bloom": "Jul\u2013Sep",
     "months": [
       7,
       8,
@@ -5841,7 +7686,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Vigorous climbing vine",
     "layer": "Woody vine",
     "light": [
@@ -5902,6 +7747,18 @@
       "notes": [
         "Provide a trellis or fence; monitor seedlings and growth into nearby plants."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Vigorous climbing vine.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/clematis-virginiana/"
+      ]
     }
   },
   {
@@ -5910,14 +7767,14 @@
     "scientific": "Mertensia virginica",
     "group": "Seasonal",
     "role": "Spring ephemeral",
-    "bloom": "Mar–Apr",
+    "bloom": "Mar\u2013Apr",
     "months": [
       3,
       4
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Clump-forming spring perennial; summer dormancy",
     "layer": "Low herbaceous",
     "light": [
@@ -5993,6 +7850,16 @@
       "notes": [
         "Interplant with later-emerging sedges, ferns or woodland perennials so soil is covered after dormancy."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -6001,7 +7868,7 @@
     "scientific": "Parthenocissus quinquefolia",
     "group": "Woody / vine",
     "role": "Climbing structure",
-    "bloom": "May–Aug",
+    "bloom": "May\u2013Aug",
     "months": [
       5,
       6,
@@ -6010,7 +7877,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Climbing or trailing vine; adhesive tendrils",
     "layer": "Woody vine",
     "light": [
@@ -6082,6 +7949,16 @@
       "notes": [
         "Use a dedicated support or controlled groundcover area, not wood siding or vulnerable structures. Prune to contain."
       ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -6090,16 +7967,16 @@
     "scientific": "Elymus virginicus",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Jun–Jul",
+    "bloom": "Jun\u2013Jul",
     "months": [
       6,
       7
     ],
     "rank": 3,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Tillering and seed support patch establishment",
+    "evidence": "Research-informed grouping estimate \u2014 Tillering and seed support patch establishment",
     "habit": "Cool-season grass spreading by tillering and seed",
-    "layer": "Mid–tall graminoid",
+    "layer": "Mid\u2013tall graminoid",
     "light": [
       "s",
       "p"
@@ -6165,6 +8042,24 @@
       "notes": [
         "Useful for streambank and woodland edge planting; mix with longer-lived and lower-growing species."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Cool-season grass spreading by tillering and seed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239",
+        "https://plants.ces.ncsu.edu/plants/elymus-virginicus/",
+        "https://grownative.org/native_plants/virginia-wild-rye/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Cool-season grass spreading by tillering and seed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=285239",
+        "https://plants.ces.ncsu.edu/plants/elymus-virginicus/",
+        "https://grownative.org/native_plants/virginia-wild-rye/"
+      ]
     }
   },
   {
@@ -6179,7 +8074,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "Unrated — published sociability not verified",
+    "evidence": "Unrated \u2014 published sociability not verified",
     "habit": "Corm-forming perennial; spreads by stolons",
     "layer": "Low herbaceous",
     "light": [
@@ -6246,6 +8141,126 @@
       "notes": [
         "Establish slowly; use nursery-propagated stock and allow a persistent colony to develop."
       ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Corm-forming perennial; spreads by stolons.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k230",
+        "https://www.illinoiswildflowers.info/woodland/plants/wh_troutlily.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Corm-forming perennial; spreads by stolons.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k230",
+        "https://www.illinoiswildflowers.info/woodland/plants/wh_troutlily.htm"
+      ]
+    }
+  },
+  {
+    "id": "monarda-fistulosa",
+    "name": "Wild bergamot",
+    "scientific": "Monarda fistulosa",
+    "group": "Seasonal",
+    "role": "Summer pollinator drift",
+    "bloom": "Jun\u2013Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Colony-forming perennial that can fill available space vigorously",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://extension.illinois.edu/sites/default/files/conservationhome_newletter_volume_4.pdf#page=4",
+      "https://grownative.org/native_plants/wild-bergamot/",
+      "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=858&PlantTypeID=14"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Colony-forming perennial that can fill available space vigorously.",
+      "sources": [
+        "https://extension.illinois.edu/sites/default/files/conservationhome_newletter_volume_4.pdf#page=4",
+        "https://grownative.org/native_plants/wild-bergamot/",
+        "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=858&PlantTypeID=14"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Colony-forming perennial that can fill available space vigorously.",
+      "sources": [
+        "https://extension.illinois.edu/sites/default/files/conservationhome_newletter_volume_4.pdf#page=4",
+        "https://grownative.org/native_plants/wild-bergamot/",
+        "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=858&PlantTypeID=14"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Provide airflow; spread depends on site and competition.",
+      "sources": [
+        "https://extension.illinois.edu/sites/default/files/conservationhome_newletter_volume_4.pdf#page=4",
+        "https://grownative.org/native_plants/wild-bergamot/",
+        "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=858&PlantTypeID=14"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Summer pollinator drift"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://extension.illinois.edu/sites/default/files/conservationhome_newletter_volume_4.pdf#page=4"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; adjust for site, competition and plant growth.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
     }
   },
   {
@@ -6254,7 +8269,7 @@
     "scientific": "Aquilegia canadensis",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr–Jun",
+    "bloom": "Apr\u2013Jun",
     "months": [
       4,
       5,
@@ -6264,7 +8279,7 @@
     "published": "2",
     "evidence": "Published example",
     "habit": "Self-seeds among neighbors",
-    "layer": "Low–mid herbaceous",
+    "layer": "Low\u2013mid herbaceous",
     "light": [
       "p",
       "h"
@@ -6315,6 +8330,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Self-seeds among neighbors.",
+      "sources": [
+        "https://prairieup.com/lets-design/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Self-seeds among neighbors.",
+      "sources": [
+        "https://prairieup.com/lets-design/"
+      ]
     }
   },
   {
@@ -6323,7 +8352,7 @@
     "scientific": "Geranium maculatum",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr–Jun",
+    "bloom": "Apr\u2013Jun",
     "months": [
       4,
       5,
@@ -6333,7 +8362,7 @@
     "published": "2",
     "evidence": "Published example",
     "habit": "Clumps and modest reseeding",
-    "layer": "Low–mid herbaceous",
+    "layer": "Low\u2013mid herbaceous",
     "light": [
       "p",
       "h"
@@ -6385,6 +8414,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clumps and modest reseeding.",
+      "sources": [
+        "https://prairieup.com/lets-design/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clumps and modest reseeding.",
+      "sources": [
+        "https://prairieup.com/lets-design/"
+      ]
     }
   },
   {
@@ -6393,14 +8436,14 @@
     "scientific": "Fragaria virginiana",
     "group": "Matrix",
     "role": "Matrix groundcover",
-    "bloom": "Apr–May",
+    "bloom": "Apr\u2013May",
     "months": [
       4,
       5
     ],
     "rank": 4,
     "published": null,
-    "evidence": "Research-informed grouping estimate — Runners may establish extensive colonies",
+    "evidence": "Research-informed grouping estimate \u2014 Runners may establish extensive colonies",
     "habit": "Runner-forming native perennial",
     "layer": "Low herbaceous",
     "light": [
@@ -6475,6 +8518,22 @@
       "notes": [
         "Low groundcover beneath taller plants; listed width is an initial garden spread, not a limit to colonies."
       ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Runner-forming native perennial.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=291715",
+        "https://plants.ces.ncsu.edu/plants/fragaria-virginiana/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Runner-forming native perennial.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=291715",
+        "https://plants.ces.ncsu.edu/plants/fragaria-virginiana/"
+      ]
     }
   },
   {
@@ -6483,7 +8542,7 @@
     "scientific": "Verbesina alternifolia",
     "group": "Seasonal",
     "role": "Late summer seasonal",
-    "bloom": "Aug–Oct",
+    "bloom": "Aug\u2013Oct",
     "months": [
       8,
       9,
@@ -6543,6 +8602,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Fast seed and rhizome colonization in suitable moist sites.",
+      "sources": [
+        "https://www.prairiemoon.com/verbesina-alternifolia-wingstem"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional planning estimate from documented growth habit: Fast seed and rhizome colonization in suitable moist sites.",
+      "sources": [
+        "https://www.prairiemoon.com/verbesina-alternifolia-wingstem"
+      ]
     }
   },
   {
@@ -6551,7 +8624,7 @@
     "scientific": "Pedicularis canadensis",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "Apr–Jun",
+    "bloom": "Apr\u2013Jun",
     "months": [
       4,
       5,
@@ -6612,6 +8685,19 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Host-dependent forb; may form colonies by seeding.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/wood-betony-common-lousewort",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Betony&isprofile=1&taxonid=286979"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -6620,7 +8706,7 @@
     "scientific": "Phlox divaricata",
     "group": "Matrix",
     "role": "Ground",
-    "bloom": "Apr–May",
+    "bloom": "Apr\u2013May",
     "months": [
       4,
       5
@@ -6680,6 +8766,18 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Spreading mat.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/blue-phlox-wild-sweet-william"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -6688,7 +8786,7 @@
     "scientific": "Tradescantia ernestiana",
     "group": "Seasonal",
     "role": "Seasonal",
-    "bloom": "Apr–May",
+    "bloom": "Apr\u2013May",
     "months": [
       4,
       5
@@ -6748,6 +8846,18 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Clumping.",
+      "sources": [
+        "https://grownative.org/native_plants/woodland-spiderwort/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
     }
   },
   {
@@ -6756,7 +8866,7 @@
     "scientific": "Passiflora lutea",
     "group": "Woody / vine",
     "role": "Climbing layer",
-    "bloom": "May–Jul",
+    "bloom": "May\u2013Jul",
     "months": [
       5,
       6,
@@ -6815,6 +8925,18 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Review pending; habit does not establish natural grouping.",
+      "sources": []
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Twining perennial vine; reseeds.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/passion-flower/"
+      ]
     }
   },
   {
@@ -6823,7 +8945,7 @@
     "scientific": "Taenidia integerrima",
     "group": "Seasonal",
     "role": "Spring seasonal",
-    "bloom": "May–Jun",
+    "bloom": "May\u2013Jun",
     "months": [
       5,
       6
@@ -6883,6 +9005,20 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from documented growth habit: Upright, generally non-colonizing clumps.",
+      "sources": [
+        "https://arboretum.wisc.edu/content/uploads/2015/03/PI_Yellow-Pimpernel.pdf#page=1"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from documented growth habit: Upright, generally non-colonizing clumps.",
+      "sources": [
+        "https://arboretum.wisc.edu/content/uploads/2015/03/PI_Yellow-Pimpernel.pdf#page=1"
+      ]
     }
   },
   {
@@ -6891,14 +9027,14 @@
     "scientific": "Solidago flexicaulis",
     "group": "Seasonal",
     "role": "Fall seasonal",
-    "bloom": "Aug–Oct",
+    "bloom": "Aug\u2013Oct",
     "months": [
       8,
       9,
       10
     ],
     "rank": 3,
-    "published": "2–3",
+    "published": "2\u20133",
     "evidence": "Published example + local estimate",
     "habit": "Rhizomatous shade colonies",
     "layer": "Mid herbaceous",
@@ -6952,6 +9088,22 @@
       "spacingBasis": null,
       "photos": [],
       "notes": []
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous shade colonies.",
+      "sources": [
+        "https://prairieup.com/lets-design/",
+        "https://deeproots.org/kc-keystones/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from documented growth habit: Rhizomatous shade colonies.",
+      "sources": [
+        "https://prairieup.com/lets-design/",
+        "https://deeproots.org/kc-keystones/"
+      ]
     }
   }
 ]
