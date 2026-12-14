@@ -48,6 +48,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -97,6 +116,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/common-name/bladdernut/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -148,6 +186,106 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/carpinus-caroliniana/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
+    }
+  },
+  {
+    "id": "platanus-occidentalis",
+    "name": "American sycamore",
+    "scientific": "Platanus occidentalis",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Spring",
+    "months": [],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — no published sociability verified",
+    "habit": "Very large deciduous canopy",
+    "layer": "Canopy tree",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          75,
+          100
+        ],
+        "spread": [
+          75,
+          100
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
+      },
+      "spacingFt": [
+        75,
+        100
+      ],
+      "spacingBasis": "Planning estimate for separate mature crowns; not a universal planting distance.",
+      "photos": [],
+      "notes": [
+        "Large site needed; moist well-drained soil preferred."
+      ]
     }
   },
   {
@@ -194,6 +332,111 @@
       "notes": "",
       "sources": [
         "https://plants.ces.ncsu.edu/plants/symphyotrichum-oblongifolium/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
+    }
+  },
+  {
+    "id": "nyssa-sylvatica",
+    "name": "Black gum",
+    "scientific": "Nyssa sylvatica",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — no published sociability verified",
+    "habit": "Deciduous tree with variable crown",
+    "layer": "Canopy tree",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          40,
+          70
+        ],
+        "spread": [
+          20.67,
+          35.5
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/"
+      },
+      "spacingFt": [
+        20.67,
+        35.5
+      ],
+      "spacingBasis": "Planning estimate for separate mature crowns; not a universal planting distance.",
+      "photos": [],
+      "notes": [
+        "Plan for mature canopy width. Fruit production depends on compatible male and female trees."
       ]
     }
   },
@@ -244,6 +487,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/bouteloua-gracilis/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -291,6 +553,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -334,6 +615,104 @@
       "notes": "",
       "sources": [
         "https://www.allianceforthebay.org/plants/symphyotrichum-cordifolium/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
+    }
+  },
+  {
+    "id": "quercus-macrocarpa",
+    "name": "Bur oak",
+    "scientific": "Quercus macrocarpa",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Spring",
+    "months": [],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — no published sociability verified",
+    "habit": "Wide rounded deciduous crown",
+    "layer": "Canopy tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/quercus-macrocarpa/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-macrocarpa/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          70,
+          80
+        ],
+        "spread": [
+          70,
+          80
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/quercus-macrocarpa/"
+      },
+      "spacingFt": [
+        70,
+        80
+      ],
+      "spacingBasis": "Planning estimate for separate mature crowns; not a universal planting distance.",
+      "photos": [],
+      "notes": [
+        "Large canopy; allow space for crown and roots. Tolerates clay and drier ground."
       ]
     }
   },
@@ -383,6 +762,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -435,6 +833,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/cephalanthus-occidentalis/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -486,6 +903,25 @@
         "https://grownative.org/native_plants/cardinal-flower/",
         "https://tnyards.utk.edu/lobelia-cardinalis/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -530,6 +966,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -581,6 +1036,25 @@
         "https://tnyards.utk.edu/carex-blanda/",
         "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -630,6 +1104,106 @@
       "notes": "",
       "sources": [
         "https://plants.ces.ncsu.edu/plants/cunila-origanoides/common-name/american-dittany/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
+    }
+  },
+  {
+    "id": "amelanchier-arborea",
+    "name": "Downy serviceberry",
+    "scientific": "Amelanchier arborea",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Spring",
+    "months": [],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — no published sociability verified",
+    "habit": "Small deciduous tree or multistemmed shrub",
+    "layer": "Small tree / understory",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          15,
+          25
+        ],
+        "spread": [
+          10,
+          15
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/"
+      },
+      "spacingFt": [
+        10,
+        15
+      ],
+      "spacingBasis": "Planning estimate for separate mature crowns; not a universal planting distance.",
+      "photos": [],
+      "notes": [
+        "Root suckers may create a shrub-like form; plan for spread if retained."
       ]
     }
   },
@@ -682,6 +1256,25 @@
         "https://tnyards.utk.edu/scutellaria-incana/",
         "https://plants.ces.ncsu.edu/plants/scutellaria-incana/common-name/skull-cap/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -732,6 +1325,128 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/thalictrum-dioicum/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
+    }
+  },
+  {
+    "id": "cercis-canadensis",
+    "name": "Eastern redbud",
+    "scientific": "Cercis canadensis",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Mar–May",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — no published sociability verified",
+    "habit": "Small rounded deciduous understory tree",
+    "layer": "Small tree / understory",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/cercis-canadensis/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cercis-canadensis/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          20,
+          30
+        ],
+        "spread": [
+          20,
+          35
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/cercis-canadensis/"
+      },
+      "spacingFt": [
+        20,
+        35
+      ],
+      "spacingBasis": "Planning estimate for separate mature crowns; not a universal planting distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cercis_canadensis_redbud_tree_bloom.jpg/330px-Cercis_canadensis_redbud_tree_bloom.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis_redbud_tree_bloom.jpg",
+          "author": "Dcrjsr",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "alt": "Eastern redbud tree flowering in woodland"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cercis_canadensis_tree_trunk_with_flowers.jpg/330px-Cercis_canadensis_tree_trunk_with_flowers.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis_tree_trunk_with_flowers.jpg",
+          "author": "Joselodos",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Pink flowers growing on an eastern redbud trunk"
+        }
+      ],
+      "notes": [
+        "Plant in a permanent position to avoid root disturbance; avoid persistently wet ground."
+      ]
     }
   },
   {
@@ -774,6 +1489,25 @@
       "sources": [
         "https://tnyards.utk.edu/carex-radiata/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -827,6 +1561,25 @@
         "https://tnyards.utk.edu/carex-vulpinoidea/",
         "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -877,6 +1630,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/echinacea-simulata/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -926,6 +1698,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/zizia-aurea/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -980,6 +1771,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/cornus-racemosa/common-name/panicled-dogwood/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1028,6 +1838,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/lobelia-siphilitica/common-name/great-blue-lobelia/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1076,6 +1905,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/penstemon-hirsutus/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1127,6 +1975,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1170,6 +2037,25 @@
       "sources": [
         "https://tnyards.utk.edu/blephilia-hirsuta/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1216,6 +2102,25 @@
         "https://www.m.illinoiswildflowers.info/prairie/plantx/il_bundleflowerx.htm",
         "https://grownative.org/project/illinois-bundleflower/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structure"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1258,6 +2163,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1309,6 +2233,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/amorpha-canescens/common-name/leadplant-amorpha/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structure"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1361,6 +2304,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/common-name/prairie-beardgrass/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1410,6 +2372,25 @@
         "https://grownative.org/native_plants/missouri-primrose/",
         "https://www.missouribotanicalgarden.org/Portals/0/Gardening/Gardening%20Help/Factsheets/Clay%20Soils%20-%20Perennials6.pdf#page=5"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1464,6 +2445,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1512,6 +2512,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/inland-sea-oats/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1562,6 +2581,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/carex-muskingumensis/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1610,6 +2648,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/asimina-triloba/common-name/pawpaw/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1659,6 +2716,25 @@
       "sources": [
         "https://research.fs.usda.gov/download/treesearch/80439.pdf#page=75"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1705,6 +2781,25 @@
       "sources": [
         "https://stormwater.pca.state.mn.us/images/e/e3/Pfsd-section3.pdf#page=17"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1756,6 +2851,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1802,6 +2916,25 @@
       "sources": [
         "https://www.fs.usda.gov/rm/boise/research/shrub/projects/GBNPSIP_TechNotes/Horticulture/FlowersAtTheBorders.pdf#page=8"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1852,6 +2985,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/callirhoe-involucrata/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1907,6 +3059,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/dalea-purpurea/common-name/violet-dalea/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -1960,6 +3131,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/liatris-aspera/common-name/rough-blazing-star/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2006,6 +3196,116 @@
       "notes": "Streambank sand or gravel; frequent flooding tolerated.",
       "sources": [
         "https://www.ndsu.edu/agriculture/extension/publications/sandbar-willow"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
+    }
+  },
+  {
+    "id": "quercus-imbricaria",
+    "name": "Shingle oak",
+    "scientific": "Quercus imbricaria",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Spring",
+    "months": [],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — no published sociability verified",
+    "habit": "Broad deciduous crown",
+    "layer": "Canopy tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          50,
+          70
+        ],
+        "spread": [
+          50,
+          60
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/"
+      },
+      "spacingFt": [
+        50,
+        60
+      ],
+      "spacingBasis": "Planning estimate for separate mature crowns; not a universal planting distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Quercus_imbricaria_kz04.jpg/330px-Quercus_imbricaria_kz04.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Quercus_imbricaria_kz04.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Shingle oak in the botanical garden of Szeged"
+        }
+      ],
+      "notes": [
+        "Upland tree; prefers drainage. Size may exceed the garden reference range."
       ]
     }
   },
@@ -2061,6 +3361,25 @@
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b158",
         "https://www.rhs.org.uk/plants/25698/amsonia-illustris/details"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structure"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2114,6 +3433,25 @@
         "https://tnyards.utk.edu/symphyotrichum-shortii-aster-shortii/",
         "https://illinoiswildflowers.info/woodland/plants/short_aster.htm"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2158,6 +3496,112 @@
       "sources": [
         "https://tnyards.utk.edu/solidago-speciosa/",
         "https://plants.ces.ncsu.edu/plants/solidago-speciosa/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
+    }
+  },
+  {
+    "id": "acer-saccharinum",
+    "name": "Silver maple",
+    "scientific": "Acer saccharinum",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Early spring",
+    "months": [],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — no published sociability verified",
+    "habit": "Fast-growing wide deciduous crown",
+    "layer": "Canopy tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/acer-saccharinum/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/acer-saccharinum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          50,
+          80
+        ],
+        "spread": [
+          40,
+          60
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/acer-saccharinum/"
+      },
+      "spacingFt": [
+        40,
+        60
+      ],
+      "spacingBasis": "Planning estimate for separate mature crowns; not a universal planting distance.",
+      "photos": [],
+      "notes": [
+        "Allow generous rooting and canopy space; evaluate utility and pavement conflicts before planting."
       ]
     }
   },
@@ -2211,6 +3655,107 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
+    }
+  },
+  {
+    "id": "quercus-bicolor",
+    "name": "Swamp white oak",
+    "scientific": "Quercus bicolor",
+    "group": "Woody / vine",
+    "role": "Woody structure",
+    "bloom": "Spring",
+    "months": [],
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated — no published sociability verified",
+    "habit": "Broad deciduous crown",
+    "layer": "Canopy tree",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/quercus-bicolor/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-bicolor/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": {
+        "height": [
+          50,
+          60
+        ],
+        "spread": [
+          50,
+          60
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/quercus-bicolor/"
+      },
+      "spacingFt": [
+        50,
+        60
+      ],
+      "spacingBasis": "Planning estimate for separate mature crowns; not a universal planting distance.",
+      "photos": [],
+      "notes": [
+        "Moist soil specialist that can adapt to drier sites."
+      ]
     }
   },
   {
@@ -2261,6 +3806,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/canadian-columbine/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2312,6 +3876,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/geranium-maculatum/common-name/spotted-geranium/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2361,6 +3944,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/verbesina-alternifolia/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2411,6 +4013,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/pedicularis-canadensis/common-name/canadian-lousewort/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2460,6 +4081,25 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/phlox-divaricata/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2509,6 +4149,25 @@
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b675"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2557,6 +4216,25 @@
       "sources": [
         "https://tnyards.utk.edu/passiflora-lutea/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Structural"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2606,6 +4284,25 @@
       "sources": [
         "https://tnyards.utk.edu/taenidia-integerrima-zizia-integerrima/"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   },
   {
@@ -2656,6 +4353,25 @@
         "https://tnyards.utk.edu/solidago-flexicaulis/",
         "https://www.illinoiswildflowers.info/woodland/plants/zz_goldenrod.htm"
       ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "legacy",
+      "functionalRoles": [
+        "Seasonal"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": []
     }
   }
 ]
