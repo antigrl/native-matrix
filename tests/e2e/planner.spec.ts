@@ -33,7 +33,7 @@ test('simplified library exposes only MVP filters and photo browsing', async ({ 
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('22 of 129 species');
+  await expect(page.locator('.result-count')).toHaveText('30 of 129 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -178,4 +178,40 @@ test('manual addition preserves edited mix and missing photo has an honest fallb
   await expect(qty).toHaveValue('6');
   await expect(page.getByRole('spinbutton',{name:/Quantity of /}).last()).toHaveValue('1');
   await expect(page.locator('.mix-total')).toContainText('7 / ');
+});
+
+test('documented spacing estimate, unknown spacing and mobile diagram dimensions',async ({page},testInfo)=>{
+ await page.getByRole('button',{name:'Clear',exact:true}).click();
+ const estimate=page.getByRole('region',{name:'Plant spacing estimate'});
+ await expect(estimate).toContainText('Add plants');
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ await page.getByLabel('Search plants').fill('Lobelia cardinalis');
+ const card=page.locator('.plant-card');
+ await expect(card).toContainText('Indicative spacing');
+ await expect(card).toContainText('1–2 ft');
+ await card.getByRole('button',{name:/Add plant:/}).click();
+ const qty=page.getByRole('spinbutton',{name:'Quantity of Cardinal Flower'});
+ await qty.fill('4');await qty.press('Tab');
+ await expect(estimate).toContainText('4–16 sq ft');
+ await page.getByLabel('Search plants').fill('Carex blanda');
+ await page.locator('.plant-card').getByRole('button',{name:/Add plant:/}).click();
+ await expect(estimate).toContainText('1 plant has no documented spacing');
+ await expect(page.locator('.layout-dimensions').first()).toContainText('Bed width: 12 ft');
+ await expect(page.locator('.grid-legend').first()).toContainText('× 4');
+ await scan(page,testInfo,'.mix-panel');
+});
+
+test('narrow viewport, photo delivery failure, and recovery',async({page},testInfo)=>{
+ await page.setViewportSize({width:320,height:800});
+ await page.route('**/330px-Zizia_aurea*',route=>route.abort());
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ await page.getByLabel('Search plants').fill('Zizia aurea');
+ const card=page.locator('.plant-card');
+ await card.scrollIntoViewIfNeeded();
+ await expect(card).toContainText('Photo unavailable');
+ await expect(card.getByRole('link',{name:'CC0 1.0'})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+ await scan(page,testInfo,'.library');
+ await page.getByRole('button',{name:'Reset filters'}).click();
+ await expect(page.getByLabel('Search plants')).toHaveValue('');
 });

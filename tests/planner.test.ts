@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { generateMvp, exportMvpPlan, formatFeet, allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, localOccurrenceStatus, matchesLocalOccurrence, matchesRoot, matchesWildlife, matchesSeasonal, matchesPlantSearch, rootTypes, groupedGrid, neighborScreen, exportPlan, type Plant } from '../src/lib/planner.ts';
+import { generateMvp, exportMvpPlan, formatFeet, spacingEstimate, allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, localOccurrenceStatus, matchesLocalOccurrence, matchesRoot, matchesWildlife, matchesSeasonal, matchesPlantSearch, rootTypes, groupedGrid, neighborScreen, exportPlan, type Plant } from '../src/lib/planner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
@@ -166,8 +166,8 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,22);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),23);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,30);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),31);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
@@ -197,4 +197,18 @@ test('MVP generation does not depend on hidden spreading or wildlife research',(
  assert.ok(!csv.includes('Spreading estimate')&&!csv.includes('Wildlife hosts')&&!csv.includes('Occurrence sources'));
  assert.equal(formatFeet(undefined),'Not documented');
  assert.equal(formatFeet([1,2]),'1–2 ft');
+});
+
+test('Spacing estimates aggregate documented square-grid footprints, exclude unknown and woody plants',()=>{
+ const cardinal=plants.find(p=>p.id==='lobelia-cardinalis')!;
+ const woody=plants.find(p=>p.id==='cephalanthus-occidentalis')!;
+ const unknown=plants.find(p=>p.id==='carex-blanda')!;
+ assert.deepEqual(spacingEstimate(plants,[{id:cardinal.id,qty:4},{id:woody.id,qty:10},{id:unknown.id,qty:2}]),{minSqFt:4,maxSqFt:16,knownCount:4,unknownCount:2});
+ assert.deepEqual(spacingEstimate(plants,[]),{minSqFt:0,maxSqFt:0,knownCount:0,unknownCount:0});
+ assert.ok(exportMvpPlan(plants,[{id:cardinal.id,qty:4}],defaults).includes('4–16'));
+});
+test('Practical dimension coverage has source-linked ranges and maintains missing values',()=>{
+ assert.equal(plants.filter(p=>p.research.dimensionsFt).length,98);
+ assert.equal(plants.filter(p=>p.research.spacingFt).length,96);
+ for(const p of plants){const d=p.research.dimensionsFt;if(d){for(const range of [d.height,d.spread]){assert.equal(range.length,2);assert.ok(range[0]>0&&range[1]>=range[0]);}assert.ok(d.source.startsWith('https://'));}}
 });

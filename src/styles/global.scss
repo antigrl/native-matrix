@@ -68,3 +68,15 @@ dialog li:has(> a) { margin-block: 4px; }
 .plant-card .detail-link{min-height:40px;text-align:left}
 dialog figure{margin:16px 0}dialog figure .plant-photo{display:block;max-width:100%;height:auto;max-height:320px;object-fit:contain}
 @media(max-width:390px){.card-facts{grid-template-columns:1fr}.mvp-filters .filter-actions{align-items:flex-start;flex-direction:column}}
+
+/* Practical spacing and readable, explicitly illustrative bed geometry. */
+.spacing-summary{padding:14px 16px;border:1px solid var(--line);background:#f8faf6;border-radius:9px;margin:12px 0 18px}
+.spacing-summary h3{font-size:16px;margin:0 0 6px}
+.spacing-summary p{margin:6px 0;font-size:14px;line-height:1.5}
+.spacing-summary .helper{font-size:13px}
+.layout-dimensions{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:4px 0 8px}
+.tile{aspect-ratio:1}
+.legend-quantity{font-size:12px;color:var(--muted);white-space:nowrap}
+.plant-cards{align-items:start}
+.plant-card .photo-empty{min-height:52px}
+@media(max-width:600px){.spacing-summary{padding:12px}.layout-dimensions{font-size:12px}.card-bottom button{min-height:44px}.plant-card{padding:14px}.plant-card .plant-photo{aspect-ratio:4/3}.card-facts{gap:8px 12px}}

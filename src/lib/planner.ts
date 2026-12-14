@@ -60,9 +60,21 @@ export function generate(plants:Plant[],s:Settings):MixItem[] {return distribute
 /** Primary MVP selection deliberately ignores deferred research ratings. */
 export function generateMvp(plants:Plant[],s:Settings):MixItem[] {return distribute(plants,selectPlants(plants,s,'mvp'),s)}
 export function formatFeet(range:number[]|undefined):string {return range?.length===2?`${range[0]===range[1]?range[0]:range.join('–')} ft`:'Not documented'}
+/** Indicative square-grid footprint of documented center-to-center spacing.
+ * Unknown spacing is excluded rather than guessed; mixed planting is not a packing simulation. */
+export function spacingEstimate(plants:Plant[],mix:MixItem[]) {
+ const map=new Map(plants.map(p=>[p.id,p]));let minSqFt=0,maxSqFt=0,knownCount=0,unknownCount=0;
+ for(const x of mix){
+  const p=map.get(x.id);if(p?.group==='Woody / vine'||!Number.isFinite(x.qty)||x.qty<=0)continue;
+  const d=p?.research.spacingFt;
+  if(!d||d.length!==2||!d.every(n=>Number.isFinite(n)&&n>0)||d[0]>d[1]){unknownCount+=x.qty;continue}
+  knownCount+=x.qty;minSqFt+=x.qty*d[0]**2;maxSqFt+=x.qty*d[1]**2;
+ }
+ return {minSqFt,maxSqFt,knownCount,unknownCount};
+}
 export function exportMvpPlan(plants:Plant[],mix:MixItem[],s:Settings):string {
- const c=normalize(s),map=new Map(plants.map(p=>[p.id,p]));
- const rows:unknown[][]=[['Garden',c.name],['Width (ft)',c.width],['Length (ft)',c.length],['Average spacing (in)',c.spacing],['Sun',lightNames[c.light]],['Moisture',soilNames[c.soil]],['Soil texture',c.texture],['Drainage / water',c.drainage],['Estimated planting spots',capacity(c)],[],['Common name','Scientific name','Role','Quantity','Bloom','Sun','Moisture','Height','Mature width','Indicative spacing','Grouping estimate','Regional evidence','Regional source','Dimensions source','Plant references'],...mix.flatMap(x=>{const p=map.get(x.id);return p?[[p.name,p.scientific,p.group,x.qty,p.bloom,p.light.map(l=>lightNames[l]).join(' / '),p.soil.map(m=>soilNames[m]).join(' / '),formatFeet(p.research.dimensionsFt?.height),formatFeet(p.research.dimensionsFt?.spread),formatFeet(p.research.spacingFt??undefined),p.grouping.rank===null?'Unknown':groupingNames[p.grouping.rank],regionLabels[regionStatus(p)],p.research.regions.find(r=>r.regionId===ecoregion.id)?.source??'',p.research.dimensionsFt?.source??'',p.sources.join(' ; ')]]:[]})];return rows.map(r=>r.map(csvCell).join(',')).join('\r\n')
+ const c=normalize(s),map=new Map(plants.map(p=>[p.id,p])),estimate=spacingEstimate(plants,mix);
+ const rows:unknown[][]=[['Garden',c.name],['Width (ft)',c.width],['Length (ft)',c.length],['Average spacing (in)',c.spacing],['Sun',lightNames[c.light]],['Moisture',soilNames[c.soil]],['Soil texture',c.texture],['Drainage / water',c.drainage],['Estimated planting spots',capacity(c)],['Known spacing quantity',estimate.knownCount],['Unknown spacing quantity',estimate.unknownCount],['Indicative square-grid area (sq ft, known plants only)',estimate.knownCount?estimate.minSqFt+'–'+estimate.maxSqFt:'Not documented'],['Spacing area basis','Square-grid estimate using indicative spacing; not a measured mixed planting layout'],[],['Common name','Scientific name','Role','Quantity','Bloom','Sun','Moisture','Height','Mature width','Indicative spacing','Grouping estimate','Regional evidence','Regional source','Dimensions source','Plant references'],...mix.flatMap(x=>{const p=map.get(x.id);return p?[[p.name,p.scientific,p.group,x.qty,p.bloom,p.light.map(l=>lightNames[l]).join(' / '),p.soil.map(m=>soilNames[m]).join(' / '),formatFeet(p.research.dimensionsFt?.height),formatFeet(p.research.dimensionsFt?.spread),formatFeet(p.research.spacingFt??undefined),p.grouping.rank===null?'Unknown':groupingNames[p.grouping.rank],regionLabels[regionStatus(p)],p.research.regions.find(r=>r.regionId===ecoregion.id)?.source??'',p.research.dimensionsFt?.source??'',p.sources.join(' ; ')]]:[]})];return rows.map(r=>r.map(csvCell).join(',')).join('\r\n')
 }
 export function makeGrid(mix:MixItem[],spots:number,seed:number,max=192):(string|null)[] {const total=mix.reduce((a,x)=>a+x.qty,0);const size=Math.min(Math.max(spots,total),max);const counts=allocate(size,[...mix.map(x=>x.qty),Math.max(0,spots-total)]);const out:(string|null)[]=mix.flatMap((x,i)=>Array<string>(counts[i]).fill(x.id));out.push(...Array<null>(counts[mix.length]||0).fill(null));for(let i=out.length-1;i>0;i--){seed=(seed*1664525+1013904223)>>>0;const j=Math.floor(seed/4294967296*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out}
 // Illustrative grouping, not a measured plant spacing or competition simulation.

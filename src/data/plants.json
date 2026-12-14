@@ -857,9 +857,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cv=5&isprofile=0&taxonid=292653"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [],
       "notes": [],
       "seasonalProfile": {
@@ -1717,9 +1730,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          3
+        ],
+        "spread": [
+          1.5,
+          3
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
+      },
+      "spacingFt": [
+        1.5,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Conoclinium_coelestinum_2026.jpg/330px-Conoclinium_coelestinum_2026.jpg",
@@ -2692,9 +2718,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          1,
+          2.5
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276924"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Asclepias_tuberosa_-_Butterfly_Weed.jpg/330px-Asclepias_tuberosa_-_Butterfly_Weed.jpg",
@@ -2833,9 +2872,22 @@
       "functionalRoles": [
         "Structural"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          5,
+          12
+        ],
+        "spread": [
+          4,
+          8
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=dogwood&isprofile=1&taxonid=286673"
+      },
+      "spacingFt": [
+        4,
+        8
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Cephalanthus_occidentalis_flower_UMFS.jpg/250px-Cephalanthus_occidentalis_flower_UMFS.jpg",
@@ -3115,9 +3167,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278870"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lobelia_cardinalis_-_Red_Cardinal_Flower.jpg/250px-Lobelia_cardinalis_-_Red_Cardinal_Flower.jpg",
@@ -3393,10 +3458,32 @@
         "Fern",
         "Evergreen foliage"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
-      "photos": [],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285770"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Polystichum_acrostichoides_kz1.jpg/250px-Polystichum_acrostichoides_kz1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Polystichum_acrostichoides_kz1.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Christmas fern at Missouri Botanical Garden"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Evergreen",
@@ -6040,9 +6127,22 @@
       "functionalRoles": [
         "Matrix"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cv=10&isprofile=0&taxonid=279746"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [],
       "notes": [],
       "seasonalProfile": {
@@ -6431,10 +6531,32 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
-      "photos": [],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          3
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=276009"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Zizia_aurea,_Bird_Park,_2026-04-21.jpg/330px-Zizia_aurea,_Bird_Park,_2026-04-21.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Zizia_aurea,_Bird_Park,_2026-04-21.jpg",
+          "author": "Cbaile19",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Golden Alexanders in flower at Bird Park, Pennsylvania"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",
@@ -7109,10 +7231,32 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
-      "photos": [],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=278860"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Lobelia_siphilitica.jpg/330px-Lobelia_siphilitica.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Lobelia_siphilitica.jpg",
+          "author": "Eric Hunt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Great blue lobelia on the North Sylamore Creek Trail, Arkansas"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -8019,9 +8163,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          1,
+          1.5
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=285442"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [],
       "notes": [],
       "seasonalProfile": {
@@ -8269,10 +8426,32 @@
       "functionalRoles": [
         "Matrix"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
-      "photos": [],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285323"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Schizachyrium_scoparium_kz3.jpg/330px-Schizachyrium_scoparium_kz3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Schizachyrium_scoparium_kz3.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Little bluestem at New York Botanical Garden"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -8974,9 +9153,22 @@
       "functionalRoles": [
         "Matrix"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          0.75,
+          1
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=evening+primrose&isprofile=1&taxonid=283032"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [],
       "notes": [],
       "rootProfile": {
@@ -9104,9 +9296,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=r690"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [],
       "notes": [],
       "rootProfile": {
@@ -9672,9 +9877,22 @@
       "functionalRoles": [
         "Matrix"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          2,
+          5
+        ],
+        "spread": [
+          1,
+          2.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a240"
+      },
+      "spacingFt": [
+        1,
+        2.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [],
       "notes": [],
       "rootProfile": {
@@ -11542,9 +11760,22 @@
       "functionalRoles": [
         "Matrix"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=f680"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sporobolus_heterolepis_at_Bell_Bowl_Prairie.jpg/330px-Sporobolus_heterolepis_at_Bell_Bowl_Prairie.jpg",
@@ -11683,9 +11914,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1.5
+        ],
+        "spread": [
+          0.5,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=h920"
+      },
+      "spacingFt": [
+        0.5,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [],
       "notes": [],
       "seasonalProfile": {
@@ -12249,10 +12493,32 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
-      "photos": [],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280337"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Purple_Prairie_Clover_(Dalea_purpurea).jpg/330px-Purple_Prairie_Clover_(Dalea_purpurea).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Purple_Prairie_Clover_(Dalea_purpurea).jpg",
+          "author": "wackybadger",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "Purple prairie clover at Pleasant Valley Conservancy, Wisconsin"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -12664,10 +12930,32 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
-      "photos": [],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Liatris&isprofile=1&taxonid=277341"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Liatris_aspera_-_Rough_Blazing_Star_05.jpg/330px-Liatris_aspera_-_Rough_Blazing_Star_05.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Liatris_aspera_-_Rough_Blazing_Star_05.jpg",
+          "author": "Jasper Shide",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Rough blazing star in bud at Glacial Ridge National Wildlife Refuge"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -13217,9 +13505,22 @@
       "functionalRoles": [
         "Structure"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b158"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Amsonia_illustris_IMG_1966.jpg/250px-Amsonia_illustris_IMG_1966.jpg",
@@ -14443,9 +14744,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          3,
+          4
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g410"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Asclepias_incarnata_01.jpg/330px-Asclepias_incarnata_01.jpg",
@@ -16180,9 +16494,22 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b400"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
       "photos": [
         {
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Aquilegia_canadensis_-_Wild_Columbine.jpg/250px-Aquilegia_canadensis_-_Wild_Columbine.jpg",
@@ -16314,10 +16641,32 @@
       "functionalRoles": [
         "Seasonal"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
-      "photos": [],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Geranium+maculatum&isprofile=1&taxonid=280854"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Wild_geranium_Geranium_maculatum.jpg/330px-Wild_geranium_Geranium_maculatum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Wild_geranium_Geranium_maculatum.jpg",
+          "author": "Veryhuman",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Wild geranium at Michigan State University"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",
@@ -17000,10 +17349,32 @@
       "functionalRoles": [
         "Matrix"
       ],
-      "dimensionsFt": null,
-      "spacingFt": null,
-      "spacingBasis": null,
-      "photos": [],
+      "dimensionsFt": {
+        "height": [
+          0.75,
+          1
+        ],
+        "spread": [
+          0.75,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Wild+Sweet+William&isprofile=1&taxonid=285428"
+      },
+      "spacingFt": [
+        0.75,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Phlox_divaricata,_2024-05-02,_Bird_Park,_01.jpg/330px-Phlox_divaricata,_2024-05-02,_Bird_Park,_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Phlox_divaricata,_2024-05-02,_Bird_Park,_01.jpg",
+          "author": "Cbaile19",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Woodland phlox flowering at Bird Park, Pennsylvania"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
