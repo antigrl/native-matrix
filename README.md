@@ -48,3 +48,9 @@ See https://docs.astro.build/en/guides/deploy/github/ and https://docs.github.co
 The library is an initial regional planning dataset, not a county-level native-range checklist. The matrix counts use average square spacing, not optimized botanical placement. Woody plants are searchable but are not automatically included in the herbaceous matrix. Real restoration requires local knowledge and site checks. Wood betony requires host considerations. All saved designs stay in the visitor's browser; no backend or personal seed inventory is included.
 
 Before broad release, validate more species for the target ecoregion, document source/license requirements, refine assumptions about sociability in different habitats, and add a contribution and review policy.
+
+### Soil profiles and accessibility (draft)
+- Soil profiles are species-level research summaries with links to university extension, regional botanical and conservation references. Listed conditions may be preferred or tolerated; explicit preferences appear separately. Empty fields are unverified, not intolerance. The moisture filter remains the original three broad categories.
+- Soil type is used in automatic plant selection; the library adds independent texture, drainage/water, pH and fertility filters. Library "Match my site" checks sun, moisture and soil type; the separate sociability filter can include any rank, including unranked.
+- Colorblind-friendly mode changes role, grid and rank colors, adds patterns to planting tiles and preserves the numeric or text labels. Bloom cells have a non-color indicator, and the display preference is stored locally.
+- Planting diagrams, tables and calendars scroll inside their own regions instead of widening the page; the layout can also be expanded in a dialog.

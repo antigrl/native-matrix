@@ -24,7 +24,31 @@
     ],
     "sources": [
       "https://sfyl.ifas.ufl.edu/media/sfylifasufledu/santa-rosa/docs/pdfs/demo-garden/American-Beautyberry.pdf#page=1"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Alkaline",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
+      ]
+    }
   },
   {
     "id": "staphylea-trifolia",
@@ -51,7 +75,29 @@
     ],
     "sources": [
       "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/common-name/american-bladdernut/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/common-name/bladdernut/"
+      ]
+    }
   },
   {
     "id": "carpinus-caroliniana",
@@ -78,7 +124,31 @@
     ],
     "sources": [
       "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/carcara.pdf#page=2"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/carpinus-caroliniana/"
+      ]
+    }
   },
   {
     "id": "symphyotrichum-oblongifolium",
@@ -107,7 +177,25 @@
     "sources": [
       "https://grownative.org/native_plants/aromatic-aster/",
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-oblongifolium/"
+      ]
+    }
   },
   {
     "id": "bouteloua-gracilis",
@@ -137,7 +225,26 @@
     "sources": [
       "https://prairieup.com/lets-design/",
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry",
+        "Very Dry"
+      ],
+      "ph": [],
+      "fertility": "Low tolerated",
+      "notes": "Broad soil tolerance if drainage is good.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/bouteloua-gracilis/"
+      ]
+    }
   },
   {
     "id": "conoclinium-coelestinum",
@@ -167,7 +274,24 @@
     "sources": [
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
       "https://deeproots.org/understanding-native-plant-sociability/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Prefers consistently moist, humus-rich ground.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
+      ]
+    }
   },
   {
     "id": "symphyotrichum-cordifolium",
@@ -196,7 +320,22 @@
     ],
     "sources": [
       "https://www.prairiemoon.com/symphyotrichum-cordifolium-heart-leaved-aster"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://www.allianceforthebay.org/plants/symphyotrichum-cordifolium/"
+      ]
+    }
   },
   {
     "id": "asclepias-tuberosa",
@@ -224,7 +363,27 @@
     "sources": [
       "https://grownative.org/native_plants/butterfly-milkweed/",
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/"
+      ]
+    }
   },
   {
     "id": "cephalanthus-occidentalis",
@@ -252,7 +411,31 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/buttonbush/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Frequent Standing Water",
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Tolerates compaction and standing water; avoid dry soil.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cephalanthus-occidentalis/"
+      ]
+    }
   },
   {
     "id": "lobelia-cardinalis",
@@ -280,7 +463,30 @@
     ],
     "sources": [
       "https://extension.psu.edu/rain-garden-plants-cardinal-flower"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Frequent Standing Water",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Missouri Grow Native lists poorly drained clay as suitable; Tennessee Extension advises against clay. Clay response remains uncertain.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/lobelia-cardinalis/",
+        "https://grownative.org/native_plants/cardinal-flower/",
+        "https://tnyards.utk.edu/lobelia-cardinalis/"
+      ]
+    }
   },
   {
     "id": "polystichum-acrostichoides",
@@ -304,7 +510,27 @@
     ],
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Christmas+Fern&isprofile=1&taxonid=285770"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/"
+      ]
+    }
   },
   {
     "id": "carex-blanda",
@@ -332,7 +558,30 @@
     ],
     "sources": [
       "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Clay-loam and rocky material tolerated; some dryness with shade.",
+      "sources": [
+        "https://tnyards.utk.edu/carex-blanda/",
+        "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
+      ]
+    }
   },
   {
     "id": "cunila-origanoides",
@@ -361,7 +610,28 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/dittany/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cunila-origanoides/common-name/american-dittany/"
+      ]
+    }
   },
   {
     "id": "scutellaria-incana",
@@ -391,7 +661,28 @@
     ],
     "sources": [
       "https://mdc.mo.gov/discover-nature/field-guide/downy-skullcap"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Low tolerated",
+      "notes": "",
+      "sources": [
+        "https://tnyards.utk.edu/scutellaria-incana/",
+        "https://plants.ces.ncsu.edu/plants/scutellaria-incana/common-name/skull-cap/"
+      ]
+    }
   },
   {
     "id": "thalictrum-dioicum",
@@ -419,7 +710,29 @@
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=286166",
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Alkaline",
+        "Neutral"
+      ],
+      "fertility": "Average to rich",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/thalictrum-dioicum/"
+      ]
+    }
   },
   {
     "id": "carex-radiata",
@@ -446,7 +759,22 @@
     ],
     "sources": [
       "https://www.prairiemoon.com/carex-radiata-eastern-star-sedge"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "",
+      "sources": [
+        "https://tnyards.utk.edu/carex-radiata/"
+      ]
+    }
   },
   {
     "id": "carex-vulpinoidea",
@@ -474,7 +802,32 @@
     ],
     "sources": [
       "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "Gravel in wet soils is reported; shallow rocky sites are not a reliable match.",
+      "sources": [
+        "https://tnyards.utk.edu/carex-vulpinoidea/",
+        "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
+      ]
+    }
   },
   {
     "id": "echinacea-simulata",
@@ -499,7 +852,32 @@
     ],
     "sources": [
       "https://mdc.mo.gov/discover-nature/field-guide/glade-coneflower"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Alkaline",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Evenly moist, well-drained soil preferred; drought tolerant after establishment.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/echinacea-simulata/"
+      ]
+    }
   },
   {
     "id": "zizia-aurea",
@@ -528,7 +906,27 @@
     ],
     "sources": [
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/zizia-aurea/"
+      ]
+    }
   },
   {
     "id": "cornus-racemosa",
@@ -556,7 +954,33 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/gray-dogwood/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Alkaline",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cornus-racemosa/common-name/panicled-dogwood/"
+      ]
+    }
   },
   {
     "id": "lobelia-siphilitica",
@@ -585,7 +1009,26 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/blue-lobelia/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/lobelia-siphilitica/common-name/great-blue-lobelia/"
+      ]
+    }
   },
   {
     "id": "penstemon-hirsutus",
@@ -614,7 +1057,26 @@
     ],
     "sources": [
       "https://www.etobicokemastergardeners.ca/uploads/4/4/8/1/44817739/plant_of_the_month_july_2024_hairy_beardtongue.pdf#page=1"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Thin, dry, well-drained soil preferred.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/penstemon-hirsutus/"
+      ]
+    }
   },
   {
     "id": "pycnanthemum-verticillatum-var-pilosum",
@@ -643,7 +1105,29 @@
     ],
     "sources": [
       "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Alkaline",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/pycnanthemum-verticillatum-var-pilosum/common-name/whorled-mountainment/"
+      ]
+    }
   },
   {
     "id": "blephilia-hirsuta",
@@ -671,7 +1155,22 @@
     ],
     "sources": [
       "https://bluethumb.org/plantfinder/blephilia-hirsuta/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "",
+      "sources": [
+        "https://tnyards.utk.edu/blephilia-hirsuta/"
+      ]
+    }
   },
   {
     "id": "desmanthus-illinoensis",
@@ -700,7 +1199,24 @@
     ],
     "sources": [
       "https://grownative.org/project/illinois-bundleflower/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Other soil types tolerated; loamy or sandy alluvium commonly occupied.",
+      "sources": [
+        "https://www.m.illinoiswildflowers.info/prairie/plantx/il_bundleflowerx.htm",
+        "https://grownative.org/project/illinois-bundleflower/"
+      ]
+    }
   },
   {
     "id": "polemonium-reptans",
@@ -727,7 +1243,22 @@
     ],
     "sources": [
       "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
+      ]
+    }
   },
   {
     "id": "amorpha-canescens",
@@ -754,7 +1285,31 @@
     ],
     "sources": [
       "https://arboretum.wisc.edu/content/uploads/2015/03/PI_Leadplant.pdf#page=1"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/amorpha-canescens/common-name/leadplant-amorpha/"
+      ]
+    }
   },
   {
     "id": "schizachyrium-scoparium",
@@ -782,7 +1337,31 @@
     ],
     "sources": [
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Alkaline",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/common-name/prairie-beardgrass/"
+      ]
+    }
   },
   {
     "id": "oenothera-macrocarpa",
@@ -810,7 +1389,28 @@
     ],
     "sources": [
       "https://mdc.mo.gov/discover-nature/field-guide/missouri-evening-primrose"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [
+        "Alkaline"
+      ],
+      "fertility": "Low preferred",
+      "notes": "Limestone benefits growth; avoid wet, rich soil.",
+      "sources": [
+        "https://grownative.org/native_plants/missouri-primrose/",
+        "https://www.missouribotanicalgarden.org/Portals/0/Gardening/Gardening%20Help/Factsheets/Clay%20Soils%20-%20Perennials6.pdf#page=5"
+      ]
+    }
   },
   {
     "id": "pycnanthemum-tenuifolium",
@@ -840,7 +1440,31 @@
     "sources": [
       "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/",
       "https://plants.ces.ncsu.edu/plants/pycnanthemum/common-name/mountain-mint/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/"
+      ]
+    }
   },
   {
     "id": "chasmanthium-latifolium",
@@ -869,7 +1493,26 @@
     "sources": [
       "https://grownative.org/native_plants/northern-sea-oats-river-oats/",
       "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/wild-oats/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/inland-sea-oats/"
+      ]
+    }
   },
   {
     "id": "carex-muskingumensis",
@@ -894,7 +1537,32 @@
     ],
     "sources": [
       "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/missouri-native-ground-covers"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Organic-rich",
+        "Sand"
+      ],
+      "drainage": [
+        "Frequent Standing Water",
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/carex-muskingumensis/"
+      ]
+    }
   },
   {
     "id": "asimina-triloba",
@@ -921,7 +1589,28 @@
     ],
     "sources": [
       "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/pawpaw-asimina-triloba"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Moisture-retentive soil, not permanently saturated.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asimina-triloba/common-name/pawpaw/"
+      ]
+    }
   },
   {
     "id": "danthonia-spicata",
@@ -949,7 +1638,28 @@
     ],
     "sources": [
       "https://www.prairiemoon.com/danthonia-spicata-poverty-oat-grass"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Low preferred",
+      "notes": "",
+      "sources": [
+        "https://research.fs.usda.gov/download/treesearch/80439.pdf#page=75"
+      ]
+    }
   },
   {
     "id": "heuchera-richardsonii",
@@ -978,7 +1688,24 @@
     ],
     "sources": [
       "https://prairieup.com/lets-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Sand",
+        "Loam / silt"
+      ],
+      "drainage": [],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://stormwater.pca.state.mn.us/images/e/e3/Pfsd-section3.pdf#page=17"
+      ]
+    }
   },
   {
     "id": "sporobolus-heterolepis",
@@ -1007,7 +1734,29 @@
     "sources": [
       "https://deeproots.org/sweet-sixteen/",
       "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Average",
+      "notes": "Heavy clay tolerated if well-drained.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/common-name/prairie-droopseed/"
+      ]
+    }
   },
   {
     "id": "geum-triflorum",
@@ -1034,7 +1783,26 @@
     ],
     "sources": [
       "https://www.prairiemoon.com/catalogs/2022.winter-Prairie.Moon.Nursery.Catalog-with-links.pdf#page=14"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Low preferred",
+      "notes": "",
+      "sources": [
+        "https://www.fs.usda.gov/rm/boise/research/shrub/projects/GBNPSIP_TechNotes/Horticulture/FlowersAtTheBorders.pdf#page=8"
+      ]
+    }
   },
   {
     "id": "callirhoe-involucrata",
@@ -1064,7 +1832,27 @@
     "sources": [
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
       "https://deeproots.org/sweet-sixteen/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Avoid wet winter soil; crown rot risk.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/callirhoe-involucrata/"
+      ]
+    }
   },
   {
     "id": "dalea-purpurea",
@@ -1095,7 +1883,31 @@
     "sources": [
       "https://mdc.mo.gov/trees-plants/native-plants-your-landscape/native-plants-sunny-areas",
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Alkaline",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/dalea-purpurea/common-name/violet-dalea/"
+      ]
+    }
   },
   {
     "id": "liatris-aspera",
@@ -1123,7 +1935,32 @@
     "sources": [
       "https://grownative.org/learn/beautify-your-surroundings/labeled-native-plant-gardens/",
       "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "Wet soil can cause root rot.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/liatris-aspera/common-name/rough-blazing-star/"
+      ]
+    }
   },
   {
     "id": "salix-interior",
@@ -1149,7 +1986,28 @@
     ],
     "sources": [
       "https://mdc.mo.gov/discover-nature/field-guide/sandbar-willow"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasional Flooding"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Streambank sand or gravel; frequent flooding tolerated.",
+      "sources": [
+        "https://www.ndsu.edu/agriculture/extension/publications/sandbar-willow"
+      ]
+    }
   },
   {
     "id": "amsonia-illustris",
@@ -1178,7 +2036,32 @@
     "sources": [
       "https://deeproots.org/understanding-native-plant-sociability/",
       "https://www.rhs.org.uk/plants/25698/amsonia-illustris/details"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "",
+      "notes": "Clay tolerated; rich ground may cause flopping.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b158",
+        "https://www.rhs.org.uk/plants/25698/amsonia-illustris/details"
+      ]
+    }
   },
   {
     "id": "symphyotrichum-shortii",
@@ -1207,7 +2090,31 @@
     ],
     "sources": [
       "https://tnyards.utk.edu/symphyotrichum-shortii-aster-shortii/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Loam / silt",
+        "Rocky / gravelly",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Sand",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [
+        "Alkaline"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Calcareous soil tolerated.",
+      "sources": [
+        "https://tnyards.utk.edu/symphyotrichum-shortii-aster-shortii/",
+        "https://illinoiswildflowers.info/woodland/plants/short_aster.htm"
+      ]
+    }
   },
   {
     "id": "solidago-speciosa",
@@ -1237,7 +2144,22 @@
     ],
     "sources": [
       "https://grownative.org/project/showy-goldenrod/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [],
+      "ph": [],
+      "fertility": "Low tolerated",
+      "notes": "",
+      "sources": [
+        "https://tnyards.utk.edu/solidago-speciosa/",
+        "https://plants.ces.ncsu.edu/plants/solidago-speciosa/"
+      ]
+    }
   },
   {
     "id": "asclepias-incarnata",
@@ -1265,7 +2187,31 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/swamp-marsh-milkweed/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "Moist clay or loam works; naturally wet sites.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/"
+      ]
+    }
   },
   {
     "id": "aquilegia-canadensis",
@@ -1294,7 +2240,28 @@
     ],
     "sources": [
       "https://prairieup.com/lets-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/canadian-columbine/"
+      ]
+    }
   },
   {
     "id": "geranium-maculatum",
@@ -1322,7 +2289,30 @@
     ],
     "sources": [
       "https://prairieup.com/lets-design/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/geranium-maculatum/common-name/spotted-geranium/"
+      ]
+    }
   },
   {
     "id": "verbesina-alternifolia",
@@ -1351,7 +2341,27 @@
     ],
     "sources": [
       "https://www.prairiemoon.com/verbesina-alternifolia-wingstem"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/verbesina-alternifolia/"
+      ]
+    }
   },
   {
     "id": "pedicularis-canadensis",
@@ -1381,7 +2391,27 @@
     "sources": [
       "https://mdc.mo.gov/discover-nature/field-guide/wood-betony-common-lousewort",
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Betony&isprofile=1&taxonid=286979"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "",
+      "notes": "Host plant compatibility is also necessary.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/pedicularis-canadensis/common-name/canadian-lousewort/"
+      ]
+    }
   },
   {
     "id": "phlox-divaricata",
@@ -1408,7 +2438,29 @@
     ],
     "sources": [
       "https://mdc.mo.gov/discover-nature/field-guide/blue-phlox-wild-sweet-william"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "",
+      "notes": "",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/phlox-divaricata/"
+      ]
+    }
   },
   {
     "id": "tradescantia-ernestiana",
@@ -1436,7 +2488,28 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/woodland-spiderwort/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Average",
+      "notes": "",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b675"
+      ]
+    }
   },
   {
     "id": "passiflora-lutea",
@@ -1464,7 +2537,27 @@
     ],
     "sources": [
       "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/passion-flower/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Loam / silt",
+        "Clay"
+      ],
+      "preferred": [
+        "Sand",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "",
+      "notes": "Limestone-based sandy soil preferred; clay tolerated.",
+      "sources": [
+        "https://tnyards.utk.edu/passiflora-lutea/"
+      ]
+    }
   },
   {
     "id": "taenidia-integerrima",
@@ -1492,7 +2585,28 @@
     ],
     "sources": [
       "https://arboretum.wisc.edu/content/uploads/2015/03/PI_Yellow-Pimpernel.pdf#page=1"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Rocky / gravelly",
+        "Sand"
+      ],
+      "preferred": [
+        "Clay",
+        "Rocky / gravelly",
+        "Sand"
+      ],
+      "drainage": [],
+      "ph": [
+        "Alkaline"
+      ],
+      "fertility": "Low preferred",
+      "notes": "",
+      "sources": [
+        "https://tnyards.utk.edu/taenidia-integerrima-zizia-integerrima/"
+      ]
+    }
   },
   {
     "id": "solidago-flexicaulis",
@@ -1521,6 +2635,27 @@
     "sources": [
       "https://prairieup.com/lets-design/",
       "https://deeproots.org/kc-keystones/"
-    ]
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "drainage": [],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "",
+      "sources": [
+        "https://tnyards.utk.edu/solidago-flexicaulis/",
+        "https://www.illinoiswildflowers.info/woodland/plants/zz_goldenrod.htm"
+      ]
+    }
   }
 ]
