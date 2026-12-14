@@ -33,7 +33,7 @@ test('simplified library exposes only MVP filters and photo browsing', async ({ 
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('30 of 129 species');
+  await expect(page.locator('.result-count')).toHaveText('36 of 129 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -180,7 +180,7 @@ test('manual addition preserves edited mix and missing photo has an honest fallb
   await expect(page.locator('.mix-total')).toContainText('7 / ');
 });
 
-test('documented spacing estimate, unknown spacing and mobile diagram dimensions',async ({page},testInfo)=>{
+test('documented spacing estimate and mobile diagram dimensions',async ({page},testInfo)=>{
  await page.getByRole('button',{name:'Clear',exact:true}).click();
  const estimate=page.getByRole('region',{name:'Plant spacing estimate'});
  await expect(estimate).toContainText('Add plants');
@@ -195,7 +195,7 @@ test('documented spacing estimate, unknown spacing and mobile diagram dimensions
  await expect(estimate).toContainText('4–16 sq ft');
  await page.getByLabel('Search plants').fill('Carex blanda');
  await page.locator('.plant-card').getByRole('button',{name:/Add plant:/}).click();
- await expect(estimate).toContainText('1 plant has no documented spacing');
+ await expect(estimate).toContainText('5 plants with documented spacing');
  await expect(page.locator('.layout-dimensions').first()).toContainText('Bed width: 12 ft');
  await expect(page.locator('.grid-legend').first()).toContainText('× 4');
  await scan(page,testInfo,'.mix-panel');
@@ -214,4 +214,35 @@ test('narrow viewport, photo delivery failure, and recovery',async({page},testIn
  await scan(page,testInfo,'.library');
  await page.getByRole('button',{name:'Reset filters'}).click();
  await expect(page.getByLabel('Search plants')).toHaveValue('');
+});
+
+test('Species spacing suggestion previews changes, applies only on request and persists',async({page},testInfo)=>{
+ const qty=()=>page.locator('input.qty').evaluateAll(els=>els.reduce((sum,el)=>sum+Number((el as HTMLInputElement).value),0));
+ const before=await qty();
+ await page.getByRole('button',{name:'Suggest quantities for this bed'}).click();
+ await expect(page.getByRole('button',{name:'Apply suggested quantities'})).toBeVisible();
+ expect(await qty()).toBe(before);
+ await scan(page,testInfo,'.mix-panel');
+ await page.getByRole('button',{name:'Apply suggested quantities'}).click();
+ await expect(page.getByRole('button',{name:'Suggest quantities for this bed'})).toBeFocused();
+ const after=await qty();expect(after).toBeLessThan(before);expect(after).toBeGreaterThan(0);
+ await expect(page.locator('.mix-total')).toContainText('species spacing plan');
+ await expect(page.locator('.grid-label')).toContainText('one selected plant');
+ await page.reload();await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+ await expect(page.locator('.mix-total')).toContainText('species spacing plan');
+ expect(await qty()).toBe(after);
+ await page.getByRole('button',{name:'Rebalance',exact:true}).click();
+ await expect(page.locator('.mix-total')).toContainText('planting spots allocated');
+});
+test('320px quantity editing and removal do not require horizontal table scrolling',async({page},testInfo)=>{
+ await page.setViewportSize({width:320,height:800});
+ const first=page.getByRole('spinbutton',{name:/Quantity of /}).first();
+ await first.scrollIntoViewIfNeeded();
+ const table=page.locator('.table-scroll');expect(await table.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+ const rect=await first.boundingBox();expect(rect?.x).toBeGreaterThanOrEqual(0);expect(rect!.x+rect!.width).toBeLessThanOrEqual(320);
+ await first.fill('3');await first.press('Tab');await expect(first).toHaveValue('3');
+ await scan(page,testInfo,'.mix-panel');
+ const count=await page.locator('input.qty').count();
+ await page.getByRole('button',{name:/Remove /}).first().click();
+ await expect(page.locator('input.qty')).toHaveCount(count-1);
 });

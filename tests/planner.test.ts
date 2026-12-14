@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { generateMvp, exportMvpPlan, formatFeet, spacingEstimate, allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, localOccurrenceStatus, matchesLocalOccurrence, matchesRoot, matchesWildlife, matchesSeasonal, matchesPlantSearch, rootTypes, groupedGrid, neighborScreen, exportPlan, type Plant } from '../src/lib/planner.ts';
+import { generateMvp, exportMvpPlan, formatFeet, spacingEstimate, suggestFit, allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, isFern, matchesBloom, foliageHabit, regionStatus, regionListed, localOccurrenceStatus, matchesLocalOccurrence, matchesRoot, matchesWildlife, matchesSeasonal, matchesPlantSearch, rootTypes, groupedGrid, neighborScreen, exportPlan, type Plant } from '../src/lib/planner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
@@ -166,8 +166,8 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,30);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),31);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,36);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),37);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
@@ -203,12 +203,26 @@ test('Spacing estimates aggregate documented square-grid footprints, exclude unk
  const cardinal=plants.find(p=>p.id==='lobelia-cardinalis')!;
  const woody=plants.find(p=>p.id==='cephalanthus-occidentalis')!;
  const unknown=plants.find(p=>p.id==='carex-blanda')!;
- assert.deepEqual(spacingEstimate(plants,[{id:cardinal.id,qty:4},{id:woody.id,qty:10},{id:unknown.id,qty:2}]),{minSqFt:4,maxSqFt:16,knownCount:4,unknownCount:2});
+ const missing=plants.map(p=>p.id===unknown.id?{...p,research:{...p.research,spacingFt:null}}:p);
+ assert.deepEqual(spacingEstimate(missing,[{id:cardinal.id,qty:4},{id:woody.id,qty:10},{id:unknown.id,qty:2}]),{minSqFt:4,maxSqFt:16,knownCount:4,unknownCount:2});
  assert.deepEqual(spacingEstimate(plants,[]),{minSqFt:0,maxSqFt:0,knownCount:0,unknownCount:0});
  assert.ok(exportMvpPlan(plants,[{id:cardinal.id,qty:4}],defaults).includes('4–16'));
 });
 test('Practical dimension coverage has source-linked ranges and maintains missing values',()=>{
- assert.equal(plants.filter(p=>p.research.dimensionsFt).length,98);
- assert.equal(plants.filter(p=>p.research.spacingFt).length,96);
+ assert.equal(plants.filter(p=>p.research.dimensionsFt).length,129);
+ assert.equal(plants.filter(p=>p.research.spacingFt).length,126);
  for(const p of plants){const d=p.research.dimensionsFt;if(d){for(const range of [d.height,d.spread]){assert.equal(range.length,2);assert.ok(range[0]>0&&range[1]>=range[0]);}assert.ok(d.source.startsWith('https://'));}}
+});
+
+test('Species fit preserves proportions approximately and never adds or silently changes quantities',()=>{
+ const a=plants.find(p=>p.id==='lobelia-cardinalis')!,b=plants.find(p=>p.id==='sporobolus-heterolepis')!;
+ const mix=[{id:a.id,qty:8},{id:b.id,qty:8}];
+ const fit=suggestFit(plants,mix,{...defaults,width:4,length:4})!;
+ assert.ok(fit.area<=16+1e-8);assert.ok(fit.total<16);assert.ok(fit.mix.every((x,i)=>x.qty<=mix[i].qty));assert.deepEqual(mix,[{id:a.id,qty:8},{id:b.id,qty:8}]);
+ const fills=suggestFit(plants,mix,{...defaults,width:100,length:100})!;
+ assert.deepEqual(fills.mix,mix);
+ assert.equal(suggestFit(plants,[],defaults),null);
+ assert.equal(suggestFit(plants.map(p=>p.id===a.id?{...p,research:{...p.research,spacingFt:null}}:p),mix,defaults),null);
+ const none=suggestFit(plants,[{id:b.id,qty:1}],{...defaults,width:1,length:1})!;
+ assert.equal(none.total,0);assert.deepEqual(none.omitted,[b.id]);
 });
