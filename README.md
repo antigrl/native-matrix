@@ -160,3 +160,14 @@ Next: independently verify shining blue star root morphology; research the remai
 Library filters now distinguish named host relationships from other wildlife benefits/context, and seasonal foliage, growth season, dormancy, winter characteristics, fall color and unknowns. Search includes documented wildlife text. Filters are for browsing, not automatic plant selection. No species, regional status, photo, legacy rating or allocation rules changed. No pairwise compatibility scores are inferred.
 
 Next: resolve remaining seasonal evidence gaps; deepen species-specific wildlife records where only broad evidence exists; verify licensed photos and localized occurrence; improve evidence-based competition guidance and browser/accessibility review. No merge or deployment.
+
+
+### Round 2 — independent grouping and spread estimates; seasonal completion
+
+All **129/129 plants now have at least one seasonal trait, 129/129 grouping estimates and 110/129 spreading estimates**. Added 22 grouping and 19 spreading estimates; 19 spreading estimates remain unknown. Yellow pimpernel's winter leaf loss is documented by Native Plant Trust's botanical trait database. Aromatic aster has documented seasonal dead-stem retention guidance (NC Extension and Illinois Groundwork); winter-green foliage remains unknown. No species, photos, regional statuses, legacy ratings or published examples changed.
+
+Grouping is explicitly a provisional garden-design recommendation (including individual woody or vine placement), not measured sociability, wild-population density, or a published Prairie Up number. Spreading is estimated occupation of new space, not plant width or height, and distinguishes slow clonal growth from seed recruitment. New references include Iowa State woodland restoration and Tallgrass Prairie Center guidance, South Dakota State, Missouri Botanical Garden, NC Extension, Missouri flora, and other species-specific sources. Where information is conflicting or describes only mature crown size, spread remains unknown; early meadow rue has conflicting vegetative-spread evidence recorded explicitly. These estimates can change auto-selection because the existing generator uses spreading and grouping filters, but no allocation algorithm was changed.
+
+The neighbor screen now exposes incompatible documented light/moisture categories and a conservative height-contrast placement reminder when both heights are documented and the shorter species is full-sun-only. This is not a measured interaction or predicted shade model. No quantitative competition scores are assigned.
+
+Next: research remaining 19 unknown spread estimates (particularly woody recruitment and contradictory evidence), verify local occurrence and licensed photographs, deepen wildlife sources, and perform browser/accessibility review. Draft only.

@@ -100,7 +100,7 @@ test('Grouping preview preserves scaled counts, blank spots and deterministic se
  assert.ok(indices.every(i=>indices.some(j=>i!==j&&(Math.abs(i-j)===4||Math.floor(i/4)===Math.floor(j/4)&&Math.abs(i-j)===1))));
 });
 
-test('Ecological profile backfill and neighbor screening',()=>{const profiles=plants.filter(p=>p.research.wildlifeProfile);assert.equal(profiles.length,129);assert.equal(plants.filter(p=>p.research.seasonalProfile?.foliage||p.research.seasonalProfile?.dormancy||p.research.seasonalProfile?.winter||p.research.seasonalProfile?.growthSeason||p.research.seasonalProfile?.fallColor).length,127);const a={...plants[0],spreading:{...plants[0].spreading,rank:1}},b={...plants[1],spreading:{...plants[1].spreading,rank:4}};assert.ok(neighborScreen(a,b).some(n=>n.startsWith('Contrasting')));for(const p of plants)assert.ok(p.research.growingResources?.every(u=>u.startsWith('https://')));});
+test('Ecological profile backfill and neighbor screening',()=>{const profiles=plants.filter(p=>p.research.wildlifeProfile);assert.equal(profiles.length,129);assert.equal(plants.filter(p=>p.research.seasonalProfile?.foliage||p.research.seasonalProfile?.dormancy||p.research.seasonalProfile?.winter||p.research.seasonalProfile?.growthSeason||p.research.seasonalProfile?.fallColor).length,129);const a={...plants[0],spreading:{...plants[0].spreading,rank:1}},b={...plants[1],spreading:{...plants[1].spreading,rank:4}};assert.ok(neighborScreen(a,b).some(n=>n.startsWith('Contrasting')));for(const p of plants)assert.ok(p.research.growingResources?.every(u=>u.startsWith('https://')));});
 
  test('Wildlife profiles distinguish documented benefits from named host records',()=>{
  for(const p of plants){const w=p.research.wildlifeProfile;if(!w)continue;assert.ok(w.hosts.length||w.benefits.length);assert.ok(w.sources.length&&w.sources.every(u=>u.startsWith('https://')));}
@@ -122,12 +122,34 @@ test('Ecological filters preserve unknowns and distinguish host evidence from ot
  const get=(s:string)=>plants.find(p=>p.scientific===s)!;
  const violet=get('Viola sororia'),mint=get('Blephilia hirsuta'),grass=get('Andropogon gerardii'),aster=get('Symphyotrichum oblongifolium');
  assert.ok(matchesSeasonal(violet,'deciduous'));assert.ok(matchesSeasonal(mint,'evergreen'));
- assert.ok(matchesSeasonal(grass,'warm'));assert.ok(matchesSeasonal(aster,'unknown'));assert.ok(!matchesSeasonal(aster,'evergreen'));
- assert.equal(plants.filter(p=>matchesSeasonal(p,'unknown')).length,2);
+ assert.ok(matchesSeasonal(grass,'warm'));assert.ok(matchesSeasonal(aster,'winter'));assert.ok(!matchesSeasonal(aster,'evergreen'));
+ assert.equal(plants.filter(p=>matchesSeasonal(p,'unknown')).length,0);
  const host=plants.find(p=>p.research.wildlifeProfile!.hosts.length)!;
  const context=plants.find(p=>!p.research.wildlifeProfile!.hosts.length)!;
  assert.ok(matchesWildlife(host,'host'));assert.ok(!matchesWildlife(context,'host'));assert.ok(matchesWildlife(context,'benefit'));
  assert.ok(matchesPlantSearch(host,host.research.wildlifeProfile!.hosts[0]));
  const missing={...host,research:{...host.research,wildlifeProfile:undefined,seasonalProfile:undefined}};
  assert.ok(matchesWildlife(missing,'unknown'));assert.ok(matchesSeasonal(missing,'unknown'));assert.ok(!matchesWildlife(missing,'host'));
+});
+
+test('Research-backed garden grouping is complete; spreading unknowns stay explicit',()=>{
+ assert.equal(plants.filter(p=>p.grouping.rank!==null).length,129);
+ assert.equal(plants.filter(p=>p.spreading.rank!==null).length,110);
+ for(const p of plants){assert.ok(p.grouping.basis&&p.grouping.sources.length);if(p.spreading.rank!==null)assert.ok(p.spreading.basis&&p.spreading.sources.length);}
+ const tree=plants.find(p=>p.scientific==='Platanus occidentalis')!;
+ assert.equal(tree.grouping.rank,1);assert.equal(tree.spreading.rank,null);
+ const sedge=plants.find(p=>p.scientific==='Carex brevior')!;
+ assert.equal(sedge.grouping.rank,2);assert.equal(sedge.spreading.rank,1);
+ const conflict=plants.find(p=>p.scientific==='Thalictrum dioicum')!;
+ assert.equal(conflict.spreading.rank,null);assert.ok(conflict.spreading.basis.includes('Conflicting evidence'));
+ const yellow=plants.find(p=>p.scientific==='Taenidia integerrima')!;
+ assert.ok(matchesSeasonal(yellow,'deciduous'));
+});
+test('Neighbor height screen uses documented size ranges and full-sun-only evidence',()=>{
+ const a={...plants[0],research:{...plants[0].research,dimensionsFt:{height:[12,20],spread:[6,8],source:'https://example.org'}}};
+ const b:Plant={...plants[1],light:['s'],research:{...plants[1].research,dimensionsFt:{height:[1,3],spread:[1,2],source:'https://example.org'}}};
+ assert.ok(neighborScreen(a,b).some(n=>n.startsWith('Height contrast')));
+ assert.ok(neighborScreen(b,a).some(n=>n.startsWith('Height contrast')));
+ assert.ok(!neighborScreen(a,{...b,light:['s','p']}).some(n=>n.startsWith('Height contrast')));
+ assert.ok(!neighborScreen(a,{...b,research:{...b.research,dimensionsFt:null}}).some(n=>n.startsWith('Height contrast')));
 });

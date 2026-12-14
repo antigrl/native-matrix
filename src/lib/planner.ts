@@ -83,6 +83,9 @@ export function neighborScreen(a:Plant,b:Plant):string[] {
  if(!a.light.some(v=>b.light.includes(v))||!a.soil.some(v=>b.soil.includes(v)))notes.push('No shared documented light or moisture category.');
  if(a.spreading.rank===null||b.spreading.rank===null)notes.push('Spreading behavior unknown for at least one plant.');
  else if(Math.abs(a.spreading.rank-b.spreading.rank)>=2)notes.push('Contrasting spread estimates: monitor displacement and allow space.');
+ // Size contrast flags placement, not a predicted shade or competition outcome.
+ const tall=[a,b].find(p=>{const other=p===a?b:a;const h=p.research.dimensionsFt?.height,short=other.research.dimensionsFt?.height;return h&&short&&h[0]>short[1]+2&&h[0]>=2*short[1]&&other.light.length===1&&other.light.includes('s')});
+ if(tall)notes.push('Height contrast: place the taller plant so it does not shade the full-sun-only neighbor; verify mature dimensions and orientation.');
  if([a,b].some(p=>p.scientific==='Pedicularis canadensis'))notes.push('Wood betony requires a suitable host; this screen does not verify hosts.');
  return notes;
 }

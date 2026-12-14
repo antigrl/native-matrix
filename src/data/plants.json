@@ -104,9 +104,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: University of Florida recommends mass planting; use small spaced shrub groups in a garden, not a claim about wild population density.",
+      "sources": [
+        "https://ask.ifas.ufl.edu/publication/fp090/about"
+      ]
     },
     "spreading": {
       "rank": 2,
@@ -612,9 +614,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Unrated: Clump form does not establish expansion rate.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Virginia Extension master-gardener profile reports slow rhizomatous expansion.",
+      "sources": [
+        "https://mgnv.org/wp-content/uploads/2024/05/Osmunda_spectabilis.2024.pdf#page=1"
+      ]
     }
   },
   {
@@ -728,9 +732,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Large broad-crowned tree; use as an individually spaced canopy accent in garden-scale design.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -805,8 +811,11 @@
       "seasonalProfile": {
         "foliage": null,
         "dormancy": null,
-        "winter": null,
-        "sources": []
+        "winter": "Dead stems can be retained for nesting bees; garden guidance recommends removing dead foliage in late winter. Winter-green basal foliage is not established.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/symphyotrichum-oblongifolium/",
+          "https://illinoisgroundwork.org/plant-finder/aromatic-aster/"
+        ]
       },
       "growingResources": [
         "https://grownative.org/native_plants/aromatic-aster/",
@@ -842,9 +851,13 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Omaha plant guide describes gradual rhizomatous mound expansion; Illinois pollinator guide reports abundant seed, and NC Extension describes vegetative and seed dispersal. Active recruitment is a cautious planning estimate; actual rate varies.",
+      "sources": [
+        "https://www.omahaplants.org/plant/symphyotrichum-oblongifolium/",
+        "https://illinoispollinators.org/plant/aromatic-aster/",
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-oblongifolium/"
+      ]
     }
   },
   {
@@ -1244,9 +1257,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Medium-sized deciduous tree; reserve individual canopy positions in garden-scale design.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/common-name/tupelo/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -2392,9 +2407,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Large long-lived tree; reserve individual mature-canopy space.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-macrocarpa/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -2624,9 +2641,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Large multistemmed wetland shrub; use small groups with room for mature branching.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/buttonbush"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -3266,9 +3285,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Unrated: Slow establishment is documented, but established lateral expansion rate is not verified.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Florida Native Plant Society reports little spread; local crown expansion remains possible.",
+      "sources": [
+        "https://www.fnps.org/plant/osmundastrum-cinnamomeum"
+      ]
     }
   },
   {
@@ -3668,9 +3689,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Extension recommends hedges and mass plantings; use spaced groups accounting for broad branching.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/physocarpus-opulifolius/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -3806,9 +3829,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Unrated: Clumping is documented, but new-space expansion rate is not established.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Tallgrass Prairie Center reports slow rhizomatous clump expansion.",
+      "sources": [
+        "https://tallgrassprairiecenter.org/native-seed-production-manual/species-production-guides/forbs/common-sneezeweed"
+      ]
     }
   },
   {
@@ -4453,9 +4478,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Missouri Botanical Garden warns that it may spread rather aggressively; monitor nearby plants.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281533"
+      ]
     }
   },
   {
@@ -4572,14 +4599,18 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Extension describes use as an understory specimen or mass planting; reserve individual small-tree positions as the conservative garden default.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Extension reports suckering and potential weedy shoots, but not an expansion rate. Allow gradual local recruitment and monitor suckers.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/"
+      ]
     }
   },
   {
@@ -4683,14 +4714,18 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Royal Botanical Gardens describes small rhizomatous colonies; use repeated patches.",
+      "sources": [
+        "https://www.rbg.ca/app/uploads/Plant-Profiles-final-2024_1.pdf?x18335=#page=211"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Small rhizomatous colonies reported; gradual expansion is a provisional planning estimate rather than a measured rate.",
+      "sources": [
+        "https://www.rbg.ca/app/uploads/Plant-Profiles-final-2024_1.pdf?x18335=#page=211"
+      ]
     }
   },
   {
@@ -4818,14 +4853,18 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Iowa State restoration guide describes high vegetative spread; repeat patches as seasonal woodland cover, not permanent matrix.",
+      "sources": [
+        "https://understory.nrem.iastate.edu/species/dicentra-cucullaria"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Iowa State restoration guide reports high vegetative spread but relatively low seed production; active local expansion is an estimate.",
+      "sources": [
+        "https://understory.nrem.iastate.edu/species/dicentra-cucullaria"
+      ]
     }
   },
   {
@@ -4939,8 +4978,11 @@
     },
     "spreading": {
       "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "basis": "Unrated: Iowa State restoration guide reports no vegetative spread and some reseeding, while Illinois Wildflowers describes rhizomes supporting vegetative reproduction. Conflicting evidence; rate is not established.",
+      "sources": [
+        "https://understory.nrem.iastate.edu/species/thalictrum-dioicum",
+        "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm"
+      ]
     }
   },
   {
@@ -5209,9 +5251,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Small understory tree reaching a substantial individual canopy; space as an accent.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cercis-canadensis/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -5818,9 +5862,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Missouri Botanical Garden describes free self-seeding and periodic clump division; active recruitment is possible.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277423"
+      ]
     }
   },
   {
@@ -8202,9 +8248,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Unrated: Rhizomatous habit is documented, but expansion rate is not established.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Natural Lands reports gradual rhizomatous expansion; Penn State Extension documents self-seeding and occasional loose colonies in favorable sites.",
+      "sources": [
+        "https://www.natlands.org/stoneleigh/plants/marsh-marigold/",
+        "https://extension.psu.edu/rain-garden-plants-marsh-marigold"
+      ]
     }
   },
   {
@@ -8315,9 +8364,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: A published study describes nonclonal growth; Missouri Botanical Garden reports self-seeding in favorable conditions. Estimate gradual establishment beyond the initial plant by seed, not stolon spread.",
+      "sources": [
+        "https://bsapubs.onlinelibrary.wiley.com/doi/10.2307/3558406",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=evening+primrose&isprofile=1&taxonid=283032"
+      ]
     }
   },
   {
@@ -8704,9 +8756,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Extension recommends specimens, borders and groupings of rounded shrubs; use small groups.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -9268,9 +9322,11 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: USDA fact sheet warns that it may spread widely; active expansion estimate rather than a rate.",
+      "sources": [
+        "https://plants.usda.gov/DocumentLibrary/factsheet/pdf/fs_hehe5.pdf#page=2"
+      ]
     },
     "soilProfile": {
       "texture": [
@@ -11369,9 +11425,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Missouri Botanical Garden reports seedling recruitment under favorable conditions and a substantial taproot; gradual recruitment is a provisional estimate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280337",
+        "https://www.silverplains.ca/flora/forbs/purple-prairie-clover.html"
+      ]
     }
   },
   {
@@ -12127,9 +12186,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Extension recommends shade-tree use; reserve individual canopy positions.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/common-name/shingle-oak/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -12497,14 +12558,18 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: South Dakota State describes small clumps rather than extensive sod; use spaced groups.",
+      "sources": [
+        "https://openprairie.sdstate.edu/nativeplant/277/"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: South Dakota State describes short rhizomes and small clumps rather than extensive sod. Limited vegetative occupation is inferred; seed recruitment not quantified.",
+      "sources": [
+        "https://openprairie.sdstate.edu/nativeplant/277/"
+      ]
     }
   },
   {
@@ -12603,14 +12668,19 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Tallgrass Prairie Center describes gradually expanding clumps; use small repeated groups.",
+      "sources": [
+        "https://tallgrassprairiecenter.org/native-seed-production-manual/species-production-guides/forbs/showy-goldenrod"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Tallgrass Prairie Center reports slow rhizomatous clump expansion; Missouri Botanical Garden advises periodic division.",
+      "sources": [
+        "https://tallgrassprairiecenter.org/native-seed-production-manual/species-production-guides/forbs/showy-goldenrod",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277530"
+      ]
     }
   },
   {
@@ -12865,9 +12935,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Large shade tree with broad crown; reserve an individual canopy position.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/acer-saccharinum/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -13260,14 +13332,18 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Missouri flora describes frequent colonies from rhizomes or suckers; allow repeated shrub patches at suitable scale.",
+      "sources": [
+        "https://www.missouriplants.com/Lindera_benzoin_page.html"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Missouri flora documents frequent clonal colonies; active patch formation is inferred, not a measured pace.",
+      "sources": [
+        "https://www.missouriplants.com/Lindera_benzoin_page.html"
+      ]
     }
   },
   {
@@ -13374,9 +13450,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Extension describes erect clumps; use small groups.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -13631,9 +13709,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Broad mature shade-tree crown; reserve individually spaced canopy positions.",
+      "sources": [
+        "https://www.widener.edu/sites/default/files/2024-02/Widener-Tree%20Replacements_JALA_Tree%20Fact%20Sheets.pdf#page=12"
+      ]
     },
     "spreading": {
       "rank": null,
@@ -14040,9 +14120,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Vigorous long vine; use individual support positions with room to manage growth rather than counting canopy stems as separate plants.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286127"
+      ]
     },
     "spreading": {
       "rank": 4,
@@ -14175,14 +14257,18 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 3,
+      "basis": "Provisional Native Matrix garden-planning estimate: Ohio DNR reports sizeable colonies; repeat spring patches and plan later-season cover.",
+      "sources": [
+        "https://ohiodnr.gov/discover-and-learn/plants-trees/flowering-plants/virginia-bluebells"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 2,
+      "basis": "Provisional Native Matrix garden-planning estimate: Iowa State restoration guide reports weak vegetative spread but self-sowing and high seed output; estimate gradual recruitment, with potential eventual colonies.",
+      "sources": [
+        "https://understory.nrem.iastate.edu/species/mertensia-virginica"
+      ]
     }
   },
   {
@@ -14307,14 +14393,19 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Vine requires containment; use individual supports or deliberately bounded groundcover zones.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+      ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 4,
+      "basis": "Provisional Native Matrix garden-planning estimate: UConn-hosted native plant guide warns of aggressive spread, and NC Extension recommends regular trimming to contain the vine.",
+      "sources": [
+        "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=198",
+        "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+      ]
     }
   },
   {
@@ -15597,9 +15688,12 @@
       ]
     },
     "spreading": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish rate of spread.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: EPA-hosted regional restoration seed book reports limited unaided dispersal, while Missouri Botanical Garden documents eventual colonies by self-seeding. Host availability matters.",
+      "sources": [
+        "https://archive.epa.gov/greenacres/web/html/wdlswrt.html",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=286979"
+      ]
     }
   },
   {
@@ -16080,9 +16174,11 @@
       }
     },
     "grouping": {
-      "rank": null,
-      "basis": "Review pending; habit does not establish natural grouping.",
-      "sources": []
+      "rank": 1,
+      "basis": "Provisional Native Matrix garden-planning estimate: Extension describes trellis, fence or trailing use; allocate individual support positions.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/passion-flower/"
+      ]
     },
     "spreading": {
       "rank": 2,
@@ -16159,10 +16255,12 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous (leaves die or drop in winter)",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://gobotany.nativeplanttrust.org/species/taenidia/integerrima/"
+        ]
       },
       "growingResources": [],
       "rootProfile": {
