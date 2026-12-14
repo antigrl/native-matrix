@@ -1077,7 +1077,16 @@
         3
       ],
       "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Andropogon_gerardii_shrub.png/330px-Andropogon_gerardii_shrub.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Andropogon_gerardii_shrub.png",
+          "author": "T.Voekler",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Big bluestem growing in a clump"
+        }
+      ],
       "notes": [
         "Use for tall prairie structure or larger sites; may shade low companions."
       ],
@@ -1681,7 +1690,16 @@
         2
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bouteloua_gracilis_kz1.jpg/250px-Bouteloua_gracilis_kz1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Bouteloua_gracilis_kz1.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Blue grama at Missouri Botanical Garden"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -2120,7 +2138,16 @@
         2
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Symphyotrichum_cordifolium_-_October_2023_-_Sarah_Stierch_05.jpg/250px-Symphyotrichum_cordifolium_-_October_2023_-_Sarah_Stierch_05.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Symphyotrichum_cordifolium_-_October_2023_-_Sarah_Stierch_05.jpg",
+          "author": "Sarah Stierch",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Blue wood aster in Great Smoky Mountains National Park"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -4050,7 +4077,16 @@
         4
       ],
       "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Eupatorium_perfoliatum_kz01.jpg/250px-Eupatorium_perfoliatum_kz01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Eupatorium_perfoliatum_kz01.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Common boneset at Berlin-Dahlem Botanical Garden"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
@@ -4790,7 +4826,16 @@
         4
       ],
       "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Veronicastrum_virginicum_kz02.jpg/330px-Veronicastrum_virginicum_kz02.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Veronicastrum_virginicum_kz02.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Culver’s root at Wrocław University Botanical Garden"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
@@ -4944,7 +4989,16 @@
         3
       ],
       "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Silphium_perfoliatum_kz01.jpg/250px-Silphium_perfoliatum_kz01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Silphium_perfoliatum_kz01.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Cup plant at Wrocław University Botanical Garden"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
@@ -8361,7 +8415,16 @@
         2
       ],
       "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sorghastrum_nutans_NRCS-1.jpg/330px-Sorghastrum_nutans_NRCS-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sorghastrum_nutans_NRCS-1.jpg",
+          "author": "Jennifer Anderson, USDA-NRCS PLANTS Database",
+          "license": "US public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sorghastrum_nutans_NRCS-1.jpg#Licensing",
+          "alt": "Indiangrass from Pigeon Creek Park, Iowa"
+        }
+      ],
       "notes": [
         "Use for late-season height and seed-head structure; avoid overly rich sites where it may flop."
       ],
@@ -9661,7 +9724,16 @@
         3
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pycnanthemum_tenuifolium_(narrow-leaved_mountain-mint),_Warwick,_RI_(31324634884).jpg/330px-Pycnanthemum_tenuifolium_(narrow-leaved_mountain-mint),_Warwick,_RI_(31324634884).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pycnanthemum_tenuifolium_(narrow-leaved_mountain-mint),_Warwick,_RI_(31324634884).jpg",
+          "author": "Doug McGrady",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Narrowleaf mountain mint in Warwick, Rhode Island"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -9802,7 +9874,16 @@
         3
       ],
       "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/New_England_Aster_bloom.jpg/330px-New_England_Aster_bloom.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:New_England_Aster_bloom.jpg",
+          "author": "Avolphoto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Close-up of a mature New England aster bloom"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
@@ -12367,7 +12448,16 @@
         1
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Geum_triflorum_(9073116002).jpg/250px-Geum_triflorum_(9073116002).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Geum_triflorum_(9073116002).jpg",
+          "author": "Aaron Carlson",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "Prairie smoke in Dunn County, Wisconsin"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Sometimes evergreen; persistence varies.",

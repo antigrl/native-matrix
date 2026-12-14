@@ -158,3 +158,20 @@ export function heightGrid(grid:(string|null)[],plants:Plant[]):(string|null)[] 
  const occupied=grid.filter((id):id is string=>id!==null).sort((a,b)=>(heights.get(b)??0)-(heights.get(a)??0)||a.localeCompare(b));
  let i=0;return grid.map(id=>id===null?null:occupied[i++]);
 }
+
+// A manual swap only permutes the preview; it cannot alter the plant mix.
+export function swapGridTiles(grid:(string|null)[],from:number,to:number):(string|null)[] {
+ if(!Number.isInteger(from)||!Number.isInteger(to)||from<0||to<0||from>=grid.length||to>=grid.length)return grid.slice();
+ const result=grid.slice();[result[from],result[to]]=[result[to],result[from]];return result;
+}
+export function isGridPermutation(base:(string|null)[],candidate:unknown):candidate is (string|null)[] {
+ if(!Array.isArray(candidate)||candidate.length!==base.length)return false;
+ const counts=new Map<string|null,number>();for(const id of base)counts.set(id,(counts.get(id)??0)+1);
+ for(const id of candidate){if(id!==null&&typeof id!=='string')return false;const n=counts.get(id)??0;if(!n)return false;counts.set(id,n-1)}
+ return true;
+}
+export function matchesMatureHeight(p:Plant,maxFt:number):boolean {
+ if(!maxFt)return true;
+ const heights=p.research.dimensionsFt?.height;
+ return !!heights?.length&&heights.every(n=>Number.isFinite(n)&&n>=0)&&Math.max(...heights)<=maxFt;
+}

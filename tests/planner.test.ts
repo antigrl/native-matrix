@@ -166,8 +166,8 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,50);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),51);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,60);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),61);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
@@ -264,4 +264,25 @@ test('MVP data projection preserves source data, plan generation, and export wit
  }
  assert.equal(JSON.stringify(plants),before);
  assert.ok(JSON.stringify(projected).length<before.length*0.8);
+});
+
+test('Manual placement swaps preserve all quantities and blanks; invalid saved layouts are rejected',async()=>{
+ const {swapGridTiles,isGridPermutation}=await import('../src/lib/planner.ts');
+ const base=['a','a',null,'b'];
+ const changed=swapGridTiles(base,0,2);
+ assert.deepEqual(changed,[null,'a','a','b']);
+ assert.deepEqual(base,['a','a',null,'b']);
+ assert.ok(isGridPermutation(base,changed));
+ assert.ok(isGridPermutation(base,swapGridTiles(base,0,3)));
+ for(const invalid of [['a','a','a','b'],['a','a',null,'c'],['a',null,'b'],['a','a',{},'b'],null])assert.equal(isGridPermutation(base,invalid),false);
+ assert.deepEqual(swapGridTiles(base,-1,2),base);
+ assert.deepEqual(swapGridTiles(base,0,4),base);
+});
+test('Mature height filter uses documented maximum and excludes incomplete dimensions',async()=>{
+ const {matchesMatureHeight}=await import('../src/lib/planner.ts');
+ const grass=plants.find(p=>p.scientific==='Andropogon gerardii')!;
+ assert.equal(matchesMatureHeight(grass,6),false);
+ assert.equal(matchesMatureHeight(grass,8),true);
+ assert.equal(matchesMatureHeight(grass,0),true);
+ assert.equal(matchesMatureHeight({...grass,research:{...grass.research,dimensionsFt:null}},8),false);
 });

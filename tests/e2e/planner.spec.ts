@@ -33,7 +33,7 @@ test('simplified library exposes only MVP filters and photo browsing', async ({ 
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('50 of 129 species');
+  await expect(page.locator('.result-count')).toHaveText('60 of 129 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -291,7 +291,7 @@ test('progressive plant library renders 12 at a time, moves focus and resets on 
  await scan(page,testInfo,'.library');
  await page.getByRole('checkbox',{name:'With photographs'}).check();
  await expect(cards).toHaveCount(12);
- await expect(page.locator('.result-count')).toHaveText('50 of 129 species');
+ await expect(page.locator('.result-count')).toHaveText('60 of 129 species');
  await page.getByLabel('Search plants').fill('Symphyotrichum oblongifolium');
  await expect(cards).toHaveCount(1);
  await expect(cards.first()).toContainText('stlmark');
@@ -332,4 +332,56 @@ test('long narrow bed diagram rewraps for print without losing tiles',async({pag
  await expect(page.locator('.print-plan')).toContainText('Diagram rows rewrapped for paper');
  const rows=await printGrid.evaluate(el=>new Set(Array.from(el.children).map(child=>Math.round(child.getBoundingClientRect().top))).size);
  expect(rows).toBeLessThanOrEqual(24);
+});
+
+test('custom placement swaps tiles without changing quantities, supports keyboard and persists',async({page},testInfo)=>{
+ const grid=page.locator('#planner .garden-grid');
+ const initial=await grid.locator('.tile').evaluateAll(els=>els.map(el=>el.getAttribute('title')));
+ const other=initial.findIndex(x=>x!==initial[0]);expect(other).toBeGreaterThan(0);
+ const quantities=await page.locator('input.qty').evaluateAll(els=>els.map(el=>(el as HTMLInputElement).value));
+ await page.getByRole('button',{name:'Customize placement'}).click();
+ const tiles=grid.locator('button.placement-tile');
+ await expect(tiles).toHaveCount(initial.length);
+ const size=await tiles.first().boundingBox();expect(size?.width).toBeGreaterThanOrEqual(44);expect(size?.height).toBeGreaterThanOrEqual(44);
+ await tiles.first().focus();await tiles.first().press('ArrowRight');await expect(tiles.nth(1)).toBeFocused();
+ await tiles.first().focus();await tiles.first().press('Space');await expect(tiles.first()).toHaveAttribute('aria-pressed','true');
+ await scan(page,testInfo,'.plan-panel');
+ await tiles.nth(other).click();
+ await expect(tiles.first()).toHaveAttribute('aria-pressed','false');
+ await expect(page.getByRole('button',{name:'Reset custom placement'})).toBeVisible();
+ await page.getByRole('button',{name:'Done editing placement'}).click();
+ const expected=[...initial];[expected[0],expected[other]]=[expected[other],expected[0]];
+ expect(await grid.locator('.tile').evaluateAll(els=>els.map(el=>el.getAttribute('title')))).toEqual(expected);
+ expect(await page.locator('input.qty').evaluateAll(els=>els.map(el=>(el as HTMLInputElement).value))).toEqual(quantities);
+ await page.reload();await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+ await expect(page.getByRole('button',{name:'Reset custom placement'})).toBeVisible();
+ expect(await grid.locator('.tile').evaluateAll(els=>els.map(el=>el.getAttribute('title')))).toEqual(expected);
+ await page.getByRole('button',{name:'Reset custom placement'}).click();
+ expect(await grid.locator('.tile').evaluateAll(els=>els.map(el=>el.getAttribute('title')))).toEqual(initial);
+ await page.getByRole('button',{name:'Customize placement'}).click();
+ await tiles.first().click();await tiles.nth(other).click();
+ await page.getByRole('button',{name:'Shuffle layout'}).click();
+ await expect(page.getByRole('button',{name:'Reset custom placement'})).toHaveCount(0);
+ await expect(page.getByRole('button',{name:'Customize placement'})).toBeVisible();
+});
+
+test('maximum mature height filter uses upper documented range and resets with library',async({page},testInfo)=>{
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ await page.getByLabel('Search plants').fill('Andropogon gerardii');
+ await expect(page.locator('.plant-card')).toHaveCount(1);
+ await page.getByLabel('Maximum mature height').selectOption('6');
+ await expect(page.locator('.plant-card')).toHaveCount(0);
+ await page.getByLabel('Maximum mature height').selectOption('10');
+ await expect(page.locator('.plant-card')).toHaveCount(1);
+ await page.getByRole('button',{name:'Reset filters'}).click();
+ await expect(page.getByLabel('Maximum mature height')).toHaveValue('0');
+ await scan(page,testInfo,'.library');
+});
+
+test('scaled layout cannot be edited as individual plant placements',async({page})=>{
+ await page.getByLabel('Width (ft)').fill('30');
+ await page.getByLabel('Length (ft)').fill('30');
+ await page.getByRole('button',{name:'Generate planting mix'}).click();
+ await expect(page.getByRole('button',{name:'Customize placement'})).toBeDisabled();
+ await expect(page.locator('.plan-panel')).toContainText('Placement editing is available only for unscaled plans');
 });
