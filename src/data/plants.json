@@ -977,6 +977,107 @@
     }
   },
   {
+    "id": "verbena-hastata",
+    "name": "Blue vervain",
+    "scientific": "Verbena hastata",
+    "group": "Seasonal",
+    "role": "Summer vertical wet-meadow flowers",
+    "layer": "Mid\u2013tall herbaceous",
+    "bloom": "Jul\u2013Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Upright clumps; slow rhizome expansion and self-seeding",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287444",
+      "https://plants.ces.ncsu.edu/plants/verbena-hastata/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "Average",
+      "notes": "Grows in wet meadows and bottomlands, moist rain gardens and stream margins. Can be short-lived; maintains populations through seed when conditions allow.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287444",
+        "https://plants.ces.ncsu.edu/plants/verbena-hastata/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Summer vertical wet-meadow flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          6
+        ],
+        "spread": [
+          1,
+          2.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287444"
+      },
+      "spacingFt": [
+        1,
+        2.5
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Botanical Garden describes wild colonies; use intermittent patches.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287444",
+        "https://plants.ces.ncsu.edu/plants/verbena-hastata/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Slow rhizomes plus self-seeding indicate gradual spread; favorable open soil can increase recruitment.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287444",
+        "https://plants.ces.ncsu.edu/plants/verbena-hastata/"
+      ]
+    }
+  },
+  {
     "id": "symphyotrichum-cordifolium",
     "name": "Blue wood aster",
     "scientific": "Symphyotrichum cordifolium",
@@ -1882,6 +1983,109 @@
     }
   },
   {
+    "id": "eupatorium-perfoliatum",
+    "name": "Common boneset",
+    "scientific": "Eupatorium perfoliatum",
+    "group": "Seasonal",
+    "role": "Late summer wetland flowers",
+    "layer": "Tall herbaceous",
+    "bloom": "Jul\u2013Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Clump-forming tops; fibrous roots and abundant rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187",
+      "https://www.illinoiswildflowers.info/prairie/plantx/cm_boneset.htm"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [],
+      "fertility": "Average",
+      "notes": "Needs steady moisture; can handle brief inundation but is not an aquatic plant. Excess fertility may cause lodging.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187",
+        "https://www.illinoiswildflowers.info/prairie/plantx/cm_boneset.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late summer wetland flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          6
+        ],
+        "spread": [
+          3,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187"
+      },
+      "spacingFt": [
+        3,
+        4
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Documented vegetative colonies suit repeated patches.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187",
+        "https://www.illinoiswildflowers.info/prairie/plantx/cm_boneset.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Abundant rhizomes and wind-dispersed seeds support active expansion; direct rate measurements unavailable.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187",
+        "https://www.illinoiswildflowers.info/prairie/plantx/cm_boneset.htm"
+      ]
+    }
+  },
+  {
     "id": "physocarpus-opulifolius",
     "name": "Common ninebark",
     "scientific": "Physocarpus opulifolius",
@@ -1974,6 +2178,106 @@
     "spreading": {
       "rank": null,
       "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
+    }
+  },
+  {
+    "id": "helenium-autumnale",
+    "name": "Common sneezeweed",
+    "scientific": "Helenium autumnale",
+    "group": "Seasonal",
+    "role": "Late summer wet-meadow flowers",
+    "layer": "Mid\u2013tall herbaceous",
+    "bloom": "Aug\u2013Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Upright clumps with shallow fibrous roots",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c930",
+      "https://plants.ces.ncsu.edu/plants/helenium-autumnale/common-name/common-sneezeweed/",
+      "https://www.illinoiswildflowers.info/wetland/plants/sneezeweed.htm"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Frequent Standing Water"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Intolerant of dry soils; often needs support in rich sites. Standing-water tolerance listed by NC Extension; depth and duration not specified.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c930",
+        "https://plants.ces.ncsu.edu/plants/helenium-autumnale/common-name/common-sneezeweed/",
+        "https://www.illinoiswildflowers.info/wetland/plants/sneezeweed.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late summer wet-meadow flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          5
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c930"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Clumps fit small repeated flowering groups.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c930",
+        "https://plants.ces.ncsu.edu/plants/helenium-autumnale/common-name/common-sneezeweed/",
+        "https://www.illinoiswildflowers.info/wetland/plants/sneezeweed.htm"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Unrated: Clumping is documented, but new-space expansion rate is not established.",
       "sources": []
     }
   },
@@ -2157,6 +2461,224 @@
       "photos": [],
       "notes": [
         "Grouping and spreading are independent provisional planning judgments, not published numeric ratings."
+      ]
+    }
+  },
+  {
+    "id": "veronicastrum-virginicum",
+    "name": "Culver's root",
+    "scientific": "Veronicastrum virginicum",
+    "group": "Structure",
+    "role": "Vertical wet-meadow accent",
+    "layer": "Tall herbaceous",
+    "bloom": "Jun\u2013Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Tall perennial with central taproot and some rhizomes; slow establishment",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287000",
+      "https://plants.ces.ncsu.edu/plants/veronicastrum-virginicum/",
+      "https://lwww.illinoiswildflowers.info/prairie/plantx/culverx.htm"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Average",
+      "notes": "Moist soil with good drainage; tolerate occasional wetness rather than assuming continuous inundation.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287000",
+        "https://plants.ces.ncsu.edu/plants/veronicastrum-virginicum/",
+        "https://lwww.illinoiswildflowers.info/prairie/plantx/culverx.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Vertical wet-meadow accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          7
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287000"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Tall vertical flower spikes suit small groups or accents.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287000",
+        "https://plants.ces.ncsu.edu/plants/veronicastrum-virginicum/",
+        "https://lwww.illinoiswildflowers.info/prairie/plantx/culverx.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Some rhizomes and slow establishment suggest gradual expansion, not a measured spread rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287000",
+        "https://plants.ces.ncsu.edu/plants/veronicastrum-virginicum/",
+        "https://lwww.illinoiswildflowers.info/prairie/plantx/culverx.htm"
+      ]
+    }
+  },
+  {
+    "id": "silphium-perfoliatum",
+    "name": "Cup plant",
+    "scientific": "Silphium perfoliatum",
+    "group": "Structure",
+    "role": "Tall moisture-loving structural colony",
+    "layer": "Tall herbaceous",
+    "bloom": "Jul\u2013Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Tall deep-rooted perennial with offshoots and abundant seed",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Silphium+perfoliatum&isprofile=1&taxonid=277471",
+      "https://plants.ces.ncsu.edu/plants/silphium-perfoliatum/common-name/common-cup-plant/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Large plant for wet meadows or larger rain gardens; may spread beyond assigned footprint. Check local restrictions outside its native region.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Silphium+perfoliatum&isprofile=1&taxonid=277471",
+        "https://plants.ces.ncsu.edu/plants/silphium-perfoliatum/common-name/common-cup-plant/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall moisture-loving structural colony"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          8
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Silphium+perfoliatum&isprofile=1&taxonid=277471"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Tall repeated patches provide structure in larger sites.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Silphium+perfoliatum&isprofile=1&taxonid=277471",
+        "https://plants.ces.ncsu.edu/plants/silphium-perfoliatum/common-name/common-cup-plant/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: NC Extension describes abundant seed recruitment and aggressive expansion.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Silphium+perfoliatum&isprofile=1&taxonid=277471",
+        "https://plants.ces.ncsu.edu/plants/silphium-perfoliatum/common-name/common-cup-plant/"
       ]
     }
   },
@@ -3843,6 +4365,114 @@
     }
   },
   {
+    "id": "eutrochium-fistulosum",
+    "name": "Hollow Joe-Pye weed",
+    "scientific": "Eutrochium fistulosum",
+    "group": "Structure",
+    "role": "Tall wet-meadow accent",
+    "layer": "Tall herbaceous",
+    "bloom": "Jul\u2013Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Tall upright stems; mainly fibrous roots, sometimes rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=257404",
+      "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/common-name/purple-thoroughwort/",
+      "https://home.illinoiswildflowers.info/wetland/plants/hs_joepye.html"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Prefers consistently moist fertile soil; temporary inundation only. Missouri Botanical Garden describes it as uncommon in Missouri and concentrated in the far southeast; check county records before local restoration.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=257404",
+        "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/common-name/purple-thoroughwort/",
+        "https://home.illinoiswildflowers.info/wetland/plants/hs_joepye.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall wet-meadow accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          7
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=257404"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Substantial individual plants or small groups provide height.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=257404",
+        "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/common-name/purple-thoroughwort/",
+        "https://home.illinoiswildflowers.info/wetland/plants/hs_joepye.html"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Unrated: Occasional rhizomes and wind-dispersed seed are described, but expansion rate is not established.",
+      "sources": []
+    }
+  },
+  {
     "id": "desmanthus-illinoensis",
     "name": "Illinois bundleflower",
     "scientific": "Desmanthus illinoensis",
@@ -4268,6 +4898,214 @@
     }
   },
   {
+    "id": "saururus-cernuus",
+    "name": "Lizard's tail",
+    "scientific": "Saururus cernuus",
+    "group": "Matrix",
+    "role": "Shallow-water ground layer",
+    "layer": "Low herbaceous",
+    "bloom": "Jun\u2013Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Rhizomatous marginal aquatic; spreads into colonies",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Saururus+cernuus&isprofile=1&taxonid=286856",
+      "https://plants.ces.ncsu.edu/plants/saururus-cernuus/common-name/american-swamp-lily/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Wet",
+        "Occasional Flooding",
+        "Frequent Standing Water"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "For persistently wet pond margins, shallow water or boggy soil; not ordinary rain gardens that dry between storms. Garden cultivation source describes shallow water to 6 inches.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Saururus+cernuus&isprofile=1&taxonid=286856",
+        "https://plants.ces.ncsu.edu/plants/saururus-cernuus/common-name/american-swamp-lily/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Shallow-water ground layer",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Saururus+cernuus&isprofile=1&taxonid=286856"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Unrestrained rhizomes form broad colonies.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Saururus+cernuus&isprofile=1&taxonid=286856",
+        "https://plants.ces.ncsu.edu/plants/saururus-cernuus/common-name/american-swamp-lily/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: NC Extension lists rapid growth and spreading form; garden sources report extensive rhizome colonies.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Saururus+cernuus&isprofile=1&taxonid=286856",
+        "https://plants.ces.ncsu.edu/plants/saururus-cernuus/common-name/american-swamp-lily/"
+      ]
+    }
+  },
+  {
+    "id": "caltha-palustris",
+    "name": "Marsh marigold",
+    "scientific": "Caltha palustris",
+    "group": "Seasonal",
+    "role": "Early spring wetland flowers",
+    "layer": "Low herbaceous",
+    "bloom": "Apr\u2013Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Mounding rhizomatous perennial; may go dormant in summer heat",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=marigold&isprofile=0&taxonid=286073",
+      "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+      "https://www.illinoiswildflowers.info/wetland/plants/marsh_marigold.htm"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Frequent Standing Water"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Not documented",
+      "notes": "For persistently moist seeps, bogs and shallow water margins; not for a routinely drying basin. Afternoon shade helps in hot St. Louis summers.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=marigold&isprofile=0&taxonid=286073",
+        "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+        "https://www.illinoiswildflowers.info/wetland/plants/marsh_marigold.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early spring wetland flowers",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          1.5
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=marigold&isprofile=0&taxonid=286073"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Mounding plants can be repeated in small spring groups.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=marigold&isprofile=0&taxonid=286073",
+        "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+        "https://www.illinoiswildflowers.info/wetland/plants/marsh_marigold.htm"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Unrated: Rhizomatous habit is documented, but expansion rate is not established.",
+      "sources": []
+    }
+  },
+  {
     "id": "oenothera-macrocarpa",
     "name": "Missouri evening primrose",
     "scientific": "Oenothera macrocarpa",
@@ -4431,6 +5269,106 @@
       "sources": [
         "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leafed-mountain-mint/",
         "https://plants.ces.ncsu.edu/plants/pycnanthemum/common-name/mountain-mint/"
+      ]
+    }
+  },
+  {
+    "id": "symphyotrichum-novae-angliae",
+    "name": "New England aster",
+    "scientific": "Symphyotrichum novae-angliae",
+    "group": "Seasonal",
+    "role": "Late summer and fall nectar",
+    "layer": "Tall herbaceous",
+    "bloom": "Aug\u2013Sep",
+    "months": [
+      8,
+      9
+    ],
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "m"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Bushy upright clumps; self-seeds in favorable sites",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Symphyotrichum+novae-angliae&isprofile=1&taxonid=292654",
+      "https://plants.ces.ncsu.edu/plants/symphyotrichum-novae-angliae/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Best at the moist, freely drained upper rain garden or meadow edge; poorly drained clay can promote disease; not a standing-water plant.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Symphyotrichum+novae-angliae&isprofile=1&taxonid=292654",
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-novae-angliae/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late summer and fall nectar"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          6
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Symphyotrichum+novae-angliae&isprofile=1&taxonid=292654"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Botanical Garden recommends drifts or groups.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Symphyotrichum+novae-angliae&isprofile=1&taxonid=292654",
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-novae-angliae/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: Clump growth and conditional seed recruitment suggest gradual spread.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Symphyotrichum+novae-angliae&isprofile=1&taxonid=292654",
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-novae-angliae/"
       ]
     }
   },
@@ -4618,6 +5556,105 @@
       "sources": [
         "https://grownative.org/native_plants/northern-sea-oats-river-oats/",
         "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/wild-oats/"
+      ]
+    }
+  },
+  {
+    "id": "physostegia-virginiana",
+    "name": "Obedient plant",
+    "scientific": "Physostegia virginiana",
+    "group": "Seasonal",
+    "role": "Summer flowering colonies",
+    "layer": "Mid\u2013tall herbaceous",
+    "bloom": "Jun\u2013Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Rhizomatous perennial that also self-seeds",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Average",
+      "notes": "Species plants can overrun small gardens; allow competition and room. Moist well-drained soil preferred; wet soil tolerated.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Summer flowering colonies"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          4
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Connected colonies fit larger planting areas.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional design interpretation: Missouri Botanical Garden describes vigorous spread by rhizomes and seed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
       ]
     }
   },
@@ -7196,6 +8233,112 @@
     }
   },
   {
+    "id": "iris-virginica",
+    "name": "Southern blue flag iris",
+    "scientific": "Iris virginica",
+    "group": "Matrix",
+    "role": "Wetland foliage and spring flowers",
+    "layer": "Low\u2013mid herbaceous",
+    "bloom": "May\u2013Jun",
+    "months": [
+      5,
+      6
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Clumps spread slowly via rhizomes",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281166",
+      "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Sand",
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding",
+        "Frequent Standing Water"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Keep soil moist throughout growing season; documented shallow standing water up to 6 inches in NC Extension. Verify local taxon and avoid invasive yellow flag iris.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281166",
+        "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Wetland foliage and spring flowers",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281166"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design interpretation: Rhizomatous foliage suits repeated patches along damp margins.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281166",
+        "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional design interpretation: NC Extension describes slow rhizome expansion.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281166",
+        "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+      ]
+    }
+  },
+  {
     "id": "lindera-benzoin",
     "name": "Spicebush",
     "scientific": "Lindera benzoin",
@@ -7361,6 +8504,109 @@
     "spreading": {
       "rank": null,
       "basis": "Review pending; habit does not establish rate of spread.",
+      "sources": []
+    }
+  },
+  {
+    "id": "hibiscus-moscheutos",
+    "name": "Swamp rose mallow",
+    "scientific": "Hibiscus moscheutos",
+    "group": "Structure",
+    "role": "Large summer wetland accent",
+    "layer": "Tall herbaceous",
+    "bloom": "Jul\u2013Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up score verified",
+    "habit": "Woody-based herbaceous perennial with multiple upright stems",
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=282590",
+      "https://plants.ces.ncsu.edu/plants/muenchhusia-moscheutos/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Needs steady moisture, organic matter and airflow. NC Extension uses the alternate name Muenchhusia moscheutos; this catalog follows bplant and Missouri Botanical Garden.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=282590",
+        "https://plants.ces.ncsu.edu/plants/muenchhusia-moscheutos/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-13"
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Large summer wetland accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          7
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=282590"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
+      "photos": [],
+      "notes": [
+        "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
+        "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
+      ]
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design interpretation: Large flowering specimens work as individual accents.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=282590",
+        "https://plants.ces.ncsu.edu/plants/muenchhusia-moscheutos/"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Unrated: Vigorous vertical growth is documented; lateral spread rate is not established.",
       "sources": []
     }
   },
