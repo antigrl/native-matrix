@@ -223,6 +223,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/staphylea-trifolia/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Staphylea trifolia at Babler State Park (p. 16) and Rockwoods Reservation (p. 5). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -357,6 +368,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/corylus-americana/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Corylus americana at Babler State Park (p. 5). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -475,6 +496,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/carpinus-caroliniana/common-name/ironwood/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Carpinus caroliniana at Meramec State Park (p. 5, var. undetermined). Historical field/inventory evidence, not an individually verified voucher, current wild population or local provenance certification.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Meramec-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -738,6 +769,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Platanus occidentalis at Babler State Park (p. 13) and Rockwoods Reservation (p. 4). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -852,6 +894,17 @@
         "sources": [
           "https://www.m.illinoiswildflowers.info/prairie/plantx/aromatic_asterx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Symphyotrichum oblongifolium at Babler State Park (p. 16) and Rockwoods Reservation (p. 5). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -996,6 +1049,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/bigblue.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Andropogon gerardii at Rockwoods Reservation (p. 1, var. undetermined). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -1145,6 +1208,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/actaea-racemosa/common-name/black-snakeroot/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 1) lists Actaea racemosa. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -1279,6 +1352,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/common-name/nyssa/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Nyssa sylvatica at Meramec State Park (p. 14). Historical field/inventory evidence, not an individually verified voucher, current wild population or local provenance certification.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Meramec-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -1407,6 +1490,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/sanguinaria-canadensis/common-name/bloodroot/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Sanguinaria canadensis at Babler State Park (p. 15). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -1812,6 +1905,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/verbena-hastata/common-name/swamp-verbena/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Verbena hastata at Babler State Park (p. 18). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -1923,6 +2026,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/symphyotrichum-cordifolium/common-name/heart-leaved-aster/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Symphyotrichum cordifolium at Babler State Park (p. 16). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2069,6 +2182,17 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/bottlebrush.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Elymus hystrix at Babler State Park (p. 6) and Rockwoods Reservation (p. 2). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2200,6 +2324,16 @@
           "https://foamadison.org/plant-info-sheets/carex-eburnea-bristleleaf-sedge/",
           "https://grownative.org/native_plants/cedar-sedge/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Carex eburnea at Meramec State Park (p. 4). Historical field/inventory evidence, not an individually verified voucher, current wild population or local provenance certification.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Meramec-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2333,6 +2467,17 @@
         "sources": [
           "https://repository.si.edu/bitstreams/e16b1ca0-1cb2-4651-8968-de7ea776ce23/download#page=19"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Phegopteris hexagonoptera at Babler State Park (p. 12) and Rockwoods Reservation (p. 4). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2458,6 +2603,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/quercus-macrocarpa/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Quercus macrocarpa at Babler State Park (p. 14). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2576,6 +2731,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Asclepias tuberosa at Babler State Park (p. 3, ssp. interior). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2703,6 +2868,16 @@
         "sources": [
           "https://kansas-forest-service-3749.myshopify.com/products/button-bush"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Cephalanthus occidentalis at Babler State Park (p. 4). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2839,6 +3014,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/canada_rye.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Elymus canadensis at Babler State Park (p. 6, var. canadensis). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -2956,6 +3141,16 @@
         "sources": [
           "https://home.illinoiswildflowers.info/wetland/plants/cardinal.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 11) lists Lobelia cardinalis. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=11",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -3093,6 +3288,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/woodland/plants/cel_poppy.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Stylophorum diphyllum at Rockwoods Reservation (p. 5). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -3206,6 +3411,17 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/christmas_fern.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Polystichum acrostichoides at Babler State Park (p. 13) and Rockwoods Reservation (p. 4). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -3481,6 +3697,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/savanna/plants/cm_violet.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Viola sororia at Babler State Park (p. 18). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -3620,6 +3846,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/eupatorium-perfoliatum/common-name/thoroughwort/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Eupatorium perfoliatum at Babler State Park (p. 7, var. perfoliatum). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -3753,6 +3989,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/physocarpus-opulifolius/common-name/nine-bark/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Physocarpus opulifolius at Babler State Park (p. 12, var. intermedius). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -3764,9 +4010,11 @@
     },
     "spreading": {
       "rank": null,
-      "basis": "Reviewed, unrated: Missouri Department of Conservation describes thickets and arching branches but does not distinguish new plant recruitment from crown expansion or provide a rate.",
+      "basis": "Unrated: Missouri MDC describes a thicket-forming habit. Arkansas Native Plant Society reports no suckers and limited problematic reseeding, while National Park Service documentation of introduced Acadia populations describes vigorous seedling and sucker recruitment. Taxonomic and site differences preclude transferring a numerical rank to Missouri gardens.",
       "sources": [
-        "https://mdc.mo.gov/discover-nature/field-guide/ninebark"
+        "https://mdc.mo.gov/discover-nature/field-guide/ninebark",
+        "https://anps.org/know-your-natives-ninebark/",
+        "https://npshistory.com/publications/acad/nrr-2007-018.pdf#page=107"
       ]
     }
   },
@@ -3886,6 +4134,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/wetland/plants/sneezeweed.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 9) lists Helenium autumnale. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=9",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -4002,6 +4260,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Carex blanda at Babler State Park (p. 4). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -4149,6 +4417,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/prairie/plantx/compassx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 16) lists Silphium laciniatum. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -4275,6 +4553,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/veronicastrum-virginicum/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Veronicastrum virginicum at Babler State Park (p. 18). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -4419,6 +4707,17 @@
         "sources": [
           "https://home.illinoiswildflowers.info/prairie/plantx/cupplantx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Silphium perfoliatum at Babler State Park (p. 15) and Rockwoods Reservation (p. 5). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -4537,6 +4836,17 @@
         "sources": [
           "https://illinoiswildflowers.info/woodland/plants/am_dittany.html"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Cunila origanoides at Babler State Park (p. 6) and Rockwoods Reservation (p. 2). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -4665,6 +4975,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/common-name/service-tree/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Amelanchier arborea at Babler State Park (p. 2, var. arborea). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -4780,6 +5100,16 @@
         "sources": [
           "https://www.w.illinoiswildflowers.info/savanna/plants/dwn_skullcap.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Scutellaria incana at Babler State Park (p. 15). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -4919,6 +5249,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/dicentra-cucullaria/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Dicentra cucullaria at Babler State Park (p. 6). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -5167,6 +5507,16 @@
           "https://tnyards.utk.edu/carex-amphibola/",
           "https://ncwildflower.org/wp-content/uploads/Native-Plant-Booklet_Pages-format_7-24-24-for-WEB-1.pdf#page=33"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 4) lists Carex amphibola. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -5318,6 +5668,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/cercis-canadensis/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Cercis canadensis at Babler State Park (p. 5, var. canadensis) and Rockwoods Reservation (p. 2, var. canadensis). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -5424,6 +5785,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/star_sedge.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Carex radiata at Babler State Park (p. 4). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -5557,6 +5928,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Maianthemum racemosum at Babler State Park (p. 10, ssp. racemosum). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -5674,6 +6055,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/brfx_sedge.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Carex vulpinoidea at Meramec State Park (p. 5). Historical field/inventory evidence, not an individually verified voucher, current wild population or local provenance certification.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Meramec-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -5818,6 +6209,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/prairie/plantx/fx_penstemonx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Penstemon digitalis at Babler State Park (p. 12). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -6050,6 +6451,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/prairie/plantx/gld_alexanderx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Zizia aurea at Babler State Park (p. 19). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=19",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -6189,6 +6600,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/packera-aurea/common-name/butterweed/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Packera aurea at Babler State Park (p. 11). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -6577,6 +6998,16 @@
         "sources": [
           "https://ww.illinoiswildflowers.info/grasses/plants/gray_sedge.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 4) lists Carex grayi. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -6696,6 +7127,16 @@
         "sources": [
           "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Lobelia siphilitica at Babler State Park (p. 10). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7045,6 +7486,16 @@
         "sources": [
           "https://blog.illinoiswildflowers.info/woodland/plants/hairy_mint.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Blephilia hirsuta at Babler State Park (p. 3, var. hirsuta). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7193,9 +7644,12 @@
       "localOccurrence": {
         "status": "nearby",
         "location": "Franklin County, Missouri",
-        "note": "Missouri Botanical Garden Index Seminum lists accession XX-0-MO-2017-0408 collected 2014-10-07 in Franklin County. Collection context is not fully specified; this is county collection evidence, not current population or provenance certification.",
+        "note": "The Missouri Native Plant Society 2017 Shaw Nature Reserve field/inventory compilation (p. 7, as Eupatorium fistulosum) lists the species in Franklin County. Missouri Botanical Garden accession XX-0-MO-2017-0408 collected 2014-10-07 is coded non-wild origin; it does not independently support wild provenance. Historical site-list evidence only, not an individually verified voucher or current wild population.",
         "sources": [
-          "https://www.missouribotanicalgarden.org/Portals/0/Gardening/MBG%20Index%20Seminum%202017.pdf#page=4"
+          "https://www.missouribotanicalgarden.org/Portals/0/Gardening/MBG%20Index%20Seminum%202017.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf",
+          "https://www.missouribotanicalgarden.org/Portals/0/Gardening/MBG%20Index%20Seminum%202017.pdf#page=2"
         ],
         "checked": "2026-12-14"
       }
@@ -7460,6 +7914,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/common-name/indian-grass/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 17) lists Sorghastrum nutans. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=17",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7571,6 +8035,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Polemonium reptans at Babler State Park (p. 13). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7685,6 +8159,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/amorpha-canescens/common-name/false-indigo/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Amorpha canescens at Rockwoods Reservation (p. 1). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7805,6 +8289,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Schizachyrium scoparium at Rockwoods Reservation (p. 5, var. scoparium). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -7939,6 +8433,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/saururus-cernuus/common-name/lizards-tail/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 16) lists Saururus cernuus. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -8073,6 +8577,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/fragile_fern.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Cystopteris protrusa at Babler State Park (p. 6). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -8209,6 +8723,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/mshield_fern.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Jefferson County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Dryopteris marginalis at LaBarque Creek Conservation Area (p. 7). Historical field/inventory evidence, not an individually verified voucher, current wild population or local provenance certification.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/LaBarque-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -8468,6 +8992,16 @@
         "sources": [
           "https://lwww.illinoiswildflowers.info/prairie/plantx/ms_primrosex.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 12) lists Oenothera macrocarpa (ssp. macrocarpa). The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=12",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -8590,6 +9124,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/pycnanthemum-tenuifolium/common-name/narrow-leaf-mountain-mint/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Pycnanthemum tenuifolium at Babler State Park (p. 13). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -8722,6 +9266,16 @@
         "sources": [
           "https://illinoiswildflowers.info/prairie/plantx/ne_asterx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 18) lists Symphyotrichum novae-angliae. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -8867,6 +9421,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/common-name/new-jersey-tea/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Ceanothus americanus at Meramec State Park (p. 5). Historical field/inventory evidence, not an individually verified voucher, current wild population or local provenance certification.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Meramec-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -9000,6 +9564,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/common-name/northern-maidenhair/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Adiantum pedatum at Babler State Park (p. 1, var. pedatum) and Rockwoods Reservation (p. 1, var. pedatum). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -9117,6 +9692,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/common-name/northern-sea-oats/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Chasmanthium latifolium at Babler State Park (p. 5) and Rockwoods Reservation (p. 2). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -9248,6 +9834,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/physostegia-virginiana/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 14) lists Physostegia virginiana (var. undetermined). The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -9526,6 +10122,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/heliopsis-helianthoides/common-name/heliopsis/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Heliopsis helianthoides at Babler State Park (p. 8, var. scabra) and Rockwoods Reservation (p. 3, var. undetermined). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -9741,6 +10348,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/asimina-triloba/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Asimina triloba at Babler State Park (p. 3) and Rockwoods Reservation (p. 1). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -10264,6 +10882,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/pov_oatgrass.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Danthonia spicata at Babler State Park (p. 6). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -10371,6 +10999,16 @@
         "sources": [
           "https://illinoiswildflowers.info/prairie/plantx/pr_alumrootx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Heuchera richardsonii at Rockwoods Reservation (p. 3). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -10658,6 +11296,16 @@
         "sources": [
           "https://www.m.illinoiswildflowers.info/prairie/plantx/pr_coreopsisx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 5) lists Coreopsis palmata. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -10800,6 +11448,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/silphium-terebinthinaceum/common-name/prairie-rosinweed/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 16) lists Silphium terebinthinaceum. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -10906,6 +11564,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/pr_dropseed.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 17) lists Sporobolus heterolepis. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=17",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -11165,6 +11833,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/trillium-recurvatum/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Trillium recurvatum at Babler State Park (p. 17) and Rockwoods Reservation (p. 5). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -11323,6 +12002,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 7) lists Echinacea purpurea. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -11431,9 +12120,11 @@
       "localOccurrence": {
         "status": "origin-uncertain",
         "location": "Franklin County, Missouri",
-        "note": "Missouri Plants documents photographs at Shaw Nature Reserve in 2007 and 2013 but notes cultivation obscures the natural range. These photos alone do not establish wild local provenance.",
+        "note": "Missouri Plants documents photographs at Shaw Nature Reserve in 2007 and 2013 but notes cultivation obscures the natural range. These photos alone do not establish wild local provenance. A 2017 Shaw Nature Reserve checklist (p. 3, var. involucrata) also records it; the list does not resolve cultivation history.",
         "sources": [
-          "https://missouriplants.com/Callirhoe_involucrata_page.html"
+          "https://missouriplants.com/Callirhoe_involucrata_page.html",
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
         ],
         "checked": "2026-12-14"
       }
@@ -11559,6 +12250,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/dalea-purpurea/common-name/violet-dalea/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 6) lists Dalea purpurea (var. purpurea). The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -11708,6 +12409,16 @@
         "sources": [
           "https://www.m.illinoiswildflowers.info/prairie/plantx/rattlesnakex.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 7) lists Eryngium yuccifolium. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -11821,6 +12532,16 @@
         "sources": [
           "https://scnps.org/plants/carex-rosea/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Carex rosea at Babler State Park (p. 4). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -12063,6 +12784,16 @@
         "sources": [
           "https://illinoiswildflowers.info/trees/plants/sandbar_willow.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Salix interior at Babler State Park (p. 15). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -12199,6 +12930,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Onoclea sensibilis at Babler State Park (p. 11). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -12342,6 +13083,16 @@
         "sources": [
           "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=262&PlantTypeID=7"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Quercus imbricaria at Babler State Park (p. 14). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -12845,6 +13596,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/prairie/plantx/shw_goldenrodx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 17) lists Solidago speciosa (var. undetermined). The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=17",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -12978,6 +13739,17 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/so_grama.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Bouteloua curtipendula at Babler State Park (p. 3, var. curtipendula) and Rockwoods Reservation (p. 1, var. curtipendula). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -13112,6 +13884,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/acer-saccharinum/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Acer saccharinum at Babler State Park (p. 1). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -13244,6 +14026,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/polygonatum-biflorum/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Polygonatum biflorum at Babler State Park (p. 13, var. commutatum) and Rockwoods Reservation (p. 4, var. commutatum). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -13382,6 +14175,16 @@
         "sources": [
           "https://conditions.illinoiswildflowers.info/wetland/plants/blueflag.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 10) lists Iris virginica (var. shrevei). The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -13512,6 +14315,17 @@
         "sources": [
           "https://www.missouriplants.com/Lindera_benzoin_page.html"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Lindera benzoin at Babler State Park (p. 10) and Rockwoods Reservation (p. 3). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -13639,6 +14453,16 @@
         "sources": [
           "https://home.illinoiswildflowers.info/wetland/plants/sw_milkweed.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Asclepias incarnata at Babler State Park (p. 2, ssp. incarnata). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -13913,6 +14737,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/quercus-bicolor/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Quercus bicolor at Babler State Park (p. 14). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -14058,6 +14892,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/panicum-virgatum/common-name/panic-grasses/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Panicum virgatum at Meramec State Park (p. 15). Historical field/inventory evidence, not an individually verified voucher, current wild population or local provenance certification.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Meramec-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -14326,6 +15170,16 @@
         "sources": [
           "https://conditions.illinoiswildflowers.info/savanna/plants/virgin_bower.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Clematis virginiana at Babler State Park (p. 5). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -14463,6 +15317,16 @@
         "sources": [
           "https://illinoiswildflowers.info/woodland/plants/bluebells.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Mertensia virginica at Babler State Park (p. 10). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -14599,6 +15463,17 @@
         "sources": [
           "https://extension.umd.edu/resource/virginia-creeper"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Parthenocissus quinquefolia at Babler State Park (p. 11) and Rockwoods Reservation (p. 4). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -14734,6 +15609,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/hydrophyllum-virginianum/common-name/johns-cabbage/"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 9) lists Hydrophyllum virginianum (var. virginianum). The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=9",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -14869,6 +15754,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/grasses/plants/va_rye.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Elymus virginicus at Babler State Park (p. 6, var. undetermined). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -15001,6 +15896,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/woodland/plants/wh_troutlily.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Erythronium albidum at Babler State Park (p. 7). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -15155,6 +16060,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/prairie/plantx/wld_bergamotx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Monarda fistulosa at Babler State Park (p. 10, ssp. fistulosa). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     }
   },
@@ -15255,6 +16170,16 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/eastern-red-columnbine/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Aquilegia canadensis at Babler State Park (p. 2). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -15372,6 +16297,17 @@
         "sources": [
           "https://www.illinoiswildflowers.info/woodland/plants/wild_geranium.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Geranium maculatum at Babler State Park (p. 8) and Rockwoods Reservation (p. 3). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -15508,6 +16444,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/asarum-canadense/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Asarum canadense at Babler State Park (p. 2) and Rockwoods Reservation (p. 1). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -15652,6 +16599,16 @@
         "sources": [
           "https://illinoiswildflowers.info/prairie/plantx/wld_strawberryx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Fragaria virginiana at Babler State Park (p. 7). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -15771,6 +16728,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/verbesina-alternifolia/common-name/yellow-ironweed/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Verbesina alternifolia at Babler State Park (p. 18) and Rockwoods Reservation (p. 6). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -15886,6 +16854,16 @@
         "sources": [
           "https://lwww.illinoiswildflowers.info/prairie/plantx/wd_betonyx.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri",
+        "note": "Missouri Native Plant Society Shaw Nature Reserve species compilation (2017, p. 13) lists Pedicularis canadensis. The underlying field/inventory records are historical and may include managed or restored habitats; not an individually verified voucher, current wild population or local seed provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -16005,6 +16983,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/phlox-divaricata/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Phlox divaricata at Babler State Park (p. 12, ssp. laphamii) and Rockwoods Reservation (p. 4, ssp. laphamii). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -16389,6 +17378,17 @@
         "sources": [
           "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/passion-flower/"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Passiflora lutea at Babler State Park (p. 12, var. glabriflora) and Rockwoods Reservation (p. 4, var. glabriflora). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -16502,6 +17502,17 @@
         "sources": [
           "https://www.illinoiswildflowers.info/savanna/plants/yl_pimpernel.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Taenidia integerrima at Babler State Park (p. 16) and Rockwoods Reservation (p. 5). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {
@@ -16614,6 +17625,16 @@
         "sources": [
           "https://www.illinoiswildflowers.info/woodland/plants/zz_goldenrod.htm"
         ]
+      },
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri",
+        "note": "Missouri Native Plant Society 2017 compilation lists Solidago flexicaulis at Babler State Park (p. 16). The list incorporates field observations and inventory data; not an individually verified voucher or current population. Infraspecific entries support the broader species only.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
       }
     },
     "grouping": {

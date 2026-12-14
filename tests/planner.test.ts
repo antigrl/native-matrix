@@ -157,9 +157,9 @@ test('Neighbor height screen uses documented size ranges and full-sun-only evide
 test('County evidence has explicit scope and does not promote unmatched regional records',()=>{
  const get=(n:string)=>plants.find(p=>p.scientific===n)!;
  const blue=get('Amsonia illustris'),coneflower=get('Echinacea simulata'),smoke=get('Geum triflorum');
- assert.equal(plants.filter(p=>p.research.localOccurrence).length,13);
- assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'st-louis')).length,2);
- assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'nearby')).length,6);
+ assert.equal(plants.filter(p=>p.research.localOccurrence).length,112);
+ assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'st-louis')).length,73);
+ assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'nearby')).length,34);
  assert.equal(localOccurrenceStatus(blue),'st-louis');assert.equal(regionStatus(blue),'not-in-list');
  assert.equal(localOccurrenceStatus(coneflower),'nearby');assert.equal(localOccurrenceStatus(smoke),'origin-uncertain');
  assert.ok(!regionListed(coneflower));assert.ok(matchesLocalOccurrence(blue,'all'));
@@ -168,4 +168,20 @@ test('County evidence has explicit scope and does not promote unmatched regional
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
  assert.equal(plants.filter(p=>p.research.photos.length).length,16);
  assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),17);
+});
+
+test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
+ const get=(name:string)=>plants.find(p=>p.scientific===name)!;
+ const checklist=plants.filter(p=>p.research.localOccurrence?.note.startsWith('Missouri Native Plant Society'));
+ assert.equal(checklist.length,99);
+ for(const plant of checklist){
+  assert.ok(plant.research.localOccurrence!.note.includes('not an individually verified voucher'));
+  assert.ok(plant.research.localOccurrence!.sources.some(u=>u.includes('Plant-List-Sources-1.pdf')));
+  assert.ok(plant.research.localOccurrence!.sources.some(u=>/#page=\d+$/.test(u)));
+ }
+ const joe=get('Eutrochium fistulosum');
+ assert.equal(localOccurrenceStatus(joe),'nearby');
+ assert.ok(joe.research.localOccurrence!.note.includes('non-wild origin'));
+ assert.equal(localOccurrenceStatus(get('Callirhoe involucrata')),'origin-uncertain');
+ assert.equal(plants.filter(p=>regionListed(p)).length,119);
 });
