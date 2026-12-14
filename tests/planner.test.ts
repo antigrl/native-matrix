@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, exportPlan, type Plant } from '../src/lib/planner.ts';
+import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesGrouping, matchesSpread, matchesSite, soilMatches, soilTextures, drainageMatches, normalize, selectPlants, exportPlan, type Plant } from '../src/lib/planner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
@@ -40,4 +40,22 @@ test('Prairie batch has nine distinct regionally listed profiles and legacy rati
  for(const name of names){const p=plants.find(p=>p.scientific===name)!;assert.ok(p,name);assert.ok(p.research.regions.some(r=>r.status==='listed-native'));assert.equal(p.published,null);assert.ok(p.research.dimensionsFt);assert.ok(p.grouping.rank!==null);}
  const csv=exportPlan(plants,generate(plants,defaults),defaults);
  assert.ok(csv.includes('Grouping estimate')&&csv.includes('Spreading estimate')&&csv.includes('Legacy rating'));
+});
+
+test('Wetland batch adds twelve regionally listed, researched species with explicit drainage',()=>{
+ const names=['Caltha palustris','Eupatorium perfoliatum','Eutrochium fistulosum','Helenium autumnale','Hibiscus moscheutos','Iris virginica','Physostegia virginiana','Saururus cernuus','Verbena hastata','Veronicastrum virginicum','Symphyotrichum novae-angliae','Silphium perfoliatum'];
+ for(const name of names){const p=plants.find(p=>p.scientific===name)!;assert.ok(p,name);assert.ok(p.research.regions.some(r=>r.status==='listed-native'));assert.ok(p.soilProfile.drainage.length&&p.research.dimensionsFt&&p.grouping.rank!==null);assert.equal(p.published,null)}
+});
+test('Drainage filter distinguishes moist soil from standing water, preserves legacy defaults and controls generation',()=>{
+ const get=(name:string)=>plants.find(p=>p.scientific===name)!;
+ const aster=get('Symphyotrichum novae-angliae'),iris=get('Iris virginica'),lizard=get('Saururus cernuus');
+ assert.ok(drainageMatches(aster,'Moist'));assert.ok(!drainageMatches(aster,'Frequent Standing Water'));
+ assert.ok(drainageMatches(iris,'Frequent Standing Water'));assert.ok(drainageMatches(lizard,'Frequent Standing Water'));
+ assert.equal(normalize({...defaults,drainage:undefined!}).drainage,'any');
+ const wet={...defaults,soil:'w' as const,maxSpread:0,drainage:'Frequent Standing Water' as const};
+ const mix=generate(plants,wet);assert.ok(mix.length>0);assert.ok(mix.every(x=>matchesSite(plants.find(p=>p.id===x.id)!,wet)));
+ assert.ok(selectPlants([iris,lizard],{...wet,drainage:'any'}).length===0);
+ assert.ok(selectPlants([iris,lizard],wet).length>0);
+ assert.equal(selectPlants([iris,lizard],{...wet,drainage:'Occasionally Wet'}).length,0);
+ assert.ok(exportPlan(plants,mix,wet).includes('"Drainage / water","Frequent Standing Water"'));
 });
