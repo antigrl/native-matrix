@@ -5076,7 +5076,17 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/zizia-aurea/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Dense coarse fibrous roots",
+        "designNote": "Allow for local vegetative expansion where rhizomes occur; no quantitative depth or competition rating established.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/gld_alexanderx.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -6397,7 +6407,17 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/polemonium-reptans/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Short upright crown with numerous fibrous roots",
+        "designNote": "Allow for local vegetative expansion where rhizomes occur; no quantitative depth or competition rating established.",
+        "sources": [
+          "https://home.illinoiswildflowers.info/woodland/plants/jacob_ladder.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -9704,7 +9724,18 @@
       "growingResources": [
         "https://grownative.org/native_plants/purple-coneflower/",
         "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and short rhizomes; small colonies possible",
+        "designNote": "Allow for local vegetative expansion where rhizomes occur; no quantitative depth or competition rating established.",
+        "sources": [
+          "https://www.m.illinoiswildflowers.info/prairie/plantx/pur_coneflowerx.htm"
+        ]
+      }
     }
   },
   {
@@ -10591,7 +10622,20 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Imperial moth",
+          "Horace’s duskywing",
+          "Juvenal’s duskywing"
+        ],
+        "benefits": [
+          "Acorns feed birds and mammals"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-imbricaria/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -12428,15 +12472,28 @@
         "Use a dedicated support or controlled groundcover area, not wood siding or vulnerable structures. Prune to contain."
       ],
       "seasonalProfile": {
-        "foliage": null,
+        "foliage": "Deciduous",
         "dormancy": null,
         "winter": null,
-        "sources": []
+        "fallColor": "Red, strongest in sunny locations",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+        ]
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287536"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar for bees",
+          "Fruit for songbirds and mammals"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
@@ -12995,7 +13052,18 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/canadian-columbine/"
-      ]
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots with occasional rhizomes",
+        "designNote": "Allow for local vegetative expansion where rhizomes occur; no quantitative depth or competition rating established.",
+        "sources": [
+          "https://www.illinoiswildflowers.info/woodland/plants/wild_columbine.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -13960,7 +14028,20 @@
       },
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/passion-flower/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Gulf fritillary",
+          "Variegated fritillary",
+          "Zebra heliconian"
+        ],
+        "benefits": [
+          "Pollen for specialist passionflower bee (Anthemurgus passiflorae); regional insect occurrence varies"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/passiflora-lutea/common-name/eastern-yellow-passionflower/"
+        ]
+      }
     },
     "grouping": {
       "rank": null,
