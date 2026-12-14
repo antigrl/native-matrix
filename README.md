@@ -110,3 +110,14 @@ Added twelve species, bringing the collection to **113 profiles (103 listed nati
 - Grouping and spreading estimates remain independent and provisional; four new spreading estimates are intentionally unknown (42 spread and 25 grouping estimates pending across the collection). Vigorous spreading is not a claim of invasiveness.
 
 Next: ferns, additional shaded and woodland plants, remaining regional evidence, root/compatibility and trait research, and separately licensed photos. Hydrology-aware spatial layout and bank-stability modeling remain future work.
+
+### Round 2 — sixth research batch: ferns and woodland perennials
+
+Added sixteen species (nine ferns and seven flowering woodland perennials), bringing the library to **129 profiles (119 regionally listed native in EPA 72; 10 pending)**. New ferns: northern maidenhair, marginal wood, Goldie's wood, ostrich, sensitive, cinnamon, American royal, broad beech, and lowland fragile fern. New flowering perennials: wild ginger, black cohosh, woodland stonecrop, celandine poppy, false Solomon's seal, smooth Solomon's seal, Virginia waterleaf. All use the exact scientific name in bplant's regional list; horticultural sources sometimes use alternate accepted names and different taxonomic treatments, noted in the profiles. Goldie's wood fern and ostrich fern merit county-level range checks before restoration in the St. Louis area. Dimensions and soil conditions are sourced and spacing remains an estimate.
+
+- Ferns now have a distinct functional role and documented evergreen or deciduous habit. The existing Christmas fern was tagged without changing its original legacy rating. There are ten ferns overall, two evergreen.
+- Library role filters include Fern and Evergreen fern; flowering filters distinguish non-flowering ferns from a flowering species for which the months are not documented. The seasonal grid shows a text foliage-habit row for ferns instead of implying that they have missing flowers; no foliage-active months or spore dates are invented. CSV includes the foliage habit and functional roles.
+- Ostrich fern, sensitive fern and American royal fern join the persistent-moisture specialist group, requiring explicit consistently moist or standing-water conditions for auto-selection. Actual preferences and limitations are in the profiles.
+- Natural grouping and expansion are independently estimated; four new spreading estimates remain unverified (46 spread and 25 grouping estimates unknown overall). No new photographs were verified, and the existing 11 licensed photographs are retained.
+
+Next: remaining regional and taxonomic verification, root and competitive behavior research, propagation and licensed photography. Detailed spatial placement and realistic foliage-season models remain future work.
