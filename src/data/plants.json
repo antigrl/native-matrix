@@ -2499,7 +2499,26 @@
       "growingResources": [
         "https://plants.ces.ncsu.edu/plants/lobelia-cardinalis/",
         "https://grownative.org/native_plants/cardinal-flower/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Hummingbird pollination; also visited by long-tongued bees"
+        ],
+        "sources": [
+          "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+        ]
+      },
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Illinois Wildflowers describes a taproot.",
+        "designNote": "Maintain reliable soil moisture; root morphology does not establish flood scour resistance.",
+        "sources": [
+          "https://home.illinoiswildflowers.info/wetland/plants/cardinal.htm"
+        ]
+      }
     },
     "grouping": {
       "rank": 2,
@@ -3537,7 +3556,19 @@
       },
       "growingResources": [
         "https://grownative.org/native_plants/compass-plant/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Prairie cicada (root feeding)",
+          "Antistrophus rufus and A. minor (stem gall wasps)"
+        ],
+        "benefits": [
+          "Pollen and nectar for long-tongued bees"
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/compassx.htm"
+        ]
+      }
     }
   },
   {
@@ -5152,6 +5183,19 @@
         "sources": [
           "https://www.illinoiswildflowers.info/prairie/plantx/gld_alexanderx.htm"
         ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Black swallowtail",
+          "Ozark swallowtail"
+        ],
+        "benefits": [
+          "Specialist bee Andrena ziziae",
+          "Accessible spring nectar for small bees and flies"
+        ],
+        "sources": [
+          "https://www.illinoiswildflowers.info/prairie/plantx/gld_alexanderx.htm"
+        ]
       }
     },
     "grouping": {
@@ -5731,7 +5775,16 @@
       "growingResources": [
         "https://grownative.org/native_plants/blue-lobelia/",
         "https://plants.ces.ncsu.edu/plants/lobelia-siphilitica/common-name/great-blue-lobelia/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers visited by long- and short-tongued bees"
+        ],
+        "sources": [
+          "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+        ]
+      }
     },
     "grouping": {
       "rank": 3,
@@ -9117,7 +9170,18 @@
       },
       "growingResources": [
         "https://grownative.org/native_plants/prairie-blazing-star/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Glorious flower moth"
+        ],
+        "benefits": [
+          "Nectar for butterflies and long-tongued bees"
+        ],
+        "sources": [
+          "https://www.m.illinoiswildflowers.info/prairie/plantx/pr_blazingstarx.htm"
+        ]
+      }
     }
   },
   {
@@ -10158,14 +10222,27 @@
       },
       "seasonalProfile": {
         "foliage": null,
-        "dormancy": null,
+        "dormancy": "Flowering shoot dies back after bloom; basal offsets develop.",
         "winter": null,
-        "sources": []
+        "sources": [
+          "https://www.m.illinoiswildflowers.info/prairie/plantx/rattlesnakex.htm"
+        ]
       },
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Eryngium+yuccifolium&isprofile=1&taxonid=276023",
         "https://grownative.org/native_plants/rattlesnake-master/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Rattlesnake master borer moth"
+        ],
+        "benefits": [
+          "Nectar for diverse insects"
+        ],
+        "sources": [
+          "https://www.m.illinoiswildflowers.info/prairie/plantx/rattlesnakex.htm"
+        ]
+      }
     }
   },
   {
@@ -13089,7 +13166,20 @@
       },
       "growingResources": [
         "https://grownative.org/native_plants/wild-bergamot/"
-      ]
+      ],
+      "wildlifeProfile": {
+        "hosts": [
+          "Hermit sphinx",
+          "Gray marvel moth"
+        ],
+        "benefits": [
+          "Dufourea monardae specializes on Monarda flowers",
+          "Nectar for hummingbirds and long-tongued insects"
+        ],
+        "sources": [
+          "https://conditions.illinoiswildflowers.info/prairie/plantx/wld_bergamotx.htm"
+        ]
+      }
     }
   },
   {
