@@ -25380,5 +25380,1050 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "asclepias-purpurascens",
+    "name": "Purple milkweed",
+    "scientific": "Asclepias purpurascens",
+    "group": "Seasonal",
+    "role": "Monarch host for woodland openings and prairies",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Rhizomatous perennial with windborne seed",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/",
+      "https://mdc.mo.gov/discover-nature/field-guide/purple-milkweed"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/",
+        "https://mdc.mo.gov/discover-nature/field-guide/purple-milkweed"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Rhizomatous perennial with windborne seed",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/",
+        "https://mdc.mo.gov/discover-nature/field-guide/purple-milkweed"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Average",
+      "notes": "Use nursery-propagated stock, never collect uncommon wild plants. Monitor spreading and keep milky sap away from eyes and skin; do not ingest.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/",
+        "https://mdc.mo.gov/discover-nature/field-guide/purple-milkweed"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific species found in the native-only Interior River Valleys and Hills list. Independent county checklist also documents occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Monarch host for woodland openings and prairies"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from published mature width; adjust for site and desired density.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Purple_Milkweed_-_Flickr_-_treegrow.jpg/960px-Purple_Milkweed_-_Flickr_-_treegrow.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Purple_Milkweed_-_Flickr_-_treegrow.jpg",
+          "author": "Katja Schulz",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Purple milkweed in flower"
+        }
+      ],
+      "notes": [
+        "Use nursery-propagated stock, never collect uncommon wild plants. Monitor spreading and keep milky sap away from eyes and skin; do not ingest.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomes and seed enable spread.",
+        "designNote": "Use nursery-propagated stock, never collect uncommon wild plants. Monitor spreading and keep milky sap away from eyes and skin; do not ingest.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/",
+          "https://mdc.mo.gov/discover-nature/field-guide/purple-milkweed"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Monarch butterfly"
+        ],
+        "benefits": [
+          "Nectar for butterflies, bees and moths"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/",
+          "https://mdc.mo.gov/discover-nature/field-guide/purple-milkweed"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/",
+          "https://mdc.mo.gov/discover-nature/field-guide/purple-milkweed"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-purpurascens/",
+        "https://mdc.mo.gov/discover-nature/field-guide/purple-milkweed"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Asclepias purpurascens at Babler State Park (p. 2) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "asclepias-viridiflora",
+    "name": "Green comet milkweed",
+    "scientific": "Asclepias viridiflora",
+    "group": "Seasonal",
+    "role": "Dry prairie and glade monarch host",
+    "bloom": "May–Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Mostly solitary taprooted perennial",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/",
+      "https://www.missouriplants.com/Asclepias_viridiflora_page.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/",
+        "https://www.missouriplants.com/Asclepias_viridiflora_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Mostly solitary taprooted perennial",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/",
+        "https://www.missouriplants.com/Asclepias_viridiflora_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand",
+        "Rocky / gravelly",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Low tolerated",
+      "notes": "Provide well-drained dry soil and low competition. Unlike green-flowered milkweed (Asclepias viridis), this species is green comet milkweed. Milky sap irritates skin; do not ingest.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/",
+        "https://www.missouriplants.com/Asclepias_viridiflora_page.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific species found in the native-only Interior River Valleys and Hills list. Independent county checklist also documents occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Dry prairie and glade monarch host"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from published mature width; adjust for site and desired density.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Asclepias_viridiflora_-_Green_Comet_Milkweed.jpg/960px-Asclepias_viridiflora_-_Green_Comet_Milkweed.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asclepias_viridiflora_-_Green_Comet_Milkweed.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Green comet milkweed in flower"
+        }
+      ],
+      "notes": [
+        "Provide well-drained dry soil and low competition. Unlike green-flowered milkweed (Asclepias viridis), this species is green comet milkweed. Milky sap irritates skin; do not ingest.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Large central taproot; typically solitary rather than colonial.",
+        "designNote": "Provide well-drained dry soil and low competition. Unlike green-flowered milkweed (Asclepias viridis), this species is green comet milkweed. Milky sap irritates skin; do not ingest.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/",
+          "https://www.missouriplants.com/Asclepias_viridiflora_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Monarch butterfly"
+        ],
+        "benefits": [
+          "Nectar resources for pollinating insects"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/",
+          "https://www.missouriplants.com/Asclepias_viridiflora_page.html"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/",
+          "https://www.missouriplants.com/Asclepias_viridiflora_page.html"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/",
+        "https://www.missouriplants.com/Asclepias_viridiflora_page.html"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Asclepias viridiflora at Babler State Park (p. 3) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "cirsium-discolor",
+    "name": "Field thistle",
+    "scientific": "Cirsium discolor",
+    "group": "Structure",
+    "role": "Tall late-season pollinator biennial",
+    "bloom": "Jul–Nov",
+    "months": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Biennial or short-lived perennial; rosette then tall flowering stems",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/cirsium-discolor/",
+      "https://www.missouriplants.com/Cirsium_discolor_page.html",
+      "https://mdc.mo.gov/discover-nature/field-guide/tall-thistle"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cirsium-discolor/",
+        "https://www.missouriplants.com/Cirsium_discolor_page.html",
+        "https://mdc.mo.gov/discover-nature/field-guide/tall-thistle"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Biennial or short-lived perennial; rosette then tall flowering stems",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cirsium-discolor/",
+        "https://www.missouriplants.com/Cirsium_discolor_page.html",
+        "https://mdc.mo.gov/discover-nature/field-guide/tall-thistle"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Native thistle, not invasive bull thistle. Spiny leaves make it unsuitable beside paths and play spaces. Usually dies after flowering; allow some seedlings for persistence.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cirsium-discolor/",
+        "https://www.missouriplants.com/Cirsium_discolor_page.html",
+        "https://mdc.mo.gov/discover-nature/field-guide/tall-thistle"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific species found in the native-only Interior River Valleys and Hills list. Independent county checklist also documents occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall late-season pollinator biennial",
+        "Biennial / short-lived"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          10
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/cirsium-discolor/"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from published mature width; adjust for site and desired density.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Field_Thistle_%289567920302%29.jpg/960px-Field_Thistle_%289567920302%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Field_Thistle_(9567920302).jpg",
+          "author": "Heath Cajandig",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Field thistle in flower"
+        }
+      ],
+      "notes": [
+        "Native thistle, not invasive bull thistle. Spiny leaves make it unsuitable beside paths and play spaces. Usually dies after flowering; allow some seedlings for persistence.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Fibrous"
+        ],
+        "description": "Deep taproot and secondary fibrous roots.",
+        "designNote": "Native thistle, not invasive bull thistle. Spiny leaves make it unsuitable beside paths and play spaces. Usually dies after flowering; allow some seedlings for persistence.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cirsium-discolor/",
+          "https://www.missouriplants.com/Cirsium_discolor_page.html",
+          "https://mdc.mo.gov/discover-nature/field-guide/tall-thistle"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar for bees, butterflies and other insects",
+          "Dead hollow stems can support nesting bees"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cirsium-discolor/",
+          "https://www.missouriplants.com/Cirsium_discolor_page.html",
+          "https://mdc.mo.gov/discover-nature/field-guide/tall-thistle"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Nov flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cirsium-discolor/",
+          "https://www.missouriplants.com/Cirsium_discolor_page.html",
+          "https://mdc.mo.gov/discover-nature/field-guide/tall-thistle"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/cirsium-discolor/",
+        "https://www.missouriplants.com/Cirsium_discolor_page.html",
+        "https://mdc.mo.gov/discover-nature/field-guide/tall-thistle"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Cirsium discolor at Babler State Park (p. 5) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "arisaema-dracontium",
+    "name": "Green dragon",
+    "scientific": "Arisaema dracontium",
+    "group": "Seasonal",
+    "role": "Moist woodland spring ephemeral",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Corm-forming spring perennial with late-summer dormancy",
+    "layer": "Mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/arisaema-dracontium/",
+      "https://mdc.mo.gov/discover-nature/field-guide/green-dragon",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/arisaema-dracontium/",
+        "https://mdc.mo.gov/discover-nature/field-guide/green-dragon",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Corm-forming spring perennial with late-summer dormancy",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/arisaema-dracontium/",
+        "https://mdc.mo.gov/discover-nature/field-guide/green-dragon",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Pair with ferns and other shade plants that fill in after dormancy. Avoid heavy clay. All parts should not be eaten; calcium oxalate crystals irritate tissues. Obtain only nursery-propagated plants.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/arisaema-dracontium/",
+        "https://mdc.mo.gov/discover-nature/field-guide/green-dragon",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific species found in the native-only Interior River Valleys and Hills list. Independent county checklist also documents occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Moist woodland spring ephemeral",
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from published mature width; adjust for site and desired density.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Arisaema_dracontium_-_Green_Dragon.jpg/960px-Arisaema_dracontium_-_Green_Dragon.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Arisaema_dracontium_-_Green_Dragon.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Green dragon in flower"
+        }
+      ],
+      "notes": [
+        "Pair with ferns and other shade plants that fill in after dormancy. Avoid heavy clay. All parts should not be eaten; calcium oxalate crystals irritate tissues. Obtain only nursery-propagated plants.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Underground corm stores reserves through dormancy.",
+        "designNote": "Pair with ferns and other shade plants that fill in after dormancy. Avoid heavy clay. All parts should not be eaten; calcium oxalate crystals irritate tissues. Obtain only nursery-propagated plants.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/arisaema-dracontium/",
+          "https://mdc.mo.gov/discover-nature/field-guide/green-dragon",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Red fruits are eaten by birds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/arisaema-dracontium/",
+          "https://mdc.mo.gov/discover-nature/field-guide/green-dragon",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": "Summer dormancy",
+        "winter": null,
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/arisaema-dracontium/",
+          "https://mdc.mo.gov/discover-nature/field-guide/green-dragon",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/arisaema-dracontium/",
+        "https://mdc.mo.gov/discover-nature/field-guide/green-dragon",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j390"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Arisaema dracontium at Babler State Park (p. 2) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "delphinium-tricorne",
+    "name": "Dwarf larkspur",
+    "scientific": "Delphinium tricorne",
+    "group": "Seasonal",
+    "role": "Spring woodland ephemeral",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Short spring-flowering perennial with thickened tuberous roots",
+    "layer": "Low herbaceous",
+    "light": [
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/delphinium-tricorne/",
+      "https://mdc.mo.gov/discover-nature/field-guide/dwarf-larkspur",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189",
+      "https://missouriplants.com/Delphinium_tricorne_page.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/delphinium-tricorne/",
+        "https://mdc.mo.gov/discover-nature/field-guide/dwarf-larkspur",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189",
+        "https://missouriplants.com/Delphinium_tricorne_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Short spring-flowering perennial with thickened tuberous roots",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/delphinium-tricorne/",
+        "https://mdc.mo.gov/discover-nature/field-guide/dwarf-larkspur",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189",
+        "https://missouriplants.com/Delphinium_tricorne_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Highly toxic if ingested, including to livestock. Do not grow near children’s play areas or grazing animals. Pair with later-emerging shade plants. Missouri bloom period follows MDC rather than the conflicting NC State description.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/delphinium-tricorne/",
+        "https://mdc.mo.gov/discover-nature/field-guide/dwarf-larkspur",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189",
+        "https://missouriplants.com/Delphinium_tricorne_page.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific species found in the native-only Interior River Valleys and Hills list. Independent county checklist also documents occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring woodland ephemeral",
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          0.75,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189"
+      },
+      "spacingFt": [
+        0.75,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from published mature width; adjust for site and desired density.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Delphinium_tricorne_Kentucky.jpg/960px-Delphinium_tricorne_Kentucky.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Delphinium_tricorne_Kentucky.jpg",
+          "author": "Mason Brock (Masebrock)",
+          "license": "Public domain",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "alt": "Dwarf larkspur in flower"
+        }
+      ],
+      "notes": [
+        "Highly toxic if ingested, including to livestock. Do not grow near children’s play areas or grazing animals. Pair with later-emerging shade plants. Missouri bloom period follows MDC rather than the conflicting NC State description.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Thickened, often tuberous roots.",
+        "designNote": "Highly toxic if ingested, including to livestock. Do not grow near children’s play areas or grazing animals. Pair with later-emerging shade plants. Missouri bloom period follows MDC rather than the conflicting NC State description.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/delphinium-tricorne/",
+          "https://mdc.mo.gov/discover-nature/field-guide/dwarf-larkspur",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189",
+          "https://missouriplants.com/Delphinium_tricorne_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Bumblebees visit flowers"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/delphinium-tricorne/",
+          "https://mdc.mo.gov/discover-nature/field-guide/dwarf-larkspur",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189",
+          "https://missouriplants.com/Delphinium_tricorne_page.html"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": "Summer dormancy after spring flowering",
+        "winter": null,
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/delphinium-tricorne/",
+          "https://mdc.mo.gov/discover-nature/field-guide/dwarf-larkspur",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189",
+          "https://missouriplants.com/Delphinium_tricorne_page.html"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/delphinium-tricorne/",
+        "https://mdc.mo.gov/discover-nature/field-guide/dwarf-larkspur",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286189",
+        "https://missouriplants.com/Delphinium_tricorne_page.html"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Delphinium tricorne at Babler State Park (p. 6) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "chamaecrista-fasciculata",
+    "name": "Showy partridge pea",
+    "scientific": "Chamaecrista fasciculata",
+    "group": "Seasonal",
+    "role": "Annual native legume for sunny naturalizing sites",
+    "bloom": "Jul–Oct",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Annual; can self-seed vigorously",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/",
+      "https://mdc.mo.gov/discover-nature/field-guide/showy-partridge-pea",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578",
+      "https://research.fs.usda.gov/feis/species-reviews/chafas"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/showy-partridge-pea",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578",
+        "https://research.fs.usda.gov/feis/species-reviews/chafas"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Annual; can self-seed vigorously",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/showy-partridge-pea",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578",
+        "https://research.fs.usda.gov/feis/species-reviews/chafas"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Low tolerated",
+      "notes": "Annual rather than persistent perennial. Use in gaps and early establishment; it may reseed heavily and decline as perennial cover closes. Allow some seedpods to mature for continued presence.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/showy-partridge-pea",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578",
+        "https://research.fs.usda.gov/feis/species-reviews/chafas"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific species found in the native-only Interior River Valleys and Hills list. Independent county checklist also documents occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Annual native legume for sunny naturalizing sites",
+        "Annual"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from published mature width; adjust for site and desired density.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chamaecrista_fasciculata_-_Partridge_Pea.jpg/960px-Chamaecrista_fasciculata_-_Partridge_Pea.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Chamaecrista_fasciculata_-_Partridge_Pea.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Showy partridge pea in flower"
+        }
+      ],
+      "notes": [
+        "Annual rather than persistent perennial. Use in gaps and early establishment; it may reseed heavily and decline as perennial cover closes. Allow some seedpods to mature for continued presence.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Fibrous"
+        ],
+        "description": "Taproot and fibrous secondary roots.",
+        "designNote": "Annual rather than persistent perennial. Use in gaps and early establishment; it may reseed heavily and decline as perennial cover closes. Allow some seedpods to mature for continued presence.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/showy-partridge-pea",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578",
+          "https://research.fs.usda.gov/feis/species-reviews/chafas"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Cloudless sulphur",
+          "Little yellow",
+          "Sleepy orange"
+        ],
+        "benefits": [
+          "Bees collect pollen; seed supports quail and other birds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/showy-partridge-pea",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578",
+          "https://research.fs.usda.gov/feis/species-reviews/chafas"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/showy-partridge-pea",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578",
+          "https://research.fs.usda.gov/feis/species-reviews/chafas"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/showy-partridge-pea",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280578",
+        "https://research.fs.usda.gov/feis/species-reviews/chafas"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Chamaecrista fasciculata at Babler State Park (p. 5) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
