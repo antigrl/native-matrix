@@ -301,7 +301,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous shrub; suckers to form colonies",
     "layer": "Shrub",
     "light": [
@@ -755,7 +755,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deciduous clumps with upright fertile fronds",
     "sources": [
       "https://plants.ces.ncsu.edu/plants/osmunda-spectabilis/",
@@ -1025,9 +1025,9 @@
       10,
       11
     ],
-    "rank": 2,
-    "published": "2",
-    "evidence": "Published example",
+    "rank": 3,
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Branching mound",
     "layer": "Seasonal",
     "light": [
@@ -1039,7 +1039,8 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/aromatic-aster/",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      "https://www.omahaplants.org/plant/symphyotrichum-oblongifolium/",
+      "https://plants.ces.ncsu.edu/plants/symphyotrichum-oblongifolium/"
     ],
     "soilProfile": {
       "texture": [
@@ -1149,7 +1150,8 @@
       "basis": "Provisional planning estimate from documented growth habit: Branching mound.",
       "sources": [
         "https://grownative.org/native_plants/aromatic-aster/",
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://www.omahaplants.org/plant/symphyotrichum-oblongifolium/",
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-oblongifolium/"
       ]
     },
     "spreading": {
@@ -1177,7 +1179,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Bunch-forming sedge with short rhizomes",
     "layer": "Graminoid",
     "light": [
@@ -1515,7 +1517,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Upright plant with fibrous and rhizomatous roots; slow establishment",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Actaea+racemosa&isprofile=1&taxonid=290627",
@@ -1955,9 +1957,9 @@
       8,
       9
     ],
-    "rank": 2,
-    "published": "1–2; also 2",
-    "evidence": "Published example + local estimate",
+    "rank": 1,
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Low bunchgrass; slow spread",
     "layer": "Low graminoid",
     "light": [
@@ -1968,8 +1970,6 @@
       "m"
     ],
     "sources": [
-      "https://prairieup.com/lets-design/",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
       "https://www.missouriplants.com/Bouteloua_gracilis_page.html",
       "https://research.fs.usda.gov/feis/species-reviews/bougra",
       "https://extension.usu.edu/rangeplants/grasses-and-grasslikes/blue-grama"
@@ -2083,16 +2083,16 @@
       "rank": 2,
       "basis": "Provisional planning estimate from documented growth habit: Low bunchgrass; slow spread.",
       "sources": [
-        "https://prairieup.com/lets-design/",
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://extension.usu.edu/rangeplants/grasses-and-grasslikes/blue-grama",
+        "https://research.fs.usda.gov/feis/species-reviews/bougra"
       ]
     },
     "spreading": {
       "rank": 1,
       "basis": "Provisional planning estimate from documented growth habit: Low bunchgrass; slow spread.",
       "sources": [
-        "https://prairieup.com/lets-design/",
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://extension.usu.edu/rangeplants/grasses-and-grasslikes/blue-grama",
+        "https://research.fs.usda.gov/feis/species-reviews/bougra"
       ]
     }
   },
@@ -2109,8 +2109,8 @@
       10
     ],
     "rank": 4,
-    "published": "3",
-    "evidence": "Published example + local estimate",
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Vigorous rhizomes; prolific colonies",
     "layer": "Low–mid herbaceous",
     "light": [
@@ -2122,11 +2122,10 @@
       "w"
     ],
     "sources": [
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-      "https://deeproots.org/understanding-native-plant-sociability/",
       "https://www.missouriplants.com/Conoclinium_coelestinum_page.html",
       "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
-      "https://www.illinoiswildflowers.info/wetland/plants/mistflower.htm"
+      "https://www.illinoiswildflowers.info/wetland/plants/mistflower.htm",
+      "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
     ],
     "soilProfile": {
       "texture": [
@@ -2234,16 +2233,16 @@
       "rank": 4,
       "basis": "Provisional planning estimate from documented growth habit: Vigorous rhizomes; prolific colonies.",
       "sources": [
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-        "https://deeproots.org/understanding-native-plant-sociability/"
+        "https://www.illinoiswildflowers.info/wetland/plants/mistflower.htm",
+        "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
       ]
     },
     "spreading": {
       "rank": 4,
       "basis": "Provisional planning estimate from documented growth habit: Vigorous rhizomes; prolific colonies.",
       "sources": [
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-        "https://deeproots.org/understanding-native-plant-sociability/"
+        "https://www.illinoiswildflowers.info/wetland/plants/mistflower.htm",
+        "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/common-name/wild-ageratum/"
       ]
     }
   },
@@ -2270,7 +2269,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Upright clumps; slow rhizome expansion and self-seeding",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287444",
@@ -2860,7 +2859,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deciduous fronds from creeping shallow rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285854",
@@ -3133,8 +3132,8 @@
       7
     ],
     "rank": 2,
-    "published": "2",
-    "evidence": "Published example",
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Clumping",
     "layer": "Seasonal",
     "light": [
@@ -3146,7 +3145,6 @@
     ],
     "sources": [
       "https://grownative.org/native_plants/butterfly-milkweed/",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
       "https://extension.illinois.edu/flowers/butterfly-weed",
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276924"
     ],
@@ -3261,7 +3259,8 @@
       "basis": "Provisional planning estimate from documented growth habit: Clumping.",
       "sources": [
         "https://grownative.org/native_plants/butterfly-milkweed/",
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://extension.illinois.edu/flowers/butterfly-weed",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276924"
       ]
     },
     "spreading": {
@@ -3749,7 +3748,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Clumping perennial that readily naturalizes from seed",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=celandine+poppy&isprofile=1&taxonid=284856",
@@ -4047,7 +4046,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deciduous clumps with distinct rust-colored fertile fronds; slow establishment",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=i570",
@@ -4187,7 +4186,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Arching stems in clumps; some reseeding; occasionally rhizomatous",
     "layer": "Low herbaceous",
     "light": [
@@ -4516,7 +4515,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Clump-forming tops; fibrous roots and abundant rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187",
@@ -4665,7 +4664,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Expands vigorously through rhizomes and seed; forms colonies",
     "layer": "Medium herbaceous",
     "light": [
@@ -4976,7 +4975,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Upright clumps with shallow fibrous roots",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c930",
@@ -5270,7 +5269,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deep woody taproot; slow establishment; large individual basal leaves",
     "layer": "Tall herbaceous",
     "light": [
@@ -5422,7 +5421,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Long-lived bushy clumps, slowly establishing",
     "layer": "Medium herbaceous",
     "light": [
@@ -5593,7 +5592,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Tall perennial with central taproot and some rhizomes; slow establishment",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287000",
@@ -5756,7 +5755,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Tall deep-rooted perennial with offshoots and abundant seed",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Silphium+perfoliatum&isprofile=1&taxonid=277471",
@@ -5908,7 +5907,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Slow-growing rhizomatous spring ephemeral",
     "layer": "Low herbaceous",
     "light": [
@@ -6506,7 +6505,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Clump-forming short-lived perennial with rhizomes and basal growth",
     "layer": "Low herbaceous",
     "light": [
@@ -6818,9 +6817,9 @@
       4,
       5
     ],
-    "rank": 1,
-    "published": "1",
-    "evidence": "Published example",
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated; independent evidence does not establish spread rate.",
     "habit": "Clumping",
     "layer": "Seasonal",
     "light": [
@@ -6832,7 +6831,9 @@
     ],
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=286166",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=r210",
+      "https://understory.nrem.iastate.edu/species/thalictrum-dioicum",
+      "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm"
     ],
     "soilProfile": {
       "texture": [
@@ -6936,7 +6937,9 @@
       "basis": "Provisional planning estimate from documented growth habit: Clumping.",
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=286166",
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=r210",
+        "https://understory.nrem.iastate.edu/species/thalictrum-dioicum",
+        "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm"
       ]
     },
     "spreading": {
@@ -6944,7 +6947,8 @@
       "basis": "Unrated: Iowa State restoration guide reports no vegetative spread and some reseeding, while Illinois Wildflowers describes rhizomes supporting vegetative reproduction. Conflicting evidence; rate is not established.",
       "sources": [
         "https://understory.nrem.iastate.edu/species/thalictrum-dioicum",
-        "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm"
+        "https://www.illinoiswildflowers.info/woodland/plants/early_mdrue.htm",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=r210"
       ]
     }
   },
@@ -7400,7 +7404,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Arching deciduous stems and thick slow-growing rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418",
@@ -7546,7 +7550,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous tree with broad rounded crown",
     "layer": "Understory tree",
     "light": [
@@ -7858,7 +7862,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Clump-forming perennial that establishes readily from seed",
     "layer": "Mid herbaceous",
     "light": [
@@ -8150,7 +8154,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Bushy spreading clumps with plume-like flowers",
     "layer": "Tall herbaceous",
     "light": [
@@ -8311,9 +8315,9 @@
       5,
       6
     ],
-    "rank": 2,
-    "published": "2",
-    "evidence": "Published example",
+    "rank": 3,
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Clumping; self-seeds",
     "layer": "Mid herbaceous",
     "light": [
@@ -8325,7 +8329,9 @@
       "w"
     ],
     "sources": [
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=276009",
+      "https://plants.ces.ncsu.edu/plants/zizia-aurea/",
+      "https://cornellbotanicgardens.org/plant/golden-alexanders"
     ],
     "soilProfile": {
       "texture": [
@@ -8436,14 +8442,18 @@
       "rank": 2,
       "basis": "Provisional planning estimate from documented growth habit: Clumping; self-seeds.",
       "sources": [
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=276009",
+        "https://plants.ces.ncsu.edu/plants/zizia-aurea/",
+        "https://cornellbotanicgardens.org/plant/golden-alexanders"
       ]
     },
     "spreading": {
-      "rank": 2,
-      "basis": "Provisional planning estimate from documented growth habit: Clumping; self-seeds.",
+      "rank": 3,
+      "basis": "Provisional garden estimate: may reseed abundantly in favorable moist conditions; slower spread on dry ground.",
       "sources": [
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=8&taxonid=276009",
+        "https://plants.ces.ncsu.edu/plants/zizia-aurea/",
+        "https://cornellbotanicgardens.org/plant/golden-alexanders"
       ]
     }
   },
@@ -8616,7 +8626,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Large deciduous crown; short creeping rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c560",
@@ -9607,7 +9617,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Tall upright stems; mainly fibrous roots, sometimes rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=0&isprofile=0&taxonid=257404",
@@ -10071,7 +10081,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright corm-bearing perennial in moist woodlands",
     "layer": "Low herbaceous",
     "light": [
@@ -10518,10 +10528,10 @@
       9,
       10
     ],
-    "rank": 3,
-    "published": "3",
-    "evidence": "Published example",
-    "habit": "Upright bunchgrass; published rank 3 reflects overall spread",
+    "rank": 2,
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
+    "habit": "Upright bunchgrass",
     "layer": "Mid–tall graminoid",
     "light": [
       "s"
@@ -10531,8 +10541,8 @@
       "m"
     ],
     "sources": [
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-      "https://www.illinoiswildflowers.info/grasses/plants/little_bluestem.htm"
+      "https://www.illinoiswildflowers.info/grasses/plants/little_bluestem.htm",
+      "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
     ],
     "soilProfile": {
       "texture": [
@@ -10645,16 +10655,18 @@
     },
     "grouping": {
       "rank": 2,
-      "basis": "Provisional planning estimate from documented growth habit: Upright bunchgrass; published rank 3 reflects overall spread.",
+      "basis": "Provisional garden estimate based on a tufted bunchgrass growth form.",
       "sources": [
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://www.illinoiswildflowers.info/grasses/plants/little_bluestem.htm",
+        "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
       ]
     },
     "spreading": {
       "rank": 2,
       "basis": "Provisional Native Matrix estimate: Tufted habit, short rhizomes and wind dispersal suggest gradual spread; seed recruitment varies.",
       "sources": [
-        "https://www.illinoiswildflowers.info/grasses/plants/little_bluestem.htm"
+        "https://www.illinoiswildflowers.info/grasses/plants/little_bluestem.htm",
+        "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
       ]
     }
   },
@@ -10682,7 +10694,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Rhizomatous marginal aquatic; spreads into colonies",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Saururus+cernuus&isprofile=1&taxonid=286856",
@@ -10831,7 +10843,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Small deciduous rhizomatous fern; brittle frond stalks",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=285818",
@@ -10974,7 +10986,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Evergreen vase-shaped clump with erect crown",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=dryopteris+marginalis&isprofile=1&taxonid=285665",
@@ -11134,7 +11146,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Mounding rhizomatous perennial; may go dormant in summer heat",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=marigold&isprofile=0&taxonid=286073",
@@ -11424,7 +11436,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Tall stems in expanding rhizomatous patches; reseeds",
     "layer": "Tall herbaceous",
     "light": [
@@ -11755,7 +11767,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Bushy upright clumps; self-seeds in favorable sites",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Symphyotrichum+novae-angliae&isprofile=1&taxonid=292654",
@@ -12054,7 +12066,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Bulb-forming perennial with offsets and self-seeding",
     "layer": "Low herbaceous",
     "light": [
@@ -12219,7 +12231,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deciduous clumps with slowly creeping rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=maidenhair&isprofile=1&taxonid=285642",
@@ -12530,7 +12542,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Rhizomatous perennial that also self-seeds",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
@@ -12667,7 +12679,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous tree with broad branching crown",
     "layer": "Understory tree",
     "light": [
@@ -12839,7 +12851,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deciduous upright crowns linked by spreading rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=359550",
@@ -12978,7 +12990,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Upright short-lived clumps",
     "layer": "Mid herbaceous",
     "light": [
@@ -13130,7 +13142,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Tall rigid stalks above large basal leaves; freely self-seeds",
     "layer": "Tall herbaceous",
     "light": [
@@ -14132,10 +14144,10 @@
       6,
       7
     ],
-    "rank": 1,
-    "published": "1",
-    "evidence": "Published example",
-    "habit": "Basal evergreen/semi-evergreen clump",
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated; independent evidence does not establish spread rate.",
+    "habit": "Basal leaf clump",
     "layer": "Low herbaceous",
     "light": [
       "s",
@@ -14146,7 +14158,8 @@
       "m"
     ],
     "sources": [
-      "https://prairieup.com/lets-design/"
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=286860",
+      "https://www.illinoiswildflowers.info/prairie/plantx/pr_alumrootx.htm"
     ],
     "soilProfile": {
       "texture": [
@@ -14197,12 +14210,13 @@
       "photos": [],
       "notes": [],
       "seasonalProfile": {
-        "foliage": "Evergreen to semi-evergreen",
+        "foliage": null,
         "dormancy": null,
         "winter": null,
         "sources": [
-          "https://prairieup.com/lets-design/"
-        ]
+          "https://mdc.mo.gov/discover-nature/field-guide/prairie-alum-root"
+        ],
+        "growthSeason": "April–June flowering (Missouri field guide)"
       },
       "growingResources": [],
       "rootProfile": {
@@ -14237,16 +14251,19 @@
     },
     "grouping": {
       "rank": 2,
-      "basis": "Provisional planning estimate from documented growth habit: Basal evergreen/semi-evergreen clump.",
+      "basis": "Provisional garden grouping estimate based on documented clump-forming habit.",
       "sources": [
-        "https://prairieup.com/lets-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=286860",
+        "https://www.illinoiswildflowers.info/prairie/plantx/pr_alumrootx.htm"
       ]
     },
     "spreading": {
       "rank": null,
       "basis": "Reviewed, unrated: Iowa prairie seedling guide describes very slow maturation over several years; this does not establish the frequency of natural seedling recruitment or clonal expansion.",
       "sources": [
-        "https://secure.iowadot.gov/lrtf/docs/prairieseedlingguide.pdf#page=15"
+        "https://secure.iowadot.gov/lrtf/docs/prairieseedlingguide.pdf#page=15",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=286860",
+        "https://www.illinoiswildflowers.info/prairie/plantx/pr_alumrootx.htm"
       ]
     }
   },
@@ -14263,7 +14280,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Corm-forming with occasional nearby offsets and wind-dispersed seed",
     "layer": "Mid herbaceous",
     "light": [
@@ -14414,7 +14431,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Rhizomatous and self-seeding; can form patches",
     "layer": "Mid herbaceous",
     "light": [
@@ -14566,7 +14583,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deep taproot, large basal clump and occasional nearby offsets",
     "layer": "Tall herbaceous",
     "light": [
@@ -14880,7 +14897,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Low clumps expand by underground rhizomes",
     "layer": "Low herbaceous",
     "light": [
@@ -15335,7 +15352,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Upright perennial that reseeds around parent plants",
     "layer": "Mid herbaceous",
     "light": [
@@ -15495,8 +15512,8 @@
       8
     ],
     "rank": 2,
-    "published": "2",
-    "evidence": "Published example",
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Trailing stems from deep taproot",
     "layer": "Low herbaceous",
     "light": [
@@ -15507,9 +15524,9 @@
       "m"
     ],
     "sources": [
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
       "https://deeproots.org/sweet-sixteen/",
-      "https://missouriplants.com/Callirhoe_involucrata_page.html"
+      "https://missouriplants.com/Callirhoe_involucrata_page.html",
+      "https://plants.ces.ncsu.edu/plants/callirhoe-involucrata/"
     ],
     "soilProfile": {
       "texture": [
@@ -15621,15 +15638,17 @@
       "rank": 2,
       "basis": "Provisional Native Matrix estimate: Trailing shoots from individual thickened taproots suggest small groups in design, not measured occurrence.",
       "sources": [
-        "https://missouriplants.com/Callirhoe_involucrata_page.html"
+        "https://missouriplants.com/Callirhoe_involucrata_page.html",
+        "https://plants.ces.ncsu.edu/plants/callirhoe-involucrata/"
       ]
     },
     "spreading": {
-      "rank": 1,
-      "basis": "Provisional planning estimate from documented growth habit: Trailing stems from deep taproot.",
+      "rank": 2,
+      "basis": "Provisional garden estimate: stems form a broad mat and plants self-seed; mature width is distinct from recruitment.",
       "sources": [
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-        "https://deeproots.org/sweet-sixteen/"
+        "https://deeproots.org/sweet-sixteen/",
+        "https://plants.ces.ncsu.edu/plants/callirhoe-involucrata/",
+        "https://missouriplants.com/Callirhoe_involucrata_page.html"
       ]
     }
   },
@@ -15648,8 +15667,8 @@
       9
     ],
     "rank": 2,
-    "published": "2",
-    "evidence": "Published example",
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Upright clump",
     "layer": "Seasonal",
     "light": [
@@ -15661,8 +15680,8 @@
     ],
     "sources": [
       "https://mdc.mo.gov/trees-plants/native-plants-your-landscape/native-plants-sunny-areas",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-      "https://www.missouriplants.com/Dalea_purpurea_page.html"
+      "https://www.missouriplants.com/Dalea_purpurea_page.html",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280337"
     ],
     "soilProfile": {
       "texture": [
@@ -15777,7 +15796,8 @@
       "basis": "Provisional planning estimate from documented growth habit: Upright clump.",
       "sources": [
         "https://mdc.mo.gov/trees-plants/native-plants-your-landscape/native-plants-sunny-areas",
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280337",
+        "https://www.missouriplants.com/Dalea_purpurea_page.html"
       ]
     },
     "spreading": {
@@ -15785,7 +15805,8 @@
       "basis": "Provisional Native Matrix garden-planning estimate: Missouri Botanical Garden reports seedling recruitment under favorable conditions and a substantial taproot; gradual recruitment is a provisional estimate.",
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280337",
-        "https://www.silverplains.ca/flora/forbs/purple-prairie-clover.html"
+        "https://www.silverplains.ca/flora/forbs/purple-prairie-clover.html",
+        "https://www.missouriplants.com/Dalea_purpurea_page.html"
       ]
     }
   },
@@ -15802,7 +15823,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Taprooted upright specimen; can reseed under favorable conditions",
     "layer": "Tall herbaceous",
     "light": [
@@ -15954,7 +15975,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous canopy tree, often multistem",
     "layer": "Canopy tree",
     "light": [
@@ -16271,9 +16292,9 @@
       8,
       9
     ],
-    "rank": 1,
-    "published": "1",
-    "evidence": "Published example",
+    "rank": null,
+    "published": null,
+    "evidence": "Unrated; independent evidence does not establish spread rate.",
     "habit": "Upright clump",
     "layer": "Seasonal",
     "light": [
@@ -16285,8 +16306,8 @@
     ],
     "sources": [
       "https://grownative.org/learn/beautify-your-surroundings/labeled-native-plant-gardens/",
-      "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/",
-      "https://missouriplants.com/Liatris_aspera_page.html"
+      "https://missouriplants.com/Liatris_aspera_page.html",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Liatris&isprofile=1&taxonid=277341"
     ],
     "soilProfile": {
       "texture": [
@@ -16398,14 +16419,17 @@
       "basis": "Provisional planning estimate from documented growth habit: Upright clump.",
       "sources": [
         "https://grownative.org/learn/beautify-your-surroundings/labeled-native-plant-gardens/",
-        "https://prairieup.com/using-sociability-ranking-for-successful-natural-garden-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Liatris&isprofile=1&taxonid=277341",
+        "https://missouriplants.com/Liatris_aspera_page.html"
       ]
     },
     "spreading": {
       "rank": null,
       "basis": "Reviewed, unrated: Tallgrass Prairie Center documents wind-dispersed seed and corm development during propagation but not spontaneous recruitment frequency in an established planting.",
       "sources": [
-        "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/LIAASP_02202025.pdf#page=1"
+        "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/LIAASP_02202025.pdf#page=1",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Liatris&isprofile=1&taxonid=277341",
+        "https://missouriplants.com/Liatris_aspera_page.html"
       ]
     }
   },
@@ -16425,7 +16449,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Dense clump from short stout rhizomes",
     "layer": "Graminoid",
     "light": [
@@ -16729,7 +16753,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deciduous creeping rhizomes; persistent brown fertile fronds",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=285756",
@@ -17902,7 +17926,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Upright arching stems on slowly spreading rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=POLYGONATUM&isprofile=1&taxonid=281983",
@@ -18047,7 +18071,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous multistem shrub; broad colony via root suckers",
     "layer": "Shrub",
     "light": [
@@ -18222,7 +18246,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Clumps spread slowly via rhizomes",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281166",
@@ -18519,7 +18543,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Small corms naturalize from offsets and seed",
     "layer": "Low herbaceous",
     "light": [
@@ -18680,7 +18704,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Tuft-forming sedge with slow rhizomatous spread",
     "layer": "Graminoid",
     "light": [
@@ -18993,7 +19017,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Woody-based herbaceous perennial with multiple upright stems",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=282590",
@@ -19428,7 +19452,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright clumps with modest rhizomatous expansion",
     "layer": "Low herbaceous",
     "light": [
@@ -19597,7 +19621,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Tall rhizomatous colonies; freely self-seeds",
     "layer": "Tall herbaceous",
     "light": [
@@ -20349,7 +20373,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Rhizomes and seed form large colonies",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=281059",
@@ -20652,7 +20676,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Clumping perennial with low vegetative spread and occasional self-seeding",
     "layer": "Medium herbaceous",
     "light": [
@@ -20821,7 +20845,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deep taproot, slow-growing upright stems; may self-seed",
     "layer": "Low herbaceous",
     "light": [
@@ -20986,7 +21010,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright stems, extensive rhizomes and prolific self-seeding",
     "layer": "Tall herbaceous",
     "light": [
@@ -21312,7 +21336,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright stems expanding slowly through rhizomes",
     "layer": "Medium herbaceous",
     "light": [
@@ -21471,7 +21495,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Slowly expanding shrubby clumps with deep roots",
     "layer": "Tall herbaceous",
     "light": [
@@ -21638,7 +21662,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright stems spreading vigorously via rhizomes and seed",
     "layer": "Low herbaceous",
     "light": [
@@ -21809,7 +21833,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Colony-forming perennial that can fill available space vigorously",
     "layer": "Mid herbaceous",
     "light": [
@@ -21964,9 +21988,9 @@
       5,
       6
     ],
-    "rank": 2,
-    "published": "2",
-    "evidence": "Published example",
+    "rank": 3,
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Self-seeds among neighbors",
     "layer": "Low–mid herbaceous",
     "light": [
@@ -21978,7 +22002,8 @@
       "m"
     ],
     "sources": [
-      "https://prairieup.com/lets-design/"
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b400",
+      "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/columbine/"
     ],
     "soilProfile": {
       "texture": [
@@ -22087,14 +22112,16 @@
       "rank": 2,
       "basis": "Provisional planning estimate from documented growth habit: Self-seeds among neighbors.",
       "sources": [
-        "https://prairieup.com/lets-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b400",
+        "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/columbine/"
       ]
     },
     "spreading": {
-      "rank": 2,
-      "basis": "Provisional planning estimate from documented growth habit: Self-seeds among neighbors.",
+      "rank": 3,
+      "basis": "Provisional garden estimate: readily self-seeds and can naturalize in favorable sites; recruitment varies.",
       "sources": [
-        "https://prairieup.com/lets-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b400",
+        "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/common-name/columbine/"
       ]
     }
   },
@@ -22111,8 +22138,8 @@
       6
     ],
     "rank": 2,
-    "published": "2",
-    "evidence": "Published example",
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Clumps and modest reseeding",
     "layer": "Low–mid herbaceous",
     "light": [
@@ -22123,7 +22150,8 @@
       "m"
     ],
     "sources": [
-      "https://prairieup.com/lets-design/"
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=wild+geranium&isprofile=1&taxonid=280854",
+      "https://www.illinoiswildflowers.info/woodland/plants/wild_geranium.htm"
     ],
     "soilProfile": {
       "texture": [
@@ -22237,14 +22265,16 @@
       "rank": 2,
       "basis": "Provisional planning estimate from documented growth habit: Clumps and modest reseeding.",
       "sources": [
-        "https://prairieup.com/lets-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=wild+geranium&isprofile=1&taxonid=280854",
+        "https://www.illinoiswildflowers.info/woodland/plants/wild_geranium.htm"
       ]
     },
     "spreading": {
       "rank": 2,
       "basis": "Provisional planning estimate from documented growth habit: Clumps and modest reseeding.",
       "sources": [
-        "https://prairieup.com/lets-design/"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=wild+geranium&isprofile=1&taxonid=280854",
+        "https://www.illinoiswildflowers.info/woodland/plants/wild_geranium.htm"
       ]
     }
   },
@@ -22270,7 +22300,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Deciduous heart-shaped leaves, slow rhizome growth",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757",
@@ -22419,7 +22449,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Bulb-forming spring perennial with summer dormancy",
     "layer": "Medium herbaceous",
     "light": [
@@ -22587,7 +22617,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Fibrous-rooted, low and bushy; can reseed freely",
     "layer": "Low herbaceous",
     "light": [
@@ -23192,7 +23222,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright grass with loosely arching flower panicles",
     "layer": "Graminoid",
     "light": [
@@ -23656,7 +23686,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up score verified",
+    "evidence": "No independent legacy rating assigned",
     "habit": "Creeping stems root at nodes; detached rooted shoots survive winter",
     "sources": [
       "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473",
@@ -23794,7 +23824,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Strong upright fast-growing stems, sometimes rhizomatous",
     "layer": "Tall herbaceous",
     "light": [
@@ -24234,8 +24264,8 @@
       10
     ],
     "rank": 3,
-    "published": "2–3",
-    "evidence": "Published example + local estimate",
+    "published": null,
+    "evidence": "Independent research-informed spread estimate; not a published rating.",
     "habit": "Rhizomatous shade colonies",
     "layer": "Mid herbaceous",
     "light": [
@@ -24246,8 +24276,9 @@
       "m"
     ],
     "sources": [
-      "https://prairieup.com/lets-design/",
-      "https://deeproots.org/kc-keystones/"
+      "https://deeproots.org/kc-keystones/",
+      "https://www.illinoiswildflowers.info/woodland/plants/zz_goldenrod.htm",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b917"
     ],
     "soilProfile": {
       "texture": [
@@ -24317,8 +24348,9 @@
         "description": "Existing sourced habit summary: Rhizomatous shade colonies",
         "designNote": "Allow for documented underground expansion where applicable; root depth, expansion rate and erosion resistance are not established by this summary.",
         "sources": [
-          "https://prairieup.com/lets-design/",
-          "https://deeproots.org/kc-keystones/"
+          "https://deeproots.org/kc-keystones/",
+          "https://www.illinoiswildflowers.info/woodland/plants/zz_goldenrod.htm",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b917"
         ]
       },
       "seasonalProfile": {
@@ -24354,16 +24386,18 @@
       "rank": 3,
       "basis": "Provisional planning estimate from documented growth habit: Rhizomatous shade colonies.",
       "sources": [
-        "https://prairieup.com/lets-design/",
-        "https://deeproots.org/kc-keystones/"
+        "https://deeproots.org/kc-keystones/",
+        "https://www.illinoiswildflowers.info/woodland/plants/zz_goldenrod.htm",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b917"
       ]
     },
     "spreading": {
       "rank": 3,
       "basis": "Provisional planning estimate from documented growth habit: Rhizomatous shade colonies.",
       "sources": [
-        "https://prairieup.com/lets-design/",
-        "https://deeproots.org/kc-keystones/"
+        "https://deeproots.org/kc-keystones/",
+        "https://www.illinoiswildflowers.info/woodland/plants/zz_goldenrod.htm",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=b917"
       ]
     }
   },
@@ -24381,7 +24415,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Rhizomatous mounds with self-seeding",
     "layer": "Mid herbaceous",
     "light": [
@@ -24483,7 +24517,7 @@
       ],
       "notes": [
         "Provide airflow, avoid overcrowding, and deadhead if unwanted seedlings are a concern. NC State uses the spelling Monarda bradburyana; MDC uses bradburiana.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -24552,7 +24586,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright branched stems and short tuberous rhizomes",
     "layer": "Tall herbaceous",
     "light": [
@@ -24655,7 +24689,7 @@
       ],
       "notes": [
         "Allow generous width in a moist, well-drained woodland edge; the tiny flowers are excellent nectar resources. MDC describes the usual wild height as 2–5 ft, occasionally taller.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -24725,7 +24759,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Dense deciduous woody shrub with rhizomatous spread",
     "layer": "Shrub",
     "light": [
@@ -24827,7 +24861,7 @@
       ],
       "notes": [
         "Allow for branching and slow spread. Do not ingest. Missouri Department of Conservation reports plants reaching 6 ft.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -24898,7 +24932,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Loose colonies from rhizomes and hook-bearing seed",
     "layer": "Low herbaceous",
     "light": [
@@ -25008,7 +25042,7 @@
       ],
       "notes": [
         "May spread vigorously in favorable sites; hooked seeds cling to clothing and fur. Not a dense, lawn-like mat. More sun is tolerated with moisture.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -25077,7 +25111,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Short-lived clump-forming taprooted perennial",
     "layer": "Low herbaceous",
     "light": [
@@ -25181,7 +25215,7 @@
       ],
       "notes": [
         "Prefer afternoon shade and well-drained soil; allow reseeding for continuity in this short-lived perennial.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -25245,7 +25279,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Rhizomatous clumps with freely self-seeding habit",
     "layer": "Low herbaceous",
     "light": [
@@ -25348,7 +25382,7 @@
       ],
       "notes": [
         "Not a true grass. Keep soil consistently moist but well drained, divide periodically, and trim spent flowers to limit seedlings.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -25417,7 +25451,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Rhizomatous perennial with windborne seed",
     "layer": "Mid herbaceous",
     "light": [
@@ -25517,7 +25551,7 @@
       ],
       "notes": [
         "Use nursery-propagated stock, never collect uncommon wild plants. Monitor spreading and keep milky sap away from eyes and skin; do not ingest.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -25584,7 +25618,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Mostly solitary taprooted perennial",
     "layer": "Low herbaceous",
     "light": [
@@ -25684,7 +25718,7 @@
       ],
       "notes": [
         "Provide well-drained dry soil and low competition. Unlike green-flowered milkweed (Asclepias viridis), this species is green comet milkweed. Milky sap irritates skin; do not ingest.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -25752,7 +25786,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Biennial or short-lived perennial; rosette then tall flowering stems",
     "layer": "Tall herbaceous",
     "light": [
@@ -25854,7 +25888,7 @@
       ],
       "notes": [
         "Native thistle, not invasive bull thistle. Spiny leaves make it unsuitable beside paths and play spaces. Usually dies after flowering; allow some seedlings for persistence.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -25924,7 +25958,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Corm-forming spring perennial with late-summer dormancy",
     "layer": "Mid herbaceous",
     "light": [
@@ -26031,7 +26065,7 @@
       ],
       "notes": [
         "Pair with ferns and other shade plants that fill in after dormancy. Avoid heavy clay. All parts should not be eaten; calcium oxalate crystals irritate tissues. Obtain only nursery-propagated plants.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -26099,7 +26133,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Short spring-flowering perennial with thickened tuberous roots",
     "layer": "Low herbaceous",
     "light": [
@@ -26203,7 +26237,7 @@
       ],
       "notes": [
         "Highly toxic if ingested, including to livestock. Do not grow near children’s play areas or grazing animals. Pair with later-emerging shade plants. Missouri bloom period follows MDC rather than the conflicting NC State description.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -26276,7 +26310,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Annual; can self-seed vigorously",
     "layer": "Mid herbaceous",
     "light": [
@@ -26385,7 +26419,7 @@
       ],
       "notes": [
         "Annual rather than persistent perennial. Use in gaps and early establishment; it may reseed heavily and decline as perennial cover closes. Allow some seedpods to mature for continued presence.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -26461,7 +26495,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous canopy tree with shallow roots and wind-dispersed samaras",
     "layer": "Tree",
     "light": [
@@ -26564,7 +26598,7 @@
       ],
       "notes": [
         "Avoid planting near paving and in strongly alkaline soils; provide adequate room for a mature canopy.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -26631,7 +26665,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous tree with distinctive exfoliating bark and deep taproot",
     "layer": "Tree",
     "light": [
@@ -26733,7 +26767,7 @@
       ],
       "notes": [
         "Plant young trees with intact roots; allow large canopy and nut litter. MDC describes a somewhat narrower spread than the NC Extension range used here.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -26801,7 +26835,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous suckering shrub, occasionally a small tree",
     "layer": "Shrub",
     "light": [
@@ -26902,7 +26936,7 @@
       ],
       "notes": [
         "Use for naturalized edges and bank stabilization; allow for suckering and manage spread near smaller plants. Classified as shrub for its common thicket habit.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -26968,7 +27002,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous branching shrub that spreads by suckers and seed",
     "layer": "Shrub",
     "light": [
@@ -27069,7 +27103,7 @@
       ],
       "notes": [
         "Allow room for expansion; monitor seedlings and suckers. Suitable for moist naturalized edges, not small formal beds.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -27137,7 +27171,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Vigorous deciduous woody twining vine",
     "layer": "Woody vine",
     "light": [
@@ -27235,7 +27269,7 @@
       ],
       "notes": [
         "Provide a dedicated sturdy support; usually both male and female plants are needed for fruit. Choose true native species with terminal fruit clusters, not invasive Oriental bittersweet. Fruit is not for human consumption.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -27298,7 +27332,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous woody twining vine with dense heart-shaped foliage",
     "layer": "Woody vine",
     "light": [
@@ -27400,7 +27434,7 @@
       ],
       "notes": [
         "Provide sturdy support and room for dense foliage. Toxic if ingested; never use as a medicinal or edible plant. Also known as Isotrema tomentosum.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -27469,7 +27503,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous tree with a rounded crown and corky bark",
     "layer": "Tree",
     "light": [
@@ -27572,7 +27606,7 @@
       ],
       "notes": [
         "Allow generous canopy space; berries may drop onto sidewalks. Leaf galls are usually cosmetic. MDC reports some trees attaining a 90-foot spread.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -27642,7 +27676,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous oak with spreading crown and lobed leaves",
     "layer": "Tree",
     "light": [
@@ -27746,7 +27780,7 @@
       ],
       "notes": [
         "Allow a large unpaved root zone and room for canopy; avoid disturbance to mature roots.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -27820,7 +27854,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous rounded multistem shrub that can be trained as a small tree",
     "layer": "Shrub",
     "light": [
@@ -27923,7 +27957,7 @@
       ],
       "notes": [
         "Classified as a shrub for its typical garden form; may become a small tree. Prune just after flowering if needed; deep shade reduces bloom.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -27991,7 +28025,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous thorny shrub with arching branches and clustered stems",
     "layer": "Shrub",
     "light": [
@@ -28087,7 +28121,7 @@
       ],
       "notes": [
         "Prefer rich moist, well-drained soil; keep thorny branches away from paths. MDC notes plants may spread to 6 ft.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -28155,7 +28189,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Fast-growing deciduous woody vine climbing by aerial rootlets and spreading by suckers",
     "layer": "Woody vine",
     "light": [
@@ -28260,7 +28294,7 @@
       ],
       "notes": [
         "Very vigorous native vine; use a freestanding sturdy support, not siding or masonry, and monitor suckers. Skin contact may irritate some people.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -28330,7 +28364,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Rapidly growing deciduous woody vine climbing by tendrils",
     "layer": "Woody vine",
     "light": [
@@ -28436,7 +28470,7 @@
       ],
       "notes": [
         "Provide substantial dedicated support and prune to manage spread. RHS garden dimensions are rounded metric-to-feet conversions; MDC reports wild stems reaching 65 ft or more. Do not consume unidentified wild fruit; poisonous lookalikes occur.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -28508,7 +28542,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Bushy, branching short-lived perennial or biennial that self-seeds",
     "layer": "Tall herbaceous",
     "light": [
@@ -28610,7 +28644,7 @@
       ],
       "notes": [
         "Allow some seed heads to ripen to renew short-lived plants; thin seedlings if necessary. Missouri bloom may continue until frost.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -28685,7 +28719,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright perennial with yellow drooping rays and a short rhizomatous rootstock",
     "layer": "Tall herbaceous",
     "light": [
@@ -28795,7 +28829,7 @@
       ],
       "notes": [
         "Best in sunny meadow or prairie; fibrous roots help stabilize upland soil. Avoid prolonged inundation.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -28876,7 +28910,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Tall perennial with lobed leaves and spreading rhizomes",
     "layer": "Tall herbaceous",
     "light": [
@@ -28985,7 +29019,7 @@
       ],
       "notes": [
         "Use in roomy moist sites; monitor colony expansion and support tall stems if needed.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -29060,7 +29094,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Low perennial goldenrod that colonizes through creeping rhizomes and seed",
     "layer": "Low herbaceous",
     "light": [
@@ -29163,7 +29197,7 @@
       ],
       "notes": [
         "Prefers dry, lean rocky or sandy soils; tolerates light shade. Monitor spread in a formal bed; reserve some seed for wildlife.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -29233,7 +29267,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous colony-forming shrub that spreads by suckers and rooting stems",
     "layer": "Shrub",
     "light": [
@@ -29334,7 +29368,7 @@
       ],
       "notes": [
         "Useful on dry banks and slopes; allow for colony formation. Distinguish from poison ivy: fragrant sumac has red fuzzy fruit and a short or absent terminal leaflet stalk.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -29401,7 +29435,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous tree that can sprout from roots",
     "layer": "Tree",
     "light": [
@@ -29507,7 +29541,7 @@
       ],
       "notes": [
         "Provide ample canopy and root space; best growth in deep moist soil. Monitor root sprouts if a single-trunk tree is desired.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -29581,7 +29615,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright perennial with fibrous roots and wind-dispersed seeds",
     "layer": "Tall herbaceous",
     "light": [
@@ -29689,7 +29723,7 @@
       ],
       "notes": [
         "Self-sowing can be vigorous; allow room and monitor seedlings. Dimensions follow Ohio State; other sources report taller plants.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -29766,7 +29800,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Short-lived perennial or biennial that readily self-seeds",
     "layer": "Low herbaceous",
     "light": [
@@ -29876,7 +29910,7 @@
       ],
       "notes": [
         "Short-lived species; allow seedlings to establish if continued coverage is desired.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -29951,7 +29985,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright rhizomatous perennial that may spread and reseed",
     "layer": "Tall herbaceous",
     "light": [
@@ -30056,7 +30090,7 @@
       ],
       "notes": [
         "Synonym Oligoneuron rigidum; provide room for spread in small plantings.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -30129,7 +30163,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Branching perennial with short rootstock and rhizomes",
     "layer": "Tall herbaceous",
     "light": [
@@ -30233,7 +30267,7 @@
       ],
       "notes": [
         "Useful at woodland edges and moist open areas; allow for spreading stems.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -30301,7 +30335,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous tree with a broad crown",
     "layer": "Tree",
     "light": [
@@ -30405,7 +30439,7 @@
       ],
       "notes": [
         "Allow sufficient room for mature crown and roots.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -30473,7 +30507,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous large shrub or small tree; can sucker",
     "layer": "Shrub",
     "light": [
@@ -30582,7 +30616,7 @@
       ],
       "notes": [
         "Classified as shrub for its typical multi-stem garden form; it can also be trained as a small tree.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -30658,7 +30692,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous tree with bird-dispersed seed",
     "layer": "Tree",
     "light": [
@@ -30762,7 +30796,7 @@
       ],
       "notes": [
         "Allow ample mature canopy space. Leaves, stems and pits contain cyanogenic compounds; avoid ingestion, especially by livestock. Transplant young trees carefully.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -30830,7 +30864,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous multi-stem shrub or occasionally a small tree",
     "layer": "Shrub",
     "light": [
@@ -30940,7 +30974,7 @@
       ],
       "notes": [
         "Classified as shrub because that is its usual garden habit. Plant a compatible male nearby for berries on female plants; fruit is for wildlife, not human consumption.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -31014,7 +31048,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous woody tendril climber; can be propagated by layering",
     "layer": "Woody vine",
     "light": [
@@ -31122,7 +31156,7 @@
       ],
       "notes": [
         "Provide sturdy dedicated support and prune to keep vines from overtaking trees. Height and width depend on support; do not consume unidentified wild fruit.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -31195,7 +31229,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Small clump-forming perennial growing from a corm",
     "layer": "Low herbaceous",
     "light": [
@@ -31304,7 +31338,7 @@
       ],
       "notes": [
         "Despite its common name, this is a flowering forb, not a true grass. Main Missouri flowering season is April–May; occasional later flowers possible. Dimensions are rounded inch-to-foot conversions.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -31381,7 +31415,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Annual with succulent stems and explosive seed capsules",
     "layer": "Tall herbaceous",
     "light": [
@@ -31491,7 +31525,7 @@
       ],
       "notes": [
         "Annual, not perennial; relies on self-seeding. Useful in moist shaded sites; allow space for seedlings and manage spread as necessary.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -31563,7 +31597,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous root-suckering shrub or small tree; forms thickets",
     "layer": "Shrub",
     "light": [
@@ -31669,7 +31703,7 @@
       ],
       "notes": [
         "Classified as shrub for multi-stemmed hedgerow form; can also be trained as a small tree. Remove unwanted suckers and give the colony room. Do not eat pits or leaves.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -31738,7 +31772,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous broad-crowned oak",
     "layer": "Tree",
     "light": [
@@ -31847,7 +31881,7 @@
       ],
       "notes": [
         "Well suited to well-drained limestone sites; leave ample room for crown and roots. Start with young stock because the taproot complicates transplanting.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -31920,7 +31954,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Deciduous woody tendril-climbing vine with vigorous growth",
     "layer": "Woody vine",
     "light": [
@@ -32015,7 +32049,7 @@
       ],
       "notes": [
         "MDC reports climbing stems up to 60 feet long. Mature spread and spacing depend on support and pruning and have not been verified. Use a sturdy dedicated support and prevent climbing into valued trees. Do not consume unidentified wild fruit.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -32087,7 +32121,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Rhizomatous perennial that forms spreading colonies",
     "layer": "Tall herbaceous",
     "light": [
@@ -32191,7 +32225,7 @@
       ],
       "notes": [
         "Useful for naturalistic open woodland and part-shade borders. Divide or contain vigorous colonies as needed.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -32260,7 +32294,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Low clumping perennial with deeply divided leaves and non-creeping rootstock",
     "layer": "Low herbaceous",
     "light": [
@@ -32370,7 +32404,7 @@
       ],
       "notes": [
         "Requires exceptionally good drainage. Avoid heavy wet soil and fertilizer; may self-seed in favorable conditions. Not the same species as prairie violet (Viola pedatifida).",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -32445,7 +32479,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous pyramidal tree with drooping lower branches",
     "layer": "Tree",
     "light": [
@@ -32556,7 +32590,7 @@
       ],
       "notes": [
         "Best in acidic moist soils. High-pH soils can cause chlorosis; test soil before planting, particularly near limestone or concrete. Allow plenty of canopy space.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -32633,7 +32667,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Dense rounded deciduous shrub or small tree",
     "layer": "Shrub",
     "light": [
@@ -32738,7 +32772,7 @@
       ],
       "notes": [
         "Classified as a shrub for its rounded multi-stem garden form; may also be trained as a small tree. Tolerates shade and dry rocky sites.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -32810,7 +32844,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Taprooted, rhizomatous biennial with hairy leaves",
     "layer": "Low herbaceous",
     "light": [
@@ -32906,7 +32940,7 @@
       ],
       "notes": [
         "Biennial, not a long-lived perennial; allow self-seeding to maintain colonies. MDC reports height to 2 feet; mature width not verified. Nursery-recommended spacing is 12–18 inches.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -32981,7 +33015,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Rhizomatous perennial that can reseed and form colonies",
     "layer": "Low herbaceous",
     "light": [
@@ -33083,7 +33117,7 @@
       ],
       "notes": [
         "Best in dappled light or sun; tolerates dry soil once established. Allow for colony formation.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -33152,7 +33186,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Annual with succulent stems and explosive seed capsules",
     "layer": "Tall herbaceous",
     "light": [
@@ -33259,7 +33293,7 @@
       ],
       "notes": [
         "Annual, not perennial; allow seed production to maintain colonies. Plant in moist shaded sites or sun where moisture remains available.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -33328,7 +33362,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Large deciduous oak with spreading crown",
     "layer": "Tree",
     "light": [
@@ -33429,7 +33463,7 @@
       ],
       "notes": [
         "Choose a large sunny site with well-drained soil; prefers acidic conditions. Transplant when young.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -33493,7 +33527,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Spreading deciduous shrub or small tree",
     "layer": "Shrub",
     "light": [
@@ -33594,7 +33628,7 @@
       ],
       "notes": [
         "Native wahoo is not invasive winged burning bush (Euonymus alatus). All parts are poisonous if ingested. Avoid poorly drained soil. Classified as a shrub based on typical landscape habit.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -33657,7 +33691,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Rapidly climbing or sprawling woody vine with sharp prickles",
     "layer": "Woody vine",
     "light": [
@@ -33751,7 +33785,7 @@
       ],
       "notes": [
         "MDC uses Smilax hispida (syn. S. tamnoides var. hispida); bplant lists S. tamnoides. Can climb to 40 feet or more; width and spacing depend on support and are unverified. Vigorous prickly vine: keep away from paths and children’s play areas; useful in wildlife thickets.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -33821,7 +33855,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Upright perennial from a basal rosette; can reseed",
     "layer": "Low–mid herbaceous",
     "light": [
@@ -33927,7 +33961,7 @@
       ],
       "notes": [
         "Suited to rocky or sandy, well-drained ground; avoid persistently wet soil. Allow some seed production for natural renewal.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
@@ -33999,7 +34033,7 @@
     ],
     "rank": null,
     "published": null,
-    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "evidence": "No independent legacy spread rating assigned; design estimates are separate.",
     "habit": "Clump-forming perennial with whorled leaves",
     "layer": "Mid herbaceous",
     "light": [
@@ -34100,7 +34134,7 @@
       ],
       "notes": [
         "Plant in well-drained soil along open woodland edges. Taller stems may need support.",
-        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+        "Grouping and spread ranks are provisional garden-use estimates, not published measurements."
       ],
       "rootProfile": {
         "types": [
