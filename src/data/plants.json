@@ -31549,5 +31549,888 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "prunus-americana",
+    "name": "American plum",
+    "scientific": "Prunus americana",
+    "group": "Shrub",
+    "role": "Spring-flowering thicket for wildlife and hedgerows",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous root-suckering shrub or small tree; forms thickets",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355",
+      "https://plants.ces.ncsu.edu/plants/prunus-americana/",
+      "https://mdc.mo.gov/discover-nature/field-guide/wild-plum"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355",
+        "https://plants.ces.ncsu.edu/plants/prunus-americana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/wild-plum"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Deciduous root-suckering shrub or small tree; forms thickets",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355",
+        "https://plants.ces.ncsu.edu/plants/prunus-americana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/wild-plum"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Classified as shrub for multi-stemmed hedgerow form; can also be trained as a small tree. Remove unwanted suckers and give the colony room. Do not eat pits or leaves.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355",
+        "https://plants.ces.ncsu.edu/plants/prunus-americana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/wild-plum"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Spring-flowering thicket for wildlife and hedgerows"
+      ],
+      "dimensionsFt": {
+        "height": [
+          15,
+          25
+        ],
+        "spread": [
+          15,
+          25
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355"
+      },
+      "spacingFt": [
+        15,
+        25
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Prunus_americana.jpg/960px-Prunus_americana.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Prunus_americana.jpg",
+          "author": "Andrew Ciscel",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "American plum (Prunus americana)"
+        }
+      ],
+      "notes": [
+        "Classified as shrub for multi-stemmed hedgerow form; can also be trained as a small tree. Remove unwanted suckers and give the colony room. Do not eat pits or leaves.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots",
+          "Root suckering"
+        ],
+        "description": "NC Extension documents root suckers that form thickets.",
+        "designNote": "Classified as shrub for multi-stemmed hedgerow form; can also be trained as a small tree. Remove unwanted suckers and give the colony room. Do not eat pits or leaves.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355",
+          "https://plants.ces.ncsu.edu/plants/prunus-americana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/wild-plum"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Spring flowers support pollinators",
+          "Fruit and dense cover benefit birds and mammals"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355",
+          "https://plants.ces.ncsu.edu/plants/prunus-americana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/wild-plum"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355",
+          "https://plants.ces.ncsu.edu/plants/prunus-americana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/wild-plum"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?n=1&taxonid=286355",
+        "https://plants.ces.ncsu.edu/plants/prunus-americana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/wild-plum"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Prunus americana at Babler State Park (p. 13). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "quercus-muehlenbergii",
+    "name": "Chinkapin oak",
+    "scientific": "Quercus muehlenbergii",
+    "group": "Tree",
+    "role": "Limestone-tolerant canopy tree and acorn producer",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous broad-crowned oak",
+    "layer": "Tree",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722",
+      "https://plants.ces.ncsu.edu/plants/quercus-muehlenbergii/",
+      "https://mdc.mo.gov/discover-nature/field-guide/chinkapin-oak-chinquapin-oak",
+      "https://research.fs.usda.gov/silvics/chinkapin-oak"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722",
+        "https://plants.ces.ncsu.edu/plants/quercus-muehlenbergii/",
+        "https://mdc.mo.gov/discover-nature/field-guide/chinkapin-oak-chinquapin-oak",
+        "https://research.fs.usda.gov/silvics/chinkapin-oak"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous broad-crowned oak",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722",
+        "https://plants.ces.ncsu.edu/plants/quercus-muehlenbergii/",
+        "https://mdc.mo.gov/discover-nature/field-guide/chinkapin-oak-chinquapin-oak",
+        "https://research.fs.usda.gov/silvics/chinkapin-oak"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Well suited to well-drained limestone sites; leave ample room for crown and roots. Start with young stock because the taproot complicates transplanting.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722",
+        "https://plants.ces.ncsu.edu/plants/quercus-muehlenbergii/",
+        "https://mdc.mo.gov/discover-nature/field-guide/chinkapin-oak-chinquapin-oak",
+        "https://research.fs.usda.gov/silvics/chinkapin-oak"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Limestone-tolerant canopy tree and acorn producer"
+      ],
+      "dimensionsFt": {
+        "height": [
+          40,
+          60
+        ],
+        "spread": [
+          50,
+          70
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722"
+      },
+      "spacingFt": [
+        50,
+        70
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Quercus_muehlenbergii_UC_Davis_Arboretum_01.jpg/960px-Quercus_muehlenbergii_UC_Davis_Arboretum_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Quercus_muehlenbergii_UC_Davis_Arboretum_01.jpg",
+          "author": "Awinch1001",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Chinkapin oak (Quercus muehlenbergii)"
+        }
+      ],
+      "notes": [
+        "Well suited to well-drained limestone sites; leave ample room for crown and roots. Start with young stock because the taproot complicates transplanting.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Woody branching roots"
+        ],
+        "description": "NC Extension documents a long taproot that complicates transplanting.",
+        "designNote": "Well suited to well-drained limestone sites; leave ample room for crown and roots. Start with young stock because the taproot complicates transplanting.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722",
+          "https://plants.ces.ncsu.edu/plants/quercus-muehlenbergii/",
+          "https://mdc.mo.gov/discover-nature/field-guide/chinkapin-oak-chinquapin-oak",
+          "https://research.fs.usda.gov/silvics/chinkapin-oak"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Acorns support birds and mammals",
+          "Oak foliage provides food for native caterpillars"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722",
+          "https://plants.ces.ncsu.edu/plants/quercus-muehlenbergii/",
+          "https://mdc.mo.gov/discover-nature/field-guide/chinkapin-oak-chinquapin-oak",
+          "https://research.fs.usda.gov/silvics/chinkapin-oak"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722",
+          "https://plants.ces.ncsu.edu/plants/quercus-muehlenbergii/",
+          "https://mdc.mo.gov/discover-nature/field-guide/chinkapin-oak-chinquapin-oak",
+          "https://research.fs.usda.gov/silvics/chinkapin-oak"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280722",
+        "https://plants.ces.ncsu.edu/plants/quercus-muehlenbergii/",
+        "https://mdc.mo.gov/discover-nature/field-guide/chinkapin-oak-chinquapin-oak",
+        "https://research.fs.usda.gov/silvics/chinkapin-oak"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Quercus muehlenbergii at Babler State Park (p. 14). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "vitis-vulpina",
+    "name": "Frost grape",
+    "scientific": "Vitis vulpina",
+    "group": "Vine",
+    "role": "Vigorous native climbing vine for wildlife fruit",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous woody tendril-climbing vine with vigorous growth",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/frost-grape",
+      "https://tnyards.utk.edu/vitis-vulpina-v-odoratissima/",
+      "https://plants.ces.ncsu.edu/plants/vitis-vulpina/common-name/frost-grape/",
+      "https://research.fs.usda.gov/download/treesearch/58321.pdf"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/frost-grape",
+        "https://tnyards.utk.edu/vitis-vulpina-v-odoratissima/",
+        "https://plants.ces.ncsu.edu/plants/vitis-vulpina/common-name/frost-grape/",
+        "https://research.fs.usda.gov/download/treesearch/58321.pdf"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Deciduous woody tendril-climbing vine with vigorous growth",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/frost-grape",
+        "https://tnyards.utk.edu/vitis-vulpina-v-odoratissima/",
+        "https://plants.ces.ncsu.edu/plants/vitis-vulpina/common-name/frost-grape/",
+        "https://research.fs.usda.gov/download/treesearch/58321.pdf"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "MDC reports climbing stems up to 60 feet long. Mature spread and spacing depend on support and pruning and have not been verified. Use a sturdy dedicated support and prevent climbing into valued trees. Do not consume unidentified wild fruit.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/frost-grape",
+        "https://tnyards.utk.edu/vitis-vulpina-v-odoratissima/",
+        "https://plants.ces.ncsu.edu/plants/vitis-vulpina/common-name/frost-grape/",
+        "https://research.fs.usda.gov/download/treesearch/58321.pdf"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Vigorous native climbing vine for wildlife fruit"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": "No reliable mature width verified; spacing depends on support and pruning.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Wild_grape_%28Vitis_vulpina%296646.jpg/960px-Wild_grape_%28Vitis_vulpina%296646.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Wild_grape_(Vitis_vulpina)6646.jpg",
+          "author": "Chris Light",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Frost grape (Vitis vulpina)"
+        }
+      ],
+      "notes": [
+        "MDC reports climbing stems up to 60 feet long. Mature spread and spacing depend on support and pruning and have not been verified. Use a sturdy dedicated support and prevent climbing into valued trees. Do not consume unidentified wild fruit.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody root system; detailed mature architecture not verified.",
+        "designNote": "MDC reports climbing stems up to 60 feet long. Mature spread and spacing depend on support and pruning and have not been verified. Use a sturdy dedicated support and prevent climbing into valued trees. Do not consume unidentified wild fruit.",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/frost-grape",
+          "https://tnyards.utk.edu/vitis-vulpina-v-odoratissima/",
+          "https://plants.ces.ncsu.edu/plants/vitis-vulpina/common-name/frost-grape/",
+          "https://research.fs.usda.gov/download/treesearch/58321.pdf"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit provides forage for birds and mammals"
+        ],
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/frost-grape",
+          "https://tnyards.utk.edu/vitis-vulpina-v-odoratissima/",
+          "https://plants.ces.ncsu.edu/plants/vitis-vulpina/common-name/frost-grape/",
+          "https://research.fs.usda.gov/download/treesearch/58321.pdf"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/frost-grape",
+          "https://tnyards.utk.edu/vitis-vulpina-v-odoratissima/",
+          "https://plants.ces.ncsu.edu/plants/vitis-vulpina/common-name/frost-grape/",
+          "https://research.fs.usda.gov/download/treesearch/58321.pdf"
+        ]
+      },
+      "growingResources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/frost-grape",
+        "https://tnyards.utk.edu/vitis-vulpina-v-odoratissima/",
+        "https://plants.ces.ncsu.edu/plants/vitis-vulpina/common-name/frost-grape/",
+        "https://research.fs.usda.gov/download/treesearch/58321.pdf"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Vitis vulpina at Babler State Park (p. 18). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "helianthus-divaricatus",
+    "name": "Woodland sunflower",
+    "scientific": "Helianthus divaricatus",
+    "group": "Seasonal",
+    "role": "Summer flowers and colony-forming woodland edge cover",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Rhizomatous perennial that forms spreading colonies",
+    "layer": "Tall herbaceous",
+    "light": [
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+",
+      "https://plants.ces.ncsu.edu/plants/helianthus-divaricatus/",
+      "https://missouriplants.com/Helianthus_divaricatus_page.html"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+",
+        "https://plants.ces.ncsu.edu/plants/helianthus-divaricatus/",
+        "https://missouriplants.com/Helianthus_divaricatus_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Rhizomatous perennial that forms spreading colonies",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+",
+        "https://plants.ces.ncsu.edu/plants/helianthus-divaricatus/",
+        "https://missouriplants.com/Helianthus_divaricatus_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Useful for naturalistic open woodland and part-shade borders. Divide or contain vigorous colonies as needed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+",
+        "https://plants.ces.ncsu.edu/plants/helianthus-divaricatus/",
+        "https://missouriplants.com/Helianthus_divaricatus_page.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Summer flowers and colony-forming woodland edge cover"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          6
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Helianthus_divaricatus_-_Woodland_Sunflower.jpg/960px-Helianthus_divaricatus_-_Woodland_Sunflower.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Helianthus_divaricatus_-_Woodland_Sunflower.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Woodland sunflower (Helianthus divaricatus)"
+        }
+      ],
+      "notes": [
+        "Useful for naturalistic open woodland and part-shade borders. Divide or contain vigorous colonies as needed.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Missouri Botanical Garden documents creeping rhizomes.",
+        "designNote": "Useful for naturalistic open woodland and part-shade borders. Divide or contain vigorous colonies as needed.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+",
+          "https://plants.ces.ncsu.edu/plants/helianthus-divaricatus/",
+          "https://missouriplants.com/Helianthus_divaricatus_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers support bees and butterflies",
+          "Seed heads feed birds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+",
+          "https://plants.ces.ncsu.edu/plants/helianthus-divaricatus/",
+          "https://missouriplants.com/Helianthus_divaricatus_page.html"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Dry seed heads",
+        "growthSeason": "Jul–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+",
+          "https://plants.ces.ncsu.edu/plants/helianthus-divaricatus/",
+          "https://missouriplants.com/Helianthus_divaricatus_page.html"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=k390+",
+        "https://plants.ces.ncsu.edu/plants/helianthus-divaricatus/",
+        "https://missouriplants.com/Helianthus_divaricatus_page.html"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Helianthus divaricatus at Babler State Park (p. 8). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "viola-pedata",
+    "name": "Bird’s-foot violet",
+    "scientific": "Viola pedata",
+    "group": "Seasonal",
+    "role": "Low spring flowering forb for dry sunny glades",
+    "bloom": "Mar–May",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Low clumping perennial with deeply divided leaves and non-creeping rootstock",
+    "layer": "Low herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521",
+      "https://mdc.mo.gov/discover-nature/field-guide/birds-foot-violet",
+      "https://www.missouriplants.com/Viola_pedata_page.html",
+      "https://plants.ces.ncsu.edu/plants/viola-pedata/common-name/violets/",
+      "https://gnps.org/plant/birdfoot-violet-viola-pedata/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521",
+        "https://mdc.mo.gov/discover-nature/field-guide/birds-foot-violet",
+        "https://www.missouriplants.com/Viola_pedata_page.html",
+        "https://plants.ces.ncsu.edu/plants/viola-pedata/common-name/violets/",
+        "https://gnps.org/plant/birdfoot-violet-viola-pedata/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Low clumping perennial with deeply divided leaves and non-creeping rootstock",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521",
+        "https://mdc.mo.gov/discover-nature/field-guide/birds-foot-violet",
+        "https://www.missouriplants.com/Viola_pedata_page.html",
+        "https://plants.ces.ncsu.edu/plants/viola-pedata/common-name/violets/",
+        "https://gnps.org/plant/birdfoot-violet-viola-pedata/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Requires exceptionally good drainage. Avoid heavy wet soil and fertilizer; may self-seed in favorable conditions. Not the same species as prairie violet (Viola pedatifida).",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521",
+        "https://mdc.mo.gov/discover-nature/field-guide/birds-foot-violet",
+        "https://www.missouriplants.com/Viola_pedata_page.html",
+        "https://plants.ces.ncsu.edu/plants/viola-pedata/common-name/violets/",
+        "https://gnps.org/plant/birdfoot-violet-viola-pedata/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Low spring flowering forb for dry sunny glades"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.25,
+          0.5
+        ],
+        "spread": [
+          0.25,
+          0.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521"
+      },
+      "spacingFt": [
+        0.25,
+        0.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Viola_pedata_-_Bird_Foot_Violet_2.jpg/960px-Viola_pedata_-_Bird_Foot_Violet_2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Viola_pedata_-_Bird_Foot_Violet_2.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Bird’s-foot violet (Viola pedata)"
+        }
+      ],
+      "notes": [
+        "Requires exceptionally good drainage. Avoid heavy wet soil and fertilizer; may self-seed in favorable conditions. Not the same species as prairie violet (Viola pedatifida).",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rootstock / storage"
+        ],
+        "description": "Missouri Plants reports fibrous roots and a short upright rhizome; not a spreading rhizome.",
+        "designNote": "Requires exceptionally good drainage. Avoid heavy wet soil and fertilizer; may self-seed in favorable conditions. Not the same species as prairie violet (Viola pedatifida).",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521",
+          "https://mdc.mo.gov/discover-nature/field-guide/birds-foot-violet",
+          "https://www.missouriplants.com/Viola_pedata_page.html",
+          "https://plants.ces.ncsu.edu/plants/viola-pedata/common-name/violets/",
+          "https://gnps.org/plant/birdfoot-violet-viola-pedata/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Spring flowers support pollinating insects"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521",
+          "https://mdc.mo.gov/discover-nature/field-guide/birds-foot-violet",
+          "https://www.missouriplants.com/Viola_pedata_page.html",
+          "https://plants.ces.ncsu.edu/plants/viola-pedata/common-name/violets/",
+          "https://gnps.org/plant/birdfoot-violet-viola-pedata/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Mar–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521",
+          "https://mdc.mo.gov/discover-nature/field-guide/birds-foot-violet",
+          "https://www.missouriplants.com/Viola_pedata_page.html",
+          "https://plants.ces.ncsu.edu/plants/viola-pedata/common-name/violets/",
+          "https://gnps.org/plant/birdfoot-violet-viola-pedata/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287521",
+        "https://mdc.mo.gov/discover-nature/field-guide/birds-foot-violet",
+        "https://www.missouriplants.com/Viola_pedata_page.html",
+        "https://plants.ces.ncsu.edu/plants/viola-pedata/common-name/violets/",
+        "https://gnps.org/plant/birdfoot-violet-viola-pedata/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Viola pedata at Babler State Park (p. 18). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
