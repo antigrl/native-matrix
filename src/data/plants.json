@@ -5557,6 +5557,167 @@
     }
   },
   {
+    "id": "cardamine-concatenata",
+    "name": "Cutleaf toothwort",
+    "scientific": "Cardamine concatenata",
+    "group": "Seasonal",
+    "role": "Early spring woodland flowers",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Slow-growing rhizomatous spring ephemeral",
+    "layer": "Low herbaceous",
+    "light": [
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j610",
+      "https://plants.ces.ncsu.edu/plants/cardamine-concatenata/"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j610",
+        "https://plants.ces.ncsu.edu/plants/cardamine-concatenata/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Slow-growing rhizomatous spring ephemeral",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j610",
+        "https://plants.ces.ncsu.edu/plants/cardamine-concatenata/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Synonym Dentaria laciniata; height combines MBG garden profile and descriptive range.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j610",
+        "https://plants.ces.ncsu.edu/plants/cardamine-concatenata/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early spring woodland flowers",
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1.25
+        ],
+        "spread": [
+          0.5,
+          0.75
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j610"
+      },
+      "spacingFt": [
+        0.5,
+        0.75
+      ],
+      "spacingBasis": "Mature individual width estimate; plant under later-emerging perennials, not as year-round cover.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Cardamine_concatenata_-_Cutleaf_Toothwort.jpg/500px-Cardamine_concatenata_-_Cutleaf_Toothwort.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cardamine_concatenata_-_Cutleaf_Toothwort.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Cutleaf toothwort flowers in Washington DC"
+        }
+      ],
+      "notes": [
+        "Synonym Dentaria laciniata; height combines MBG garden profile and descriptive range.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomes support slowly forming colonies.",
+        "designNote": "Interplant with later-emerging shade plants to cover summer gaps.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j610",
+          "https://plants.ces.ncsu.edu/plants/cardamine-concatenata/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Mustard white",
+          "West Virginia white"
+        ],
+        "benefits": [
+          "Early nectar for bees and butterflies"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cardamine-concatenata/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": "Foliage disappears by late spring or early summer.",
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j610",
+          "https://plants.ces.ncsu.edu/plants/cardamine-concatenata/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j610",
+        "https://plants.ces.ncsu.edu/plants/cardamine-concatenata/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "cunila-origanoides",
     "name": "Dittany",
     "scientific": "Cunila origanoides",
@@ -7301,6 +7462,169 @@
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277423"
       ]
+    }
+  },
+  {
+    "id": "aruncus-dioicus",
+    "name": "Goat's beard",
+    "scientific": "Aruncus dioicus",
+    "group": "Structure",
+    "role": "Tall woodland accent",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Bushy spreading clumps with plume-like flowers",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286433",
+      "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+      "https://www.missouriplants.com/Aruncus_dioicus_page.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286433",
+        "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+        "https://www.missouriplants.com/Aruncus_dioicus_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Bushy spreading clumps with plume-like flowers",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286433",
+        "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+        "https://www.missouriplants.com/Aruncus_dioicus_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Fertile preferred",
+      "notes": "Male and female flowers occur on separate plants; bloom range combines MBG and NC Extension.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286433",
+        "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall woodland accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          6
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286433"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Aruncus_dioicus.jpg/500px-Aruncus_dioicus.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Aruncus_dioicus.jpg",
+          "author": "Tigerente",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+          "alt": "Goatsbeard flowering in Austria; species example, not Missouri provenance"
+        }
+      ],
+      "notes": [
+        "Male and female flowers occur on separate plants; bloom range combines MBG and NC Extension.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Perennial rhizome supports upright clumps.",
+        "designNote": "Provide ample room and consistent moisture; part shade preferred in hot summers.",
+        "sources": [
+          "https://www.missouriplants.com/Aruncus_dioicus_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Dusky azure"
+        ],
+        "benefits": [
+          "Flowers attract pollinators"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286433",
+          "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286433",
+        "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+        "https://www.missouriplants.com/Aruncus_dioicus_page.html"
+      ],
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Missouri",
+        "note": "Missouri native status documented by Missouri Botanical Garden; exact St. Louis County or nearby county occurrence not independently verified in this batch.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286433"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {
@@ -14284,6 +14608,176 @@
     }
   },
   {
+    "id": "betula-nigra",
+    "name": "River birch",
+    "scientific": "Betula nigra",
+    "group": "Woody / vine",
+    "role": "Riparian canopy tree",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous canopy tree, often multistem",
+    "layer": "Canopy tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830",
+      "https://plants.ces.ncsu.edu/plants/betula-nigra/common-name/river-birch/",
+      "https://depts.washington.edu/hortlib/pal/river-birch-and-root-damage-potential/"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830",
+        "https://plants.ces.ncsu.edu/plants/betula-nigra/common-name/river-birch/",
+        "https://depts.washington.edu/hortlib/pal/river-birch-and-root-damage-potential/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate based on documented habit: Deciduous canopy tree, often multistem",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830",
+        "https://plants.ces.ncsu.edu/plants/betula-nigra/common-name/river-birch/",
+        "https://depts.washington.edu/hortlib/pal/river-birch-and-root-damage-potential/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand",
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Fertile preferred",
+      "notes": "Moist acidic soil preferred, tolerates heavy clay and occasional flooding; peeling bark gives winter interest.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830",
+        "https://plants.ces.ncsu.edu/plants/betula-nigra/common-name/river-birch/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Woody / vine",
+        "Riparian canopy tree"
+      ],
+      "dimensionsFt": {
+        "height": [
+          40,
+          70
+        ],
+        "spread": [
+          40,
+          60
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830"
+      },
+      "spacingFt": [
+        40,
+        60
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Betula_nigra.jpg/960px-Betula_nigra.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Betula_nigra.jpg",
+          "author": "Bruce Marlin",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "alt": "River birch trees in Morton Arboretum, Illinois"
+        }
+      ],
+      "notes": [
+        "Moist acidic soil preferred, tolerates heavy clay and occasional flooding; peeling bark gives winter interest.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots",
+          "Surface / shallow roots"
+        ],
+        "description": "Broad shallow woody roots.",
+        "designNote": "Allow mature canopy and root space; avoid planting next to foundations.",
+        "sources": [
+          "https://depts.washington.edu/hortlib/pal/river-birch-and-root-damage-potential/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Mourning cloak",
+          "Dreamy duskywing"
+        ],
+        "benefits": [
+          "Bird food and shelter"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830",
+          "https://plants.ces.ncsu.edu/plants/betula-nigra/common-name/river-birch/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Peeling bark",
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830",
+          "https://plants.ces.ncsu.edu/plants/betula-nigra/common-name/river-birch/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830",
+        "https://plants.ces.ncsu.edu/plants/betula-nigra/common-name/river-birch/",
+        "https://depts.washington.edu/hortlib/pal/river-birch-and-root-damage-potential/"
+      ],
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Missouri",
+        "note": "Missouri native status documented by Missouri Botanical Garden; exact St. Louis County or nearby county occurrence not independently verified in this batch.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=River+Birch&isprofile=1&taxonid=277830"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "carex-rosea",
     "name": "Rosy sedge",
     "scientific": "Carex rosea",
@@ -14579,6 +15073,172 @@
       "sources": [
         "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/LIAASP_02202025.pdf#page=1"
       ]
+    }
+  },
+  {
+    "id": "carex-lurida",
+    "name": "Sallow sedge",
+    "scientific": "Carex lurida",
+    "group": "Matrix",
+    "role": "Moist ground layer",
+    "bloom": "May–Sep",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Dense clump from short stout rhizomes",
+    "layer": "Graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780",
+      "https://plants.ces.ncsu.edu/plants/carex-lurida/common-name/sallow-sedge/",
+      "https://plantfinder.nativeplanttrust.org/plant/Carex-lurida"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780",
+        "https://plants.ces.ncsu.edu/plants/carex-lurida/common-name/sallow-sedge/",
+        "https://plantfinder.nativeplanttrust.org/plant/Carex-lurida"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Dense clump from short stout rhizomes",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780",
+        "https://plants.ces.ncsu.edu/plants/carex-lurida/common-name/sallow-sedge/",
+        "https://plantfinder.nativeplanttrust.org/plant/Carex-lurida"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Retains foliage through summer given sufficient moisture.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780",
+        "https://plants.ces.ncsu.edu/plants/carex-lurida/common-name/sallow-sedge/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Moist ground layer"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          3
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Carex_lurida_NRCS-1.jpg/960px-Carex_lurida_NRCS-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carex_lurida_NRCS-1.jpg",
+          "author": "Robert H. Mohlenbrock / USDA NRCS Wetland Science Institute",
+          "license": "Public domain (US government)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "alt": "Sallow sedge foliage and seed heads"
+        }
+      ],
+      "notes": [
+        "Retains foliage through summer given sufficient moisture.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Short stout rhizomes support arching foliage.",
+        "designNote": "Keep soil moist; suitable for rain gardens and wet meadow edges.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Seeds and shelter for songbirds and small mammals",
+          "Larval food for unspecified skipper butterflies and moths"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/carex-lurida/common-name/sallow-sedge/",
+          "https://plantfinder.nativeplanttrust.org/plant/Carex-lurida"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Less prone to summer dieback",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780",
+        "https://plants.ces.ncsu.edu/plants/carex-lurida/common-name/sallow-sedge/",
+        "https://plantfinder.nativeplanttrust.org/plant/Carex-lurida"
+      ],
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Missouri",
+        "note": "Missouri native status documented by Missouri Botanical Garden; exact St. Louis County or nearby county occurrence not independently verified in this batch.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279780"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {
@@ -16510,6 +17170,319 @@
     }
   },
   {
+    "id": "claytonia-virginica",
+    "name": "Spring beauty",
+    "scientific": "Claytonia virginica",
+    "group": "Seasonal",
+    "role": "Early spring woodland flowers",
+    "bloom": "Apr",
+    "months": [
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Small corms naturalize from offsets and seed",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285500",
+      "https://plants.ces.ncsu.edu/plants/claytonia-virginica/"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285500",
+        "https://plants.ces.ncsu.edu/plants/claytonia-virginica/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate based on documented habit: Small corms naturalize from offsets and seed",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285500",
+        "https://plants.ces.ncsu.edu/plants/claytonia-virginica/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Fertile preferred",
+      "notes": "Missouri Botanical Garden recommends planting corms 3 inches apart; mature width differs from corm spacing.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285500",
+        "https://plants.ces.ncsu.edu/plants/claytonia-virginica/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early spring woodland flowers",
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          0.75
+        ],
+        "spread": [
+          0.5,
+          0.75
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285500"
+      },
+      "spacingFt": [
+        0.25,
+        0.25
+      ],
+      "spacingBasis": "MBG recommends spacing corms 3 inches apart; naturalizes over time.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Claytonia_virginica_-_Spring_Beauty.jpg/960px-Claytonia_virginica_-_Spring_Beauty.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Claytonia_virginica_-_Spring_Beauty.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Spring beauty flowers in Virginia"
+        }
+      ],
+      "notes": [
+        "Missouri Botanical Garden recommends planting corms 3 inches apart; mature width differs from corm spacing.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Underground corm stores reserves through dormancy.",
+        "designNote": "Interplant among later-emerging perennials; do not rely on summer ground cover.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285500",
+          "https://plants.ces.ncsu.edu/plants/claytonia-virginica/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Early pollen for native bees including spring beauty mining bee (Andrena erigeniae)"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/claytonia-virginica/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": "Foliage disappears by late spring or early summer.",
+        "winter": null,
+        "growthSeason": "Apr flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285500",
+          "https://plants.ces.ncsu.edu/plants/claytonia-virginica/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285500",
+        "https://plants.ces.ncsu.edu/plants/claytonia-virginica/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "carex-squarrosa",
+    "name": "Squarrose sedge",
+    "scientific": "Carex squarrosa",
+    "group": "Matrix",
+    "role": "Wet meadow and stream margin ground layer",
+    "bloom": "Apr–Sep",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Tuft-forming sedge with slow rhizomatous spread",
+    "layer": "Graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suggested_planting_guidelines--best_management_practices_for_revegetation_of_actively_used_training_lands_in_the_Northeastern_United_States_-_USACE-p266001coll1-4620.pdf#page=149"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suggested_planting_guidelines--best_management_practices_for_revegetation_of_actively_used_training_lands_in_the_Northeastern_United_States_-_USACE-p266001coll1-4620.pdf#page=149"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Tuft-forming sedge with slow rhizomatous spread",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suggested_planting_guidelines--best_management_practices_for_revegetation_of_actively_used_training_lands_in_the_Northeastern_United_States_-_USACE-p266001coll1-4620.pdf#page=149"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Thimble-shaped seedheads persist through summer; foliage can decline in warm weather.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suggested_planting_guidelines--best_management_practices_for_revegetation_of_actively_used_training_lands_in_the_Northeastern_United_States_-_USACE-p266001coll1-4620.pdf#page=149"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Wet meadow and stream margin ground layer"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Carex_squarrosa_NRCS-1.jpg/500px-Carex_squarrosa_NRCS-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carex_squarrosa_NRCS-1.jpg",
+          "author": "Robert H. Mohlenbrock / USDA NRCS Wetland Science Institute",
+          "license": "Public domain (US government)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "alt": "Squarrose sedge with distinctive seed heads"
+        }
+      ],
+      "notes": [
+        "Thimble-shaped seedheads persist through summer; foliage can decline in warm weather.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Short rhizomes and fibrous roots.",
+        "designNote": "Suitable for temporary seasonal inundation, not permanently submerged soil.",
+        "sources": [
+          "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suggested_planting_guidelines--best_management_practices_for_revegetation_of_actively_used_training_lands_in_the_Northeastern_United_States_-_USACE-p266001coll1-4620.pdf#page=149"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Wetland sedges provide animal food and shelter"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "May decline in summer",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suggested_planting_guidelines--best_management_practices_for_revegetation_of_actively_used_training_lands_in_the_Northeastern_United_States_-_USACE-p266001coll1-4620.pdf#page=149"
+      ],
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Missouri",
+        "note": "Missouri native status documented by Missouri Botanical Garden; exact St. Louis County or nearby county occurrence not independently verified in this batch.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279723"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "asclepias-incarnata",
     "name": "Swamp milkweed",
     "scientific": "Asclepias incarnata",
@@ -18305,6 +19278,166 @@
     }
   },
   {
+    "id": "chelone-glabra",
+    "name": "White turtlehead",
+    "scientific": "Chelone glabra",
+    "group": "Seasonal",
+    "role": "Late flowering rain garden perennial",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright stems expanding slowly through rhizomes",
+    "layer": "Medium herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780",
+      "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780",
+        "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Upright stems expanding slowly through rhizomes",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780",
+        "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Part shade preferred; maintain moisture in full sun.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780",
+        "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late flowering rain garden perennial"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1.5,
+          2.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780"
+      },
+      "spacingFt": [
+        1.5,
+        2.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Chelone_glabra_-_White_Turtlehead.jpg/960px-Chelone_glabra_-_White_Turtlehead.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Chelone_glabra_-_White_Turtlehead.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "White turtlehead flowering in Washington DC"
+        }
+      ],
+      "notes": [
+        "Part shade preferred; maintain moisture in full sun.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomes produce gradual lateral expansion.",
+        "designNote": "Use in moist shade or sun with consistent moisture.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Baltimore checkerspot",
+          "Common buckeye"
+        ],
+        "benefits": [
+          "Bees, butterflies and hummingbirds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Aug–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780",
+          "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780",
+        "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "monarda-fistulosa",
     "name": "Wild bergamot",
     "scientific": "Monarda fistulosa",
@@ -19521,6 +20654,167 @@
         "https://archive.epa.gov/greenacres/web/html/wdlswrt.html",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=286979"
       ]
+    }
+  },
+  {
+    "id": "cinna-arundinacea",
+    "name": "Wood reed",
+    "scientific": "Cinna arundinacea",
+    "group": "Matrix",
+    "role": "Tall grass for moist woodland ground layer",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright grass with loosely arching flower panicles",
+    "layer": "Graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285325",
+      "https://www.wildflower.org/plants/result.php?id_plant=CIAR2",
+      "https://extension.illinois.edu/grasses/wood-reed"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285325",
+        "https://www.wildflower.org/plants/result.php?id_plant=CIAR2",
+        "https://extension.illinois.edu/grasses/wood-reed"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Upright grass with loosely arching flower panicles",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285325",
+        "https://www.wildflower.org/plants/result.php?id_plant=CIAR2",
+        "https://extension.illinois.edu/grasses/wood-reed"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "Average to rich",
+      "notes": "Bloom window combines MBG and Wildflower Center; direct species-specific wildlife hosts not verified.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285325"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Tall grass for moist woodland ground layer"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          5
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285325"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cinna_arundinacea_NRCS-1.jpg/500px-Cinna_arundinacea_NRCS-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cinna_arundinacea_NRCS-1.jpg",
+          "author": "Robert H. Mohlenbrock / USDA NRCS Wetland Science Institute",
+          "license": "Public domain (US government)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "alt": "Wood reed flower panicle and foliage"
+        }
+      ],
+      "notes": [
+        "Bloom window combines MBG and Wildflower Center; direct species-specific wildlife hosts not verified.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Fibrous root system.",
+        "designNote": "Use in moist woodland and stream margins above persistent inundation.",
+        "sources": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CIAR2"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Seeds eaten by songbirds, foliage browsed by deer"
+        ],
+        "sources": [
+          "https://efotg.sc.egov.usda.gov/references/public/PA/PA_Conservation_Planting_Guide_2025.pdf.pdf#page=105"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Warm-season grass per Missouri Botanical Garden and Illinois Extension; USDA Pennsylvania guide describes it as cool-season.",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285325",
+          "https://www.wildflower.org/plants/result.php?id_plant=CIAR2",
+          "https://extension.illinois.edu/grasses/wood-reed",
+          "https://efotg.sc.egov.usda.gov/references/public/PA/PA_Conservation_Planting_Guide_2025.pdf.pdf#page=105"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285325",
+        "https://www.wildflower.org/plants/result.php?id_plant=CIAR2",
+        "https://extension.illinois.edu/grasses/wood-reed"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {
