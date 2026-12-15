@@ -29,7 +29,7 @@ test('original planner generates a simple rectangular mix and saves it',async({p
 });
 test('expanded catalog, photos and plant details remain accessible',async({page})=>{
  await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
- await expect(page.locator('.result-count')).toHaveText('137 of 137 species');
+ await expect(page.locator('.result-count')).toHaveText('145 of 145 species');
  await page.getByLabel('Search plants').fill('Lobelia cardinalis');
  await expect(page.locator('.plant-card')).toHaveCount(1);
  await expect(page.locator('.plant-card .simple-photo')).toBeVisible();
@@ -78,6 +78,7 @@ test('dialogs dismiss from backdrop and Escape but not clicks inside',async({pag
  await expect(details).not.toBeVisible();
  await expect(open).toBeFocused();
  await open.click();
+ await expect(details).toBeVisible();
  await page.keyboard.press('Escape');
  await expect(details).not.toBeVisible();
 });
@@ -88,14 +89,14 @@ test('search submission moves focus and scrolls to filtered results',async({page
  const result=page.locator('.search-results-start');
  await input.fill('Compass plant');
  await input.press('Enter');
- await expect(result).toHaveText('1 of 137 species');
+ await expect(result).toHaveText('1 of 145 species');
  await expect(result).toBeFocused();
  await expect(input).not.toBeFocused();
  await expect(result).toBeInViewport();
  await expect(page.locator('.plant-card')).toHaveCount(1);
  await input.fill('no matching plant xx');
  await page.getByRole('button',{name:'Search',exact:true}).click();
- await expect(result).toHaveText('0 of 137 species');
+ await expect(result).toHaveText('0 of 145 species');
  await expect(result).toBeFocused();
  await expect(result).toBeInViewport();
  await expect(page.getByText('No plants match these filters.')).toBeVisible();
@@ -114,10 +115,23 @@ test('new regional plant profiles appear without changing planner controls',asyn
  await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
  await page.getByLabel('Search plants').fill('Solidago drummondii');
  await page.getByRole('button',{name:'Search',exact:true}).click();
- await expect(page.locator('.result-count')).toHaveText('1 of 137 species');
+ await expect(page.locator('.result-count')).toHaveText('1 of 145 species');
  await expect(page.locator('.plant-card')).toContainText('Cliff goldenrod');
  await expect(page.locator('.plant-card figcaption')).toContainText('Ryan Sorrells');
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
  await expect(page.getByRole('dialog',{name:'Cliff goldenrod'})).toBeVisible();
  await expect(page.getByText('Additional plant research')).toBeVisible();
+});
+
+test('white turtlehead has searchable regional profile and photo attribution',async({page})=>{
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ await page.getByLabel('Search plants').fill('Chelone glabra');
+ await page.getByRole('button',{name:'Search',exact:true}).click();
+ await expect(page.locator('.result-count')).toHaveText('1 of 145 species');
+ await expect(page.locator('.plant-card')).toContainText('White turtlehead');
+ await expect(page.locator('.plant-card figcaption')).toContainText('Fritzflohrreynolds');
+ await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
+ await expect(page.getByRole('dialog',{name:'White turtlehead'})).toBeVisible();
+ await page.keyboard.press('Escape');
+ await expect(page.getByRole('dialog')).not.toBeVisible();
 });
