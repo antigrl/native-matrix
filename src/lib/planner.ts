@@ -1,3 +1,5 @@
+import { plantableArea, excludedArea, type Obstacle } from './obstacles.ts';
+import { bedArea, polygonBounds, shapeLabel, type BedShape } from './bedGeometry.ts';
 export type Light = 's' | 'p' | 'h';
 export type Soil = 'd' | 'm' | 'w';
 export type Group = 'Matrix' | 'Structure' | 'Seasonal';
@@ -27,7 +29,7 @@ export const spreadingNames: Record<number,string> = {1:"Limited",2:"Gradual",3:
 export interface Plant { grouping: TraitEstimate; spreading: TraitEstimate; research: PlantResearch; id: string; name: string; scientific: string; group: PlantGroup; role: string; bloom: string; months: number[]; rank: number | null; published: string | null; evidence: string; habit: string; layer: string; light: Light[]; soil: Soil[]; soilProfile: SoilProfile; sources: string[] }
 export const drainageOptions = ['Good Drainage','Moist','Occasionally Dry','Occasionally Wet','Occasional Flooding','Frequent Standing Water','Very Dry'] as const;
 export type Drainage = typeof drainageOptions[number] | 'any';
-export interface Settings { includeUnverifiedRegion:boolean; drainage: Drainage; name: string; width: number; length: number; spacing: number; light: Light; soil: Soil; texture: SoilTexture | 'any'; maxSpread: number; grouping: number; allowUnknownSpread: boolean; matrixRatio: number; structureRatio: number }
+export interface Settings { bedShape?:BedShape; obstacles?:Obstacle[]; includeUnverifiedRegion:boolean; drainage: Drainage; name: string; width: number; length: number; spacing: number; light: Light; soil: Soil; texture: SoilTexture | 'any'; maxSpread: number; grouping: number; allowUnknownSpread: boolean; matrixRatio: number; structureRatio: number }
 export interface MixItem { id: string; qty: number }
 export const groups: Group[] = ['Matrix','Structure','Seasonal'];
 export function isFern(p:Plant):boolean {return p.research.functionalRoles.includes('Fern')}
@@ -43,8 +45,48 @@ export const lightNames = {s:'Full sun',p:'Partial shade',h:'Shade'};
 export const soilNames = {d:'Dry',m:'Average',w:'Moist / wet'};
 export const defaults: Settings = {includeUnverifiedRegion:false,name:'My native garden',width:12,length:8,spacing:12,light:'s',soil:'m',texture:'any',drainage:'any',maxSpread:2,grouping:0,allowUnknownSpread:true,matrixRatio:60,structureRatio:15};
 export const clamp = (x:number,min:number,max:number) => Math.max(min,Math.min(max,x));
-export function normalize(s:Settings): Settings { const m=clamp(s.matrixRatio,20,90);return {...s,includeUnverifiedRegion:s.includeUnverifiedRegion===true,drainage:drainageOptions.some(d=>d===s.drainage)?s.drainage:'any',name:s.name.trim()||defaults.name,width:clamp(Number(s.width)||1,1,500),length:clamp(Number(s.length)||1,1,500),spacing:[9,12,15,18,24].includes(s.spacing)?s.spacing:12,matrixRatio:m,structureRatio:clamp(s.structureRatio,0,Math.min(50,100-m))} }
-export function capacity(s:Settings):number {const c=normalize(s);return Math.max(1,Math.floor(c.width*c.length/(c.spacing/12)**2))}
+export function normalize(s:Settings): Settings { const m=clamp(s.matrixRatio,20,90);const bounds=s.bedShape?.kind==='polygon'?polygonBounds(s.bedShape.points):null;return {...s,includeUnverifiedRegion:s.includeUnverifiedRegion===true,drainage:drainageOptions.some(d=>d===s.drainage)?s.drainage:'any',name:s.name.trim()||defaults.name,width:bounds?.width??clamp(Number(s.width)||1,1,500),length:bounds?.length??clamp(Number(s.length)||1,1,500),spacing:[9,12,15,18,24].includes(s.spacing)?s.spacing:12,matrixRatio:m,structureRatio:clamp(s.structureRatio,0,Math.min(50,100-m))} }
+// Site examples are starting conditions, not pre-approved plant recipes.
+export const gardenExamples = [
+  {id:'sunny-border',label:'Sunny border · 12 × 8 ft',site:{width:12,length:8,spacing:12,light:'s',soil:'m',texture:'any',drainage:'any'}},
+  {id:'woodland-edge',label:'Woodland edge · 12 × 6 ft',site:{width:12,length:6,spacing:15,light:'p',soil:'m',texture:'any',drainage:'any'}},
+  {id:'rain-garden',label:'Moist sunny bed · 8 × 6 ft',site:{width:8,length:6,spacing:12,light:'s',soil:'w',texture:'any',drainage:'Moist'}},
+  {id:'narrow-border',label:'Narrow sunny border · 3 × 20 ft',site:{width:3,length:20,spacing:15,light:'s',soil:'m',texture:'any',drainage:'any'}},
+  {id:'small-shade',label:'Small shaded bed · 4 × 4 ft',site:{width:4,length:4,spacing:12,light:'h',soil:'m',texture:'any',drainage:'any'}},
+] as const;
+export function applyGardenExample(settings:Settings,id:string):Settings {
+  const example=gardenExamples.find(e=>e.id===id);
+  if(!example)return settings;const {bedShape:_,...rectangle}=settings;return {...rectangle,...example.site};
+}
+export function gardenArea(s:Settings):number {const c=normalize(s);return bedArea(c.width,c.length,c.bedShape)}
+export function plantableGardenArea(s:Settings):number {const c=normalize(s);return plantableArea(c.width,c.length,c.bedShape,c.obstacles)}
+export function capacity(s:Settings):number {const c=normalize(s),measured=!!(c.bedShape||c.obstacles?.length);return Math.max(measured?0:1,Math.floor(plantableGardenArea(c)/(c.spacing/12)**2+(measured?1e-9:0)))}
+/** Exact quantity edits without fractional, negative or overflowing counts. */
+export function normalizeQuantity(value:unknown):number {
+  const n=Number(value);
+  return Number.isFinite(n)?clamp(Math.round(n),0,1000000):0;
+}
+/** Average-spacing occupancy is a count reference, not a measured layout or packing result. */
+export function plantingSpotStatus(spots:number,total:number) {
+  return {available:Math.max(0,spots-total),excess:Math.max(0,total-spots)};
+}
+/** Keep screen tiles readable without stretching narrow beds to the full container.
+ * This only sizes the illustrative grid; its order, quantities and saved basis are unchanged. */
+export function previewGeometry(tileCount:number,width:number,length:number) {
+ const count=Math.max(0,Math.floor(tileCount));
+ const cols=clamp(Math.round(Math.sqrt(count*width/length)),1,Math.min(24,Math.max(1,count)));
+ const rows=Math.ceil(count/cols);
+ const size=(tile:number)=>cols*tile+Math.max(0,cols-1)*4+24;
+ return {cols,rows,previewMin:size(20),previewMax:size(48),editMin:size(44),editMax:size(54),expandedMin:size(35),expandedMax:size(52)};
+}
+/** Actual quantities, independent of the user's desired mix proportions. */
+export function actualRoleMix(plants:Plant[],mix:MixItem[]) {
+ const roles=new Map(plants.map(p=>[p.id,p.group]));
+ const counts:Record<Group,number>={Matrix:0,Structure:0,Seasonal:0};
+ for(const x of mix){const role=roles.get(x.id);if(role&&role!=='Woody / vine')counts[role]+=normalizeQuantity(x.qty)}
+ const total=groups.reduce((sum,group)=>sum+counts[group],0);
+ return {total,counts,percentages:groups.map(group=>({group,count:counts[group],percent:total?counts[group]/total*100:0}))};
+}
 export function ratios(s:Settings):Record<Group,number> {const c=normalize(s);return {Matrix:c.matrixRatio,Structure:c.structureRatio,Seasonal:100-c.matrixRatio-c.structureRatio}}
 export function soilMatches(p:Plant,texture:Settings['texture']):boolean {return texture==='any'||p.soilProfile.texture.includes(texture)}
 export function drainageMatches(p:Plant,drainage:Drainage):boolean {return drainage==='any'||p.soilProfile.drainage.includes(drainage)||(drainage==='Occasionally Dry'&&p.soilProfile.drainage.includes('Occasional Dry'))}
@@ -79,7 +121,7 @@ export function spacingEstimate(plants:Plant[],mix:MixItem[]) {
 export type SpacingChoice = 'close'|'midpoint'|'wide';
 export const spacingChoices:Record<SpacingChoice,string>={close:'closer spacing (lower range)',midpoint:'midpoint spacing',wide:'wider spacing (upper range)'};
 export function suggestFit(plants:Plant[],mix:MixItem[],s:Settings,choice:SpacingChoice='midpoint') {
- const map=new Map(plants.map(p=>[p.id,p])),c=normalize(s),budget=c.width*c.length;
+ const map=new Map(plants.map(p=>[p.id,p])),c=normalize(s),budget=plantableGardenArea(c);
  const rows=mix.map(x=>{const p=map.get(x.id),d=p?.research.spacingFt;
   const valid=!!p&&p.group!=='Woody / vine'&&!!d&&d.length===2&&d.every(n=>Number.isFinite(n)&&n>0)&&d[0]<=d[1];
   return {...x,cost:valid?(choice==='close'?d![0]:choice==='wide'?d![1]:(d![0]+d![1])/2)**2:0};
@@ -96,7 +138,12 @@ export function suggestFit(plants:Plant[],mix:MixItem[],s:Settings,choice:Spacin
 }
 export function exportMvpPlan(plants:Plant[],mix:MixItem[],s:Settings,quantityMode:'average'|'species'='average',choice:SpacingChoice='midpoint'):string {
  const c=normalize(s),map=new Map(plants.map(p=>[p.id,p])),estimate=spacingEstimate(plants,mix);
- const rows:unknown[][]=[['Garden',c.name],['Width (ft)',c.width],['Length (ft)',c.length],['Average spacing (in)',c.spacing],['Sun',lightNames[c.light]],['Moisture',soilNames[c.soil]],['Soil texture',c.texture],['Drainage / water',c.drainage],['Estimated planting spots',capacity(c)],['Quantity basis',quantityMode==='species'?'Species spacing suggestion applied; quantities may be edited ('+spacingChoices[choice]+')':'Average spacing reference; quantities may be edited'],['Known spacing quantity',estimate.knownCount],['Unknown spacing quantity',estimate.unknownCount],['Indicative square-grid area (sq ft, known plants only)',estimate.knownCount?estimate.minSqFt+'–'+estimate.maxSqFt:'Not documented'],['Spacing area basis','Square-grid estimate using indicative spacing; not a measured mixed planting layout'],[],['Common name','Scientific name','Role','Quantity','Bloom','Sun','Moisture','Height','Mature width','Indicative spacing','Grouping estimate','Regional evidence','Regional source','Dimensions source','Plant references'],...mix.flatMap(x=>{const p=map.get(x.id);return p?[[p.name,p.scientific,p.group,x.qty,p.bloom,p.light.map(l=>lightNames[l]).join(' / '),p.soil.map(m=>soilNames[m]).join(' / '),formatFeet(p.research.dimensionsFt?.height),formatFeet(p.research.dimensionsFt?.spread),formatFeet(p.research.spacingFt??undefined),p.grouping.rank===null?'Unknown':groupingNames[p.grouping.rank],regionLabels[regionStatus(p)],p.research.regions.find(r=>r.regionId===ecoregion.id)?.source??'',p.research.dimensionsFt?.source??'',p.sources.join(' ; ')]]:[]})];return rows.map(r=>r.map(csvCell).join(',')).join('\r\n')
+ const rows:unknown[][]=[['Garden',c.name],['Width (ft)',c.width],['Length (ft)',c.length],...(c.bedShape?[['Bed shape',shapeLabel(c.bedShape)],['Bed area (sq ft)',gardenArea(c)],['Boundary coordinates (ft)',c.bedShape.kind==='polygon'?JSON.stringify(c.bedShape.points):'Ellipse based on width and length']]:[]),...(c.obstacles?.length?[['Gross area (sq ft)',gardenArea(c)],['Excluded area (sq ft)',excludedArea(c.obstacles)],['Plantable area (sq ft)',plantableGardenArea(c)],['Obstacles (ft)',JSON.stringify(c.obstacles)]]:[]),['Average spacing (in)',c.spacing],['Sun',lightNames[c.light]],['Moisture',soilNames[c.soil]],['Soil texture',c.texture],['Drainage / water',c.drainage],['Estimated planting spots',capacity(c)],['Quantity basis',quantityMode==='species'?'Species spacing suggestion applied; quantities may be edited ('+spacingChoices[choice]+')':'Average spacing reference; quantities may be edited'],['Known spacing quantity',estimate.knownCount],['Unknown spacing quantity',estimate.unknownCount],['Indicative square-grid area (sq ft, known plants only)',estimate.knownCount?estimate.minSqFt+'–'+estimate.maxSqFt:'Not documented'],['Spacing area basis','Square-grid estimate using indicative spacing; not a measured mixed planting layout'],[],['Common name','Scientific name','Role','Quantity','Bloom','Sun','Moisture','Height','Mature width','Indicative spacing','Grouping estimate','Regional evidence','Regional source','Dimensions source','Plant references'],...mix.flatMap(x=>{const p=map.get(x.id);return p?[[p.name,p.scientific,p.group,x.qty,p.bloom,p.light.map(l=>lightNames[l]).join(' / '),p.soil.map(m=>soilNames[m]).join(' / '),formatFeet(p.research.dimensionsFt?.height),formatFeet(p.research.dimensionsFt?.spread),formatFeet(p.research.spacingFt??undefined),p.grouping.rank===null?'Unknown':groupingNames[p.grouping.rank],regionLabels[regionStatus(p)],p.research.regions.find(r=>r.regionId===ecoregion.id)?.source??'',p.research.dimensionsFt?.source??'',p.sources.join(' ; ')]]:[]})];return rows.map(r=>r.map(csvCell).join(',')).join('\r\n')
+}
+/** Retain the exact legacy rectangle basis; geometry changes invalidate custom placement. */
+export function layoutBasis(s:Settings,spots:number,mix:MixItem[],seed:number,grouped:boolean,heightBands:boolean,tiles:(string|null)[]):string {
+ const c=normalize(s);
+ return JSON.stringify([c.width,c.length,spots,mix,seed,grouped,heightBands,tiles,...(c.bedShape?[c.bedShape]:[]),...(c.obstacles?.length?[c.obstacles]:[])]);
 }
 export function makeGrid(mix:MixItem[],spots:number,seed:number,max=192):(string|null)[] {const total=mix.reduce((a,x)=>a+x.qty,0);const size=Math.min(Math.max(spots,total),max);const counts=allocate(size,[...mix.map(x=>x.qty),Math.max(0,spots-total)]);const out:(string|null)[]=mix.flatMap((x,i)=>Array<string>(counts[i]).fill(x.id));out.push(...Array<null>(counts[mix.length]||0).fill(null));for(let i=out.length-1;i>0;i--){seed=(seed*1664525+1013904223)>>>0;const j=Math.floor(seed/4294967296*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out}
 // Illustrative grouping, not a measured plant spacing or competition simulation.

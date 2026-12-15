@@ -166,8 +166,8 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,60);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),61);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,89);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),90);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
@@ -285,4 +285,85 @@ test('Mature height filter uses documented maximum and excludes incomplete dimen
  assert.equal(matchesMatureHeight(grass,8),true);
  assert.equal(matchesMatureHeight(grass,0),true);
  assert.equal(matchesMatureHeight({...grass,research:{...grass.research,dimensionsFt:null}},8),false);
+});
+
+import { gardenExamples, applyGardenExample } from '../src/lib/planner.ts';
+test('Round 3 example sites preserve name and role preferences; unknown example is a no-op',()=>{
+ const current={...defaults,name:'My creek border',matrixRatio:75,structureRatio:10,grouping:2,includeUnverifiedRegion:true};
+ for(const example of gardenExamples){
+  const next=applyGardenExample(current,example.id);
+  assert.equal(next.name,current.name);
+  assert.equal(next.matrixRatio,75);assert.equal(next.structureRatio,10);
+  assert.equal(next.grouping,2);assert.equal(next.includeUnverifiedRegion,true);
+  assert.deepEqual(normalize(next),next);
+ }
+ assert.equal(applyGardenExample(current,'unknown'),current);
+});
+for(const example of gardenExamples){
+ test('Round 3 garden scenario: '+example.label,()=>{
+  const settings=applyGardenExample(defaults,example.id);
+  const mix=generateMvp(plants,settings);
+  assert.ok(mix.length>1);
+  assert.equal(mix.reduce((n,x)=>n+x.qty,0),capacity(settings));
+  assert.ok(mix.every(x=>{const p=plants.find(p=>p.id===x.id)!;return matchesSite(p,settings)&&regionListed(p)&&p.group!=='Woody / vine'}));
+  for(const choice of ['close','midpoint','wide'] as const){
+   const fit=suggestFit(plants,mix,settings,choice);
+   assert.ok(fit&&fit.total>0,example.id+' '+choice);
+   assert.ok(fit.area<=settings.width*settings.length+1e-8);
+   assert.ok(fit.mix.every((x,i)=>x.qty>=0&&x.qty<=mix[i].qty));
+   const grid=makeGrid(fit.mix,fit.total,17);
+   assert.equal(grid.length,fit.total);
+   for(const x of fit.mix) assert.equal(grid.filter(id=>id===x.id).length,x.qty);
+  }
+ });
+}
+
+import { normalizeQuantity, plantingSpotStatus } from '../src/lib/planner.ts';
+test('Touch and typed quantity edits use integer bounds and reject invalid numbers',()=>{
+ for(const [input,expected] of [[-1,0],[0,0],[1.4,1],[1.6,2],['3',3],['',0],['bad',0],[Infinity,0],[1000001,1000000]] as const) assert.equal(normalizeQuantity(input),expected);
+});
+test('Average-spacing count reference distinguishes free spots from overflow',()=>{
+ assert.deepEqual(plantingSpotStatus(16,12),{available:4,excess:0});
+ assert.deepEqual(plantingSpotStatus(16,16),{available:0,excess:0});
+ assert.deepEqual(plantingSpotStatus(16,19),{available:0,excess:3});
+});
+
+import { previewGeometry, actualRoleMix } from '../src/lib/planner.ts';
+import { decodeSavedPlan } from '../src/lib/savedPlan.ts';
+test('Bounded preview grid keeps the prior column order and accessible minimum editor size',()=>{
+ for(const [count,width,length] of [[0,4,4],[1,1,20],[16,4,4],[38,3,20],[96,12,8],[192,500,1],[192,1,500]]){
+  const g=previewGeometry(count,width,length);
+  assert.equal(g.cols,Math.max(1,Math.min(24,Math.max(1,count),Math.round(Math.sqrt(count*width/length)))));
+  assert.equal(g.rows,Math.ceil(count/g.cols));
+  assert.ok(g.editMin>=g.cols*44+(g.cols-1)*4+24);
+  assert.ok(g.previewMax>g.previewMin&&g.editMax>=g.editMin);
+  assert.ok(g.previewMax<=g.cols*52+24);
+ }
+ assert.equal(previewGeometry(38,3,20).cols,2);
+ assert.ok(previewGeometry(38,3,20).previewMax<140);
+});
+test('Actual role summary counts selected herbaceous plants independently of target ratios',()=>{
+ const matrix=plants.find(p=>p.group==='Matrix')!,structure=plants.find(p=>p.group==='Structure')!,seasonal=plants.find(p=>p.group==='Seasonal')!,woody=plants.find(p=>p.group==='Woody / vine')!;
+ const s=actualRoleMix(plants,[{id:matrix.id,qty:7},{id:structure.id,qty:2},{id:seasonal.id,qty:1},{id:woody.id,qty:99},{id:'unknown',qty:10}]);
+ assert.equal(s.total,10);assert.deepEqual(s.counts,{Matrix:7,Structure:2,Seasonal:1});
+ assert.deepEqual(s.percentages.map(x=>x.percent),[70,20,10]);
+ assert.ok(actualRoleMix(plants,[]).percentages.every(x=>x.percent===0));
+});
+test('Saved v1 garden round-trips quantities, placement data, and spacing choice',()=>{
+ const settings=applyGardenExample(defaults,'narrow-border'),mix=generateMvp(plants,settings),tiles=makeGrid(mix,capacity(settings),19);
+ const record={settings,mix,seed:19,accessible:true,grouped:true,heightBands:false,quantityMode:'species',appliedChoice:'wide',manualLayout:{basis:'original-basis',tiles}};
+ assert.deepEqual(decodeSavedPlan(JSON.stringify(record),plants),record);
+ assert.deepEqual(decodeSavedPlan(JSON.stringify({...record,mix:[]}),plants)?.mix,[]);
+});
+test('Invalid saved plan is recognized without accepting corrupted JSON as a new garden',()=>{
+ for(const input of ['','no json','null','[]','{}','{"seed":3}','{"settings":null,"mix":null}', '{"mix":[null,{"id":"unknown","qty":3}]}'])assert.equal(decodeSavedPlan(input,plants),null);
+});
+test('Saved garden repair retains valid plants and legacy settings; rejects malformed fields and woody grid items',()=>{
+ const a=plants.find(p=>p.group==='Matrix')!,b=plants.find(p=>p.group==='Seasonal')!,woody=plants.find(p=>p.group==='Woody / vine')!;
+ const saved=decodeSavedPlan(JSON.stringify({settings:{name:42,width:'3',length:-3,light:'bad',soil:'bad',texture:'bad',matrixRatio:'not-a-number',maxRank:3,allowUnknown:false},mix:[null,{}, {id:a.id,qty:'2'}, {id:a.id,qty:4}, {id:b.id,qty:-5}, {id:woody.id,qty:40},{id:'unknown',qty:4}],heightBands:true,grouped:true,manualLayout:{basis:'a',tiles:[{}]}}),plants)!;
+ assert.equal(saved.settings.name,defaults.name);assert.equal(saved.settings.width,3);assert.equal(saved.settings.length,1);
+ assert.equal(saved.settings.light,defaults.light);assert.equal(saved.settings.soil,defaults.soil);assert.equal(saved.settings.texture,'any');
+ assert.equal(saved.settings.maxSpread,3);assert.equal(saved.settings.allowUnknownSpread,false);
+ assert.deepEqual(saved.mix,[{id:a.id,qty:6},{id:b.id,qty:0}]);
+ assert.equal(saved.heightBands,true);assert.equal(saved.grouped,false);assert.equal(saved.manualLayout,null);
 });

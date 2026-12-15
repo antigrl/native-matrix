@@ -302,3 +302,116 @@ Verification: prior hosted runs #15/#16 both passed 34/34 Playwright (with axe s
 Next: expand source-verified photographs, refine interactive garden placement and filtering/spacing, evaluate MVP readiness and manual accessibility. Continue deferring purchasing, installation, print improvements and advanced ecological research.
 
 Hosted runs #17/#18 caught a label-in-name accessibility issue for editable tiles (38 passed, 2 failed). The follow-up includes each visible plant key (or unallocated dot) at the beginning of its accessible name, retaining row, column and species details. A regression assertion checks every tile label; axe scans remain enabled. The follow-up workflow results are recorded in the draft PR.
+
+### Round 3 — local MVP refinement and validation (block 1)
+
+Scope: improve the complete garden-planning user journey, touch and keyboard usability, realistic scenarios and plant photography. **Local workspace only**: no GitHub access, commits, pushes, merge or deployment. Preserve existing research and features; further print, purchasing, installation and advanced ecology remain deferred.
+
+Changes:
+- Make the hero a direct entry to designing or browsing plants; move the existing grouping guide into the method reference. Rename the previous “Export plan” navigation link so it accurately points to plant mix.
+- Add three optional starter site examples: 12 × 8 ft sunny border, 12 × 6 ft woodland edge, 8 × 6 ft moist sunny bed. Applying an example changes site conditions only, not the garden name, role preferences or selected species/quantities; it is not a verified planting recipe.
+- Add direct links from the layout to quantity/spacing review and plant library. Clarify generation replaces the current mix.
+- Add one-level Undo clear, including previous quantity mode, spacing choice and custom placement when still valid. Clear moves keyboard focus to Undo; Undo returns focus to Clear. Undo is session-only, not a persistent edit history.
+- Add six Commons photos: plantain-leaved sedge, winecup, rattlesnake master, false sunflower, Missouri evening primrose and obedient plant. Exact file descriptions, creator and public-domain or CC BY-SA licenses checked; six thumbnail URLs returned images in source verification. Source links and attribution are retained in each record. Only these photo arrays were changed. Coverage is now **67 photos for 66 of 129 species**; mature dimensions (129/129), indicative spacing (126/129), and previous research are preserved.
+
+Validation:
+- 38/38 local unit tests passed, including all three starter scenarios, species-specific closer/midpoint/wider fits, exact layout quantities, native-region/site suitability and preservation of other settings.
+- Astro check: zero errors, warnings or hints. Production build passed. Main Planner bundle: 351.45 kB (56.35 kB gzip); no large bundle warning. This is not a runtime performance benchmark.
+- Local HTTP preview returned the generated page; document language, unique IDs and internal navigation targets were checked.
+- Playwright discovers 44 desktop/mobile cases (including new example and clear/undo flows with axe scans). Attempted the two newly added desktop cases: both stopped at browser launch because Chromium headless shell is missing; system Chromium wrapper also points to a missing binary. No interaction or axe result was produced. Previous hosted pass is historical only and does not validate this revision.
+- Still needed: current desktop/mobile Playwright and axe execution with an installed browser; visual/manual touch, keyboard and screen reader testing, performance profiling, and additional realistic layout journeys. Investigate garden layout clarity and placement editing next, and continue photo verification.
+
+
+### Round 3 — local MVP refinement and validation (block 2)
+
+Local workspace only; no GitHub access or commits/pushes, no merge, no deployment. Keep print, purchasing, installation and advanced ecological enhancements deferred.
+
+Changes:
+- Add named 44 px decrement/increment quantity buttons next to each existing numeric input. They preserve manual typing, clamp integer quantities to 0–1,000,000 and stay keyboard-focusable at their limits with aria-disabled and guarded actions. Mobile mix rows give the stepper its own line. Any changed quantity still invalidates a custom placement as documented.
+- Add a species finder to the illustrative layout. The selected species has a high-contrast border (not a color-only hue change); the highlighted preview-tile count is announced, including explicit scaled-preview language. Unallocated tiles have a dashed outline and legend. The existing layout palette, tile keys, detailed legend, expanded layout and print-specific content are preserved.
+- Add one-level undo of the last placement swap, distinct from Undo clear; it preserves counts and restores the previous exact tile permutation. Undo is session-only and invalidated when the bed or arrangement changes. Escape cancels a pending tile selection. No measured coordinates, drag/drop promise or new geometry model.
+- Bring capacity warnings above the preview. Average-spacing overflow is a count reference and the preview is not a confirmed fit. In species-spacing mode, show when subsequent manual edits exceed the bed-area estimate at the applied spacing assumption, or when missing spacing prevents complete checking.
+- Add narrow sunny border (3 × 20 ft) and small shaded bed (4 × 4 ft) site examples. All five examples run through region/site selection, three species-spacing assumptions and exact grid counts in the unit suite.
+- Add exactly five photo records, for sensitive fern, Gray's sedge, marsh marigold, fox sedge and ostrich fern. Exact Wikimedia Commons descriptions, creators, CC BY-SA versions (including Canada 2.5 where applicable) and thumbnail responses verified. Source metadata stays on each record; semantic data comparison verified that no non-photo fields changed. Coverage: **72 photographs across 71/129 species**, dimensions 129/129 and spacing 126/129 unchanged.
+
+Verification:
+- 42/42 unit tests; Astro check 0 errors/warnings/hints; production build passed.
+- Main Planner bundle 356.01 kB, gzip 57.44 kB (block 1: 351.45/56.35 kB). No build-size warning; not a runtime speed benchmark. Memoized layout basis to avoid repeated JSON serialization during selection and highlighting.
+- HTTP 200 from local production preview; static document language, unique IDs, internal href and label targets, eight initial quantity inputs and eight matching pairs of named stepper buttons checked.
+- 50 Playwright cases discovered (25 each desktop/mobile), with new cases for 320 px quantity edits/limits, highlighting and undo (including Escape), and post-fit area overflow, all with axe scans. Attempted three new desktop cases; all stopped at browser launch because the Chromium headless shell is missing. No browser interaction, rendered mobile verification, manual screen reader or current axe results. Need installed Chromium to execute the suite.
+- Next: validate remaining journeys with a working local browser, investigate scoped mobile/layout issues, continue photo verification, run real-device/manual accessibility and performance checks before Round 4. Do not implement Round 4 geometry or multiple-garden project management yet.
+
+### Round 3 — local MVP refinement and validation (block 3)
+
+Scope unchanged: local workspace only; no GitHub access, commit, push, merge or deployment. At the user's request, Playwright browser and axe-core execution are now paused; existing test coverage is retained. Print, purchasing, installation and advanced ecology remain deferred.
+
+Changes:
+- Fix oversized narrow/compact preview tiles by bounding display width from the existing column count, with separate normal, expanded and editable pixel limits. The 3 × 20 ft example retains its 2-column arrangement, but its normal grid is capped at 124 px rather than filling the panel. Existing grid order, quantities, saved placement basis and print geometry remain unchanged. Add explicit row/column count, empty layout feedback and actual spacing-mode label.
+- Add an actual planting-role summary with counts and rounded percentages; it is based on selected quantities, not target ratio sliders. Counts remain textual as well as visual. No-op quantity edits now reuse the current mix to avoid unnecessary recalculation.
+- Extract local v1 record decoding to `src/lib/savedPlan.ts`. Preserve valid existing settings, quantities, spacing assumptions, layout preferences and shape-valid manual tiles (existing basis/permutation checks still apply). Normalize malformed fields, combine duplicate known species without losing their quantities up to the existing limit, reject woody/unknown rows, preserve deliberately empty mixes and migrate old spread keys. If the entire record cannot be read or a nonempty mix has no recoverable species, do not overwrite it automatically. The user may continue in the session but persistence stays paused for that unreadable record. Partial malformed records recover supported values, so invalid individual fields may be reset or dropped. No multi-garden management or new storage format.
+- Add visible local-save success/unavailable/unreadable feedback based on actual storage results, not a claim of syncing with GitHub or cloud storage.
+- Add six Commons images: prairie blazing star, sideoats grama, wild ginger, southern blue flag, prairie dock and leadplant. Exact file identity, attribution, licenses (CC BY, CC BY-SA and CC0) and thumbnail responses verified. A semantic comparison confirms only photo arrays changed; **78 photographs for 77/129 species**, dimensions 129/129, spacing 126/129.
+
+Verification:
+- 47/47 local unit tests, including new geometry, actual ratio, legacy storage round-trip and malformed data recovery cases. All five practical example gardens remain covered.
+- Astro check 0 errors/warnings/hints; production build passed. Main Planner output 361.81 kB (59.15 kB gzip), vs. 356.01/57.44 kB last block, reflecting the additional photos and functionality; no build-size warning. Not a measured device/network speed benchmark.
+- Local production HTTP preview and static markup checks for unique IDs, anchor/label targets, bounded layout, initial saving state and mix summary. No browser or axe execution.
+- Existing browser test photo-count assertions updated to match the authoritative database; browser tests were not executed.
+
+Round 3 readiness decision: **ready to begin Round 4 development locally**, at the code/unit-validation level, not ready for release or a claim of mobile/accessibility compliance. Core rectangular garden journey, filter/photo data, quantity/spacing estimates, illustrative placement, undo and single local save are implemented. Carry ongoing photo coverage, visual/manual touch and keyboard review, rendered mobile and screen-reader validation, browser and axe checks, and runtime performance profiling forward for pre-beta/pre-launch validation. Treat multiple saved garden projects, custom bed geometry, real scaled placement and obstacles as Round 4 work rather than expanding the MVP further. Do not merge, deploy or resume GitHub without user instruction.
+
+### Round 4 — garden project management and beta readiness (block 1)
+
+**Local workspace only.** No GitHub access, commits, pushes, merge or deployment. Playwright and axe-core execution remain paused by request; existing tests are retained. No work on printable plans, purchasing, installation or advanced ecological features.
+
+Implemented:
+- Added My gardens above the planner and a header navigation link. The local collection supports reopening a garden, new empty designs, renaming via the existing Garden name input, duplication, and confirmed deletion (the final garden cannot be deleted). The selector shows names and dimensions; active edits automatically save when local storage is available. Enter in the name field does not regenerate the plant mix.
+- Each project retains independent site settings, quantities, seed, spacing mode and assumption, accessibility palette, grouping/height mode, and valid custom placement. Duplicate uses a deep copy; editing a copy cannot mutate the original. Switching saves the outgoing snapshot and clears transient selection/undo/search state.
+- Added a versioned collection under `native-matrix-gardens-v2`. The existing `native-matrix-astro-v1` saved plan is read for migration only and preserved untouched as a snapshot; later edits save into v2, not back to v1. A valid v2 takes precedence. A malformed v2 or unrecoverable v1 is not silently overwritten. Failed storage writes are reported and may be retried. Detects changes to the stored v2 record before writing and pauses to avoid overwriting another tab's changes (best-effort comparison, not atomic multi-tab locking).
+- New garden creation uses default conditions and an empty planting mix; the original first-use plan remains generated as before. Per-garden deletion is permanent in the collection after explicit confirmation, with the final project protected. No cloud synchronization, import/export of project collections, or irregular-bed geometry yet.
+- Five photos were added for tussock sedge, prairie trillium, false Solomon's seal, smooth Solomon's seal and woodland stonecrop. Exact Commons file descriptions, authors, licenses and thumbnail responses were checked. The semantic data comparison confirmed only photo arrays changed. **83 photos across 82/129 species**, dimensions 129/129, spacing 126/129.
+
+Validation:
+- 54/54 local unit tests passed (7 new garden project cases). Covers migration and legacy retention, creating/switching/reopening, name changes, deep-copy independence, name collision handling, deletion safety, corrupted collection handling, valid custom grid permutation, and five practical garden scenarios coexisting through serialization.
+- Astro check: zero errors, warnings or hints. Production build passed. Main Planner bundle 369.73 kB (61.24 kB gzip); no build-size warning, not runtime performance data.
+- Local production HTTP preview returned HTTP 200; static markup verifies garden manager controls, unique IDs, internal anchors and label targets.
+- Playwright and axe-core intentionally not executed; UI interactions, actual browser persistence/migration, rendered mobile layout, accessibility compliance and performance remain unverified.
+
+Next block: build the irregular-bed geometry foundation with a simple accessible shape/area workflow and tests. Preserve rectangular gardens and v2 migration compatibility; keep measured plant placement, existing obstacles, zoom/pan and further project management as subsequent Round 4 steps. Continue photography and practical design scenarios. Maintain local-only workflow and the testing/deferred-feature constraints.
+
+### Round 4 — irregular garden bed geometry (block 2)
+
+**Local only.** No GitHub access, commits, pushes, merge or deployment. Playwright and axe-core intentionally skipped. Print enhancements, purchasing, installation and advanced ecology remain deferred.
+
+Implemented:
+- Added a Bed shape editor beside existing garden dimensions. Rectangles use the existing controls; ellipses use full width/length; custom single-boundary polygons accept 3–24 labelled X/Y corners in feet, including an editable L-shaped example. Draft polygon changes require Apply bed shape, and never replace the selected mix. Adding/removing a corner manages keyboard focus; Enter in coordinate fields cannot trigger mix regeneration.
+- New pure geometry helpers calculate ellipse area and the absolute shoelace area of a simple polygon, derive bounds, and reject duplicate vertices, crossing/touching nonadjacent edges, overlapping backtracking edges, missing/non-finite/out-of-range coordinates, and zero-area or undersized bounds. Coordinates are constrained to 0–500 ft, bounds at least 1 ft each. No curved custom polygon edges, holes, obstacles or arbitrary multipolygon shapes yet.
+- Area is used for both average-spacing capacity and species-specific fit suggestions, including warnings after edits. Rectangular capacity/legacy layout basis are unchanged; tiny irregular beds may have zero estimated spots. Polygon bounds derive from vertices. Applying a rectangular garden example explicitly resets a custom boundary; switching gardens discards un-applied coordinate drafts.
+- Shape preview is a scaled outline with textual dimensions and area. The planting tile grid remains a separate, labelled schematic; no physical placement inside the outline yet. Existing CSV includes shape/area/boundary metadata for custom beds so old width × length labels cannot be mistaken for planting area. Existing print feature retains only corrected area/shape labels, no new print workflow.
+- Optional bedShape field extends the current v2 garden data without changing storage keys. Older rectangular records have no field and load unchanged. Deep duplication copies every vertex; invalid stored geometry makes the collection unreadable and prevents silent replacement. Shape changes invalidate prior custom schematic placement, and rectangular tile bases remain byte-compatible. The current app reads older saves; earlier app versions are not designed to understand the new field.
+- Four verified new photo records: Virginia wild rye, Virginia waterleaf, prairie coreopsis, showy goldenrod. Commons identity, attribution, license/public-domain evidence and thumbnail responses verified; semantic comparison confirms only photo arrays changed. Coverage: **87 photographs across 86/129 species**, dimensions 129/129 and spacing 126/129 unchanged.
+
+Validation:
+- 60/60 local unit tests passed (6 new geometry suites). Realistic test cases include 12 × 8 ft ellipse rain bed (~75.40 sq ft), 12 × 8 ft L-shaped woodland bed (72 sq ft), and angled sunny border (70 sq ft). Covered orientation/translation, concavity, diagonal edges, invalid boundaries, exact generation quantity, three species-spacing fit assumptions, legacy rectangle basis, storage/duplication and corrupted geometry handling.
+- Astro check 0 errors/warnings/hints; production build passed. Main Planner bundle 379.89 kB (64.43 kB gzip), no build-size warning; not a runtime performance measure.
+- Local production HTTP preview returned 200; inspected generated HTML for unique IDs, navigation and label targets, accessible outline name, original rectangle controls and shape editor. No browser or axe execution; actual interaction and rendered mobile/accessibility checks remain deferred.
+
+Next block: existing trees, shrubs, paths and other non-plantable obstacles within the bed geometry. Calculate remaining plantable area using explicit, validated exclusion shapes; prevent double-subtraction and preserve saved geometry. Continue verified photography, practical scenario tests and local-only validation. True scaled plant positions and zoom/pan remain subsequent steps.
+
+### Round 4 — existing landscape features and plantable area (block 3)
+
+**Local only.** No GitHub access, commits, pushes, merges or deployment. Playwright and axe-core intentionally not executed. Printable plan enhancements, purchasing, installation and advanced ecology remain deferred.
+
+Implemented:
+- Existing features & obstacles editor supports trees, shrubs, paths, rocks and other exclusions, with optional names and measured circular or axis-aligned rectangular footprints. Positions are feet from the top-left of the bed's bounding box (circle center or rectangle top-left). Add, edit, remove, cancel, accessible labels, status feedback and focus management work through ordinary form controls without requiring dragging. Up to 32 obstacles per garden.
+- Scaled outline shows numbered exclusions; a matching text list includes dimensions, position and excluded area. Gross, excluded and remaining plantable area are separated. The plant grid is still illustrative and does not physically place plants around the obstacles.
+- Exact area subtraction for validated, non-overlapping footprints; circular and rectangular containment in rectangular/elliptical/custom polygon beds, including concave notches; circle-circle, circle-rectangle and rectangle-rectangle overlap detection. Touching is allowed within numerical tolerance; overlapping or partly-outside footprints are rejected, rather than clipped or double-subtracted. Approximate curved or rotated paths using separate non-overlapping footprints for now. Existing tree/shrub exclusion footprints are user-measured, not automatically calculated from canopies.
+- Net available area drives average-spacing capacity, generation, rebalance, spacing-fit estimates and warnings. Fully excluded beds have zero capacity. Edits preserve selected quantities until the gardener adjusts/regenerates. Bed size/shape changes and example settings are blocked when an existing obstacle would become invalid; no silent obstacle deletion. Same-area obstacle changes invalidate schematic rearrangements. Existing CSV metadata records area and exclusions; no new print workflow.
+- Optional obstacles field in existing v2 project storage; older rectangle and shape-only saves remain supported. Duplication copies every obstacle independently. Malformed exclusion records are protected rather than silently overwritten. Existing storage keys unchanged.
+- Added photo records for hollow Joe-Pye weed (Cbaile19, CC0 1.0), marginal wood fern (Alex Abair, CC BY 4.0), common wood sedge (Doug McGrady, CC BY 2.0). Commons file descriptions, authors, licenses and thumbnail responses checked. Catalog: **90 photos for 89 of 129 species**, mature dimensions 129/129 and spacing 126/129 unchanged.
+
+Validation:
+- **67/67 local unit tests passed** (7 new suites): rectangle with existing oak and path (96 sq ft gross, 59.43 sq ft net), oval exclusions, translated concave woodland boundary and notch rejection, tangency/overlap combinations, completely excluded garden, invalid record protection, legacy save compatibility and independent duplication. Deterministic randomized ellipse tests compare curved containment to dense perimeter sampling away from tangency.
+- Astro/TypeScript check: zero errors, warnings, hints. Production build succeeded: Planner bundle 390.72 kB (68.30 kB gzip); not a device/runtime benchmark.
+- Local production preview at configured /native-matrix/ path returned HTTP 200. Static markup inspection found no duplicate IDs, missing label targets or missing anchor targets. Rendered mobile interaction, keyboard/screen-reader testing and live photo loading in the app are not verified; browser/axe execution remains paused.
+- Next block: measured plant placement within the bed boundary with obstacle-aware validation, spacing guidance, accessible editing and project persistence. Keep schematic placement and legacy saves intact; continue photography, scenario validation and mobile refinements. No merge, deployment or remote operations.

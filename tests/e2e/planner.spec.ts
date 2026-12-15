@@ -33,7 +33,7 @@ test('simplified library exposes only MVP filters and photo browsing', async ({ 
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('60 of 129 species');
+  await expect(page.locator('.result-count')).toHaveText('89 of 129 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -291,7 +291,7 @@ test('progressive plant library renders 12 at a time, moves focus and resets on 
  await scan(page,testInfo,'.library');
  await page.getByRole('checkbox',{name:'With photographs'}).check();
  await expect(cards).toHaveCount(12);
- await expect(page.locator('.result-count')).toHaveText('60 of 129 species');
+ await expect(page.locator('.result-count')).toHaveText('89 of 129 species');
  await page.getByLabel('Search plants').fill('Symphyotrichum oblongifolium');
  await expect(cards).toHaveCount(1);
  await expect(cards.first()).toContainText('stlmark');
@@ -385,4 +385,83 @@ test('scaled layout cannot be edited as individual plant placements',async({page
  await page.getByRole('button',{name:'Generate planting mix'}).click();
  await expect(page.getByRole('button',{name:'Customize placement'})).toBeDisabled();
  await expect(page.locator('.plan-panel')).toContainText('Placement editing is available only for unscaled plans');
+});
+
+test('Round 3 example site preserves current mix until generation, fits mobile and passes axe',async({page},testInfo)=>{
+ await expect(page.getByRole('link',{name:'Start designing'})).toHaveAttribute('href','#garden-settings');
+ const oldQty=await page.locator('.mix-table .qty').evaluateAll(nodes=>nodes.map(n=>(n as HTMLInputElement).value));
+ await page.getByLabel('Example site conditions').selectOption('woodland-edge');
+ await page.getByRole('button',{name:'Apply example settings'}).click();
+ await expect(page.getByLabel('Width (ft)')).toHaveValue('12');
+ await expect(page.getByLabel('Length (ft)')).toHaveValue('6');
+ await expect(page.getByLabel('Sun exposure')).toHaveValue('p');
+ expect(await page.locator('.mix-table .qty').evaluateAll(nodes=>nodes.map(n=>(n as HTMLInputElement).value))).toEqual(oldQty);
+ await page.getByRole('button',{name:'Generate planting mix'}).click();
+ await expect(page.locator('.mix-total')).toContainText('46 / 46 planting spots allocated');
+ await expect(page.getByRole('link',{name:'Review quantities & spacing'})).toHaveAttribute('href','#plant-mix');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await scan(page,testInfo);
+});
+
+test('Round 3 clear and undo restore quantities and layout',async({page},testInfo)=>{
+ const rows=page.locator('.mix-table .qty');
+ const oldQty=await rows.evaluateAll(nodes=>nodes.map(n=>(n as HTMLInputElement).value));
+ const grid=page.locator('.plan-panel .garden-grid .tile');
+ const oldTiles=await grid.allTextContents();
+ await page.getByRole('button',{name:'Clear',exact:true}).click();
+ await expect(rows).toHaveCount(0);
+ await expect(page.getByRole('button',{name:'Undo clear'})).toBeFocused();
+ await scan(page,testInfo);
+ await page.getByRole('button',{name:'Undo clear'}).click();
+ expect(await rows.evaluateAll(nodes=>nodes.map(n=>(n as HTMLInputElement).value))).toEqual(oldQty);
+ expect(await grid.allTextContents()).toEqual(oldTiles);
+ await expect(page.getByRole('button',{name:'Undo clear'})).toHaveCount(0);
+ await expect(page.getByRole('button',{name:'Clear',exact:true})).toBeFocused();
+});
+
+test('Round 3 touch quantity stepper supports direct edits and bounds at 320px',async({page},testInfo)=>{
+ await page.setViewportSize({width:320,height:800});
+ const row=page.locator('.mix-table tbody tr').first();
+ const input=row.locator('input.qty'), decrease=row.getByRole('button',{name:/Decrease quantity/}),increase=row.getByRole('button',{name:/Increase quantity/});
+ const before=Number(await input.inputValue());
+ await increase.click();await expect(input).toHaveValue(String(before+1));
+ await expect(page.locator('.notice')).toContainText('over capacity');
+ await decrease.click();await expect(input).toHaveValue(String(before));
+ await input.fill('0');await input.press('Tab');await expect(decrease).toHaveAttribute('aria-disabled','true');
+ await increase.click();await expect(input).toHaveValue('1');
+ for(const control of [decrease,increase,input]){const b=await control.boundingBox();expect(b!.height).toBeGreaterThanOrEqual(44);expect(b!.x+b!.width).toBeLessThanOrEqual(320)}
+ expect(await page.locator('.table-scroll').evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+ await scan(page,testInfo,'.mix-panel');
+});
+
+test('Round 3 species highlighting and undo swap preserve the plan',async({page},testInfo)=>{
+ const grid=page.locator('.plan-panel .garden-grid'), initial=await grid.locator('.tile').allTextContents();
+ const select=page.getByLabel('Find a species in the layout');
+ await select.selectOption({index:1});
+ await expect(grid.locator('.tile-highlighted').first()).toBeVisible();
+ await expect(page.locator('.layout-highlight')).toContainText('highlighted');
+ const selectedCount=await grid.locator('.tile-highlighted').count();
+ await page.getByRole('button',{name:'Customize placement'}).click();
+ await expect(grid.locator('.tile-highlighted')).toHaveCount(selectedCount);
+ const cells=grid.locator('button.placement-tile');
+ const j=initial.findIndex(x=>x!==initial[0]);expect(j).toBeGreaterThan(0);
+ await cells.first().click();await cells.first().press('Escape');await expect(cells.first()).toHaveAttribute('aria-pressed','false');
+ await cells.first().click();await cells.nth(j).click();
+ const undo=page.getByRole('button',{name:'Undo last swap'});
+ await expect(undo).toHaveAttribute('aria-disabled','false');
+ await undo.click();await expect(undo).toHaveAttribute('aria-disabled','true');
+ expect(await grid.locator('.tile').allTextContents()).toEqual(initial);
+ await expect(page.getByRole('button',{name:'Reset custom placement'})).toHaveCount(0);
+ await select.selectOption('');await expect(grid.locator('.tile-highlighted')).toHaveCount(0);
+ await scan(page,testInfo,'.plan-panel');
+});
+
+test('Round 3 applied species-spacing plan warns when later edits exceed area',async({page},testInfo)=>{
+ await page.getByRole('button',{name:'Suggest quantities for this bed'}).click();
+ await page.getByRole('button',{name:'Apply suggested quantities'}).click();
+ const input=page.locator('.mix-table input.qty').first();
+ await input.fill('1000');await input.press('Tab');
+ await expect(page.locator('.notice')).toContainText('exceeds the estimated bed area');
+ await expect(page.locator('.grid-label')).toContainText('Scaled preview');
+ await scan(page,testInfo,'.plan-panel');
 });
