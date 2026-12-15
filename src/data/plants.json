@@ -9386,6 +9386,171 @@
     }
   },
   {
+    "id": "arisaema-triphyllum",
+    "name": "Jack-in-the-pulpit",
+    "scientific": "Arisaema triphyllum",
+    "group": "Seasonal",
+    "role": "Spring woodland flowering accent",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright corm-bearing perennial in moist woodlands",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276310",
+      "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/",
+      "https://openprairie.sdstate.edu/nativeplant/134/",
+      "https://mdc.mo.gov/discover-nature/field-guide/jack-pulpit"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276310",
+        "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/",
+        "https://openprairie.sdstate.edu/nativeplant/134/",
+        "https://mdc.mo.gov/discover-nature/field-guide/jack-pulpit"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate based on documented habit: Upright corm-bearing perennial in moist woodlands",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276310",
+        "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/",
+        "https://openprairie.sdstate.edu/nativeplant/134/",
+        "https://mdc.mo.gov/discover-nature/field-guide/jack-pulpit"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Fertile preferred",
+      "notes": "All parts are harmful if eaten and may irritate the mouth; avoid areas where children may pick berries. Seed-grown plants can take years to flower.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276310",
+        "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring woodland flowering accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276310"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Arisaema_triphyllum_plant.jpg/500px-Arisaema_triphyllum_plant.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Arisaema_triphyllum_plant.jpg",
+          "author": "Daniel Schwen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Jack-in-the-pulpit in Turkey Run State Park, Indiana"
+        }
+      ],
+      "notes": [
+        "All parts are harmful if eaten and may irritate the mouth; avoid areas where children may pick berries. Seed-grown plants can take years to flower.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Underground corm stores nutrients.",
+        "designNote": "Use as a woodland accent in constantly moist humus-rich ground; avoid heavy clay.",
+        "sources": [
+          "https://openprairie.sdstate.edu/nativeplant/134/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruits eaten by songbirds and eastern box turtles"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276310",
+        "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/",
+        "https://openprairie.sdstate.edu/nativeplant/134/",
+        "https://mdc.mo.gov/discover-nature/field-guide/jack-pulpit"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Shaw Nature Reserve list includes Arisaema triphyllum ssp. triphyllum (A. atrorubens), supporting species-level local occurrence. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "polemonium-reptans",
     "name": "Jacob's Ladder",
     "scientific": "Polemonium reptans",
@@ -11202,6 +11367,167 @@
     }
   },
   {
+    "id": "allium-cernuum",
+    "name": "Nodding onion",
+    "scientific": "Allium cernuum",
+    "group": "Seasonal",
+    "role": "Low summer flowering accent for glades",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Bulb-forming perennial with offsets and self-seeding",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058",
+      "https://plants.ces.ncsu.edu/plants/allium-cernuum/common-name/wild-onion/"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058",
+        "https://plants.ces.ncsu.edu/plants/allium-cernuum/common-name/wild-onion/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Bulb-forming perennial with offsets and self-seeding",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058",
+        "https://plants.ces.ncsu.edu/plants/allium-cernuum/common-name/wild-onion/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Average",
+      "notes": "Foliage typically dies back in late summer; remove seedheads if unwanted seedlings are a concern.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058",
+        "https://plants.ces.ncsu.edu/plants/allium-cernuum/common-name/wild-onion/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Low summer flowering accent for glades"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          1.5
+        ],
+        "spread": [
+          0.25,
+          0.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058"
+      },
+      "spacingFt": [
+        0.25,
+        0.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Allium_cernuum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Allium_cernuum.jpg",
+          "author": "US EPA Great Lakes Image Collection",
+          "license": "Public domain (US government)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-EPA",
+          "alt": "Nodding wild onion flowering"
+        }
+      ],
+      "notes": [
+        "Foliage typically dies back in late summer; remove seedheads if unwanted seedlings are a concern.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Bulbs store reserves and produce offsets.",
+        "designNote": "Use in sunny well-drained drifts; do not rely on foliage for year-round cover.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Butterflies and other pollinators visit flowers; attracts songbirds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058",
+          "https://plants.ces.ncsu.edu/plants/allium-cernuum/common-name/wild-onion/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Foliage persists past bloom, dies back in late summer",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282058",
+        "https://plants.ces.ncsu.edu/plants/allium-cernuum/common-name/wild-onion/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "adiantum-pedatum",
     "name": "Northern maidenhair fern",
     "scientific": "Adiantum pedatum",
@@ -11652,6 +11978,173 @@
       "sources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281413"
       ]
+    }
+  },
+  {
+    "id": "aesculus-glabra",
+    "name": "Ohio buckeye",
+    "scientific": "Aesculus glabra",
+    "group": "Woody / vine",
+    "role": "Small to medium woodland tree",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous tree with broad branching crown",
+    "layer": "Understory tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045",
+      "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/aesglaa.pdf#page=3",
+      "https://plants.ces.ncsu.edu/plants/aesculus-glabra/common-name/horse-chestnut/",
+      "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/ohio-buckeye-aesculus-glabra"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045",
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/aesglaa.pdf#page=3",
+        "https://plants.ces.ncsu.edu/plants/aesculus-glabra/common-name/horse-chestnut/",
+        "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/ohio-buckeye-aesculus-glabra"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate based on documented habit: Deciduous tree with broad branching crown",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045",
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/aesglaa.pdf#page=3",
+        "https://plants.ces.ncsu.edu/plants/aesculus-glabra/common-name/horse-chestnut/",
+        "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/ohio-buckeye-aesculus-glabra"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Fertile preferred",
+      "notes": "Seeds and other parts are toxic if eaten; avoid sites where children or pets may ingest them. Foliage may scorch or drop early in hot dry summers.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045",
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/aesglaa.pdf#page=3",
+        "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/ohio-buckeye-aesculus-glabra"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Woody / vine",
+        "Small to medium woodland tree"
+      ],
+      "dimensionsFt": {
+        "height": [
+          20,
+          40
+        ],
+        "spread": [
+          20,
+          40
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045"
+      },
+      "spacingFt": [
+        20,
+        40
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aesculus_glabra_tree.jpg/500px-Aesculus_glabra_tree.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Aesculus_glabra_tree.jpg",
+          "author": "Herman, D. E. et al. / USDA NRCS, North Dakota Tree Handbook (1996)",
+          "license": "Public domain (US government)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA",
+          "alt": "Mature Ohio buckeye tree"
+        }
+      ],
+      "notes": [
+        "Seeds and other parts are toxic if eaten; avoid sites where children or pets may ingest them. Foliage may scorch or drop early in hot dry summers.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Woody branching roots"
+        ],
+        "description": "Strong taproot, especially when young; difficult to transplant once established.",
+        "designNote": "Plant with sufficient crown and root space; protect from excessive heat and drought.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract butterflies and hummingbirds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045",
+          "https://plants.ces.ncsu.edu/plants/aesculus-glabra/common-name/horse-chestnut/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Yellow to orange-red, variable",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045",
+          "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/ohio-buckeye-aesculus-glabra"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045",
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/aesglaa.pdf#page=3",
+        "https://plants.ces.ncsu.edu/plants/aesculus-glabra/common-name/horse-chestnut/",
+        "https://ohiodnr.gov/discover-and-learn/plants-trees/broad-leaf-trees/ohio-buckeye-aesculus-glabra"
+      ],
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Missouri",
+        "note": "Missouri native status documented by Missouri Botanical Garden; exact St. Louis County or nearby county occurrence not independently verified in this batch.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281045"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {
@@ -18076,6 +18569,175 @@
     }
   },
   {
+    "id": "anemone-virginiana",
+    "name": "Tall thimbleweed",
+    "scientific": "Anemone virginiana",
+    "group": "Seasonal",
+    "role": "Spring flowering woodland and glade accent",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright clumps with modest rhizomatous expansion",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286068",
+      "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+      "https://grownative.org/native_plants/thimbleweed/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286068",
+        "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+        "https://grownative.org/native_plants/thimbleweed/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Upright clumps with modest rhizomatous expansion",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286068",
+        "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+        "https://grownative.org/native_plants/thimbleweed/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Organic-rich",
+        "Sand"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Average",
+      "notes": "Avoid ingestion; sap may irritate skin. Bloom window combines MBG and Grow Native.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286068",
+        "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+        "https://grownative.org/native_plants/thimbleweed/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring flowering woodland and glade accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286068"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Anemone_virginiana_var._virginiana_%281%29.jpg/500px-Anemone_virginiana_var._virginiana_%281%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Anemone_virginiana_var._virginiana_%281%29.jpg",
+          "author": "Eric Hunt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Tall thimbleweed flowering, variety virginiana"
+        }
+      ],
+      "notes": [
+        "Avoid ingestion; sap may irritate skin. Bloom window combines MBG and Grow Native.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomes permit lateral spread, less aggressive than many anemones.",
+        "designNote": "Provide good drainage; retain seedheads for winter interest.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/anemone-virginiana/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Pollen and food for pollinating insects"
+        ],
+        "sources": [
+          "https://grownative.org/native_plants/thimbleweed/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": "Cottony thimble-shaped seedheads persist into winter",
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286068",
+          "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "https://grownative.org/native_plants/thimbleweed/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286068",
+        "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+        "https://grownative.org/native_plants/thimbleweed/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Shaw Nature Reserve list includes Anemone virginiana var. virginiana, supporting species-level local occurrence. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "carex-stricta",
     "name": "Tussock sedge",
     "scientific": "Carex stricta",
@@ -18965,6 +19627,174 @@
     }
   },
   {
+    "id": "actaea-pachypoda",
+    "name": "White baneberry",
+    "scientific": "Actaea pachypoda",
+    "group": "Seasonal",
+    "role": "Woodland flowering and berry accent",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Clumping perennial with low vegetative spread and occasional self-seeding",
+    "layer": "Medium herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163",
+      "https://plants.ces.ncsu.edu/plants/actaea-pachypoda/",
+      "https://understory.nrem.iastate.edu/species/actaea-pachypoda",
+      "https://www.missouriplants.com/Actaea_pachypoda_page.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163",
+        "https://plants.ces.ncsu.edu/plants/actaea-pachypoda/",
+        "https://understory.nrem.iastate.edu/species/actaea-pachypoda",
+        "https://www.missouriplants.com/Actaea_pachypoda_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate based on documented habit: Clumping perennial with low vegetative spread and occasional self-seeding",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163",
+        "https://plants.ces.ncsu.edu/plants/actaea-pachypoda/",
+        "https://understory.nrem.iastate.edu/species/actaea-pachypoda",
+        "https://www.missouriplants.com/Actaea_pachypoda_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Berries are highly poisonous if eaten; avoid planting where children might pick them. Foliage can decline with St. Louis summer heat or excessively wet soil.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163",
+        "https://plants.ces.ncsu.edu/plants/actaea-pachypoda/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Woodland flowering and berry accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2.5
+        ],
+        "spread": [
+          2,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163"
+      },
+      "spacingFt": [
+        2,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Actaea_pachypoda_%281%29.jpg/960px-Actaea_pachypoda_%281%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Actaea_pachypoda_%281%29.jpg",
+          "author": "Eric Hunt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "White baneberry photographed in the southern Arkansas Ozarks"
+        }
+      ],
+      "notes": [
+        "Berries are highly poisonous if eaten; avoid planting where children might pick them. Foliage can decline with St. Louis summer heat or excessively wet soil.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Coarse fibrous roots and a thick rhizome.",
+        "designNote": "Place in moist, well-drained shade; avoid sites accessible to young children.",
+        "sources": [
+          "https://understory.nrem.iastate.edu/species/actaea-pachypoda",
+          "https://www.missouriplants.com/Actaea_pachypoda_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Pollen for bees; NC Extension reports birds eat berries although MBG notes fruit may persist"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163",
+          "https://plants.ces.ncsu.edu/plants/actaea-pachypoda/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163",
+          "https://plants.ces.ncsu.edu/plants/actaea-pachypoda/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163",
+        "https://plants.ces.ncsu.edu/plants/actaea-pachypoda/",
+        "https://understory.nrem.iastate.edu/species/actaea-pachypoda",
+        "https://www.missouriplants.com/Actaea_pachypoda_page.html"
+      ],
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Missouri",
+        "note": "Missouri native status documented by Missouri Botanical Garden; exact St. Louis County or nearby county occurrence not independently verified in this batch.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286163"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "dalea-candida",
     "name": "White prairie clover",
     "scientific": "Dalea candida",
@@ -19121,6 +19951,184 @@
         "status": "nearby",
         "location": "Franklin County, Missouri (Shaw Nature Reserve)",
         "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "ageratina-altissima",
+    "name": "White snakeroot",
+    "scientific": "Ageratina altissima",
+    "group": "Seasonal",
+    "role": "Late-flowering shade pollinator perennial",
+    "bloom": "Jul–Oct",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright stems, extensive rhizomes and prolific self-seeding",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277391",
+      "https://plants.ces.ncsu.edu/plants/ageratina-altissima/",
+      "https://plantscience.psu.edu/outreach/plant-id/broadleaf/snakeroot",
+      "https://mdc.mo.gov/discover-nature/field-guide/white-snakeroot",
+      "https://mtcubacenter.org/plants/white-snakeroot/"
+    ],
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277391",
+        "https://plants.ces.ncsu.edu/plants/ageratina-altissima/",
+        "https://plantscience.psu.edu/outreach/plant-id/broadleaf/snakeroot",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-snakeroot",
+        "https://mtcubacenter.org/plants/white-snakeroot/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate based on documented habit: Upright stems, extensive rhizomes and prolific self-seeding",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277391",
+        "https://plants.ces.ncsu.edu/plants/ageratina-altissima/",
+        "https://plantscience.psu.edu/outreach/plant-id/broadleaf/snakeroot",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-snakeroot",
+        "https://mtcubacenter.org/plants/white-snakeroot/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Average",
+      "notes": "Toxic if eaten; avoid grazing areas and sites where children or pets may ingest plants. Missouri MDC gives July–October; MBG emphasizes September to frost.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277391",
+        "https://plants.ces.ncsu.edu/plants/ageratina-altissima/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late-flowering shade pollinator perennial"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          5
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277391"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ageratina_altissima_SCA-6156.jpg/960px-Ageratina_altissima_SCA-6156.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ageratina_altissima_SCA-6156.jpg",
+          "author": "R. A. Nonenmacher",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "White snakeroot flowering in New York"
+        }
+      ],
+      "notes": [
+        "Toxic if eaten; avoid grazing areas and sites where children or pets may ingest plants. Missouri MDC gives July–October; MBG emphasizes September to frost.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and spreading underground rhizomes.",
+        "designNote": "Use in larger naturalized areas; monitor spread and remove undesired seedlings.",
+        "sources": [
+          "https://plantscience.psu.edu/outreach/plant-id/broadleaf/snakeroot",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-snakeroot"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Late flowers attract butterflies and other pollinators"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277391",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-snakeroot"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277391",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-snakeroot"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277391",
+        "https://plants.ces.ncsu.edu/plants/ageratina-altissima/",
+        "https://plantscience.psu.edu/outreach/plant-id/broadleaf/snakeroot",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-snakeroot",
+        "https://mtcubacenter.org/plants/white-snakeroot/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Shaw Nature Reserve list includes Ageratina altissima var. altissima (Eupatorium rugosum), supporting species-level local occurrence. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
         "sources": [
           "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
         ],
@@ -19425,6 +20433,178 @@
       "growingResources": [
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=j780",
         "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "asclepias-verticillata",
+    "name": "Whorled milkweed",
+    "scientific": "Asclepias verticillata",
+    "group": "Seasonal",
+    "role": "Sunny monarch host and small flowering accent",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright stems spreading vigorously via rhizomes and seed",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793",
+      "https://plants.ces.ncsu.edu/plants/asclepias-verticillata/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8617772/pdf/",
+      "https://missouripoisoncenter.org/is-this-a-poison/milkweed/"
+    ],
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793",
+        "https://plants.ces.ncsu.edu/plants/asclepias-verticillata/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8617772/pdf/",
+        "https://missouripoisoncenter.org/is-this-a-poison/milkweed/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate based on documented habit: Upright stems spreading vigorously via rhizomes and seed",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793",
+        "https://plants.ces.ncsu.edu/plants/asclepias-verticillata/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8617772/pdf/",
+        "https://missouripoisoncenter.org/is-this-a-poison/milkweed/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Average",
+      "notes": "Milkweed is harmful if eaten and sap can irritate eyes; give plants room to colonize.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793",
+        "https://plants.ces.ncsu.edu/plants/asclepias-verticillata/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Sunny monarch host and small flowering accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2.5
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Asclepias_verticillata_%283197723098%29.jpg/960px-Asclepias_verticillata_%283197723098%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asclepias_verticillata_%283197723098%29.jpg",
+          "author": "George F Mayfield",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "Whorled milkweed at James Woodworth Prairie Preserve"
+        }
+      ],
+      "notes": [
+        "Milkweed is harmful if eaten and sap can irritate eyes; give plants room to colonize.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous",
+          "Surface / shallow roots"
+        ],
+        "description": "Dense shallow fibrous roots and extensive rhizomes.",
+        "designNote": "Use in larger sunny naturalized areas or monitor spread in small beds.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8617772/pdf/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Monarch butterfly"
+        ],
+        "benefits": [
+          "Flowers attract butterflies and hummingbirds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793",
+          "https://plants.ces.ncsu.edu/plants/asclepias-verticillata/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276793",
+        "https://plants.ces.ncsu.edu/plants/asclepias-verticillata/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8617772/pdf/",
+        "https://missouripoisoncenter.org/is-this-a-poison/milkweed/"
       ],
       "localOccurrence": {
         "status": "nearby",
@@ -21256,6 +22436,173 @@
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?bt=4&n=1&taxonid=279473",
         "https://plants.ces.ncsu.edu/plants/sedum-ternatum/common-name/wild-stonecrop/"
       ]
+    }
+  },
+  {
+    "id": "agastache-nepetoides",
+    "name": "Yellow giant hyssop",
+    "scientific": "Agastache nepetoides",
+    "group": "Structure",
+    "role": "Tall summer pollinator spires",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Strong upright fast-growing stems, sometimes rhizomatous",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281383",
+      "https://www.missouriplants.com/Agastache_nepetoides_page.html",
+      "https://tnyards.utk.edu/agastache-nepetoides/",
+      "https://www.rhs.org.uk/plants/49099/agastache-nepetoides/details"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281383",
+        "https://www.missouriplants.com/Agastache_nepetoides_page.html",
+        "https://tnyards.utk.edu/agastache-nepetoides/",
+        "https://www.rhs.org.uk/plants/49099/agastache-nepetoides/details"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Strong upright fast-growing stems, sometimes rhizomatous",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281383",
+        "https://www.missouriplants.com/Agastache_nepetoides_page.html",
+        "https://tnyards.utk.edu/agastache-nepetoides/",
+        "https://www.rhs.org.uk/plants/49099/agastache-nepetoides/details"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Fertile preferred",
+      "notes": "Late-season yellow-green flower spikes; bloom may continue until frost.",
+      "sources": [
+        "https://tnyards.utk.edu/agastache-nepetoides/",
+        "https://www.rhs.org.uk/plants/49099/agastache-nepetoides/details"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall summer pollinator spires"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          6
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281383"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Agastache_nepetoides_kz1.jpg/500px-Agastache_nepetoides_kz1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Agastache_nepetoides_kz1.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Yellow giant hyssop at Missouri Botanical Garden, St. Louis"
+        }
+      ],
+      "notes": [
+        "Late-season yellow-green flower spikes; bloom may continue until frost.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots; some plants develop rhizomes.",
+        "designNote": "Use as a tall background or repeat in drifts in woodland edges.",
+        "sources": [
+          "https://www.missouriplants.com/Agastache_nepetoides_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Bees and butterflies visit flowers"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281383"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281383"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281383",
+        "https://www.missouriplants.com/Agastache_nepetoides_page.html",
+        "https://tnyards.utk.edu/agastache-nepetoides/",
+        "https://www.rhs.org.uk/plants/49099/agastache-nepetoides/details"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {
