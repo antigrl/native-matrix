@@ -26447,5 +26447,1013 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "acer-rubrum",
+    "name": "Red maple",
+    "scientific": "Acer rubrum",
+    "group": "Tree",
+    "role": "Wet-tolerant canopy and early pollinator tree",
+    "bloom": "Mar–Apr",
+    "months": [
+      3,
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous canopy tree with shallow roots and wind-dispersed samaras",
+    "layer": "Tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/acer-rubrum/",
+      "https://mdc.mo.gov/discover-nature/field-guide/red-maple"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/acer-rubrum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/red-maple"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Deciduous canopy tree with shallow roots and wind-dispersed samaras",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/acer-rubrum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/red-maple"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Avoid planting near paving and in strongly alkaline soils; provide adequate room for a mature canopy.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/acer-rubrum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/red-maple"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific name appears in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=1",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Wet-tolerant canopy and early pollinator tree"
+      ],
+      "dimensionsFt": {
+        "height": [
+          40,
+          120
+        ],
+        "spread": [
+          30,
+          50
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/acer-rubrum/"
+      },
+      "spacingFt": [
+        30,
+        50
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on mature width; not a prescribed installation distance. Vine height refers to length on support.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Acer_rubrum_%284008228951%29.jpg/1280px-Acer_rubrum_%284008228951%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Acer_rubrum_(4008228951).jpg",
+          "author": "Alex Lomas",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Red maple (Acer rubrum)"
+        }
+      ],
+      "notes": [
+        "Avoid planting near paving and in strongly alkaline soils; provide adequate room for a mature canopy.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Surface / shallow roots",
+          "Woody branching roots"
+        ],
+        "description": "Shallow roots can lift paving; leave generous unpaved rooting area.",
+        "designNote": "Avoid planting near paving and in strongly alkaline soils; provide adequate room for a mature canopy.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/acer-rubrum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/red-maple"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Imperial moth (maple genus)"
+        ],
+        "benefits": [
+          "Early flowers support bees",
+          "Seeds and buds feed birds and squirrels"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/acer-rubrum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/red-maple"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Mar–Apr flowering",
+        "fallColor": "Red, orange or yellow",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/acer-rubrum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/red-maple"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/acer-rubrum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/red-maple"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Acer rubrum at Babler State Park (p. 1, var. rubrum and var. undetermined). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "carya-ovata",
+    "name": "Shagbark hickory",
+    "scientific": "Carya ovata",
+    "group": "Tree",
+    "role": "Long-lived woodland canopy and wildlife nut tree",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous tree with distinctive exfoliating bark and deep taproot",
+    "layer": "Tree",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/carya-ovata/",
+      "https://mdc.mo.gov/discover-nature/field-guide/shagbark-hickory"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/carya-ovata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/shagbark-hickory"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous tree with distinctive exfoliating bark and deep taproot",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/carya-ovata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/shagbark-hickory"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Plant young trees with intact roots; allow large canopy and nut litter. MDC describes a somewhat narrower spread than the NC Extension range used here.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/carya-ovata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/shagbark-hickory"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific name appears in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Long-lived woodland canopy and wildlife nut tree"
+      ],
+      "dimensionsFt": {
+        "height": [
+          70,
+          90
+        ],
+        "spread": [
+          50,
+          70
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/carya-ovata/"
+      },
+      "spacingFt": [
+        50,
+        70
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on mature width; not a prescribed installation distance. Vine height refers to length on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Caryer_ovale_%28Carya_ovata%29.jpg/960px-Caryer_ovale_%28Carya_ovata%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Caryer_ovale_(Carya_ovata).jpg",
+          "author": "Maxime Laterreur",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Shagbark hickory (Carya ovata)"
+        }
+      ],
+      "notes": [
+        "Plant young trees with intact roots; allow large canopy and nut litter. MDC describes a somewhat narrower spread than the NC Extension range used here.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Woody branching roots"
+        ],
+        "description": "Deep taproot makes transplanting difficult.",
+        "designNote": "Plant young trees with intact roots; allow large canopy and nut litter. MDC describes a somewhat narrower spread than the NC Extension range used here.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/carya-ovata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/shagbark-hickory"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Banded hairstreak",
+          "Luna moth",
+          "Hickory horndevil"
+        ],
+        "benefits": [
+          "Nuts feed squirrels and other wildlife"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/carya-ovata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/shagbark-hickory"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Shaggy bark",
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Yellow to golden brown",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/carya-ovata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/shagbark-hickory"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/carya-ovata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/shagbark-hickory"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Carya ovata at Babler State Park (p. 4, var. ovata). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "cornus-drummondii",
+    "name": "Roughleaf dogwood",
+    "scientific": "Cornus drummondii",
+    "group": "Shrub",
+    "role": "Thicket-forming woodland edge and bank shrub",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous suckering shrub, occasionally a small tree",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/cornus-drummondii/",
+      "https://mdc.mo.gov/discover-nature/field-guide/rough-leaved-dogwood"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cornus-drummondii/",
+        "https://mdc.mo.gov/discover-nature/field-guide/rough-leaved-dogwood"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Deciduous suckering shrub, occasionally a small tree",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cornus-drummondii/",
+        "https://mdc.mo.gov/discover-nature/field-guide/rough-leaved-dogwood"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Use for naturalized edges and bank stabilization; allow for suckering and manage spread near smaller plants. Classified as shrub for its common thicket habit.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/cornus-drummondii/",
+        "https://mdc.mo.gov/discover-nature/field-guide/rough-leaved-dogwood"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific name appears in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Thicket-forming woodland edge and bank shrub"
+      ],
+      "dimensionsFt": {
+        "height": [
+          6,
+          25
+        ],
+        "spread": [
+          6,
+          16
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/cornus-drummondii/"
+      },
+      "spacingFt": [
+        6,
+        16
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on mature width; not a prescribed installation distance. Vine height refers to length on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/CornusD1.jpg/1280px-CornusD1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:CornusD1.jpg",
+          "author": "Douglas Goldman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Roughleaf dogwood (Cornus drummondii)"
+        }
+      ],
+      "notes": [
+        "Use for naturalized edges and bank stabilization; allow for suckering and manage spread near smaller plants. Classified as shrub for its common thicket habit.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering",
+          "Woody branching roots"
+        ],
+        "description": "Root suckers form colonies and dense thickets.",
+        "designNote": "Use for naturalized edges and bank stabilization; allow for suckering and manage spread near smaller plants. Classified as shrub for its common thicket habit.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cornus-drummondii/",
+          "https://mdc.mo.gov/discover-nature/field-guide/rough-leaved-dogwood"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract butterflies",
+          "White fruit feeds birds and mammals",
+          "Thickets provide cover and nesting habitat"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cornus-drummondii/",
+          "https://mdc.mo.gov/discover-nature/field-guide/rough-leaved-dogwood"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": "Purplish red",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/cornus-drummondii/",
+          "https://mdc.mo.gov/discover-nature/field-guide/rough-leaved-dogwood"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/cornus-drummondii/",
+        "https://mdc.mo.gov/discover-nature/field-guide/rough-leaved-dogwood"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Cornus drummondii at Babler State Park (p. 5). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=5",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "amorpha-fruticosa",
+    "name": "False indigo bush",
+    "scientific": "Amorpha fruticosa",
+    "group": "Shrub",
+    "role": "Streambank and wet-edge pollinator shrub",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous branching shrub that spreads by suckers and seed",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/",
+      "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/",
+        "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Deciduous branching shrub that spreads by suckers and seed",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/",
+        "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Allow room for expansion; monitor seedlings and suckers. Suitable for moist naturalized edges, not small formal beds.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/",
+        "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific name appears in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Streambank and wet-edge pollinator shrub"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          15
+        ],
+        "spread": [
+          6,
+          15
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/"
+      },
+      "spacingFt": [
+        6,
+        15
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on mature width; not a prescribed installation distance. Vine height refers to length on support.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/AmorphaFruticosa.jpg/1280px-AmorphaFruticosa.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AmorphaFruticosa.jpg",
+          "author": "Fanghong",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "False indigo bush (Amorpha fruticosa)"
+        }
+      ],
+      "notes": [
+        "Allow room for expansion; monitor seedlings and suckers. Suitable for moist naturalized edges, not small formal beds.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering",
+          "Woody branching roots"
+        ],
+        "description": "Root suckers can create dense colonies.",
+        "designNote": "Allow room for expansion; monitor seedlings and suckers. Suitable for moist naturalized edges, not small formal beds.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/",
+          "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Silver-spotted skipper",
+          "Gray hairstreak",
+          "Hoary edge skipper"
+        ],
+        "benefits": [
+          "Flowers attract bees and butterflies",
+          "Foliage browsed by small mammals"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/",
+          "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": "Yellow",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/",
+          "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/",
+        "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+      ],
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Missouri (scattered nearly statewide)",
+        "note": "MDC documents nearly statewide distribution; no St. Louis or nearby county checklist or voucher verified for this review. Regional native-list evidence is separate.",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/false-indigo"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "celastrus-scandens",
+    "name": "American bittersweet",
+    "scientific": "Celastrus scandens",
+    "group": "Vine",
+    "role": "Twining native vine with fall and winter fruit",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Vigorous deciduous woody twining vine",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+      "https://mdc.mo.gov/discover-nature/field-guide/american-bittersweet"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-bittersweet"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Vigorous deciduous woody twining vine",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-bittersweet"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Provide a dedicated sturdy support; usually both male and female plants are needed for fruit. Choose true native species with terminal fruit clusters, not invasive Oriental bittersweet. Fruit is not for human consumption.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-bittersweet"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific name appears in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Twining native vine with fall and winter fruit"
+      ],
+      "dimensionsFt": {
+        "height": [
+          20,
+          25
+        ],
+        "spread": [
+          2,
+          8
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/celastrus-scandens/"
+      },
+      "spacingFt": [
+        2,
+        8
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on mature width; not a prescribed installation distance. Vine height refers to length on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Celastrus_scandens_%28Kowal_garden%29.JPG/1280px-Celastrus_scandens_%28Kowal_garden%29.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Celastrus_scandens_(Kowal_garden).JPG",
+          "author": "James Steakley",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "American bittersweet (Celastrus scandens)"
+        }
+      ],
+      "notes": [
+        "Provide a dedicated sturdy support; usually both male and female plants are needed for fruit. Choose true native species with terminal fruit clusters, not invasive Oriental bittersweet. Fruit is not for human consumption.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody perennial vine; detailed root architecture not established in the cited profiles.",
+        "designNote": "Provide a dedicated sturdy support; usually both male and female plants are needed for fruit. Choose true native species with terminal fruit clusters, not invasive Oriental bittersweet. Fruit is not for human consumption.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+          "https://mdc.mo.gov/discover-nature/field-guide/american-bittersweet"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit feeds birds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+          "https://mdc.mo.gov/discover-nature/field-guide/american-bittersweet"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Orange capsules and red seeds may persist",
+        "growthSeason": "May–Jun flowering",
+        "fallColor": "Yellow",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+          "https://mdc.mo.gov/discover-nature/field-guide/american-bittersweet"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/celastrus-scandens/",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-bittersweet"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Celastrus scandens at Babler State Park (p. 4). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "aristolochia-tomentosa",
+    "name": "Woolly pipevine",
+    "scientific": "Aristolochia tomentosa",
+    "group": "Vine",
+    "role": "Riparian climbing vine and pipevine swallowtail host",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous woody twining vine with dense heart-shaped foliage",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/",
+      "https://mdc.mo.gov/discover-nature/field-guide/woolly-pipe-vine",
+      "https://powo.science.kew.org/taxon/93394-1"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/",
+        "https://mdc.mo.gov/discover-nature/field-guide/woolly-pipe-vine",
+        "https://powo.science.kew.org/taxon/93394-1"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Deciduous woody twining vine with dense heart-shaped foliage",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/",
+        "https://mdc.mo.gov/discover-nature/field-guide/woolly-pipe-vine",
+        "https://powo.science.kew.org/taxon/93394-1"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Provide sturdy support and room for dense foliage. Toxic if ingested; never use as a medicinal or edible plant. Also known as Isotrema tomentosum.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/",
+        "https://mdc.mo.gov/discover-nature/field-guide/woolly-pipe-vine",
+        "https://powo.science.kew.org/taxon/93394-1"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact scientific name appears in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Meramec-List-1.pdf#page=2",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Riparian climbing vine and pipevine swallowtail host"
+      ],
+      "dimensionsFt": {
+        "height": [
+          20,
+          30
+        ],
+        "spread": [
+          5,
+          10
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/"
+      },
+      "spacingFt": [
+        5,
+        10
+      ],
+      "spacingBasis": "Indicative center-to-center spacing based on mature width; not a prescribed installation distance. Vine height refers to length on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Aristolochia_tomentosa_2016-05-31_1929b_%28cropped%29.jpg/960px-Aristolochia_tomentosa_2016-05-31_1929b_%28cropped%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Aristolochia_tomentosa_2016-05-31_1929b_(cropped).jpg",
+          "author": "Salicyna",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Woolly pipevine (Aristolochia tomentosa)"
+        }
+      ],
+      "notes": [
+        "Provide sturdy support and room for dense foliage. Toxic if ingested; never use as a medicinal or edible plant. Also known as Isotrema tomentosum.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody perennial vine; detailed root architecture not established in the cited profiles.",
+        "designNote": "Provide sturdy support and room for dense foliage. Toxic if ingested; never use as a medicinal or edible plant. Also known as Isotrema tomentosum.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/",
+          "https://mdc.mo.gov/discover-nature/field-guide/woolly-pipe-vine",
+          "https://powo.science.kew.org/taxon/93394-1"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Pipevine swallowtail"
+        ],
+        "benefits": [
+          "Larval food for pipevine swallowtail"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/",
+          "https://mdc.mo.gov/discover-nature/field-guide/woolly-pipe-vine",
+          "https://powo.science.kew.org/taxon/93394-1"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Vine tips may die back in winter",
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/",
+          "https://mdc.mo.gov/discover-nature/field-guide/woolly-pipe-vine",
+          "https://powo.science.kew.org/taxon/93394-1"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/aristolochia-tomentosa/",
+        "https://mdc.mo.gov/discover-nature/field-guide/woolly-pipe-vine",
+        "https://powo.science.kew.org/taxon/93394-1"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Meramec State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Aristolochia tomentosa at Meramec State Park (p. 2). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Meramec-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]

@@ -4,16 +4,16 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { allocate, distribute, capacity, defaults, generate, makeGrid, ratios, suitable, matchesRank, matchesSite, soilMatches, soilTextures, exportPlan, readSimpleSave, type Plant } from '../src/lib/simplePlanner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
-test('173 unique plants, valid sources and ratings',()=>{assert.equal(plants.length,173);assert.equal(new Set(plants.map(p=>p.id)).size,173);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
+test('179 unique plants, valid sources and ratings',()=>{assert.equal(plants.length,179);assert.equal(new Set(plants.map(p=>p.id)).size,179);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
 test('sun and shade mixes match conditions, allocation and rank',()=>{for(const light of ['s','p','h'] as const){const s={...defaults,light};const mix=generate(plants,s);assert.equal(mix.reduce((a,b)=>a+b.qty,0),capacity(s));assert.ok(mix.every(x=>suitable(plants.find(p=>p.id===x.id)!,s)));assert.ok(mix.every(x=>isHerbaceousGroup(plants.find(p=>p.id===x.id)?.group)))}});
 test('grid counts preserve small exact allocation; scale and blank spots',()=>{const mix=[{id:'a',qty:3},{id:'b',qty:2}];const grid=makeGrid(mix,7,17);assert.equal(grid.length,7);assert.equal(grid.filter(x=>x==='a').length,3);assert.equal(grid.filter(x=>x===null).length,2);assert.equal(makeGrid(mix,1000,17).length,192);assert.deepEqual(makeGrid(mix,7,17),grid)});
 test('CSV includes source data and safely quotes formula-like names',()=>{const mix=generate(plants,defaults);const csv=exportPlan(plants,mix,{...defaults,name:'=1+1'});assert.ok(csv.includes("'=1+1"));assert.ok(csv.includes('Published rating'));assert.ok(csv.includes('https://'))});
 
 test('Any sociability includes every rank including unknown',()=>{assert.ok(plants.every(p=>matchesRank(p,{...defaults,maxRank:0,allowUnknown:false})));assert.ok(plants.filter(p=>p.rank===null).every(p=>!matchesRank(p,{...defaults,allowUnknown:false}))) });
-test('All 173 soil profiles have a documented type and source',()=>{for(const p of plants){assert.ok(p.soilProfile.texture.length,p.name);assert.ok(p.soilProfile.texture.every(t=>soilTextures.includes(t)));assert.ok(p.soilProfile.preferred.every(t=>p.soilProfile.texture.includes(t)));assert.ok(p.soilProfile.sources.length);assert.ok(p.soilProfile.sources.every(s=>s.startsWith('https://')));assert.ok(soilMatches(p,'any'));assert.equal(soilMatches(p,'Clay'),p.soilProfile.texture.includes('Clay'))}const settings={...defaults,texture:'Clay' as const,maxRank:0};assert.ok(generate(plants,settings).every(x=>matchesSite(plants.find(p=>p.id===x.id)!,settings))) });
+test('All 179 soil profiles have a documented type and source',()=>{for(const p of plants){assert.ok(p.soilProfile.texture.length,p.name);assert.ok(p.soilProfile.texture.every(t=>soilTextures.includes(t)));assert.ok(p.soilProfile.preferred.every(t=>p.soilProfile.texture.includes(t)));assert.ok(p.soilProfile.sources.length);assert.ok(p.soilProfile.sources.every(s=>s.startsWith('https://')));assert.ok(soilMatches(p,'any'));assert.equal(soilMatches(p,'Clay'),p.soilProfile.texture.includes('Clay'))}const settings={...defaults,texture:'Clay' as const,maxRank:0};assert.ok(generate(plants,settings).every(x=>matchesSite(plants.find(p=>p.id===x.id)!,settings))) });
 
-test('all 142 photo credits and sources retained',()=>{assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),142);assert.ok(plants.flatMap(p=>p.research.photos).every(p=>p.author&&p.license&&p.alt&&p.source.startsWith('https://')))});
+test('all 148 photo credits and sources retained',()=>{assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),148);assert.ok(plants.flatMap(p=>p.research.photos).every(p=>p.author&&p.license&&p.alt&&p.source.startsWith('https://')))});
 test('advanced garden is copied to simple bounds without modifying the original',()=>{const mix=[{id:plants.find(p=>p.group==='Matrix')!.id,qty:5}];const raw=JSON.stringify({version:2,activeId:'g',gardens:[{id:'g',plan:{settings:{...defaults,bedShape:{kind:'ellipse'},width:20,length:10},mix,seed:17,accessible:true,measuredLayout:[{}]}}]});const saved=readSimpleSave(raw,plants,true)!;assert.equal(saved.settings.width,20);assert.deepEqual(saved.mix,mix);assert.equal('bedShape' in saved.settings,false);assert.equal(saved.accessible,true);assert.ok(JSON.parse(raw).gardens[0].plan.measuredLayout.length)});
 test('invalid save not treated as legitimate simple plan',()=>{assert.equal(readSimpleSave('bad',plants),null);assert.equal(readSimpleSave(JSON.stringify({settings:{},mix:[{id:'nonexistent',qty:2}]}),plants),null)});
 
@@ -120,8 +120,8 @@ test('Native pollinator and spring woodland batch has county and EPA evidence pl
 
 test('Tree, shrub and vine groups are separate from the herbaceous mix',()=>{
  const types=['Tree','Shrub','Vine'] as const;
- assert.deepEqual(types.map(g=>plants.filter(p=>p.group===g).length),[13,12,3]);
- assert.equal(plants.filter(p=>!isHerbaceousGroup(p.group)).length,28);
+ assert.deepEqual(types.map(g=>plants.filter(p=>p.group===g).length),[15,14,5]);
+ assert.equal(plants.filter(p=>!isHerbaceousGroup(p.group)).length,34);
  assert.equal(plants.find(p=>p.id==='quercus-bicolor')?.group,'Tree');
  assert.equal(plants.find(p=>p.id==='cephalanthus-occidentalis')?.group,'Shrub');
  assert.equal(plants.find(p=>p.id==='passiflora-lutea')?.group,'Vine');
@@ -131,4 +131,14 @@ test('Tree, shrub and vine groups are separate from the herbaceous mix',()=>{
  const valid=plants.find(p=>isHerbaceousGroup(p.group))!;
  const saved=readSimpleSave(JSON.stringify({settings:defaults,mix:[{id:valid.id,qty:2},...excluded.map(p=>({id:p.id,qty:1}))]}),plants);
  assert.deepEqual(saved?.mix,[{id:valid.id,qty:2}]);
+});
+
+test('New woody batch has separate groups, regional evidence and licensed photographs',()=>{
+ const batch=[['acer-rubrum','Tree','st-louis'],['carya-ovata','Tree','st-louis'],['cornus-drummondii','Shrub','st-louis'],['amorpha-fruticosa','Shrub','state-only'],['celastrus-scandens','Vine','st-louis'],['aristolochia-tomentosa','Vine','nearby']] as const;
+ for(const [id,group,occurrence] of batch){
+  const p=plants.find(p=>p.id===id)!;
+  assert.ok(p);assert.equal(p.group,group);assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.localOccurrence?.status,occurrence);assert.equal(p.research.photos.length,1);
+  assert.ok(p.research.photos[0].licenseUrl.startsWith('https://creativecommons.org/licenses/'));assert.ok(p.research.functionalRoles.includes(group));
+ }
+ assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
 });
