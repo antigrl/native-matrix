@@ -32432,5 +32432,887 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "quercus-palustris",
+    "name": "Pin oak",
+    "scientific": "Quercus palustris",
+    "group": "Tree",
+    "role": "Moist-site canopy tree with wildlife acorns",
+    "bloom": "Apr",
+    "months": [
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous pyramidal tree with drooping lower branches",
+    "layer": "Tree",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745",
+      "https://plants.ces.ncsu.edu/plants/quercus-palustris/",
+      "https://mdc.mo.gov/discover-nature/field-guide/pin-oak",
+      "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf",
+      "https://www.pubs.ext.vt.edu/2901/2901-1062/2901-1062.html"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745",
+        "https://plants.ces.ncsu.edu/plants/quercus-palustris/",
+        "https://mdc.mo.gov/discover-nature/field-guide/pin-oak",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf",
+        "https://www.pubs.ext.vt.edu/2901/2901-1062/2901-1062.html"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous pyramidal tree with drooping lower branches",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745",
+        "https://plants.ces.ncsu.edu/plants/quercus-palustris/",
+        "https://mdc.mo.gov/discover-nature/field-guide/pin-oak",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf",
+        "https://www.pubs.ext.vt.edu/2901/2901-1062/2901-1062.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Not documented",
+      "notes": "Best in acidic moist soils. High-pH soils can cause chlorosis; test soil before planting, particularly near limestone or concrete. Allow plenty of canopy space.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745",
+        "https://plants.ces.ncsu.edu/plants/quercus-palustris/",
+        "https://mdc.mo.gov/discover-nature/field-guide/pin-oak",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf",
+        "https://www.pubs.ext.vt.edu/2901/2901-1062/2901-1062.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Moist-site canopy tree with wildlife acorns"
+      ],
+      "dimensionsFt": {
+        "height": [
+          50,
+          70
+        ],
+        "spread": [
+          40,
+          60
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745"
+      },
+      "spacingFt": [
+        40,
+        60
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pin_Oak_19-10-04_069.jpg/960px-Pin_Oak_19-10-04_069.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pin_Oak_19-10-04_069.jpg",
+          "author": "Chris Light",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Pin oak (Quercus palustris)"
+        }
+      ],
+      "notes": [
+        "Best in acidic moist soils. High-pH soils can cause chlorosis; test soil before planting, particularly near limestone or concrete. Allow plenty of canopy space.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Surface / shallow roots",
+          "Woody branching roots"
+        ],
+        "description": "USDA NRCS describes shallow fibrous roots; Virginia Extension notes ease of transplanting.",
+        "designNote": "Best in acidic moist soils. High-pH soils can cause chlorosis; test soil before planting, particularly near limestone or concrete. Allow plenty of canopy space.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745",
+          "https://plants.ces.ncsu.edu/plants/quercus-palustris/",
+          "https://mdc.mo.gov/discover-nature/field-guide/pin-oak",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf",
+          "https://www.pubs.ext.vt.edu/2901/2901-1062/2901-1062.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Acorns feed wildlife including waterfowl",
+          "Oak foliage supports native caterpillars"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745",
+          "https://plants.ces.ncsu.edu/plants/quercus-palustris/",
+          "https://mdc.mo.gov/discover-nature/field-guide/pin-oak",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf",
+          "https://www.pubs.ext.vt.edu/2901/2901-1062/2901-1062.html"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr flowering",
+        "fallColor": "Red to russet",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745",
+          "https://plants.ces.ncsu.edu/plants/quercus-palustris/",
+          "https://mdc.mo.gov/discover-nature/field-guide/pin-oak",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf",
+          "https://www.pubs.ext.vt.edu/2901/2901-1062/2901-1062.html"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280745",
+        "https://plants.ces.ncsu.edu/plants/quercus-palustris/",
+        "https://mdc.mo.gov/discover-nature/field-guide/pin-oak",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf",
+        "https://www.pubs.ext.vt.edu/2901/2901-1062/2901-1062.html"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Quercus palustris at Babler State Park (p. 14). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "ptelea-trifoliata",
+    "name": "Common hoptree",
+    "scientific": "Ptelea trifoliata",
+    "group": "Shrub",
+    "role": "Woodland edge shrub and giant swallowtail host",
+    "bloom": "Jun",
+    "months": [
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Dense rounded deciduous shrub or small tree",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752",
+      "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/",
+      "https://ask.ifas.ufl.edu/publication/ST530"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752",
+        "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/",
+        "https://ask.ifas.ufl.edu/publication/ST530"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Dense rounded deciduous shrub or small tree",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752",
+        "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/",
+        "https://ask.ifas.ufl.edu/publication/ST530"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Classified as a shrub for its rounded multi-stem garden form; may also be trained as a small tree. Tolerates shade and dry rocky sites.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752",
+        "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/",
+        "https://ask.ifas.ufl.edu/publication/ST530"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Woodland edge shrub and giant swallowtail host"
+      ],
+      "dimensionsFt": {
+        "height": [
+          15,
+          20
+        ],
+        "spread": [
+          15,
+          20
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752"
+      },
+      "spacingFt": [
+        15,
+        20
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Ptelea_trifoliata_-_Wafer_Ash.jpg/960px-Ptelea_trifoliata_-_Wafer_Ash.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ptelea_trifoliata_-_Wafer_Ash.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Common hoptree (Ptelea trifoliata)"
+        }
+      ],
+      "notes": [
+        "Classified as a shrub for its rounded multi-stem garden form; may also be trained as a small tree. Tolerates shade and dry rocky sites.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody root system; more precise mature architecture not verified.",
+        "designNote": "Classified as a shrub for its rounded multi-stem garden form; may also be trained as a small tree. Tolerates shade and dry rocky sites.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752",
+          "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/",
+          "https://ask.ifas.ufl.edu/publication/ST530"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Giant swallowtail"
+        ],
+        "benefits": [
+          "Flowers support insect pollinators",
+          "Foliage hosts giant swallowtail caterpillars"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752",
+          "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/",
+          "https://ask.ifas.ufl.edu/publication/ST530"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752",
+          "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/",
+          "https://ask.ifas.ufl.edu/publication/ST530"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286752",
+        "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/",
+        "https://ask.ifas.ufl.edu/publication/ST530"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Ptelea trifoliata at Babler State Park (p. 13, ssp. trifoliata). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "hydrophyllum-appendiculatum",
+    "name": "Great waterleaf",
+    "scientific": "Hydrophyllum appendiculatum",
+    "group": "Seasonal",
+    "role": "Spring woodland pollinator flowers and self-seeding ground layer",
+    "bloom": "Apr–Jul",
+    "months": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Taprooted, rhizomatous biennial with hairy leaves",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/woollen-breeches-great-waterleaf",
+      "https://tnyards.utk.edu/hydrophyllum-appendiculatum/",
+      "https://missouriplants.com/Hydrophyllum_appendiculatum_page.html",
+      "https://www.wildflower.org/plants/result.php?id_plant=HYAP",
+      "https://violin-flamingo-5a73.squarespace.com/wild-ginger-woodlands-shop/p/great-waterleaf-hydrophyllum-appendiculatum"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/woollen-breeches-great-waterleaf",
+        "https://tnyards.utk.edu/hydrophyllum-appendiculatum/",
+        "https://missouriplants.com/Hydrophyllum_appendiculatum_page.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=HYAP"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Taprooted, rhizomatous biennial with hairy leaves",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/woollen-breeches-great-waterleaf",
+        "https://tnyards.utk.edu/hydrophyllum-appendiculatum/",
+        "https://missouriplants.com/Hydrophyllum_appendiculatum_page.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=HYAP"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Biennial, not a long-lived perennial; allow self-seeding to maintain colonies. MDC reports height to 2 feet; mature width not verified. Nursery-recommended spacing is 12–18 inches.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/woollen-breeches-great-waterleaf",
+        "https://tnyards.utk.edu/hydrophyllum-appendiculatum/",
+        "https://missouriplants.com/Hydrophyllum_appendiculatum_page.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=HYAP"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring woodland pollinator flowers and self-seeding ground layer"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Wild Ginger Woodlands nursery recommends 12–18 inch planting spacing; not mature crown width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hydrophyllum_appendiculatum%2C_2021-06-01%2C_Beechview%2C_01.jpg/960px-Hydrophyllum_appendiculatum%2C_2021-06-01%2C_Beechview%2C_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hydrophyllum_appendiculatum,_2021-06-01,_Beechview,_01.jpg",
+          "author": "Cbaile19",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Great waterleaf (Hydrophyllum appendiculatum)"
+        }
+      ],
+      "notes": [
+        "Biennial, not a long-lived perennial; allow self-seeding to maintain colonies. MDC reports height to 2 feet; mature width not verified. Nursery-recommended spacing is 12–18 inches.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Rhizomatous"
+        ],
+        "description": "Missouri Plants describes a taproot and rhizomes.",
+        "designNote": "Biennial, not a long-lived perennial; allow self-seeding to maintain colonies. MDC reports height to 2 feet; mature width not verified. Nursery-recommended spacing is 12–18 inches.",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/woollen-breeches-great-waterleaf",
+          "https://tnyards.utk.edu/hydrophyllum-appendiculatum/",
+          "https://missouriplants.com/Hydrophyllum_appendiculatum_page.html",
+          "https://www.wildflower.org/plants/result.php?id_plant=HYAP"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Spring flowers provide insect forage"
+        ],
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/woollen-breeches-great-waterleaf",
+          "https://tnyards.utk.edu/hydrophyllum-appendiculatum/",
+          "https://missouriplants.com/Hydrophyllum_appendiculatum_page.html",
+          "https://www.wildflower.org/plants/result.php?id_plant=HYAP"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": "Biennial; first-year rosette, then flowering and seed production",
+        "winter": null,
+        "growthSeason": "Apr–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/woollen-breeches-great-waterleaf",
+          "https://tnyards.utk.edu/hydrophyllum-appendiculatum/",
+          "https://missouriplants.com/Hydrophyllum_appendiculatum_page.html",
+          "https://www.wildflower.org/plants/result.php?id_plant=HYAP"
+        ]
+      },
+      "growingResources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/woollen-breeches-great-waterleaf",
+        "https://tnyards.utk.edu/hydrophyllum-appendiculatum/",
+        "https://missouriplants.com/Hydrophyllum_appendiculatum_page.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=HYAP",
+        "https://violin-flamingo-5a73.squarespace.com/wild-ginger-woodlands-shop/p/great-waterleaf-hydrophyllum-appendiculatum"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Hydrophyllum appendiculatum at Babler State Park (p. 8). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "solidago-ulmifolia",
+    "name": "Elm-leaved goldenrod",
+    "scientific": "Solidago ulmifolia",
+    "group": "Seasonal",
+    "role": "Late-season woodland-edge pollinator flowers",
+    "bloom": "Jul–Oct",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Rhizomatous perennial that can reseed and form colonies",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524",
+      "https://tnyards.utk.edu/solidago-ulmifolia/",
+      "https://missouriplants.com/Solidago_ulmifolia_var_ulmifolia_page.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524",
+        "https://tnyards.utk.edu/solidago-ulmifolia/",
+        "https://missouriplants.com/Solidago_ulmifolia_var_ulmifolia_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Rhizomatous perennial that can reseed and form colonies",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524",
+        "https://tnyards.utk.edu/solidago-ulmifolia/",
+        "https://missouriplants.com/Solidago_ulmifolia_var_ulmifolia_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Best in dappled light or sun; tolerates dry soil once established. Allow for colony formation.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524",
+        "https://tnyards.utk.edu/solidago-ulmifolia/",
+        "https://missouriplants.com/Solidago_ulmifolia_var_ulmifolia_page.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late-season woodland-edge pollinator flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Solidago_ulmifolia_kz2.jpg/960px-Solidago_ulmifolia_kz2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Solidago_ulmifolia_kz2.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Elm-leaved goldenrod (Solidago ulmifolia)"
+        }
+      ],
+      "notes": [
+        "Best in dappled light or sun; tolerates dry soil once established. Allow for colony formation.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Missouri Botanical Garden documents rhizomatous spread.",
+        "designNote": "Best in dappled light or sun; tolerates dry soil once established. Allow for colony formation.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524",
+          "https://tnyards.utk.edu/solidago-ulmifolia/",
+          "https://missouriplants.com/Solidago_ulmifolia_var_ulmifolia_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers feed butterflies and other pollinators"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524",
+          "https://tnyards.utk.edu/solidago-ulmifolia/",
+          "https://missouriplants.com/Solidago_ulmifolia_var_ulmifolia_page.html"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Dry seed heads",
+        "growthSeason": "Jul–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524",
+          "https://tnyards.utk.edu/solidago-ulmifolia/",
+          "https://missouriplants.com/Solidago_ulmifolia_var_ulmifolia_page.html"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=solidago&isprofile=0&taxonid=277524",
+        "https://tnyards.utk.edu/solidago-ulmifolia/",
+        "https://missouriplants.com/Solidago_ulmifolia_var_ulmifolia_page.html"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Solidago ulmifolia at Babler State Park (p. 16, var. ulmifolia and variety undetermined). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "impatiens-pallida",
+    "name": "Pale jewelweed",
+    "scientific": "Impatiens pallida",
+    "group": "Seasonal",
+    "role": "Moist woodland annual with yellow flowers",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Annual with succulent stems and explosive seed capsules",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/impatiens-pallida/",
+      "https://mdc.mo.gov/discover-nature/field-guide/pale-touch-me-not-jewelweed",
+      "https://missouriplants.com/Impatiens_pallida_page.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/impatiens-pallida/",
+        "https://mdc.mo.gov/discover-nature/field-guide/pale-touch-me-not-jewelweed",
+        "https://missouriplants.com/Impatiens_pallida_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Annual with succulent stems and explosive seed capsules",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/impatiens-pallida/",
+        "https://mdc.mo.gov/discover-nature/field-guide/pale-touch-me-not-jewelweed",
+        "https://missouriplants.com/Impatiens_pallida_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Annual, not perennial; allow seed production to maintain colonies. Plant in moist shaded sites or sun where moisture remains available.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/impatiens-pallida/",
+        "https://mdc.mo.gov/discover-nature/field-guide/pale-touch-me-not-jewelweed",
+        "https://missouriplants.com/Impatiens_pallida_page.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=9",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Moist woodland annual with yellow flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          5
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/impatiens-pallida/"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Yellow_Jewelweed.jpg/960px-Yellow_Jewelweed.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Yellow_Jewelweed.jpg",
+          "author": "PK2Morgan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Pale jewelweed (Impatiens pallida)"
+        }
+      ],
+      "notes": [
+        "Annual, not perennial; allow seed production to maintain colonies. Plant in moist shaded sites or sun where moisture remains available.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Surface / shallow roots"
+        ],
+        "description": "NC Extension documents a shallow branching taproot.",
+        "designNote": "Annual, not perennial; allow seed production to maintain colonies. Plant in moist shaded sites or sun where moisture remains available.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/impatiens-pallida/",
+          "https://mdc.mo.gov/discover-nature/field-guide/pale-touch-me-not-jewelweed",
+          "https://missouriplants.com/Impatiens_pallida_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers support pollinators",
+          "Seeds feed game birds and small mammals"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/impatiens-pallida/",
+          "https://mdc.mo.gov/discover-nature/field-guide/pale-touch-me-not-jewelweed",
+          "https://missouriplants.com/Impatiens_pallida_page.html"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": "Annual; dies after seed production",
+        "winter": null,
+        "growthSeason": "Jun–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/impatiens-pallida/",
+          "https://mdc.mo.gov/discover-nature/field-guide/pale-touch-me-not-jewelweed",
+          "https://missouriplants.com/Impatiens_pallida_page.html"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/impatiens-pallida/",
+        "https://mdc.mo.gov/discover-nature/field-guide/pale-touch-me-not-jewelweed",
+        "https://missouriplants.com/Impatiens_pallida_page.html"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Impatiens pallida at Babler State Park (p. 9). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=9",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
