@@ -27455,5 +27455,1040 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "celtis-occidentalis",
+    "name": "Common hackberry",
+    "scientific": "Celtis occidentalis",
+    "group": "Tree",
+    "role": "Adaptable canopy tree and butterfly host",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous tree with a rounded crown and corky bark",
+    "layer": "Tree",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+      "https://mdc.mo.gov/discover-nature/field-guide/common-hackberry"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+        "https://mdc.mo.gov/discover-nature/field-guide/common-hackberry"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous tree with a rounded crown and corky bark",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+        "https://mdc.mo.gov/discover-nature/field-guide/common-hackberry"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Allow generous canopy space; berries may drop onto sidewalks. Leaf galls are usually cosmetic. MDC reports some trees attaining a 90-foot spread.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+        "https://mdc.mo.gov/discover-nature/field-guide/common-hackberry"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 filtered native list; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Adaptable canopy tree and butterfly host"
+      ],
+      "dimensionsFt": {
+        "height": [
+          40,
+          100
+        ],
+        "spread": [
+          40,
+          60
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/"
+      },
+      "spacingFt": [
+        40,
+        60
+      ],
+      "spacingBasis": "Indicative spacing based on source-reported mature width, not prescribed installation distance. Vine height depends on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Celtis_occidentalis_tree.jpg/1280px-Celtis_occidentalis_tree.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Celtis_occidentalis_tree.jpg",
+          "author": "Philipola",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "Common hackberry (Celtis occidentalis)"
+        }
+      ],
+      "notes": [
+        "Allow generous canopy space; berries may drop onto sidewalks. Leaf galls are usually cosmetic. MDC reports some trees attaining a 90-foot spread.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody tree; detailed root architecture not established in the cited profiles.",
+        "designNote": "Allow generous canopy space; berries may drop onto sidewalks. Leaf galls are usually cosmetic. MDC reports some trees attaining a 90-foot spread.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "https://mdc.mo.gov/discover-nature/field-guide/common-hackberry"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Hackberry emperor",
+          "Question mark",
+          "American snout",
+          "Mourning cloak",
+          "Tawny emperor"
+        ],
+        "benefits": [
+          "Fruit feeds songbirds and mammals",
+          "Provides nesting cover"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "https://mdc.mo.gov/discover-nature/field-guide/common-hackberry"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Fruits can persist into winter",
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Yellow",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "https://mdc.mo.gov/discover-nature/field-guide/common-hackberry"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+        "https://mdc.mo.gov/discover-nature/field-guide/common-hackberry"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Celtis occidentalis at Babler State Park (p. 4) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "quercus-alba",
+    "name": "White oak",
+    "scientific": "Quercus alba",
+    "group": "Tree",
+    "role": "Long-lived upland canopy and wildlife host tree",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous oak with spreading crown and lobed leaves",
+    "layer": "Tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+      "https://mdc.mo.gov/discover-nature/field-guide/white-oak",
+      "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/alba.htm"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-oak",
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/alba.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous oak with spreading crown and lobed leaves",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-oak",
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/alba.htm"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Not documented",
+      "notes": "Allow a large unpaved root zone and room for canopy; avoid disturbance to mature roots.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-oak",
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/alba.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 filtered native list; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Long-lived upland canopy and wildlife host tree"
+      ],
+      "dimensionsFt": {
+        "height": [
+          50,
+          135
+        ],
+        "spread": [
+          50,
+          80
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/quercus-alba/"
+      },
+      "spacingFt": [
+        50,
+        80
+      ],
+      "spacingBasis": "Indicative spacing based on source-reported mature width, not prescribed installation distance. Vine height depends on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Quercus_alba.jpg/330px-Quercus_alba.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Quercus_alba.jpg",
+          "author": "Jaknouse",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "White oak (Quercus alba)"
+        }
+      ],
+      "notes": [
+        "Allow a large unpaved root zone and room for canopy; avoid disturbance to mature roots.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Fibrous",
+          "Woody branching roots"
+        ],
+        "description": "US Forest Service describes a strong juvenile taproot replaced by a mature fibrous system with woody lateral roots.",
+        "designNote": "Allow a large unpaved root zone and room for canopy; avoid disturbance to mature roots.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-oak",
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/alba.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Imperial moth",
+          "Banded hairstreak",
+          "Edward’s hairstreak"
+        ],
+        "benefits": [
+          "Acorns feed birds and mammals",
+          "Supports many moth and butterfly larvae"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-oak",
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/alba.htm"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Red to brown",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-oak",
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/alba.htm"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-alba/",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-oak",
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/alba.htm"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Quercus alba at Babler State Park (p. 14) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "viburnum-prunifolium",
+    "name": "Blackhaw",
+    "scientific": "Viburnum prunifolium",
+    "group": "Shrub",
+    "role": "Flowering woodland edge shrub and wildlife fruit",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous rounded multistem shrub that can be trained as a small tree",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/",
+      "https://mdc.mo.gov/discover-nature/field-guide/black-haw"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-haw"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Deciduous rounded multistem shrub that can be trained as a small tree",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-haw"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Classified as a shrub for its typical garden form; may become a small tree. Prune just after flowering if needed; deep shade reduces bloom.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-haw"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 filtered native list; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Flowering woodland edge shrub and wildlife fruit"
+      ],
+      "dimensionsFt": {
+        "height": [
+          12,
+          15
+        ],
+        "spread": [
+          6,
+          15
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/"
+      },
+      "spacingFt": [
+        6,
+        15
+      ],
+      "spacingBasis": "Indicative spacing based on source-reported mature width, not prescribed installation distance. Vine height depends on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Viburnum_prunifolium_549226439.jpg/1280px-Viburnum_prunifolium_549226439.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Viburnum_prunifolium_549226439.jpg",
+          "author": "Alex Abair",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Blackhaw (Viburnum prunifolium)"
+        }
+      ],
+      "notes": [
+        "Classified as a shrub for its typical garden form; may become a small tree. Prune just after flowering if needed; deep shade reduces bloom.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Woody branching roots"
+        ],
+        "description": "NC Extension describes a branching woody taproot.",
+        "designNote": "Classified as a shrub for its typical garden form; may become a small tree. Prune just after flowering if needed; deep shade reduces bloom.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-haw"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Spring azure",
+          "Summer azure"
+        ],
+        "benefits": [
+          "Fruit feeds birds and small mammals",
+          "Branching structure provides cover"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-haw"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Red to purple",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-haw"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/common-name/blackhaw/",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-haw"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Viburnum prunifolium at Babler State Park (p. 18) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "ribes-missouriense",
+    "name": "Missouri gooseberry",
+    "scientific": "Ribes missouriense",
+    "group": "Shrub",
+    "role": "Low woodland-edge shrub and early nectar source",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous thorny shrub with arching branches and clustered stems",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904",
+      "https://mdc.mo.gov/discover-nature/field-guide/missouri-gooseberry"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904",
+        "https://mdc.mo.gov/discover-nature/field-guide/missouri-gooseberry"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Deciduous thorny shrub with arching branches and clustered stems",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904",
+        "https://mdc.mo.gov/discover-nature/field-guide/missouri-gooseberry"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Organically rich, fertile soil",
+      "notes": "Prefer rich moist, well-drained soil; keep thorny branches away from paths. MDC notes plants may spread to 6 ft.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904",
+        "https://mdc.mo.gov/discover-nature/field-guide/missouri-gooseberry"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 filtered native list; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Low woodland-edge shrub and early nectar source"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Indicative spacing based on source-reported mature width, not prescribed installation distance. Vine height depends on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Missouri_gooseberry_%28Ribes_missouriense%29_%2847666992621%29.jpg/1280px-Missouri_gooseberry_%28Ribes_missouriense%29_%2847666992621%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Missouri_gooseberry_(Ribes_missouriense)_(47666992621).jpg",
+          "author": "Anna Weyers / U.S. Fish and Wildlife Service – Midwest Region",
+          "license": "Public domain (USFWS)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-FWS",
+          "alt": "Missouri gooseberry (Ribes missouriense)"
+        }
+      ],
+      "notes": [
+        "Prefer rich moist, well-drained soil; keep thorny branches away from paths. MDC notes plants may spread to 6 ft.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody shrub; detailed root architecture not documented in the cited profiles.",
+        "designNote": "Prefer rich moist, well-drained soil; keep thorny branches away from paths. MDC notes plants may spread to 6 ft.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904",
+          "https://mdc.mo.gov/discover-nature/field-guide/missouri-gooseberry"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Gray comma"
+        ],
+        "benefits": [
+          "Early nectar and pollen for bees and butterflies",
+          "Fruit attracts birds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904",
+          "https://mdc.mo.gov/discover-nature/field-guide/missouri-gooseberry"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Fall foliage interest",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904",
+          "https://mdc.mo.gov/discover-nature/field-guide/missouri-gooseberry"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=4&taxonid=286904",
+        "https://mdc.mo.gov/discover-nature/field-guide/missouri-gooseberry"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Ribes missouriense at Babler State Park (p. 14) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "campsis-radicans",
+    "name": "Trumpet creeper",
+    "scientific": "Campsis radicans",
+    "group": "Vine",
+    "role": "Vigorous hummingbird vine for dedicated supports",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Fast-growing deciduous woody vine climbing by aerial rootlets and spreading by suckers",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+      "https://mdc.mo.gov/discover-nature/field-guide/trumpet-creeper-trumpet-vine",
+      "https://www.fnps.org/plant/campsis-radicans"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+        "https://mdc.mo.gov/discover-nature/field-guide/trumpet-creeper-trumpet-vine",
+        "https://www.fnps.org/plant/campsis-radicans"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Fast-growing deciduous woody vine climbing by aerial rootlets and spreading by suckers",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+        "https://mdc.mo.gov/discover-nature/field-guide/trumpet-creeper-trumpet-vine",
+        "https://www.fnps.org/plant/campsis-radicans"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Very vigorous native vine; use a freestanding sturdy support, not siding or masonry, and monitor suckers. Skin contact may irritate some people.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+        "https://mdc.mo.gov/discover-nature/field-guide/trumpet-creeper-trumpet-vine",
+        "https://www.fnps.org/plant/campsis-radicans"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Native in Missouri with St. Louis County checklist evidence; exact EPA 72 list entry not verified.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Vigorous hummingbird vine for dedicated supports"
+      ],
+      "dimensionsFt": {
+        "height": [
+          30,
+          40
+        ],
+        "spread": [
+          4,
+          10
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/campsis-radicans/"
+      },
+      "spacingFt": [
+        4,
+        10
+      ],
+      "spacingBasis": "Indicative spacing based on source-reported mature width, not prescribed installation distance. Vine height depends on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Campsis_Radicans.jpg/1280px-Campsis_Radicans.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Campsis_Radicans.jpg",
+          "author": "ToadofTruth",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Trumpet creeper (Campsis radicans)"
+        }
+      ],
+      "notes": [
+        "Very vigorous native vine; use a freestanding sturdy support, not siding or masonry, and monitor suckers. Skin contact may irritate some people.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering",
+          "Stem rooting",
+          "Woody branching roots"
+        ],
+        "description": "Spreads by suckering and layering; aerial rootlets attach to supports.",
+        "designNote": "Very vigorous native vine; use a freestanding sturdy support, not siding or masonry, and monitor suckers. Skin contact may irritate some people.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+          "https://mdc.mo.gov/discover-nature/field-guide/trumpet-creeper-trumpet-vine",
+          "https://www.fnps.org/plant/campsis-radicans"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Hummingbirds are principal pollinators",
+          "Dense vines provide wildlife cover"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+          "https://mdc.mo.gov/discover-nature/field-guide/trumpet-creeper-trumpet-vine",
+          "https://www.fnps.org/plant/campsis-radicans"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Dry seed pods",
+        "growthSeason": "Jun–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+          "https://mdc.mo.gov/discover-nature/field-guide/trumpet-creeper-trumpet-vine",
+          "https://www.fnps.org/plant/campsis-radicans"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/campsis-radicans/",
+        "https://mdc.mo.gov/discover-nature/field-guide/trumpet-creeper-trumpet-vine",
+        "https://www.fnps.org/plant/campsis-radicans"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Campsis radicans at Babler State Park (p. 3) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "vitis-riparia",
+    "name": "Riverbank grape",
+    "scientific": "Vitis riparia",
+    "group": "Vine",
+    "role": "Riparian climbing vine and wildlife fruit",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Rapidly growing deciduous woody vine climbing by tendrils",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/vitis-riparia/",
+      "https://mdc.mo.gov/discover-nature/field-guide/riverbank-grape",
+      "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/vitis-riparia/",
+        "https://mdc.mo.gov/discover-nature/field-guide/riverbank-grape",
+        "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Rapidly growing deciduous woody vine climbing by tendrils",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/vitis-riparia/",
+        "https://mdc.mo.gov/discover-nature/field-guide/riverbank-grape",
+        "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Provide substantial dedicated support and prune to manage spread. RHS garden dimensions are rounded metric-to-feet conversions; MDC reports wild stems reaching 65 ft or more. Do not consume unidentified wild fruit; poisonous lookalikes occur.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/vitis-riparia/",
+        "https://mdc.mo.gov/discover-nature/field-guide/riverbank-grape",
+        "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 filtered native list; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Riparian climbing vine and wildlife fruit"
+      ],
+      "dimensionsFt": {
+        "height": [
+          26,
+          39
+        ],
+        "spread": [
+          13,
+          26
+        ],
+        "source": "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+      },
+      "spacingFt": [
+        13,
+        26
+      ],
+      "spacingBasis": "Indicative spacing based on source-reported mature width, not prescribed installation distance. Vine height depends on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Vitis_Riparia.JPG/500px-Vitis_Riparia.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Vitis_Riparia.JPG",
+          "author": "Joachim Schmid, Forschungsanstalt Geisenheim",
+          "license": "CC BY 3.0 Germany",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/",
+          "alt": "Riverbank grape (Vitis riparia)"
+        }
+      ],
+      "notes": [
+        "Provide substantial dedicated support and prune to manage spread. RHS garden dimensions are rounded metric-to-feet conversions; MDC reports wild stems reaching 65 ft or more. Do not consume unidentified wild fruit; poisonous lookalikes occur.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody vine; climbing tendrils are not roots. Detailed root architecture not documented in the cited profiles.",
+        "designNote": "Provide substantial dedicated support and prune to manage spread. RHS garden dimensions are rounded metric-to-feet conversions; MDC reports wild stems reaching 65 ft or more. Do not consume unidentified wild fruit; poisonous lookalikes occur.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/vitis-riparia/",
+          "https://mdc.mo.gov/discover-nature/field-guide/riverbank-grape",
+          "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit feeds birds and mammals",
+          "Provides food for insects"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/vitis-riparia/",
+          "https://mdc.mo.gov/discover-nature/field-guide/riverbank-grape",
+          "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": "Yellow",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/vitis-riparia/",
+          "https://mdc.mo.gov/discover-nature/field-guide/riverbank-grape",
+          "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/vitis-riparia/",
+        "https://mdc.mo.gov/discover-nature/field-guide/riverbank-grape",
+        "https://www.rhs.org.uk/plants/20909/vitis-riparia/details"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Vitis riparia at Babler State Park (p. 18) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
