@@ -25,7 +25,7 @@ jobs:
           esac
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.sha }}
+          ref: ${{ github.ref }}
           persist-credentials: false
       - name: Verify checked-out release revision
         env:
