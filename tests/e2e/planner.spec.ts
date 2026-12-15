@@ -168,7 +168,10 @@ test('photo cards and concise plant details remain accessible', async ({ page },
 test('manual addition preserves edited mix and missing photo has an honest fallback',async ({page})=>{
   await page.getByRole('button',{name:'Clear',exact:true}).click();
   await page.getByRole('checkbox',{name:'Match my site',exact:false}).uncheck();
-  await page.getByLabel('Search plants').fill('Carex rosea');
+  const catalog=JSON.parse(await readFile('src/data/plants.json','utf8')) as Array<{scientific:string;group:string;research:{photos:unknown[]}}> ;
+  const missingPhoto=catalog.find(p=>p.group==='Matrix'&&p.research.photos.length===0);
+  expect(missingPhoto).toBeDefined();
+  await page.getByLabel('Search plants').fill(missingPhoto!.scientific);
   await expect(page.locator('.plant-card')).toContainText('Photo not yet available');
   await page.locator('.plant-card').getByRole('button',{name:/Add plant:/}).click();
   const qty=page.getByRole('spinbutton',{name:/Quantity of /}).first();
