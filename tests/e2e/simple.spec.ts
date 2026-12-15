@@ -52,3 +52,51 @@ test('mobile layout stays within viewport and browser scan checks main controls'
  await info.attach('axe-results',{body:JSON.stringify(result,null,2),contentType:'application/json'});
  expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);
 });
+
+test('dialogs dismiss from backdrop and Escape but not clicks inside',async({page})=>{
+ const expand=page.getByRole('button',{name:'Expand planting layout'});
+ await expand.click();
+ const layout=page.getByRole('dialog',{name:'Illustrative planting layout'});
+ await expect(layout).toBeVisible();
+ await layout.getByRole('heading').click();
+ await expect(layout).toBeVisible();
+ await page.keyboard.press('Escape');
+ await expect(layout).not.toBeVisible();
+ await expect(expand).toBeFocused();
+ await expand.click();
+ await page.mouse.click(2,2);
+ await expect(layout).not.toBeVisible();
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ await page.getByLabel('Search plants').fill('Compass plant');
+ const open=page.locator('.plant-card').getByRole('button',{name:'View sources & details'});
+ await open.click();
+ const details=page.getByRole('dialog',{name:/Compass plant/i});
+ await expect(details).toBeVisible();
+ await details.getByRole('heading',{name:/Compass plant/i}).click();
+ await expect(details).toBeVisible();
+ await page.mouse.click(2,2);
+ await expect(details).not.toBeVisible();
+ await expect(open).toBeFocused();
+ await open.click();
+ await page.keyboard.press('Escape');
+ await expect(details).not.toBeVisible();
+});
+
+test('search submission moves focus and scrolls to filtered results',async({page})=>{
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ const input=page.getByLabel('Search plants');
+ const result=page.locator('.search-results-start');
+ await input.fill('Compass plant');
+ await input.press('Enter');
+ await expect(result).toHaveText('1 of 129 species');
+ await expect(result).toBeFocused();
+ await expect(input).not.toBeFocused();
+ await expect(result).toBeInViewport();
+ await expect(page.locator('.plant-card')).toHaveCount(1);
+ await input.fill('no matching plant xx');
+ await page.getByRole('button',{name:'Search',exact:true}).click();
+ await expect(result).toHaveText('0 of 129 species');
+ await expect(result).toBeFocused();
+ await expect(result).toBeInViewport();
+ await expect(page.getByText('No plants match these filters.')).toBeVisible();
+});

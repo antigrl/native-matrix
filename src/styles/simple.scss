@@ -77,3 +77,11 @@ $focus-gap: 3px;
   .topbar,main,footer {width:100%;min-width:0;max-width:100%}
   main {max-width:1320px}
 }
+
+/* Explicit search submission: the result count is also a keyboard focus target. */
+.search-controls {display:flex;gap:8px;align-items:stretch;min-width:0}
+.search-controls input {flex:1;min-width:0}
+.search-controls .primary {flex:none}
+.search-results-start {margin:0 0 12px;scroll-margin-top:96px}
+.search-results-start:focus-visible {outline:3px solid #b7772a;outline-offset:3px}
+@media(max-width:760px){.search-results-start {scroll-margin-top:12px}}
