@@ -28,12 +28,12 @@ test.beforeEach(async ({ page }) => { await openPlanner(page); });
 
 test('simplified library exposes only MVP filters and photo browsing', async ({ page }) => {
   await page.getByRole('checkbox', { name: 'Match my site', exact:false }).uncheck();
-  await expect(page.locator('.result-count')).toHaveText('202 of 202 species');
+  await expect(page.locator('.result-count')).toHaveText('207 of 207 species');
   for (const label of ['St. Louis area occurrence','Wildlife relationships','Spreading behavior','Root / underground structure','Seasonal characteristics','Maximum spreading behavior']) {
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('170 of 202 species');
+  await expect(page.locator('.result-count')).toHaveText('175 of 207 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -107,7 +107,7 @@ test('empty mix and no-result library remain accessible and recoverable', async 
   await expect(page.getByText('No plants selected. Generate a mix or add candidates from the library.')).toBeVisible();
   await expect(page.getByRole('button',{name:'Download CSV'})).toBeDisabled();
   await page.getByLabel('Search plants').fill('zzzz-no-such-plant');
-  await expect(page.locator('.result-count')).toHaveText('0 of 202 species');
+  await expect(page.locator('.result-count')).toHaveText('0 of 207 species');
   await expect(page.getByText('No plants match these filters.')).toBeVisible();
   await scan(page,testInfo);
   await page.getByLabel('Search plants').clear();
@@ -284,17 +284,17 @@ test('spacing choice previews and printable plan reflect applied quantities',asy
 
 test('progressive plant library renders 12 at a time, moves focus and resets on filtering',async({page},testInfo)=>{
  await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
- await expect(page.locator('.result-count')).toHaveText('202 of 202 species');
+ await expect(page.locator('.result-count')).toHaveText('207 of 207 species');
  const cards=page.locator('.plant-card');
  await expect(cards).toHaveCount(12);
  await page.getByRole('button',{name:'Show more plants'}).click();
  await expect(cards).toHaveCount(24);
  await expect(cards.nth(12).getByRole('heading').getByRole('button')).toBeFocused();
- await expect(page.locator('.library-more')).toContainText('Showing 24 of 202 matching plants');
+ await expect(page.locator('.library-more')).toContainText('Showing 24 of 207 matching plants');
  await scan(page,testInfo,'.library');
  await page.getByRole('checkbox',{name:'With photographs'}).check();
  await expect(cards).toHaveCount(12);
- await expect(page.locator('.result-count')).toHaveText('170 of 202 species');
+ await expect(page.locator('.result-count')).toHaveText('175 of 207 species');
  await page.getByLabel('Search plants').fill('Symphyotrichum oblongifolium');
  await expect(cards).toHaveCount(1);
  await expect(cards.first()).toContainText('stlmark');
