@@ -78,6 +78,7 @@ test('dialogs dismiss from backdrop and Escape but not clicks inside',async({pag
  await expect(details).not.toBeVisible();
  await expect(open).toBeFocused();
  await open.click();
+ await expect(details).toBeVisible();
  await page.keyboard.press('Escape');
  await expect(details).not.toBeVisible();
 });
