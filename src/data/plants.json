@@ -30644,5 +30644,910 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "prunus-serotina",
+    "name": "Black cherry",
+    "scientific": "Prunus serotina",
+    "group": "Tree",
+    "role": "Canopy tree with spring flowers and wildlife fruit",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous tree with bird-dispersed seed",
+    "layer": "Tree",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914",
+      "https://plants.ces.ncsu.edu/plants/prunus-serotina/",
+      "https://research.fs.usda.gov/silvics/black-cherry"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914",
+        "https://plants.ces.ncsu.edu/plants/prunus-serotina/",
+        "https://research.fs.usda.gov/silvics/black-cherry"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous tree with bird-dispersed seed",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914",
+        "https://plants.ces.ncsu.edu/plants/prunus-serotina/",
+        "https://research.fs.usda.gov/silvics/black-cherry"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Allow ample mature canopy space. Leaves, stems and pits contain cyanogenic compounds; avoid ingestion, especially by livestock. Transplant young trees carefully.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914",
+        "https://plants.ces.ncsu.edu/plants/prunus-serotina/",
+        "https://research.fs.usda.gov/silvics/black-cherry"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Canopy tree with spring flowers and wildlife fruit"
+      ],
+      "dimensionsFt": {
+        "height": [
+          50,
+          80
+        ],
+        "spread": [
+          30,
+          60
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914"
+      },
+      "spacingFt": [
+        30,
+        60
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Prunus-serotina-flowers.jpg/960px-Prunus-serotina-flowers.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Prunus-serotina-flowers.jpg",
+          "author": "Awinch1001",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Black cherry (Prunus serotina)"
+        }
+      ],
+      "notes": [
+        "Allow ample mature canopy space. Leaves, stems and pits contain cyanogenic compounds; avoid ingestion, especially by livestock. Transplant young trees carefully.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Woody branching roots"
+        ],
+        "description": "Missouri Botanical Garden reports a long juvenile taproot; mature roots are woody.",
+        "designNote": "Allow ample mature canopy space. Leaves, stems and pits contain cyanogenic compounds; avoid ingestion, especially by livestock. Transplant young trees carefully.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914",
+          "https://plants.ces.ncsu.edu/plants/prunus-serotina/",
+          "https://research.fs.usda.gov/silvics/black-cherry"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit feeds birds and mammals",
+          "Spring flowers provide insect forage"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914",
+          "https://plants.ces.ncsu.edu/plants/prunus-serotina/",
+          "https://research.fs.usda.gov/silvics/black-cherry"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914",
+          "https://plants.ces.ncsu.edu/plants/prunus-serotina/",
+          "https://research.fs.usda.gov/silvics/black-cherry"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=a914",
+        "https://plants.ces.ncsu.edu/plants/prunus-serotina/",
+        "https://research.fs.usda.gov/silvics/black-cherry"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Prunus serotina at Babler State Park (p. 13, ssp. serotina). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "ilex-decidua",
+    "name": "Possumhaw",
+    "scientific": "Ilex decidua",
+    "group": "Shrub",
+    "role": "Moist-site flowering shrub and winter fruit",
+    "bloom": "May",
+    "months": [
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous multi-stem shrub or occasionally a small tree",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160",
+      "https://plants.ces.ncsu.edu/plants/ilex-decidua/",
+      "https://mdc.mo.gov/discover-nature/field-guide/possum-haw-deciduous-holly",
+      "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/iledeca.pdf"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160",
+        "https://plants.ces.ncsu.edu/plants/ilex-decidua/",
+        "https://mdc.mo.gov/discover-nature/field-guide/possum-haw-deciduous-holly",
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/iledeca.pdf"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Deciduous multi-stem shrub or occasionally a small tree",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160",
+        "https://plants.ces.ncsu.edu/plants/ilex-decidua/",
+        "https://mdc.mo.gov/discover-nature/field-guide/possum-haw-deciduous-holly",
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/iledeca.pdf"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Classified as shrub because that is its usual garden habit. Plant a compatible male nearby for berries on female plants; fruit is for wildlife, not human consumption.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160",
+        "https://plants.ces.ncsu.edu/plants/ilex-decidua/",
+        "https://mdc.mo.gov/discover-nature/field-guide/possum-haw-deciduous-holly",
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/iledeca.pdf"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=9",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Moist-site flowering shrub and winter fruit"
+      ],
+      "dimensionsFt": {
+        "height": [
+          7,
+          15
+        ],
+        "spread": [
+          5,
+          12
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160"
+      },
+      "spacingFt": [
+        5,
+        12
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ilex_decidua_IMG_3054.jpg/960px-Ilex_decidua_IMG_3054.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ilex_decidua_IMG_3054.jpg",
+          "author": "Michael Wolf",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Possumhaw (Ilex decidua)"
+        }
+      ],
+      "notes": [
+        "Classified as shrub because that is its usual garden habit. Plant a compatible male nearby for berries on female plants; fruit is for wildlife, not human consumption.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody root system; detailed architecture is not documented in the selected sources.",
+        "designNote": "Classified as shrub because that is its usual garden habit. Plant a compatible male nearby for berries on female plants; fruit is for wildlife, not human consumption.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160",
+          "https://plants.ces.ncsu.edu/plants/ilex-decidua/",
+          "https://mdc.mo.gov/discover-nature/field-guide/possum-haw-deciduous-holly",
+          "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/iledeca.pdf"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Henry’s elfin"
+        ],
+        "benefits": [
+          "Female plants bear fruit eaten by birds",
+          "Flowers provide insect forage"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160",
+          "https://plants.ces.ncsu.edu/plants/ilex-decidua/",
+          "https://mdc.mo.gov/discover-nature/field-guide/possum-haw-deciduous-holly",
+          "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/iledeca.pdf"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Persistent fruit on pollinated female plants",
+        "growthSeason": "May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160",
+          "https://plants.ces.ncsu.edu/plants/ilex-decidua/",
+          "https://mdc.mo.gov/discover-nature/field-guide/possum-haw-deciduous-holly",
+          "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/iledeca.pdf"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276160",
+        "https://plants.ces.ncsu.edu/plants/ilex-decidua/",
+        "https://mdc.mo.gov/discover-nature/field-guide/possum-haw-deciduous-holly",
+        "https://hort.ifas.ufl.edu/database/documents/pdf/tree_fact_sheets/iledeca.pdf"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Ilex decidua at Babler State Park (p. 9). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=9",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "vitis-aestivalis",
+    "name": "Summer grape",
+    "scientific": "Vitis aestivalis",
+    "group": "Vine",
+    "role": "Vigorous native climbing vine and wildlife fruit",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous woody tendril climber; can be propagated by layering",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538",
+      "https://plants.ces.ncsu.edu/plants/vitis-aestivalis/common-name/summer-grape/",
+      "https://mdc.mo.gov/discover-nature/field-guide/summer-grape",
+      "https://tnyards.utk.edu/vitis-aestivalis/"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538",
+        "https://plants.ces.ncsu.edu/plants/vitis-aestivalis/common-name/summer-grape/",
+        "https://mdc.mo.gov/discover-nature/field-guide/summer-grape",
+        "https://tnyards.utk.edu/vitis-aestivalis/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Deciduous woody tendril climber; can be propagated by layering",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538",
+        "https://plants.ces.ncsu.edu/plants/vitis-aestivalis/common-name/summer-grape/",
+        "https://mdc.mo.gov/discover-nature/field-guide/summer-grape",
+        "https://tnyards.utk.edu/vitis-aestivalis/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Provide sturdy dedicated support and prune to keep vines from overtaking trees. Height and width depend on support; do not consume unidentified wild fruit.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538",
+        "https://plants.ces.ncsu.edu/plants/vitis-aestivalis/common-name/summer-grape/",
+        "https://mdc.mo.gov/discover-nature/field-guide/summer-grape",
+        "https://tnyards.utk.edu/vitis-aestivalis/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Vigorous native climbing vine and wildlife fruit"
+      ],
+      "dimensionsFt": {
+        "height": [
+          25,
+          35
+        ],
+        "spread": [
+          3,
+          6
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538"
+      },
+      "spacingFt": [
+        3,
+        6
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance. Vine height depends on support.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vitis_aestivalis_1120453.jpg/960px-Vitis_aestivalis_1120453.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Vitis_aestivalis_1120453.jpg",
+          "author": "James H. Miller & Ted Bodner, Southern Weed Science Society, Bugwood.org",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "alt": "Summer grape (Vitis aestivalis)"
+        }
+      ],
+      "notes": [
+        "Provide sturdy dedicated support and prune to keep vines from overtaking trees. Height and width depend on support; do not consume unidentified wild fruit.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots",
+          "Stem rooting"
+        ],
+        "description": "Woody vine can root when layered, as described by Tennessee Extension.",
+        "designNote": "Provide sturdy dedicated support and prune to keep vines from overtaking trees. Height and width depend on support; do not consume unidentified wild fruit.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538",
+          "https://plants.ces.ncsu.edu/plants/vitis-aestivalis/common-name/summer-grape/",
+          "https://mdc.mo.gov/discover-nature/field-guide/summer-grape",
+          "https://tnyards.utk.edu/vitis-aestivalis/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit supports birds and other wildlife",
+          "Flowers provide insect forage"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538",
+          "https://plants.ces.ncsu.edu/plants/vitis-aestivalis/common-name/summer-grape/",
+          "https://mdc.mo.gov/discover-nature/field-guide/summer-grape",
+          "https://tnyards.utk.edu/vitis-aestivalis/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538",
+          "https://plants.ces.ncsu.edu/plants/vitis-aestivalis/common-name/summer-grape/",
+          "https://mdc.mo.gov/discover-nature/field-guide/summer-grape",
+          "https://tnyards.utk.edu/vitis-aestivalis/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=287538",
+        "https://plants.ces.ncsu.edu/plants/vitis-aestivalis/common-name/summer-grape/",
+        "https://mdc.mo.gov/discover-nature/field-guide/summer-grape",
+        "https://tnyards.utk.edu/vitis-aestivalis/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Vitis aestivalis at Babler State Park (p. 18, var. aestivalis). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "hypoxis-hirsuta",
+    "name": "Yellow star grass",
+    "scientific": "Hypoxis hirsuta",
+    "group": "Seasonal",
+    "role": "Low spring flowers among grasses and open woodland",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Small clump-forming perennial growing from a corm",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta",
+      "https://mdc.mo.gov/discover-nature/field-guide/yellow-star-grass",
+      "https://missouriplants.com/Hypoxis_hirsuta_page.html",
+      "https://gnps.org/plant/yellow-stargrass-hypoxis-hirsuta/",
+      "https://plants.ces.ncsu.edu/plants/hypoxis-hirsuta/common-name/yellow-star-grass/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta",
+        "https://mdc.mo.gov/discover-nature/field-guide/yellow-star-grass",
+        "https://missouriplants.com/Hypoxis_hirsuta_page.html",
+        "https://gnps.org/plant/yellow-stargrass-hypoxis-hirsuta/",
+        "https://plants.ces.ncsu.edu/plants/hypoxis-hirsuta/common-name/yellow-star-grass/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Small clump-forming perennial growing from a corm",
+      "sources": [
+        "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta",
+        "https://mdc.mo.gov/discover-nature/field-guide/yellow-star-grass",
+        "https://missouriplants.com/Hypoxis_hirsuta_page.html",
+        "https://gnps.org/plant/yellow-stargrass-hypoxis-hirsuta/",
+        "https://plants.ces.ncsu.edu/plants/hypoxis-hirsuta/common-name/yellow-star-grass/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Despite its common name, this is a flowering forb, not a true grass. Main Missouri flowering season is April–May; occasional later flowers possible. Dimensions are rounded inch-to-foot conversions.",
+      "sources": [
+        "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta",
+        "https://mdc.mo.gov/discover-nature/field-guide/yellow-star-grass",
+        "https://missouriplants.com/Hypoxis_hirsuta_page.html",
+        "https://gnps.org/plant/yellow-stargrass-hypoxis-hirsuta/",
+        "https://plants.ces.ncsu.edu/plants/hypoxis-hirsuta/common-name/yellow-star-grass/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=9",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Low spring flowers among grasses and open woodland"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.25,
+          0.5
+        ],
+        "spread": [
+          0.33,
+          0.67
+        ],
+        "source": "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta"
+      },
+      "spacingFt": [
+        0.33,
+        0.67
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hypoxis_hirsuta_-_Yellow_Star_Grass.jpg/960px-Hypoxis_hirsuta_-_Yellow_Star_Grass.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hypoxis_hirsuta_-_Yellow_Star_Grass.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Yellow star grass (Hypoxis hirsuta)"
+        }
+      ],
+      "notes": [
+        "Despite its common name, this is a flowering forb, not a true grass. Main Missouri flowering season is April–May; occasional later flowers possible. Dimensions are rounded inch-to-foot conversions.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Missouri Plants and NC Extension document a corm.",
+        "designNote": "Despite its common name, this is a flowering forb, not a true grass. Main Missouri flowering season is April–May; occasional later flowers possible. Dimensions are rounded inch-to-foot conversions.",
+        "sources": [
+          "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta",
+          "https://mdc.mo.gov/discover-nature/field-guide/yellow-star-grass",
+          "https://missouriplants.com/Hypoxis_hirsuta_page.html",
+          "https://gnps.org/plant/yellow-stargrass-hypoxis-hirsuta/",
+          "https://plants.ces.ncsu.edu/plants/hypoxis-hirsuta/common-name/yellow-star-grass/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Early flowers attract bees and other pollinators"
+        ],
+        "sources": [
+          "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta",
+          "https://mdc.mo.gov/discover-nature/field-guide/yellow-star-grass",
+          "https://missouriplants.com/Hypoxis_hirsuta_page.html",
+          "https://gnps.org/plant/yellow-stargrass-hypoxis-hirsuta/",
+          "https://plants.ces.ncsu.edu/plants/hypoxis-hirsuta/common-name/yellow-star-grass/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta",
+          "https://mdc.mo.gov/discover-nature/field-guide/yellow-star-grass",
+          "https://missouriplants.com/Hypoxis_hirsuta_page.html",
+          "https://gnps.org/plant/yellow-stargrass-hypoxis-hirsuta/",
+          "https://plants.ces.ncsu.edu/plants/hypoxis-hirsuta/common-name/yellow-star-grass/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.nativeplanttrust.org/plant/Hypoxis-hirsuta",
+        "https://mdc.mo.gov/discover-nature/field-guide/yellow-star-grass",
+        "https://missouriplants.com/Hypoxis_hirsuta_page.html",
+        "https://gnps.org/plant/yellow-stargrass-hypoxis-hirsuta/",
+        "https://plants.ces.ncsu.edu/plants/hypoxis-hirsuta/common-name/yellow-star-grass/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Hypoxis hirsuta at Babler State Park (p. 9). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=9",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "impatiens-capensis",
+    "name": "Orange jewelweed",
+    "scientific": "Impatiens capensis",
+    "group": "Seasonal",
+    "role": "Moist shade annual with orange flowers for hummingbirds",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Annual with succulent stems and explosive seed capsules",
+    "layer": "Tall herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722",
+      "https://plants.ces.ncsu.edu/plants/impatiens-capensis/common-name/jewelweed/",
+      "https://mdc.mo.gov/discover-nature/field-guide/spotted-touch-me-not-jewelweed",
+      "https://www.stpaul.gov/DocumentCenter/View2/70091.pdf"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722",
+        "https://plants.ces.ncsu.edu/plants/impatiens-capensis/common-name/jewelweed/",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-touch-me-not-jewelweed",
+        "https://www.stpaul.gov/DocumentCenter/View2/70091.pdf"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Annual with succulent stems and explosive seed capsules",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722",
+        "https://plants.ces.ncsu.edu/plants/impatiens-capensis/common-name/jewelweed/",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-touch-me-not-jewelweed",
+        "https://www.stpaul.gov/DocumentCenter/View2/70091.pdf"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Annual, not perennial; relies on self-seeding. Useful in moist shaded sites; allow space for seedlings and manage spread as necessary.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722",
+        "https://plants.ces.ncsu.edu/plants/impatiens-capensis/common-name/jewelweed/",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-touch-me-not-jewelweed",
+        "https://www.stpaul.gov/DocumentCenter/View2/70091.pdf"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=9",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Moist shade annual with orange flowers for hummingbirds"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          5
+        ],
+        "spread": [
+          1.5,
+          2.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722"
+      },
+      "spacingFt": [
+        1.5,
+        2.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Impatiens_capensis_SCA-6089.jpg/960px-Impatiens_capensis_SCA-6089.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Impatiens_capensis_SCA-6089.jpg",
+          "author": "R. A. Nonenmacher",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Orange jewelweed (Impatiens capensis)"
+        }
+      ],
+      "notes": [
+        "Annual, not perennial; relies on self-seeding. Useful in moist shaded sites; allow space for seedlings and manage spread as necessary.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Surface / shallow roots"
+        ],
+        "description": "City of Saint Paul plant guide describes shallow branching taproot.",
+        "designNote": "Annual, not perennial; relies on self-seeding. Useful in moist shaded sites; allow space for seedlings and manage spread as necessary.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722",
+          "https://plants.ces.ncsu.edu/plants/impatiens-capensis/common-name/jewelweed/",
+          "https://mdc.mo.gov/discover-nature/field-guide/spotted-touch-me-not-jewelweed",
+          "https://www.stpaul.gov/DocumentCenter/View2/70091.pdf"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract hummingbirds and bees"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722",
+          "https://plants.ces.ncsu.edu/plants/impatiens-capensis/common-name/jewelweed/",
+          "https://mdc.mo.gov/discover-nature/field-guide/spotted-touch-me-not-jewelweed",
+          "https://www.stpaul.gov/DocumentCenter/View2/70091.pdf"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": "Annual; dies after seed production",
+        "winter": null,
+        "growthSeason": "Jun–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722",
+          "https://plants.ces.ncsu.edu/plants/impatiens-capensis/common-name/jewelweed/",
+          "https://mdc.mo.gov/discover-nature/field-guide/spotted-touch-me-not-jewelweed",
+          "https://www.stpaul.gov/DocumentCenter/View2/70091.pdf"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=1&taxonid=277722",
+        "https://plants.ces.ncsu.edu/plants/impatiens-capensis/common-name/jewelweed/",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-touch-me-not-jewelweed",
+        "https://www.stpaul.gov/DocumentCenter/View2/70091.pdf"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Impatiens capensis at Babler State Park (p. 9). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=9",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
