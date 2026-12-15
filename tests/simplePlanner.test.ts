@@ -203,3 +203,11 @@ test('Next dry woodland batch has local and regional evidence, original photo cr
  assert.ok(!plants.some(p=>p.scientific.toLowerCase()==='smilax hispida'));
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
 });
+
+test('Catalog contains no retired third-party published ratings and retains independent sources',()=>{
+ assert.ok(plants.every(p=>p.published===null));
+ assert.ok(plants.every(p=>p.sources.length>0));
+ assert.ok(plants.every(p=>p.rank===null||p.evidence!=='Published example'));
+ assert.equal(plants.length,217);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),186);
+});
