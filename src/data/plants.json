@@ -24344,5 +24344,1041 @@
         "https://deeproots.org/kc-keystones/"
       ]
     }
+  },
+  {
+    "id": "monarda-bradburiana",
+    "name": "Bradbury beebalm",
+    "scientific": "Monarda bradburiana",
+    "group": "Seasonal",
+    "role": "Early flowering prairie and woodland-edge perennial",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Rhizomatous mounds with self-seeding",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/",
+      "https://mdc.mo.gov/discover-nature/field-guide/bradbury-beebalm",
+      "https://www.illinoiswildflowers.info/savanna/plants/bradbury_balm.htm"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/bradbury-beebalm",
+        "https://www.illinoiswildflowers.info/savanna/plants/bradbury_balm.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Rhizomatous mounds with self-seeding",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/bradbury-beebalm",
+        "https://www.illinoiswildflowers.info/savanna/plants/bradbury_balm.htm"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Low to average",
+      "notes": "Provide airflow, avoid overcrowding, and deadhead if unwanted seedlings are a concern. NC State uses the spelling Monarda bradburyana; MDC uses bradburiana.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/bradbury-beebalm",
+        "https://www.illinoiswildflowers.info/savanna/plants/bradbury_balm.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "St. Louis County native checklist occurrence confirmed independently; exact EPA 72 native-list entry not verified. Kept separate from local occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early flowering prairie and woodland-edge perennial"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width, not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Monarda_bradburiana_-_Flickr_-_peganum.jpg/960px-Monarda_bradburiana_-_Flickr_-_peganum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Monarda_bradburiana_-_Flickr_-_peganum.jpg",
+          "author": "peganum",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "Bradbury beebalm in flower"
+        }
+      ],
+      "notes": [
+        "Provide airflow, avoid overcrowding, and deadhead if unwanted seedlings are a concern. NC State uses the spelling Monarda bradburyana; MDC uses bradburiana.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Underground rhizomes enable vegetative colonies.",
+        "designNote": "Provide airflow, avoid overcrowding, and deadhead if unwanted seedlings are a concern. NC State uses the spelling Monarda bradburyana; MDC uses bradburiana.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/bradbury-beebalm",
+          "https://www.illinoiswildflowers.info/savanna/plants/bradbury_balm.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar for bumblebees, butterflies and hummingbird moths"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/bradbury-beebalm",
+          "https://www.illinoiswildflowers.info/savanna/plants/bradbury_balm.htm"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/bradbury-beebalm",
+          "https://www.illinoiswildflowers.info/savanna/plants/bradbury_balm.htm"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/monarda-bradburyana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/bradbury-beebalm",
+        "https://www.illinoiswildflowers.info/savanna/plants/bradbury_balm.htm"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Monarda bradburiana at Babler State Park (p. 10) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "scrophularia-marilandica",
+    "name": "Eastern figwort",
+    "scientific": "Scrophularia marilandica",
+    "group": "Structure",
+    "role": "Tall nectar-rich woodland edge perennial",
+    "bloom": "Jul–Oct",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright branched stems and short tuberous rhizomes",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/",
+      "https://mdc.mo.gov/discover-nature/field-guide/eastern-figwort-carpenters-square",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287073"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-figwort-carpenters-square",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287073"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Upright branched stems and short tuberous rhizomes",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-figwort-carpenters-square",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287073"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Allow generous width in a moist, well-drained woodland edge; the tiny flowers are excellent nectar resources. MDC describes the usual wild height as 2–5 ft, occasionally taller.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-figwort-carpenters-square",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287073"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "St. Louis County native checklist occurrence confirmed independently; exact EPA 72 native-list entry not verified. Kept separate from local occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall nectar-rich woodland edge perennial"
+      ],
+      "dimensionsFt": {
+        "height": [
+          4,
+          10
+        ],
+        "spread": [
+          3,
+          6
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/"
+      },
+      "spacingFt": [
+        3,
+        6
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width, not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Scrophularia_marilandica_-_Eastern_Figwort.jpg/960px-Scrophularia_marilandica_-_Eastern_Figwort.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Scrophularia_marilandica_-_Eastern_Figwort.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Eastern figwort in flower"
+        }
+      ],
+      "notes": [
+        "Allow generous width in a moist, well-drained woodland edge; the tiny flowers are excellent nectar resources. MDC describes the usual wild height as 2–5 ft, occasionally taller.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous",
+          "Rootstock / storage"
+        ],
+        "description": "Short tuberous rhizomes can be divided.",
+        "designNote": "Allow generous width in a moist, well-drained woodland edge; the tiny flowers are excellent nectar resources. MDC describes the usual wild height as 2–5 ft, occasionally taller.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/eastern-figwort-carpenters-square",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287073"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Abundant nectar for bees, wasps, flies, butterflies and hummingbirds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/eastern-figwort-carpenters-square",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287073"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/eastern-figwort-carpenters-square",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287073"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/scrophularia-marilandica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-figwort-carpenters-square",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287073"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Scrophularia marilandica at Babler State Park (p. 15) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "hypericum-prolificum",
+    "name": "Shrubby St. John's wort",
+    "scientific": "Hypericum prolificum",
+    "group": "Woody / vine",
+    "role": "Low flowering shrub for woodland edges",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Dense deciduous woody shrub with rhizomatous spread",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+      "https://mdc.mo.gov/discover-nature/field-guide/shrubby-st-johns-wort"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/shrubby-st-johns-wort"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Dense deciduous woody shrub with rhizomatous spread",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/shrubby-st-johns-wort"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Allow for branching and slow spread. Do not ingest. Missouri Department of Conservation reports plants reaching 6 ft.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/shrubby-st-johns-wort"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "St. Louis County native checklist occurrence confirmed independently; exact EPA 72 native-list entry not verified. Kept separate from local occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Woody / vine",
+        "Low flowering shrub for woodland edges"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          5
+        ],
+        "spread": [
+          1,
+          4
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/"
+      },
+      "spacingFt": [
+        1,
+        4
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width, not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Hypericum_prolificum_-_Shrubby_Saintjohnswort.jpg/1280px-Hypericum_prolificum_-_Shrubby_Saintjohnswort.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hypericum_prolificum_-_Shrubby_Saintjohnswort.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Shrubby St. John's wort in flower"
+        }
+      ],
+      "notes": [
+        "Allow for branching and slow spread. Do not ingest. Missouri Department of Conservation reports plants reaching 6 ft.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous",
+          "Woody branching roots"
+        ],
+        "description": "Woody shrub can extend by underground rhizomes.",
+        "designNote": "Allow for branching and slow spread. Do not ingest. Missouri Department of Conservation reports plants reaching 6 ft.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/shrubby-st-johns-wort"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Gray hairstreak butterfly"
+        ],
+        "benefits": [
+          "Pollen for many flower-visiting insects; flowers do not offer nectar",
+          "Fruits attract birds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/shrubby-st-johns-wort"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/shrubby-st-johns-wort"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/shrubby-st-johns-wort"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Hypericum prolificum at Babler State Park (p. 8) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "geum-canadense",
+    "name": "White avens",
+    "scientific": "Geum canadense",
+    "group": "Matrix",
+    "role": "Loose woodland groundcover and naturalizing perennial",
+    "bloom": "May–Oct",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Loose colonies from rhizomes and hook-bearing seed",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/geum-canadense/",
+      "https://mdc.mo.gov/discover-nature/field-guide/white-avens-red-root",
+      "https://home.illinoiswildflowers.info/savanna/plants/white_avens.htm"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/geum-canadense/",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-avens-red-root",
+        "https://home.illinoiswildflowers.info/savanna/plants/white_avens.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Loose colonies from rhizomes and hook-bearing seed",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/geum-canadense/",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-avens-red-root",
+        "https://home.illinoiswildflowers.info/savanna/plants/white_avens.htm"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Low preferred",
+      "notes": "May spread vigorously in favorable sites; hooked seeds cling to clothing and fur. Not a dense, lawn-like mat. More sun is tolerated with moisture.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/geum-canadense/",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-avens-red-root",
+        "https://home.illinoiswildflowers.info/savanna/plants/white_avens.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "St. Louis County native checklist occurrence confirmed independently; exact EPA 72 native-list entry not verified. Kept separate from local occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Loose woodland groundcover and naturalizing perennial"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2.5
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/geum-canadense/"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width, not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Geum_canadense_flower.jpg/960px-Geum_canadense_flower.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Geum_canadense_flower.jpg",
+          "author": "HoosierMan1816",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "White avens in flower"
+        }
+      ],
+      "notes": [
+        "May spread vigorously in favorable sites; hooked seeds cling to clothing and fur. Not a dense, lawn-like mat. More sun is tolerated with moisture.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Rhizomatous"
+        ],
+        "description": "Taproot and rhizomes permit offsets.",
+        "designNote": "May spread vigorously in favorable sites; hooked seeds cling to clothing and fur. Not a dense, lawn-like mat. More sun is tolerated with moisture.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/geum-canadense/",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-avens-red-root",
+          "https://home.illinoiswildflowers.info/savanna/plants/white_avens.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Small flowers attract diverse pollinating insects"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/geum-canadense/",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-avens-red-root",
+          "https://home.illinoiswildflowers.info/savanna/plants/white_avens.htm"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Semi-evergreen",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/geum-canadense/",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-avens-red-root",
+          "https://home.illinoiswildflowers.info/savanna/plants/white_avens.htm"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/geum-canadense/",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-avens-red-root",
+        "https://home.illinoiswildflowers.info/savanna/plants/white_avens.htm"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Geum canadense at Babler State Park (p. 8) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "silene-virginica",
+    "name": "Fire pink",
+    "scientific": "Silene virginica",
+    "group": "Seasonal",
+    "role": "Scarlet flowering rocky woodland and bluff perennial",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Short-lived clump-forming taprooted perennial",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/silene-virginica/",
+      "https://mdc.mo.gov/discover-nature/field-guide/fire-pink"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/silene-virginica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/fire-pink"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Short-lived clump-forming taprooted perennial",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/silene-virginica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/fire-pink"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand",
+        "Rocky / gravelly",
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Not documented",
+      "notes": "Prefer afternoon shade and well-drained soil; allow reseeding for continuity in this short-lived perennial.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/silene-virginica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/fire-pink"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "St. Louis County native checklist occurrence confirmed independently; exact EPA 72 native-list entry not verified. Kept separate from local occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Scarlet flowering rocky woodland and bluff perennial"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          2
+        ],
+        "spread": [
+          0.83,
+          2
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/silene-virginica/"
+      },
+      "spacingFt": [
+        0.83,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width, not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Silene_virginica_-_Flickr_-_peganum.jpg/960px-Silene_virginica_-_Flickr_-_peganum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Silene_virginica_-_Flickr_-_peganum.jpg",
+          "author": "peganum",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "Fire pink in flower"
+        }
+      ],
+      "notes": [
+        "Prefer afternoon shade and well-drained soil; allow reseeding for continuity in this short-lived perennial.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Taprooted perennial with mostly basal foliage.",
+        "designNote": "Prefer afternoon shade and well-drained soil; allow reseeding for continuity in this short-lived perennial.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/silene-virginica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/fire-pink"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar for hummingbirds and butterflies",
+          "Seeds eaten by some songbirds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/silene-virginica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/fire-pink"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/silene-virginica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/fire-pink"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/silene-virginica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/fire-pink"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Silene virginica at Babler State Park (p. 15) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "sisyrinchium-angustifolium",
+    "name": "Narrowleaf blue-eyed grass",
+    "scientific": "Sisyrinchium angustifolium",
+    "group": "Matrix",
+    "role": "Fine textured iris-family groundcover for moist sunny edges",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Rhizomatous clumps with freely self-seeding habit",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281168",
+      "https://mdc.mo.gov/discover-nature/field-guide/blue-eyed-grass"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281168",
+        "https://mdc.mo.gov/discover-nature/field-guide/blue-eyed-grass"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Rhizomatous clumps with freely self-seeding habit",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281168",
+        "https://mdc.mo.gov/discover-nature/field-guide/blue-eyed-grass"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Not a true grass. Keep soil consistently moist but well drained, divide periodically, and trim spent flowers to limit seedlings.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281168",
+        "https://mdc.mo.gov/discover-nature/field-guide/blue-eyed-grass"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "unverified",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "St. Louis County native checklist occurrence confirmed independently; exact EPA 72 native-list entry not verified. Kept separate from local occurrence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Fine textured iris-family groundcover for moist sunny edges"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          0.5,
+          1
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/"
+      },
+      "spacingFt": [
+        0.5,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width, not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sisyrinchium_angustifolium_blue-eyed_grass_close.jpg/960px-Sisyrinchium_angustifolium_blue-eyed_grass_close.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sisyrinchium_angustifolium_blue-eyed_grass_close.jpg",
+          "author": "Dcrjsr",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "alt": "Narrowleaf blue-eyed grass in flower"
+        }
+      ],
+      "notes": [
+        "Not a true grass. Keep soil consistently moist but well drained, divide periodically, and trim spent flowers to limit seedlings.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomes produce clumps of grass-like foliage.",
+        "designNote": "Not a true grass. Keep soil consistently moist but well drained, divide periodically, and trim spent flowers to limit seedlings.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281168",
+          "https://mdc.mo.gov/discover-nature/field-guide/blue-eyed-grass"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar and pollen for small native bees and flies",
+          "Seeds provide bird food"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281168",
+          "https://mdc.mo.gov/discover-nature/field-guide/blue-eyed-grass"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Semi-evergreen",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281168",
+          "https://mdc.mo.gov/discover-nature/field-guide/blue-eyed-grass"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281168",
+        "https://mdc.mo.gov/discover-nature/field-guide/blue-eyed-grass"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Sisyrinchium angustifolium at Babler State Park (p. 15) without an introduced-species marker. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
