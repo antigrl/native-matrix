@@ -189,3 +189,16 @@ test('Purple milkweed search displays attributed photograph and details',async({
  await page.keyboard.press('Escape');
  await expect(details).not.toBeVisible();
 });
+
+test('Tree, Shrub and Vine filters use distinct categories and exclude woody layers from mix',async({page})=>{
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ const filter=page.getByLabel('Planting role');
+ await expect(filter.locator('option')).toHaveText(['All roles','Matrix','Structure','Seasonal','Tree','Shrub','Vine']);
+ for(const [role,count] of [['Tree',13],['Shrub',12],['Vine',3]] as const){
+  await filter.selectOption(role);
+  await expect(page.locator('.result-count')).toHaveText(count+' of 173 species');
+  await expect(page.locator('.plant-card')).toHaveCount(count);
+  await expect(page.locator('.plant-card .card-role').first()).toHaveText(role);
+  await expect(page.locator('.plant-card').first().getByRole('button',{name:/plan separately/i})).toBeDisabled();
+ }
+});
