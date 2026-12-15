@@ -1,0 +1,54 @@
+import {test,expect} from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+
+test.beforeEach(async({page})=>{
+ await page.route('**/*',route=>{
+   const url=new URL(route.request().url());
+   if(url.hostname==='127.0.0.1')return route.continue();
+   if(route.request().resourceType()==='image')return route.fulfill({contentType:'image/gif',body:Buffer.from('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAIBRAA7','base64')});
+   return route.abort();
+ });
+ await page.goto('/native-matrix/');
+ await expect(page.getByRole('heading',{name:'Your garden'})).toBeVisible();
+ await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+});
+test('original planner generates a simple rectangular mix and saves it',async({page})=>{
+ await expect(page.getByRole('heading',{name:'My gardens'})).toHaveCount(0);
+ await expect(page.getByRole('heading',{name:'Measured plant placement'})).toHaveCount(0);
+ await expect(page.getByText('Existing features & obstacles')).toHaveCount(0);
+ await page.getByLabel('Garden name').fill('Simple border');
+ await page.getByLabel('Width (ft)',{exact:true}).fill('10');
+ await page.getByLabel('Length (ft)',{exact:true}).fill('5');
+ await page.getByLabel('Length (ft)',{exact:true}).press('Tab');
+ await page.getByRole('button',{name:'Generate planting mix'}).click();
+ await expect(page.locator('.mix-total')).toContainText('50 / 50');
+ await expect(page.locator('.plan-panel .garden-grid')).toBeVisible();
+ await page.reload();
+ await expect(page.getByLabel('Garden name')).toHaveValue('Simple border');
+ await expect(page.locator('.mix-total')).toContainText('50 / 50');
+});
+test('expanded catalog, photos and plant details remain accessible',async({page})=>{
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ await expect(page.locator('.result-count')).toHaveText('129 of 129 species');
+ await page.getByLabel('Search plants').fill('Lobelia cardinalis');
+ await expect(page.locator('.plant-card')).toHaveCount(1);
+ await expect(page.locator('.plant-card .simple-photo')).toBeVisible();
+ await expect(page.locator('.plant-card .simple-photo img, .plant-card .simple-photo .photo-empty')).toHaveCount(1);
+ await expect(page.locator('.plant-card figcaption a').first()).toHaveAttribute('href',/commons\.wikimedia\.org/);
+ await expect(page.locator('.plant-card figcaption')).toContainText('Photo:');
+ await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
+ const dialog=page.getByRole('dialog',{name:'Cardinal Flower'});
+ await expect(dialog).toBeVisible();
+ await expect(dialog.getByText('Mature height (ft)')).toBeVisible();
+ await expect(dialog.getByText('Additional plant research')).toBeVisible();
+ await dialog.getByRole('button',{name:'Close details'}).click();
+});
+test('mobile layout stays within viewport and browser scan checks main controls',async({page},info)=>{
+ await page.setViewportSize({width:375,height:812});
+ await page.getByLabel('Search plants').fill('Lobelia cardinalis');
+ const overflow=await page.evaluate(()=>({width:document.documentElement.scrollWidth-window.innerWidth,items:[...document.querySelectorAll('body *')].filter(el=>{const r=el.getBoundingClientRect();return r.width>0&&r.right>window.innerWidth+1&&!el.closest('.layout-scroll,.table-scroll,.bloom-calendar')}).slice(0,15).map(el=>({tag:el.tagName,cls:el.getAttribute('class'),right:Math.round(el.getBoundingClientRect().right)}))}));
+ expect(overflow.width,JSON.stringify(overflow)).toBeLessThanOrEqual(1);
+ const result=await new AxeBuilder({page}).include('#planner').withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
+ await info.attach('axe-results',{body:JSON.stringify(result,null,2),contentType:'application/json'});
+ expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);
+});

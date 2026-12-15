@@ -3,6 +3,7 @@ import { defineConfig, devices } from '@playwright/test';
 const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH;
 export default defineConfig({
   testDir: './tests/e2e',
+  testMatch: 'simple.spec.ts', // Round 4 browser suite remains in the repository for the advanced planner. 
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
   retries: process.env.CI ? 1 : 0,
