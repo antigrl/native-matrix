@@ -3,15 +3,32 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesRank, matchesSite, soilMatches, soilTextures, exportPlan, readSimpleSave, type Plant } from '../src/lib/simplePlanner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
-test('129 unique plants, valid sources and ratings',()=>{assert.equal(plants.length,129);assert.equal(new Set(plants.map(p=>p.id)).size,129);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
+test('137 unique plants, valid sources and ratings',()=>{assert.equal(plants.length,137);assert.equal(new Set(plants.map(p=>p.id)).size,137);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
 test('sun and shade mixes match conditions, allocation and rank',()=>{for(const light of ['s','p','h'] as const){const s={...defaults,light};const mix=generate(plants,s);assert.equal(mix.reduce((a,b)=>a+b.qty,0),capacity(s));assert.ok(mix.every(x=>suitable(plants.find(p=>p.id===x.id)!,s)));assert.ok(mix.every(x=>plants.find(p=>p.id===x.id)?.group!=='Woody / vine'))}});
 test('grid counts preserve small exact allocation; scale and blank spots',()=>{const mix=[{id:'a',qty:3},{id:'b',qty:2}];const grid=makeGrid(mix,7,17);assert.equal(grid.length,7);assert.equal(grid.filter(x=>x==='a').length,3);assert.equal(grid.filter(x=>x===null).length,2);assert.equal(makeGrid(mix,1000,17).length,192);assert.deepEqual(makeGrid(mix,7,17),grid)});
 test('CSV includes source data and safely quotes formula-like names',()=>{const mix=generate(plants,defaults);const csv=exportPlan(plants,mix,{...defaults,name:'=1+1'});assert.ok(csv.includes("'=1+1"));assert.ok(csv.includes('Published rating'));assert.ok(csv.includes('https://'))});
 
 test('Any sociability includes every rank including unknown',()=>{assert.ok(plants.every(p=>matchesRank(p,{...defaults,maxRank:0,allowUnknown:false})));assert.ok(plants.filter(p=>p.rank===null).every(p=>!matchesRank(p,{...defaults,allowUnknown:false}))) });
-test('All 129 soil profiles have a documented type and source',()=>{for(const p of plants){assert.ok(p.soilProfile.texture.length,p.name);assert.ok(p.soilProfile.texture.every(t=>soilTextures.includes(t)));assert.ok(p.soilProfile.preferred.every(t=>p.soilProfile.texture.includes(t)));assert.ok(p.soilProfile.sources.length);assert.ok(p.soilProfile.sources.every(s=>s.startsWith('https://')));assert.ok(soilMatches(p,'any'));assert.equal(soilMatches(p,'Clay'),p.soilProfile.texture.includes('Clay'))}const settings={...defaults,texture:'Clay' as const,maxRank:0};assert.ok(generate(plants,settings).every(x=>matchesSite(plants.find(p=>p.id===x.id)!,settings))) });
+test('All 137 soil profiles have a documented type and source',()=>{for(const p of plants){assert.ok(p.soilProfile.texture.length,p.name);assert.ok(p.soilProfile.texture.every(t=>soilTextures.includes(t)));assert.ok(p.soilProfile.preferred.every(t=>p.soilProfile.texture.includes(t)));assert.ok(p.soilProfile.sources.length);assert.ok(p.soilProfile.sources.every(s=>s.startsWith('https://')));assert.ok(soilMatches(p,'any'));assert.equal(soilMatches(p,'Clay'),p.soilProfile.texture.includes('Clay'))}const settings={...defaults,texture:'Clay' as const,maxRank:0};assert.ok(generate(plants,settings).every(x=>matchesSite(plants.find(p=>p.id===x.id)!,settings))) });
 
-test('all 98 photo credits and sources retained',()=>{assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),98);assert.ok(plants.flatMap(p=>p.research.photos).every(p=>p.author&&p.license&&p.alt&&p.source.startsWith('https://')))});
+test('all 106 photo credits and sources retained',()=>{assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),106);assert.ok(plants.flatMap(p=>p.research.photos).every(p=>p.author&&p.license&&p.alt&&p.source.startsWith('https://')))});
 test('advanced garden is copied to simple bounds without modifying the original',()=>{const mix=[{id:plants.find(p=>p.group==='Matrix')!.id,qty:5}];const raw=JSON.stringify({version:2,activeId:'g',gardens:[{id:'g',plan:{settings:{...defaults,bedShape:{kind:'ellipse'},width:20,length:10},mix,seed:17,accessible:true,measuredLayout:[{}]}}]});const saved=readSimpleSave(raw,plants,true)!;assert.equal(saved.settings.width,20);assert.deepEqual(saved.mix,mix);assert.equal('bedShape' in saved.settings,false);assert.equal(saved.accessible,true);assert.ok(JSON.parse(raw).gardens[0].plan.measuredLayout.length)});
 test('invalid save not treated as legitimate simple plan',()=>{assert.equal(readSimpleSave('bad',plants),null);assert.equal(readSimpleSave(JSON.stringify({settings:{},mix:[{id:'nonexistent',qty:2}]}),plants),null)});
+
+test('December regional additions are exact listed native species with documented profiles and credited photo links',()=>{
+ const names=['Solidago drummondii','Ruellia humilis','Phlox pilosa','Dalea candida','Asclepias syriaca','Vernonia missurica','Rhus glabra','Sambucus canadensis'];
+ for(const name of names){
+   const p=plants.find(p=>p.scientific===name)!;
+   assert.ok(p,name);
+   assert.ok(p.research.regions.some(r=>r.regionId==='epa-72'&&r.status==='listed-native'&&r.source.includes('region_id=131')));
+   assert.equal(p.research.localOccurrence?.status,'nearby');
+   assert.ok(p.research.dimensionsFt&&p.research.spacingFt&&p.research.rootProfile&&p.research.wildlifeProfile);
+   assert.equal(p.rank,null);
+   assert.equal(p.research.photos.length,1);
+ }
+ const milkweed=plants.find(p=>p.scientific==='Asclepias syriaca')!;
+ assert.equal(milkweed.spreading.rank,4);
+ assert.ok(milkweed.research.wildlifeProfile?.hosts.includes('Monarch butterfly'));
+ for(const n of ['Rhus glabra','Sambucus canadensis'])assert.equal(plants.find(p=>p.scientific===n)?.group,'Woody / vine');
+});

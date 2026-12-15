@@ -287,6 +287,168 @@
     }
   },
   {
+    "id": "sambucus-canadensis",
+    "name": "American elderberry",
+    "scientific": "Sambucus canadensis",
+    "group": "Woody / vine",
+    "role": "Moist-site wildlife shrub",
+    "bloom": "Jun–Jul",
+    "months": [
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous shrub; suckers to form colonies",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942",
+      "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942",
+        "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate based on documented habit: Deciduous shrub; suckers to form colonies",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942",
+        "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "Well-drained moisture-retaining sites; not intended as a herbaceous matrix plant.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942",
+        "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?search=&region_id=131&status_type_id=1&sort=scientific_name&start=1000#page",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Woody / vine",
+        "Moist-site wildlife shrub"
+      ],
+      "dimensionsFt": {
+        "height": [
+          5,
+          12
+        ],
+        "spread": [
+          5,
+          12
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942"
+      },
+      "spacingFt": [
+        5,
+        12
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sambucus_canadensis_flower_UMFS.jpg/330px-Sambucus_canadensis_flower_UMFS.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sambucus_canadensis_flower_UMFS.jpg",
+          "author": "Fredlyfish4",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "American elderberry flowering at University of Mississippi Field Station"
+        }
+      ],
+      "notes": [
+        "Well-drained moisture-retaining sites; not intended as a herbaceous matrix plant.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering"
+        ],
+        "description": "Root suckers produce spreading thickets.",
+        "designNote": "Allow mature shrub space; useful on moist edges above routinely inundated ground.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942",
+          "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract butterflies; birds use fruit"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942",
+          "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942",
+          "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278942",
+        "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "corylus-americana",
     "name": "American hazelnut",
     "scientific": "Corylus americana",
@@ -3836,6 +3998,165 @@
     }
   },
   {
+    "id": "solidago-drummondii",
+    "name": "Cliff goldenrod",
+    "scientific": "Solidago drummondii",
+    "group": "Seasonal",
+    "role": "Late-flowering rocky slope accent",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Arching stems in clumps; some reseeding; occasionally rhizomatous",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277475",
+      "https://grownative.org/native_plants/cliff-goldenrod/",
+      "https://missouriplants.com/Solidago_drummondii_page.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277475",
+        "https://grownative.org/native_plants/cliff-goldenrod/",
+        "https://missouriplants.com/Solidago_drummondii_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Arching stems in clumps; some reseeding; occasionally rhizomatous",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277475",
+        "https://grownative.org/native_plants/cliff-goldenrod/",
+        "https://missouriplants.com/Solidago_drummondii_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Average or low tolerated",
+      "notes": "Missouri Botanical Garden gives August–September; Grow Native gives September–October. Combined flowering window is approximate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277475",
+        "https://grownative.org/native_plants/cliff-goldenrod/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?search=&region_id=131&status_type_id=1&sort=scientific_name&start=1000#page",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late-flowering rocky slope accent"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          3
+        ],
+        "spread": [
+          1.5,
+          2.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277475"
+      },
+      "spacingFt": [
+        1.5,
+        2.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Drummond%27s_goldenrod_imported_from_iNaturalist_photo_328863108_on_29_August_2024.jpg/330px-Drummond%27s_goldenrod_imported_from_iNaturalist_photo_328863108_on_29_August_2024.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Drummond%27s_goldenrod_imported_from_iNaturalist_photo_328863108_on_29_August_2024.jpg",
+          "author": "Ryan Sorrells",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Cliff goldenrod documented on iNaturalist"
+        }
+      ],
+      "notes": [
+        "Missouri Botanical Garden gives August–September; Grow Native gives September–October. Combined flowering window is approximate.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage",
+          "Rhizomatous"
+        ],
+        "description": "Short crown/rootstock; rhizomes may develop.",
+        "designNote": "Suitable for well-drained ledges and dry borders; avoid treating all goldenrods as aggressive colonies.",
+        "sources": [
+          "https://missouriplants.com/Solidago_drummondii_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Late-season forage for bees and butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277475",
+          "https://grownative.org/native_plants/cliff-goldenrod/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Aug–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277475",
+          "https://grownative.org/native_plants/cliff-goldenrod/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277475",
+        "https://grownative.org/native_plants/cliff-goldenrod/",
+        "https://missouriplants.com/Solidago_drummondii_page.html"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://stlns.org/wp-content/uploads/2024/07/MON240701-Shaw-Nature-Reserve.pdf#page=5"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "viola-sororia",
     "name": "Common blue violet",
     "scientific": "Viola sororia",
@@ -4151,6 +4472,166 @@
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=277187",
         "https://www.illinoiswildflowers.info/prairie/plantx/cm_boneset.htm"
       ]
+    }
+  },
+  {
+    "id": "asclepias-syriaca",
+    "name": "Common milkweed",
+    "scientific": "Asclepias syriaca",
+    "group": "Seasonal",
+    "role": "Monarch host in larger sunny patches",
+    "bloom": "May–Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Expands vigorously through rhizomes and seed; forms colonies",
+    "layer": "Medium herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276792",
+      "https://mdc.mo.gov/discover-nature/field-guide/common-milkweed",
+      "https://plants.ces.ncsu.edu/plants/asclepias-syriaca/"
+    ],
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276792",
+        "https://mdc.mo.gov/discover-nature/field-guide/common-milkweed",
+        "https://plants.ces.ncsu.edu/plants/asclepias-syriaca/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate based on documented habit: Expands vigorously through rhizomes and seed; forms colonies",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276792",
+        "https://mdc.mo.gov/discover-nature/field-guide/common-milkweed",
+        "https://plants.ces.ncsu.edu/plants/asclepias-syriaca/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Low tolerated",
+      "notes": "Missouri MDC reports typical height 3–4 ft, sometimes 6 ft; MBG dimensions are individual garden plants. Vigorous spreading requires room.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276792",
+        "https://plants.ces.ncsu.edu/plants/asclepias-syriaca/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?search=&region_id=131&status_type_id=1&sort=scientific_name&start=0#page",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Monarch host in larger sunny patches"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          0.75,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276792"
+      },
+      "spacingFt": [
+        0.75,
+        1
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Asclepias_syriaca_flower.jpg/330px-Asclepias_syriaca_flower.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asclepias_syriaca_flower.jpg",
+          "author": "Michael Wolf",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Common milkweed flowers in a botanical garden"
+        }
+      ],
+      "notes": [
+        "Missouri MDC reports typical height 3–4 ft, sometimes 6 ft; MBG dimensions are individual garden plants. Vigorous spreading requires room.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Underground rhizomes can produce new plants beyond the original stems.",
+        "designNote": "Use in larger naturalized areas or where spread can be managed; individual mature width is not colony width.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276792"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Monarch butterfly"
+        ],
+        "benefits": [
+          "Fragrant blossoms provide insect forage"
+        ],
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/common-milkweed"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": "Dry pods release windborne seeds; standing retention varies.",
+        "growthSeason": "May–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/common-milkweed"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276792",
+        "https://mdc.mo.gov/discover-nature/field-guide/common-milkweed",
+        "https://plants.ces.ncsu.edu/plants/asclepias-syriaca/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {
@@ -9769,6 +10250,175 @@
     }
   },
   {
+    "id": "vernonia-missurica",
+    "name": "Missouri ironweed",
+    "scientific": "Vernonia missurica",
+    "group": "Structure",
+    "role": "Tall late-season accent for wet to average sites",
+    "bloom": "Jul–Aug",
+    "months": [
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Tall stems in expanding rhizomatous patches; reseeds",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277486",
+      "https://tnyards.utk.edu/vernonia-missurica/",
+      "https://columbusrecparks.com/wp-content/uploads/2026/04/Plant-Identification-Educational-Materials.pdf#page=80",
+      "https://mdc.mo.gov/discover-nature/field-guide/missouri-ironweed"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277486",
+        "https://tnyards.utk.edu/vernonia-missurica/",
+        "https://columbusrecparks.com/wp-content/uploads/2026/04/Plant-Identification-Educational-Materials.pdf#page=80",
+        "https://mdc.mo.gov/discover-nature/field-guide/missouri-ironweed"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate based on documented habit: Tall stems in expanding rhizomatous patches; reseeds",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277486",
+        "https://tnyards.utk.edu/vernonia-missurica/",
+        "https://columbusrecparks.com/wp-content/uploads/2026/04/Plant-Identification-Educational-Materials.pdf#page=80",
+        "https://mdc.mo.gov/discover-nature/field-guide/missouri-ironweed"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt",
+        "Clay"
+      ],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Occasional Flooding"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Average to rich",
+      "notes": "Performs in moist soil and tolerates periodic flooding; not a guaranteed bank stabilization species.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277486",
+        "https://tnyards.utk.edu/vernonia-missurica/",
+        "https://columbusrecparks.com/wp-content/uploads/2026/04/Plant-Identification-Educational-Materials.pdf#page=80"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?search=&region_id=131&status_type_id=1&sort=scientific_name&start=1500#page",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall late-season accent for wet to average sites"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          5
+        ],
+        "spread": [
+          3,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277486"
+      },
+      "spacingFt": [
+        3,
+        4
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Vernonia_missurica.jpg/250px-Vernonia_missurica.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Vernonia_missurica.jpg",
+          "author": "Mason Brock (Masebrock)",
+          "license": "Public domain (author dedication)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user",
+          "alt": "Missouri ironweed in an Arkansas prairie remnant"
+        }
+      ],
+      "notes": [
+        "Performs in moist soil and tolerates periodic flooding; not a guaranteed bank stabilization species.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Dense fibrous roots and rhizomatous growth.",
+        "designNote": "Reserve space for tall stems and expansion; remove seedheads only if unwanted seedlings are a concern.",
+        "sources": [
+          "https://tnyards.utk.edu/vernonia-missurica/",
+          "https://columbusrecparks.com/wp-content/uploads/2026/04/Plant-Identification-Educational-Materials.pdf#page=80"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Nectar for butterflies"
+        ],
+        "sources": [
+          "https://columbusrecparks.com/wp-content/uploads/2026/04/Plant-Identification-Educational-Materials.pdf#page=80"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277486"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277486",
+        "https://tnyards.utk.edu/vernonia-missurica/",
+        "https://columbusrecparks.com/wp-content/uploads/2026/04/Plant-Identification-Educational-Materials.pdf#page=80",
+        "https://mdc.mo.gov/discover-nature/field-guide/missouri-ironweed"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "pycnanthemum-tenuifolium",
     "name": "Narrowleaf Mountain Mint",
     "scientific": "Pycnanthemum tenuifolium",
@@ -12559,6 +13209,159 @@
     }
   },
   {
+    "id": "phlox-pilosa",
+    "name": "Prairie phlox",
+    "scientific": "Phlox pilosa",
+    "group": "Seasonal",
+    "role": "Spring to early summer flowering drifts",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Low clumps expand by underground rhizomes",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436",
+      "https://www.scit-nsn.gov/Planning/pdf/2023/SCIT%20Pollinator%20Guide.pdf#page=36"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436",
+        "https://www.scit-nsn.gov/Planning/pdf/2023/SCIT%20Pollinator%20Guide.pdf#page=36"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Low clumps expand by underground rhizomes",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436",
+        "https://www.scit-nsn.gov/Planning/pdf/2023/SCIT%20Pollinator%20Guide.pdf#page=36"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Rich preferred",
+      "notes": "Best sun and good drainage; regional plant finder documents clay tolerance.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436",
+        "https://www.scit-nsn.gov/Planning/pdf/2023/SCIT%20Pollinator%20Guide.pdf#page=36"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?search=&region_id=131&status_type_id=1&sort=scientific_name&start=1000#page",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring to early summer flowering drifts"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          1.5
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Phlox_pilosa.jpg/330px-Phlox_pilosa.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Phlox_pilosa.jpg",
+          "author": "US Environmental Protection Agency",
+          "license": "Public domain (US government)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-EPA",
+          "alt": "Prairie phlox in bloom"
+        }
+      ],
+      "notes": [
+        "Best sun and good drainage; regional plant finder documents clay tolerance.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomes produce expanding clumps.",
+        "designNote": "Repeat in small drifts; avoid overly wet sites.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract butterflies and hummingbirds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285436",
+        "https://www.scit-nsn.gov/Planning/pdf/2023/SCIT%20Pollinator%20Guide.pdf#page=36"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "geum-triflorum",
     "name": "Prairie Smoke",
     "scientific": "Geum triflorum",
@@ -15234,6 +16037,174 @@
     }
   },
   {
+    "id": "rhus-glabra",
+    "name": "Smooth sumac",
+    "scientific": "Rhus glabra",
+    "group": "Woody / vine",
+    "role": "Colonizing shrub for sunny restoration edges",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous multistem shrub; broad colony via root suckers",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/rhus-glabra/",
+      "https://mdc.mo.gov/discover-nature/field-guide/smooth-sumac",
+      "https://ag.missouristate.edu/PBTrewatha/smooth-sumac.htm",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275934"
+    ],
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rhus-glabra/",
+        "https://mdc.mo.gov/discover-nature/field-guide/smooth-sumac",
+        "https://ag.missouristate.edu/PBTrewatha/smooth-sumac.htm",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275934"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate based on documented habit: Deciduous multistem shrub; broad colony via root suckers",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rhus-glabra/",
+        "https://mdc.mo.gov/discover-nature/field-guide/smooth-sumac",
+        "https://ag.missouristate.edu/PBTrewatha/smooth-sumac.htm",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275934"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Male and female flowers on separate plants; female fruit and red-orange fall foliage give seasonal interest.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rhus-glabra/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275934"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?search=&region_id=131&status_type_id=1&sort=scientific_name&start=1000#page",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Woody / vine",
+        "Colonizing shrub for sunny restoration edges"
+      ],
+      "dimensionsFt": {
+        "height": [
+          9,
+          15
+        ],
+        "spread": [
+          9,
+          15
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/rhus-glabra/"
+      },
+      "spacingFt": [
+        9,
+        15
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Rhus_glabra.jpg/330px-Rhus_glabra.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Rhus_glabra.jpg",
+          "author": "USDA",
+          "license": "Public domain (US government)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA",
+          "alt": "Smooth sumac fruit cluster"
+        }
+      ],
+      "notes": [
+        "Male and female flowers on separate plants; female fruit and red-orange fall foliage give seasonal interest.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering"
+        ],
+        "description": "Roots produce suckers that expand thickets.",
+        "designNote": "Allow room at restoration edges; unsuitable as a compact herbaceous matrix plant.",
+        "sources": [
+          "https://ag.missouristate.edu/PBTrewatha/smooth-sumac.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Red-banded hairstreak"
+        ],
+        "benefits": [
+          "Pollinator nectar; fruit for birds"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rhus-glabra/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jul flowering",
+        "fallColor": "Red to orange",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rhus-glabra/"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/rhus-glabra/",
+        "https://mdc.mo.gov/discover-nature/field-guide/smooth-sumac",
+        "https://ag.missouristate.edu/PBTrewatha/smooth-sumac.htm",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275934"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "iris-virginica",
     "name": "Southern blue flag iris",
     "scientific": "Iris virginica",
@@ -17021,6 +17992,170 @@
     }
   },
   {
+    "id": "dalea-candida",
+    "name": "White prairie clover",
+    "scientific": "Dalea candida",
+    "group": "Seasonal",
+    "role": "Low flowering legume",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deep taproot, slow-growing upright stems; may self-seed",
+    "layer": "Low herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280351",
+      "https://plants.ces.ncsu.edu/plants/dalea-candida/",
+      "https://www.nrcs.usda.gov/sites/default/files/2024-11/NRCS_Southern%20Plains%20Plant%20Guide_1024.pdf#page=128"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280351",
+        "https://plants.ces.ncsu.edu/plants/dalea-candida/",
+        "https://www.nrcs.usda.gov/sites/default/files/2024-11/NRCS_Southern%20Plains%20Plant%20Guide_1024.pdf#page=128"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Deep taproot, slow-growing upright stems; may self-seed",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280351",
+        "https://plants.ces.ncsu.edu/plants/dalea-candida/",
+        "https://www.nrcs.usda.gov/sites/default/files/2024-11/NRCS_Southern%20Plains%20Plant%20Guide_1024.pdf#page=128"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Very Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Average",
+      "notes": "Nitrogen-fixing legume; drought tolerance once established.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280351",
+        "https://plants.ces.ncsu.edu/plants/dalea-candida/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?search=&region_id=131&status_type_id=1&sort=scientific_name&start=0#page",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Low flowering legume"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          0.75,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280351"
+      },
+      "spacingFt": [
+        0.75,
+        1.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dalea_candida_-_White_Prairie_Clover_01.jpg/250px-Dalea_candida_-_White_Prairie_Clover_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Dalea_candida_-_White_Prairie_Clover_01.jpg",
+          "author": "Jasper Shide",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt": "White prairie clover at Glacial Ridge National Wildlife Refuge"
+        }
+      ],
+      "notes": [
+        "Nitrogen-fixing legume; drought tolerance once established.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Thick deep taproot.",
+        "designNote": "Avoid disturbing established plants; use in well-drained sunny prairie plantings.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280351",
+          "https://www.nrcs.usda.gov/sites/default/files/2024-11/NRCS_Southern%20Plains%20Plant%20Guide_1024.pdf#page=128"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Dogface butterfly (USDA NRCS guide)"
+        ],
+        "benefits": [
+          "Nectar and pollen for bees and butterflies"
+        ],
+        "sources": [
+          "https://www.nrcs.usda.gov/sites/default/files/2024-11/NRCS_Southern%20Plains%20Plant%20Guide_1024.pdf#page=128"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280351",
+          "https://plants.ces.ncsu.edu/plants/dalea-candida/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280351",
+        "https://plants.ces.ncsu.edu/plants/dalea-candida/",
+        "https://www.nrcs.usda.gov/sites/default/files/2024-11/NRCS_Southern%20Plains%20Plant%20Guide_1024.pdf#page=128"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "erythronium-albidum",
     "name": "White trout lily",
     "scientific": "Erythronium albidum",
@@ -17778,6 +18913,170 @@
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757",
         "https://plants.ces.ncsu.edu/plants/asarum-canadense/common-name/common-wild-ginger/"
       ]
+    }
+  },
+  {
+    "id": "ruellia-humilis",
+    "name": "Wild petunia",
+    "scientific": "Ruellia humilis",
+    "group": "Matrix",
+    "role": "Low flowering ground layer",
+    "bloom": "May–Oct",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Fibrous-rooted, low and bushy; can reseed freely",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275298",
+      "https://grownative.org/native_plants/wild-petunia/",
+      "https://tallgrassprairiecenter.org/native-seed-production-manual/species-production-guides/forbs/fringeleaf-wild-petunia",
+      "https://www.omahaplants.org/plant/ruellia-humilis/"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275298",
+        "https://grownative.org/native_plants/wild-petunia/",
+        "https://tallgrassprairiecenter.org/native-seed-production-manual/species-production-guides/forbs/fringeleaf-wild-petunia",
+        "https://www.omahaplants.org/plant/ruellia-humilis/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate based on documented habit: Fibrous-rooted, low and bushy; can reseed freely",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275298",
+        "https://grownative.org/native_plants/wild-petunia/",
+        "https://tallgrassprairiecenter.org/native-seed-production-manual/species-production-guides/forbs/fringeleaf-wild-petunia",
+        "https://www.omahaplants.org/plant/ruellia-humilis/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Loam / silt",
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Average",
+      "notes": "Useful for a low ground layer, but allow room for self-seeding; individual flowers are short-lived.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275298",
+        "https://www.omahaplants.org/plant/ruellia-humilis/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?search=&region_id=131&status_type_id=1&sort=scientific_name&start=1000#page",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Low flowering ground layer"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275298"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ruellia_humilis_kz2.jpg/250px-Ruellia_humilis_kz2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ruellia_humilis_kz2.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Wild petunia at Missouri Botanical Garden in St. Louis"
+        }
+      ],
+      "notes": [
+        "Useful for a low ground layer, but allow room for self-seeding; individual flowers are short-lived.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Multiple stems arise from a fibrous root system.",
+        "designNote": "Provide well-drained ground and monitor volunteer seedlings.",
+        "sources": [
+          "https://tallgrassprairiecenter.org/native-seed-production-manual/species-production-guides/forbs/fringeleaf-wild-petunia"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Butterfly-attracting flowers"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275298"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275298"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=275298",
+        "https://grownative.org/native_plants/wild-petunia/",
+        "https://tallgrassprairiecenter.org/native-seed-production-manual/species-production-guides/forbs/fringeleaf-wild-petunia",
+        "https://www.omahaplants.org/plant/ruellia-humilis/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in the Shaw Nature Reserve checklist; historical inventory or field-trip checklist evidence, not an individually verified wild voucher. Confirm St. Louis County provenance separately.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {
