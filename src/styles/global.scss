@@ -45,3 +45,232 @@ $focus-gap: 3px;
   .detail-list{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:390px){.filters{grid-template-columns:minmax(0,1fr)}.search-field{grid-column:auto}.brand{font-size:20px}.plan-header h2{font-size:24px}.grid-legend{gap:6px 10px}}
+
+// Keep visually hidden table headings inside their scroll container.
+.table-scroll,.bloom-calendar,.layout-scroll { position: relative; }
+// Darken the small legend lettering without changing the ecological palette.
+.legend-key { color: #17291f; }
+// Source links need a 24px minimum target, including when wrapped.
+dialog li > a { display: inline-block; min-height: 24px; line-height: 1.5; overflow-wrap: anywhere; }
+dialog li:has(> a) { margin-block: 4px; }
+
+/* MVP plant cards: real photos where available, concise growing information. */
+.mvp-filters .filter-actions{grid-column:1/-1;display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+.mvp-filters .filter-actions .check{margin:0;min-height:32px;align-items:center}
+.plant-card .plant-photo,.detail-photo,.detail-list + figure .plant-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#f2f4ee;border-radius:8px}
+.photo-empty{min-height:36px;display:flex;align-items:center;justify-content:center;background:#f2f4ee;color:#526156;font-size:12px;border-radius:8px;padding:8px}
+.photo-credit{font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.card-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;margin:0}
+.card-facts dt{font-size:11px;font-weight:700;color:var(--muted)}
+.card-facts dd{margin:2px 0 0;font-size:13px;overflow-wrap:anywhere}
+.plant-card .card-attrs{margin:0}
+.plant-card .card-bottom{flex-wrap:wrap}
+.plant-card .detail-link{min-height:40px;text-align:left}
+dialog figure{margin:16px 0}dialog figure .plant-photo{display:block;max-width:100%;height:auto;max-height:320px;object-fit:contain}
+@media(max-width:390px){.card-facts{grid-template-columns:1fr}.mvp-filters .filter-actions{align-items:flex-start;flex-direction:column}}
+
+/* Practical spacing and readable, explicitly illustrative bed geometry. */
+.spacing-summary{padding:14px 16px;border:1px solid var(--line);background:#f8faf6;border-radius:9px;margin:12px 0 18px}
+.spacing-summary h3{font-size:16px;margin:0 0 6px}
+.spacing-summary p{margin:6px 0;font-size:14px;line-height:1.5}
+.spacing-summary .helper{font-size:13px}
+.layout-dimensions{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:4px 0 8px}
+.tile{aspect-ratio:1}
+.legend-quantity{font-size:12px;color:var(--muted);white-space:nowrap}
+.plant-cards{align-items:start}
+.plant-card .photo-empty{min-height:52px}
+@media(max-width:600px){.spacing-summary{padding:12px}.layout-dimensions{font-size:12px}.card-bottom button{min-height:44px}.plant-card{padding:14px}.plant-card .plant-photo{aspect-ratio:4/3}.card-facts{gap:8px 12px}}
+
+.fit-controls{margin-top:12px}.fit-controls .outline,.fit-controls .primary{min-height:44px}
+.fit-changes{margin:8px 0 12px;padding-left:22px;line-height:1.5;font-size:14px}
+.mobile-qty-label{display:none}
+@media(max-width:600px){
+ .mix-panel .table-scroll{overflow:visible}
+ .mix-table{display:block;min-width:0;width:100%;border-collapse:separate}
+ .mix-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .mix-table tbody{display:block}
+ .mix-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px 10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+ .mix-table tbody td{padding:0;border:0;min-width:0;overflow-wrap:anywhere;white-space:normal}
+ .mix-table tbody td:nth-child(1){grid-column:1/-1}
+ .mix-table tbody td:nth-child(2){grid-column:1/3;grid-row:2;text-align:left}
+ .mix-table tbody td:nth-child(3){grid-column:3;grid-row:2;text-align:right}
+ .mix-table tbody td:nth-child(4){grid-column:1;grid-row:3;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+ .mix-table tbody td:nth-child(5){grid-column:2;grid-row:3;text-align:left}
+ .mix-table tbody td:nth-child(6){grid-column:3;grid-row:3;text-align:right}
+ .mix-table .mobile-qty-label{display:inline;font-size:12px;color:var(--muted)}
+ .mix-table .qty{width:76px;max-width:100%;min-height:44px}
+ .mix-table .remove{min-width:44px;min-height:44px}
+ .mix-table .plant-button{min-height:44px;text-align:left}
+ .mix-table .soil-match{overflow-wrap:anywhere}
+}
+
+/* The dedicated planting sheet stays out of the screen and keyboard flow. */
+.print-plan{display:none}
+.export-actions{display:flex;flex-wrap:wrap;gap:8px}
+#fit-preview select{display:block;max-width:100%;margin:4px 0}
+@media print{
+ @page{margin:14mm}
+ body{background:white!important;color:black!important}
+ body>.skip,body>header,body>footer,main>.intro,#planner,#library,#method,dialog,#toast{display:none!important}
+ main{max-width:none!important;padding:0!important;margin:0!important}
+ .print-plan{display:block;color:black;font-size:11pt}
+ .print-plan h1{font-size:22pt;margin:0 0 8px}
+ .print-plan h2{font-size:14pt;margin:14px 0 6px;break-after:avoid}
+ .print-plan .layout-scroll{overflow:visible;break-inside:avoid}
+ .print-plan .garden-grid{min-width:0!important;max-width:128mm;margin:auto}
+ .print-plan .tile{font-size:8pt;border:1px solid #777;color:black}
+ .print-plan .grid-legend{break-inside:avoid}
+ .print-plan .legend-key{border:1px solid #777;color:black}
+ .print-plan table{width:100%;border-collapse:collapse}
+ .print-plan th,.print-plan td{padding:5px;border-bottom:1px solid #aaa;text-align:left}
+ .print-plan tr{break-inside:avoid}
+}
+@media(max-width:600px){
+ .mix-total{flex-wrap:wrap}
+ .export-actions{width:100%}
+ .export-actions button{min-height:44px}
+}
+
+.layout-edge{font-size:.82rem;font-weight:650;color:var(--muted);text-align:center;margin:6px 0}
+.library-more{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px}
+.library-more p{margin:0}
+.library-more button{min-height:44px}
+@media print{
+ .print-plan .layout-edge{color:black;font-size:9pt}
+ .print-plan thead{display:table-header-group}
+ .print-plan th,.print-plan td{overflow-wrap:break-word}
+}
+
+/* Adjacent layout choices must meet WCAG 2.5.8 target-size minimum. */
+.plan-panel .check{min-height:44px;align-items:center}
+.plan-panel .check input[type="checkbox"]{width:24px;height:24px;margin-top:0}
+
+.placement-controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.placement-controls button,#placement-instructions button{min-height:44px}
+.placement-grid .placement-tile{min-width:44px;min-height:44px;padding:0;font-size:13px;line-height:1.1;border:1px solid #64705c;border-radius:4px;cursor:pointer;color:#1c3021}
+.placement-grid .placement-tile[aria-pressed="true"]{outline:3px solid #17362a;outline-offset:-4px;box-shadow:inset 0 0 0 6px #fff}
+.placement-grid .placement-tile:focus-visible{outline:3px solid #17362a;outline-offset:2px;z-index:1}
+
+/* Round 3: clear entry points and touch-friendly workflow. */
+.intro-actions,.plan-links,.undo-clear{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.intro-actions{margin-top:20px}
+.intro-actions a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:44px}
+.plan-links{margin:12px 0}
+.plan-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--green);text-underline-offset:3px}
+.example-settings{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:16px}
+.example-settings button{width:100%;min-height:44px;margin-top:8px}
+.example-settings .helper{margin-bottom:0}
+.undo-clear{padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.undo-clear button{min-height:44px}
+#garden-settings,#planting-layout,#plant-mix,#library{scroll-margin-top:84px}
+@media(max-width:600px){.intro-actions a{flex:1 1 140px}.plan-links{gap:4px 12px}}
+@media print{.plan-links,.intro-actions,.undo-clear{display:none!important}}
+
+/* Move the grouping reference below the workflow rather than competing with the entry point. */
+.intro{grid-template-columns:minmax(0,1fr);gap:0;padding-block:36px 28px}
+.intro-text{max-width:860px}
+.intro-actions a{padding:10px 18px;border-radius:8px;font-weight:650}
+.method .mini-guide{margin-top:20px}
+@media(max-width:600px){.intro{padding-block:24px 18px}.intro h1{font-size:clamp(32px,9vw,43px)}#garden-settings,#planting-layout,#plant-mix,#library{scroll-margin-top:16px}}
+
+/* Round 3 block 2: plant identification and touch quantity controls. */
+.layout-highlight{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin:12px 0}
+.layout-highlight label{font-size:14px;font-weight:650}
+.layout-highlight select{max-width:100%;width:min(100%,340px);min-height:44px}
+.layout-highlight .helper{margin:0}
+.garden-grid .tile-highlighted{border:2px solid #17362a;box-shadow:inset 0 0 0 2px white}
+:is(.plan-panel,.layout-dialog) :is(.garden-grid,.grid-legend) .void{border:1px dashed #808878;background:#f4f3eb;color:#485745}
+.plan-panel .notice{margin:12px 0}
+.undo-swap{margin-inline-start:8px}
+.undo-swap[aria-disabled="true"],.qty-step[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+.qty-stepper{display:inline-flex;align-items:center;gap:3px;max-width:100%}
+.qty-stepper .qty{width:76px!important;min-height:44px!important;text-align:center;min-width:0}
+.qty-step{flex:0 0 44px;width:44px;height:44px;padding:0;border:1px solid #899889;border-radius:7px;background:white;color:var(--green);font-size:22px;line-height:1;font-weight:650}
+@media(max-width:600px){
+ .mix-table tbody td:nth-child(4){grid-column:1/-1;grid-row:3;gap:6px 10px}
+ .mix-table tbody td:nth-child(5){grid-column:1/3;grid-row:4}
+ .mix-table tbody td:nth-child(6){grid-column:3;grid-row:4}
+ .qty-stepper .qty{width:68px!important}
+ .undo-swap{margin-inline-start:0; margin-top:6px}
+}
+
+/* Round 3 block 3: bounded illustrative tiles, actual quantities and save feedback. */
+.plan-panel .garden-grid,.layout-dialog .garden-grid{margin-inline:0 auto}
+.preview-grid-size{flex-basis:100%;font-size:12px}
+.plan-header .save-status{font-size:12px;color:var(--muted);margin-block:6px 0;max-width:54ch;line-height:1.5}
+.actual-role-mix{margin:10px 0 18px;padding:12px;border:1px solid var(--line);border-radius:9px;background:#f8faf6}
+.actual-role-mix h3{font-size:14px;margin:0 0 9px}
+.actual-role-strip{display:flex;height:12px;overflow:hidden;border-radius:6px;background:#e1e7df}
+.actual-role-strip .matrix{background:var(--matrix)}
+.actual-role-strip .structure{background:var(--structure)}
+.actual-role-strip .seasonal{background:var(--seasonal)}
+.actual-role-mix ul{list-style:none;display:flex;gap:8px 18px;flex-wrap:wrap;padding:0;margin:10px 0 0;font-size:12px}
+.actual-role-mix li{display:flex;align-items:center;gap:5px}
+@media(max-width:600px){.actual-role-mix ul{gap:6px 12px}.actual-role-mix{padding:10px}}
+:is(.plan-panel,.layout-dialog) .garden-grid[hidden]{display:none}
+
+/* Round 4: local garden workspace. */
+.garden-project-manager{border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin:0 0 20px;background:white;scroll-margin-top:84px}
+.garden-manager-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.garden-manager-heading h2{margin:0;font-size:23px}
+.garden-manager-heading p{font-size:13px;color:var(--muted);margin:5px 0 0;line-height:1.5}
+.garden-count{font-size:13px;color:var(--muted)}
+.garden-manager-actions{display:flex;gap:14px 20px;align-items:flex-end;flex-wrap:wrap;margin-top:14px}
+.garden-picker{flex:1 1 230px;min-width:0;max-width:100%}
+.garden-picker label{display:block;font-size:13px;font-weight:650;margin-bottom:6px}
+.garden-picker select{width:100%;min-height:44px;text-overflow:ellipsis}
+.garden-manager-buttons{display:flex;gap:8px;flex-wrap:wrap}
+.garden-manager-buttons button,.garden-delete-confirm button{min-height:44px}
+.garden-delete{color:#8c302c;border-color:#cda5a1}
+.garden-delete-confirm{padding:12px;margin-top:14px;border:1px solid #cda5a1;border-radius:8px;background:#fcf6f4;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.garden-delete-confirm p{flex:1 1 200px;margin:0;font-size:14px;overflow-wrap:anywhere}
+@media(max-width:600px){.garden-project-manager{padding:14px;scroll-margin-top:16px}.garden-manager-buttons{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.garden-manager-buttons button{padding-inline:6px;font-size:14px}.garden-picker{flex-basis:100%}}
+@media print{.garden-project-manager{display:none!important}}
+
+/* Round 4: boundary geometry is measured independently of schematic plant tiles. */
+.bed-editor{min-width:0;border:1px solid var(--line);background:var(--paper);border-radius:9px;padding:10px;margin:14px 0}
+.bed-editor legend{font-weight:700;color:var(--ink);padding:0 4px}
+.bed-editor .helper{margin:4px 0 8px;line-height:1.5}
+.bed-editor select,.bed-editor .wide{width:100%}
+.bed-editor button{min-height:44px}
+.bed-outline{margin:10px 0;max-width:340px}
+.bed-outline svg{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff;border-radius:8px}
+.bed-outline-bounds{fill:none;stroke:#778277;stroke-dasharray:3 3;stroke-width:1}
+.bed-outline-fill{fill:#c5d7b5;stroke:#345b3c;stroke-width:1.6;stroke-linejoin:round}
+.bed-outline figcaption{font-size:12px;line-height:1.5;margin-top:5px;color:var(--ink)}
+.bed-points{display:grid;gap:8px;margin:10px 0}
+.bed-point-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 8px;align-items:end;border-top:1px solid var(--line);padding-top:7px}
+.bed-point-number{grid-column:1/-1;font-size:12px;font-weight:650}
+.bed-point-row input{width:100%;min-height:44px}
+.bed-point-row .bed-remove-point{grid-column:1/-1;justify-self:end;font-size:12px;min-height:44px}
+.shape-error{font-size:13px;color:#87352e;line-height:1.5}
+.applied-bed-outline{border:1px solid var(--line);border-radius:9px;padding:12px;margin:0 0 14px;background:#f8faf6}
+.applied-bed-outline h3{font-size:15px;margin:0 0 5px}
+.applied-bed-outline .helper{margin:0}
+.bed-obstacle{fill:#645346;stroke:#fff;stroke-width:1;vector-effect:non-scaling-stroke}
+.bed-obstacle-number{fill:#fff;font-size:8px;font-weight:700;text-anchor:middle;dominant-baseline:central;paint-order:stroke;stroke:#49382e;stroke-width:1.6px;pointer-events:none}
+.obstacle-editor h3{font-size:15px;margin:12px 0 6px}
+.obstacle-list{list-style:none;margin:8px 0 12px;padding:0;display:grid;gap:8px}
+.obstacle-list li{border:1px solid var(--line);border-radius:7px;padding:8px;overflow-wrap:anywhere}
+.obstacle-list li span{display:block;font-size:12px;line-height:1.5}
+.obstacle-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+.obstacle-actions button{min-height:44px}
+.obstacle-editor input{min-width:0;max-width:100%;width:100%}
+
+.measured-layout { min-width:0; }
+.measured-toolbar,.measured-actions,.measured-options,.measured-coordinates { display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-block:10px; }
+.measured-layout button,.measured-layout select,.measured-layout input:not([type=checkbox]),.garden-backup button,.garden-backup summary { min-height:44px; }
+.measured-layout select {max-width:100%;}
+.measured-coordinates label { flex:1 1 90px;min-width:0; }
+.measured-coordinates input {width:100%;}
+.measured-map {display:block;width:100%;max-width:760px;background:#f7f8f3;border:1px solid #a9b4a0;border-radius:8px;touch-action:pan-y;cursor:crosshair;}
+.measured-map.panning {touch-action:none;cursor:grab;}
+.measured-editor {display:grid;gap:8px;min-width:0;}
+.measured-counts {padding-inline-start:20px;}
+.measured-counts li {margin-block:8px;}
+.measured-counts button {margin:4px;}
+.garden-backup {border-top:1px solid #c5cbbf;margin-top:12px;padding-top:8px;}
+.garden-backup summary {cursor:pointer;display:list-item;padding-top:10px;}
+.garden-backup input {max-width:100%;}
+
+.measured-layout > details > summary { min-height:44px; padding-block:10px; box-sizing:border-box; cursor:pointer; }

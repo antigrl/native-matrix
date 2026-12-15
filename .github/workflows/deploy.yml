@@ -14,18 +14,23 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source with matching Git object format
-        shell: bash
+      - name: Select Git object format
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
         run: |
-          case "${#GITHUB_SHA}" in
-            64) format=sha256 ;;
-            40) format=sha1 ;;
-            *) echo "Unsupported commit object format" >&2; exit 1 ;;
+          case "${#EXPECTED_SHA}" in
+            40) echo "GIT_DEFAULT_HASH=sha1" >> "$GITHUB_ENV" ;;
+            64) echo "GIT_DEFAULT_HASH=sha256" >> "$GITHUB_ENV" ;;
+            *) echo "::error::Unsupported commit identifier length"; exit 1 ;;
           esac
-          git init --object-format="$format"
-          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
-          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
-          git checkout --detach FETCH_HEAD
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Verify checked-out release revision
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
+        run: test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
