@@ -100,3 +100,12 @@ test('search submission moves focus and scrolls to filtered results',async({page
  await expect(result).toBeInViewport();
  await expect(page.getByText('No plants match these filters.')).toBeVisible();
 });
+
+test('prairie theme uses supplied colors and retains readable labels',async({page})=>{
+ const colors=await page.evaluate(()=>{const style=getComputedStyle(document.documentElement);return Object.fromEntries(['primary','secondary','accent','background','surface','border','text-primary','text-secondary','text-muted','success','warning','error','info'].map(key=>[key,style.getPropertyValue('--'+key).trim().toLowerCase()]));});
+ expect(colors).toEqual({'primary':'#e07b39','secondary':'#00a474','accent':'#c5d53d','background':'#f9fbef','surface':'#fff5e6','border':'#cad2ba','text-primary':'#3a2f1f','text-secondary':'#4e5332','text-muted':'#828367','success':'#00ba8d','warning':'#29da5d','error':'#de5200','info':'#4a90e2'});
+ await expect(page.getByRole('button',{name:'Generate planting mix'})).toHaveCSS('background-color','rgb(224, 123, 57)');
+ await expect(page.locator('.settings')).toHaveCSS('background-color','rgb(255, 245, 230)');
+ const result=await new AxeBuilder({page}).withRules(['color-contrast']).analyze();
+ expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}))).toEqual([]);
+});
