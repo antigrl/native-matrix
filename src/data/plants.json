@@ -29566,5 +29566,1083 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "eupatorium-serotinum",
+    "name": "Late boneset",
+    "scientific": "Eupatorium serotinum",
+    "group": "Seasonal",
+    "role": "Late-season nectar and tall meadow flowers",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright perennial with fibrous roots and wind-dispersed seeds",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/late-boneset-late-flowering-thoroughwort",
+      "https://missouriplants.com/Eupatorium_serotinum_page.html",
+      "https://u.osu.edu/plants/eupatorium-serotinum/",
+      "https://www.pollinator.org/pollinator.org/assets/generalFiles/PrairieParklandSubtrp.May.2024.rx7.pdf",
+      "https://www.chicagobotanic.org/plant-information/plant-finder/eupatorium-serotinum-late-boneset"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/late-boneset-late-flowering-thoroughwort",
+        "https://missouriplants.com/Eupatorium_serotinum_page.html",
+        "https://u.osu.edu/plants/eupatorium-serotinum/",
+        "https://www.pollinator.org/pollinator.org/assets/generalFiles/PrairieParklandSubtrp.May.2024.rx7.pdf",
+        "https://www.chicagobotanic.org/plant-information/plant-finder/eupatorium-serotinum-late-boneset"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Upright perennial with fibrous roots and wind-dispersed seeds",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/late-boneset-late-flowering-thoroughwort",
+        "https://missouriplants.com/Eupatorium_serotinum_page.html",
+        "https://u.osu.edu/plants/eupatorium-serotinum/",
+        "https://www.pollinator.org/pollinator.org/assets/generalFiles/PrairieParklandSubtrp.May.2024.rx7.pdf",
+        "https://www.chicagobotanic.org/plant-information/plant-finder/eupatorium-serotinum-late-boneset"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Self-sowing can be vigorous; allow room and monitor seedlings. Dimensions follow Ohio State; other sources report taller plants.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/late-boneset-late-flowering-thoroughwort",
+        "https://missouriplants.com/Eupatorium_serotinum_page.html",
+        "https://u.osu.edu/plants/eupatorium-serotinum/",
+        "https://www.pollinator.org/pollinator.org/assets/generalFiles/PrairieParklandSubtrp.May.2024.rx7.pdf",
+        "https://www.chicagobotanic.org/plant-information/plant-finder/eupatorium-serotinum-late-boneset"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late-season nectar and tall meadow flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://u.osu.edu/plants/eupatorium-serotinum/"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Eupatorium_serotinum_-_Late_Boneset.jpg/1280px-Eupatorium_serotinum_-_Late_Boneset.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Eupatorium_serotinum_-_Late_Boneset.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Late boneset (Eupatorium serotinum)"
+        }
+      ],
+      "notes": [
+        "Self-sowing can be vigorous; allow room and monitor seedlings. Dimensions follow Ohio State; other sources report taller plants.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Missouri Plants describes fibrous roots.",
+        "designNote": "Self-sowing can be vigorous; allow room and monitor seedlings. Dimensions follow Ohio State; other sources report taller plants.",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/late-boneset-late-flowering-thoroughwort",
+          "https://missouriplants.com/Eupatorium_serotinum_page.html",
+          "https://u.osu.edu/plants/eupatorium-serotinum/",
+          "https://www.pollinator.org/pollinator.org/assets/generalFiles/PrairieParklandSubtrp.May.2024.rx7.pdf",
+          "https://www.chicagobotanic.org/plant-information/plant-finder/eupatorium-serotinum-late-boneset"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Late-season nectar for bees and butterflies"
+        ],
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/late-boneset-late-flowering-thoroughwort",
+          "https://missouriplants.com/Eupatorium_serotinum_page.html",
+          "https://u.osu.edu/plants/eupatorium-serotinum/",
+          "https://www.pollinator.org/pollinator.org/assets/generalFiles/PrairieParklandSubtrp.May.2024.rx7.pdf",
+          "https://www.chicagobotanic.org/plant-information/plant-finder/eupatorium-serotinum-late-boneset"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Aug–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/late-boneset-late-flowering-thoroughwort",
+          "https://missouriplants.com/Eupatorium_serotinum_page.html",
+          "https://u.osu.edu/plants/eupatorium-serotinum/",
+          "https://www.pollinator.org/pollinator.org/assets/generalFiles/PrairieParklandSubtrp.May.2024.rx7.pdf",
+          "https://www.chicagobotanic.org/plant-information/plant-finder/eupatorium-serotinum-late-boneset"
+        ]
+      },
+      "growingResources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/late-boneset-late-flowering-thoroughwort",
+        "https://missouriplants.com/Eupatorium_serotinum_page.html",
+        "https://u.osu.edu/plants/eupatorium-serotinum/",
+        "https://www.pollinator.org/pollinator.org/assets/generalFiles/PrairieParklandSubtrp.May.2024.rx7.pdf",
+        "https://www.chicagobotanic.org/plant-information/plant-finder/eupatorium-serotinum-late-boneset"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Eupatorium serotinum at Babler State Park (p. 7). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "rudbeckia-hirta",
+    "name": "Black-eyed Susan",
+    "scientific": "Rudbeckia hirta",
+    "group": "Seasonal",
+    "role": "Early meadow establishment and yellow summer flowers",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Short-lived perennial or biennial that readily self-seeds",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277225",
+      "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+      "https://www.nrcs.usda.gov/plantmaterials/etpmcpg13467.pdf"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277225",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+        "https://www.nrcs.usda.gov/plantmaterials/etpmcpg13467.pdf"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Short-lived perennial or biennial that readily self-seeds",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277225",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+        "https://www.nrcs.usda.gov/plantmaterials/etpmcpg13467.pdf"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Short-lived species; allow seedlings to establish if continued coverage is desired.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277225",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+        "https://www.nrcs.usda.gov/plantmaterials/etpmcpg13467.pdf"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early meadow establishment and yellow summer flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/RudbeckiaHirta.jpg/330px-RudbeckiaHirta.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:RudbeckiaHirta.jpg",
+          "author": "Plismo (P. B. Toman)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "alt": "Black-eyed Susan (Rudbeckia hirta)"
+        }
+      ],
+      "notes": [
+        "Short-lived species; allow seedlings to establish if continued coverage is desired.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "USDA plant guide documents a taproot.",
+        "designNote": "Short-lived species; allow seedlings to establish if continued coverage is desired.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277225",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+          "https://www.nrcs.usda.gov/plantmaterials/etpmcpg13467.pdf"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Wavy-lined emerald",
+          "Silvery checkerspot"
+        ],
+        "benefits": [
+          "Flowers support pollinators",
+          "Seeds feed goldfinches"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277225",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+          "https://www.nrcs.usda.gov/plantmaterials/etpmcpg13467.pdf"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Seed heads",
+        "growthSeason": "Jun–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277225",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+          "https://www.nrcs.usda.gov/plantmaterials/etpmcpg13467.pdf"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277225",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+        "https://www.nrcs.usda.gov/plantmaterials/etpmcpg13467.pdf"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Rudbeckia hirta at Babler State Park (p. 15, var. pulcherrima). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "solidago-rigida",
+    "name": "Stiff goldenrod",
+    "scientific": "Solidago rigida",
+    "group": "Seasonal",
+    "role": "Late summer prairie nectar and golden flowers",
+    "bloom": "Aug–Sep",
+    "months": [
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright rhizomatous perennial that may spread and reseed",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367",
+      "https://www.missouriplants.com/Solidago_rigida_page.html",
+      "https://publications.iowa.gov/11448/1/plant_profiler.pdf",
+      "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367",
+        "https://www.missouriplants.com/Solidago_rigida_page.html",
+        "https://publications.iowa.gov/11448/1/plant_profiler.pdf",
+        "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Upright rhizomatous perennial that may spread and reseed",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367",
+        "https://www.missouriplants.com/Solidago_rigida_page.html",
+        "https://publications.iowa.gov/11448/1/plant_profiler.pdf",
+        "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Synonym Oligoneuron rigidum; provide room for spread in small plantings.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367",
+        "https://www.missouriplants.com/Solidago_rigida_page.html",
+        "https://publications.iowa.gov/11448/1/plant_profiler.pdf",
+        "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late summer prairie nectar and golden flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          5
+        ],
+        "spread": [
+          1.5,
+          2.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367"
+      },
+      "spacingFt": [
+        1.5,
+        2.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Solidago_rigida.jpg/1280px-Solidago_rigida.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Solidago_rigida.jpg",
+          "author": "Frank Mayfield",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "Stiff goldenrod (Solidago rigida)"
+        }
+      ],
+      "notes": [
+        "Synonym Oligoneuron rigidum; provide room for spread in small plantings.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Missouri Botanical Garden describes rhizomatous growth.",
+        "designNote": "Synonym Oligoneuron rigidum; provide room for spread in small plantings.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367",
+          "https://www.missouriplants.com/Solidago_rigida_page.html",
+          "https://publications.iowa.gov/11448/1/plant_profiler.pdf",
+          "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Late-season flowers attract diverse pollinators",
+          "Seeds feed birds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367",
+          "https://www.missouriplants.com/Solidago_rigida_page.html",
+          "https://publications.iowa.gov/11448/1/plant_profiler.pdf",
+          "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Seed heads",
+        "growthSeason": "Aug–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367",
+          "https://www.missouriplants.com/Solidago_rigida_page.html",
+          "https://publications.iowa.gov/11448/1/plant_profiler.pdf",
+          "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277367",
+        "https://www.missouriplants.com/Solidago_rigida_page.html",
+        "https://publications.iowa.gov/11448/1/plant_profiler.pdf",
+        "https://publish.illinois.edu/tallgrass-prairie/corridors-for-tomorrow/native-prairie-plants-for-use-along-roadsides-in-illinois/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Solidago rigida at Babler State Park (p. 16, variety undetermined; listed under Oligoneuron). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "symphyotrichum-lateriflorum",
+    "name": "Calico aster",
+    "scientific": "Symphyotrichum lateriflorum",
+    "group": "Seasonal",
+    "role": "Woodland edge and autumn pollinator flowers",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Branching perennial with short rootstock and rhizomes",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277245",
+      "https://www.nrcs.usda.gov/sites/default/files/2022-10/_FINAL_AppalachianPlantGuide_Web.pdf"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277245",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-10/_FINAL_AppalachianPlantGuide_Web.pdf"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Branching perennial with short rootstock and rhizomes",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277245",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-10/_FINAL_AppalachianPlantGuide_Web.pdf"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Useful at woodland edges and moist open areas; allow for spreading stems.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277245",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-10/_FINAL_AppalachianPlantGuide_Web.pdf"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Woodland edge and autumn pollinator flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Symphyotrichum_lateriflorum_25179771.jpg/960px-Symphyotrichum_lateriflorum_25179771.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Symphyotrichum_lateriflorum_25179771.jpg",
+          "author": "Daniel McClosky (ddennism)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Calico aster (Symphyotrichum lateriflorum)"
+        }
+      ],
+      "notes": [
+        "Useful at woodland edges and moist open areas; allow for spreading stems.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage",
+          "Rhizomatous"
+        ],
+        "description": "USDA guide describes a short woody rootstock and succulent rhizomes.",
+        "designNote": "Useful at woodland edges and moist open areas; allow for spreading stems.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277245",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-10/_FINAL_AppalachianPlantGuide_Web.pdf"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers support native bees, beetles, flies and butterflies"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277245",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-10/_FINAL_AppalachianPlantGuide_Web.pdf"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Aug–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277245",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-10/_FINAL_AppalachianPlantGuide_Web.pdf"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/symphyotrichum-lateriflorum/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277245",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-10/_FINAL_AppalachianPlantGuide_Web.pdf"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Symphyotrichum lateriflorum at Babler State Park (p. 16). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "quercus-rubra",
+    "name": "Northern red oak",
+    "scientific": "Quercus rubra",
+    "group": "Tree",
+    "role": "Large deciduous canopy and acorn-producing wildlife tree",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous tree with a broad crown",
+    "layer": "Tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+      "https://mdc.mo.gov/discover-nature/field-guide/northern-red-oak",
+      "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/rubra.htm"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+        "https://mdc.mo.gov/discover-nature/field-guide/northern-red-oak",
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/rubra.htm"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous tree with a broad crown",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+        "https://mdc.mo.gov/discover-nature/field-guide/northern-red-oak",
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/rubra.htm"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Allow sufficient room for mature crown and roots.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+        "https://mdc.mo.gov/discover-nature/field-guide/northern-red-oak",
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/rubra.htm"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Large deciduous canopy and acorn-producing wildlife tree"
+      ],
+      "dimensionsFt": {
+        "height": [
+          50,
+          70
+        ],
+        "spread": [
+          50,
+          75
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/quercus-rubra/"
+      },
+      "spacingFt": [
+        50,
+        75
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Quercus_rubra_tree.JPG/960px-Quercus_rubra_tree.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Quercus_rubra_tree.JPG",
+          "author": "Crusier",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Northern red oak (Quercus rubra)"
+        }
+      ],
+      "notes": [
+        "Allow sufficient room for mature crown and roots.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody root system; mature architecture varies by soil and site.",
+        "designNote": "Allow sufficient room for mature crown and roots.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+          "https://mdc.mo.gov/discover-nature/field-guide/northern-red-oak",
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/rubra.htm"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Acorns feed birds and mammals",
+          "Oak foliage supports many native caterpillars"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+          "https://mdc.mo.gov/discover-nature/field-guide/northern-red-oak",
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/rubra.htm"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Red to brown",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+          "https://mdc.mo.gov/discover-nature/field-guide/northern-red-oak",
+          "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/rubra.htm"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+        "https://mdc.mo.gov/discover-nature/field-guide/northern-red-oak",
+        "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/quercus/rubra.htm"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Quercus rubra at Babler State Park (p. 14). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "viburnum-rufidulum",
+    "name": "Rusty blackhaw",
+    "scientific": "Viburnum rufidulum",
+    "group": "Shrub",
+    "role": "Large flowering shrub with fruit and autumn color",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous large shrub or small tree; can sucker",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/",
+      "https://mdc.mo.gov/discover-nature/field-guide/southern-black-haw-rusty-nannyberry",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278962",
+      "https://occf.org/wp-content/uploads/2023/07/PuttingDownRoots.pdf"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/southern-black-haw-rusty-nannyberry",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278962",
+        "https://occf.org/wp-content/uploads/2023/07/PuttingDownRoots.pdf"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Deciduous large shrub or small tree; can sucker",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/southern-black-haw-rusty-nannyberry",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278962",
+        "https://occf.org/wp-content/uploads/2023/07/PuttingDownRoots.pdf"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Classified as shrub for its typical multi-stem garden form; it can also be trained as a small tree.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/southern-black-haw-rusty-nannyberry",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278962",
+        "https://occf.org/wp-content/uploads/2023/07/PuttingDownRoots.pdf"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Large flowering shrub with fruit and autumn color"
+      ],
+      "dimensionsFt": {
+        "height": [
+          10,
+          20
+        ],
+        "spread": [
+          10,
+          20
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/"
+      },
+      "spacingFt": [
+        10,
+        20
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Viburnum_rufidulum_kz5.jpg/960px-Viburnum_rufidulum_kz5.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Viburnum_rufidulum_kz5.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Rusty blackhaw (Viburnum rufidulum)"
+        }
+      ],
+      "notes": [
+        "Classified as shrub for its typical multi-stem garden form; it can also be trained as a small tree.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots",
+          "Root suckering"
+        ],
+        "description": "Woody root system with suckering habit documented by horticultural sources.",
+        "designNote": "Classified as shrub for its typical multi-stem garden form; it can also be trained as a small tree.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/southern-black-haw-rusty-nannyberry",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278962",
+          "https://occf.org/wp-content/uploads/2023/07/PuttingDownRoots.pdf"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Spring azure",
+          "Summer azure"
+        ],
+        "benefits": [
+          "Flowers provide insect forage",
+          "Fruit feeds birds and mammals"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/southern-black-haw-rusty-nannyberry",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278962",
+          "https://occf.org/wp-content/uploads/2023/07/PuttingDownRoots.pdf"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Red to purple",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/",
+          "https://mdc.mo.gov/discover-nature/field-guide/southern-black-haw-rusty-nannyberry",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278962",
+          "https://occf.org/wp-content/uploads/2023/07/PuttingDownRoots.pdf"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/viburnum-rufidulum/",
+        "https://mdc.mo.gov/discover-nature/field-guide/southern-black-haw-rusty-nannyberry",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278962",
+        "https://occf.org/wp-content/uploads/2023/07/PuttingDownRoots.pdf"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Viburnum rufidulum at Babler State Park (p. 18). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=18",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
