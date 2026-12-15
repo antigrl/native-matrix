@@ -54,3 +54,15 @@ $focus-gap: 3px;
 .extra-research summary {cursor:pointer;min-height:44px;padding-block:10px}
 .extra-research a {overflow-wrap:anywhere}
 .plant-card .plant-button,.plant-card .detail-link {min-height:32px}
+
+/* Keep the original layout readable on narrow screens. */
+.legend-key {color:#142719}
+@media(max-width:760px){
+  .method>* , .stats>* , .plant-cards>* , .mix-total>* , .card-bottom>* , .intro>* {min-width:0;max-width:100%}
+  .mix-total,.mini-title,.card-rank,.plan-actions,.grid-label {flex-wrap:wrap}
+  .settings select,.settings input,.filters select,.filters input {max-width:100%;min-width:0}
+  .panel,.legend-item,.method-notes,.simple-photo {overflow-wrap:anywhere}
+  .layout-scroll,.table-scroll,.bloom-calendar {width:100%;min-width:0}
+  .garden-grid {width:auto;max-width:none}
+  .plant-card .plant-button {min-width:0}
+}
