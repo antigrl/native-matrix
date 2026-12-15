@@ -33314,5 +33314,846 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "quercus-velutina",
+    "name": "Black oak",
+    "scientific": "Quercus velutina",
+    "group": "Tree",
+    "role": "Dry upland canopy tree and wildlife acorns",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous oak with spreading crown",
+    "layer": "Tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729",
+      "https://plants.ces.ncsu.edu/plants/quercus-velutina/common-name/eastern-black-oak/"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729",
+        "https://plants.ces.ncsu.edu/plants/quercus-velutina/common-name/eastern-black-oak/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous oak with spreading crown",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729",
+        "https://plants.ces.ncsu.edu/plants/quercus-velutina/common-name/eastern-black-oak/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Not documented",
+      "notes": "Choose a large sunny site with well-drained soil; prefers acidic conditions. Transplant when young.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729",
+        "https://plants.ces.ncsu.edu/plants/quercus-velutina/common-name/eastern-black-oak/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Dry upland canopy tree and wildlife acorns"
+      ],
+      "dimensionsFt": {
+        "height": [
+          50,
+          60
+        ],
+        "spread": [
+          50,
+          60
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729"
+      },
+      "spacingFt": [
+        50,
+        60
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Quercus_velutina_1594.jpg/960px-Quercus_velutina_1594.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Quercus_velutina_1594.jpg",
+          "author": "Francis Groeters",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Black oak (Quercus velutina)"
+        }
+      ],
+      "notes": [
+        "Choose a large sunny site with well-drained soil; prefers acidic conditions. Transplant when young.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Woody branching roots"
+        ],
+        "description": "Missouri Botanical Garden notes a deep taproot and difficulty transplanting.",
+        "designNote": "Choose a large sunny site with well-drained soil; prefers acidic conditions. Transplant when young.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729",
+          "https://plants.ces.ncsu.edu/plants/quercus-velutina/common-name/eastern-black-oak/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Acorns feed birds and mammals",
+          "Oak foliage supports butterfly and moth larvae"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729",
+          "https://plants.ces.ncsu.edu/plants/quercus-velutina/common-name/eastern-black-oak/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729",
+          "https://plants.ces.ncsu.edu/plants/quercus-velutina/common-name/eastern-black-oak/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280729",
+        "https://plants.ces.ncsu.edu/plants/quercus-velutina/common-name/eastern-black-oak/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Quercus velutina at Babler State Park (p. 14). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "euonymus-atropurpureus",
+    "name": "Eastern wahoo",
+    "scientific": "Euonymus atropurpureus",
+    "group": "Shrub",
+    "role": "Woodland shrub with autumn fruit and color",
+    "bloom": "Jun",
+    "months": [
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Spreading deciduous shrub or small tree",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122",
+      "https://plants.ces.ncsu.edu/plants/euonymus-atropurpureus/common-name/burning-bush/"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122",
+        "https://plants.ces.ncsu.edu/plants/euonymus-atropurpureus/common-name/burning-bush/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Spreading deciduous shrub or small tree",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122",
+        "https://plants.ces.ncsu.edu/plants/euonymus-atropurpureus/common-name/burning-bush/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Native wahoo is not invasive winged burning bush (Euonymus alatus). All parts are poisonous if ingested. Avoid poorly drained soil. Classified as a shrub based on typical landscape habit.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122",
+        "https://plants.ces.ncsu.edu/plants/euonymus-atropurpureus/common-name/burning-bush/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Woodland shrub with autumn fruit and color"
+      ],
+      "dimensionsFt": {
+        "height": [
+          12,
+          20
+        ],
+        "spread": [
+          15,
+          25
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122"
+      },
+      "spacingFt": [
+        15,
+        25
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Euonymus_atropurpureus_fruit.jpg/960px-Euonymus_atropurpureus_fruit.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Euonymus_atropurpureus_fruit.jpg",
+          "author": "Mason Brock (Masebrock)",
+          "license": "Public domain (author dedication)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user",
+          "alt": "Eastern wahoo (Euonymus atropurpureus)"
+        }
+      ],
+      "notes": [
+        "Native wahoo is not invasive winged burning bush (Euonymus alatus). All parts are poisonous if ingested. Avoid poorly drained soil. Classified as a shrub based on typical landscape habit.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots"
+        ],
+        "description": "Woody root system; more precise root architecture not verified.",
+        "designNote": "Native wahoo is not invasive winged burning bush (Euonymus alatus). All parts are poisonous if ingested. Avoid poorly drained soil. Classified as a shrub based on typical landscape habit.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122",
+          "https://plants.ces.ncsu.edu/plants/euonymus-atropurpureus/common-name/burning-bush/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Fruit attracts birds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122",
+          "https://plants.ces.ncsu.edu/plants/euonymus-atropurpureus/common-name/burning-bush/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun flowering",
+        "fallColor": "Dull red to greenish red",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122",
+          "https://plants.ces.ncsu.edu/plants/euonymus-atropurpureus/common-name/burning-bush/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279122",
+        "https://plants.ces.ncsu.edu/plants/euonymus-atropurpureus/common-name/burning-bush/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Euonymus atropurpureus at Babler State Park (p. 7). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "smilax-tamnoides",
+    "name": "Bristly greenbrier",
+    "scientific": "Smilax tamnoides",
+    "group": "Vine",
+    "role": "Thorny wildlife-cover vine for natural areas",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Rapidly climbing or sprawling woody vine with sharp prickles",
+    "layer": "Woody vine",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/bristly-greenbrier",
+      "https://www.illinoiswildflowers.info/trees/plants/br_greenbrier.htm",
+      "https://plants.ces.ncsu.edu/plants/smilax-tamnoides/"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/bristly-greenbrier",
+        "https://www.illinoiswildflowers.info/trees/plants/br_greenbrier.htm",
+        "https://plants.ces.ncsu.edu/plants/smilax-tamnoides/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Rapidly climbing or sprawling woody vine with sharp prickles",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/bristly-greenbrier",
+        "https://www.illinoiswildflowers.info/trees/plants/br_greenbrier.htm",
+        "https://plants.ces.ncsu.edu/plants/smilax-tamnoides/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "MDC uses Smilax hispida (syn. S. tamnoides var. hispida); bplant lists S. tamnoides. Can climb to 40 feet or more; width and spacing depend on support and are unverified. Vigorous prickly vine: keep away from paths and children’s play areas; useful in wildlife thickets.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/bristly-greenbrier",
+        "https://www.illinoiswildflowers.info/trees/plants/br_greenbrier.htm",
+        "https://plants.ces.ncsu.edu/plants/smilax-tamnoides/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species Smilax tamnoides occurs in bplant EPA 72 native-list results; St. Louis checklist uses Smilax hispida, treated by MDC as S. tamnoides var. hispida.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Thorny wildlife-cover vine for natural areas"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": "No reliable mature width verified; spacing not assigned.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Smilax_tamnoides_2009-05-24_01.jpg/960px-Smilax_tamnoides_2009-05-24_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Smilax_tamnoides_2009-05-24_01.jpg",
+          "author": "Agnieszka Kwiecień, Nova",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Flowering bristly greenbrier (cultivated botanical garden specimen)"
+        }
+      ],
+      "notes": [
+        "MDC uses Smilax hispida (syn. S. tamnoides var. hispida); bplant lists S. tamnoides. Can climb to 40 feet or more; width and spacing depend on support and are unverified. Vigorous prickly vine: keep away from paths and children’s play areas; useful in wildlife thickets.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Illinois Wildflowers documents short stout rhizomes; spreads by rhizomes and seed.",
+        "designNote": "MDC uses Smilax hispida (syn. S. tamnoides var. hispida); bplant lists S. tamnoides. Can climb to 40 feet or more; width and spacing depend on support and are unverified. Vigorous prickly vine: keep away from paths and children’s play areas; useful in wildlife thickets.",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/bristly-greenbrier",
+          "https://www.illinoiswildflowers.info/trees/plants/br_greenbrier.htm",
+          "https://plants.ces.ncsu.edu/plants/smilax-tamnoides/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Curve-lined owlet moth"
+        ],
+        "benefits": [
+          "Birds eat the berries and use thickets for nesting",
+          "Small insects visit flowers"
+        ],
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/bristly-greenbrier",
+          "https://www.illinoiswildflowers.info/trees/plants/br_greenbrier.htm",
+          "https://plants.ces.ncsu.edu/plants/smilax-tamnoides/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Green woody stems",
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/bristly-greenbrier",
+          "https://www.illinoiswildflowers.info/trees/plants/br_greenbrier.htm",
+          "https://plants.ces.ncsu.edu/plants/smilax-tamnoides/"
+        ]
+      },
+      "growingResources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/bristly-greenbrier",
+        "https://www.illinoiswildflowers.info/trees/plants/br_greenbrier.htm",
+        "https://plants.ces.ncsu.edu/plants/smilax-tamnoides/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Smilax hispida at Babler State Park (p. 15). MDC treats this as S. tamnoides var. hispida. Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "penstemon-pallidus",
+    "name": "Pale beardtongue",
+    "scientific": "Penstemon pallidus",
+    "group": "Seasonal",
+    "role": "Early summer flowers for bees and butterflies",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright perennial from a basal rosette; can reseed",
+    "layer": "Low–mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988",
+      "https://missouriplants.com/Penstemon_pallidus_page.html",
+      "https://tnyards.utk.edu/penstemon-pallidus/",
+      "https://www.chicagobotanic.org/plant-information/plant-finder/penstemon-pallidus-pale-beard-tongue"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988",
+        "https://missouriplants.com/Penstemon_pallidus_page.html",
+        "https://tnyards.utk.edu/penstemon-pallidus/",
+        "https://www.chicagobotanic.org/plant-information/plant-finder/penstemon-pallidus-pale-beard-tongue"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Upright perennial from a basal rosette; can reseed",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988",
+        "https://missouriplants.com/Penstemon_pallidus_page.html",
+        "https://tnyards.utk.edu/penstemon-pallidus/",
+        "https://www.chicagobotanic.org/plant-information/plant-finder/penstemon-pallidus-pale-beard-tongue"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Rocky / gravelly",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Suited to rocky or sandy, well-drained ground; avoid persistently wet soil. Allow some seed production for natural renewal.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988",
+        "https://missouriplants.com/Penstemon_pallidus_page.html",
+        "https://tnyards.utk.edu/penstemon-pallidus/",
+        "https://www.chicagobotanic.org/plant-information/plant-finder/penstemon-pallidus-pale-beard-tongue"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early summer flowers for bees and butterflies"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2.5
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Penstemon_pallidus_-_Thomas_Koffel_01.jpg/960px-Penstemon_pallidus_-_Thomas_Koffel_01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Penstemon_pallidus_-_Thomas_Koffel_01.jpg",
+          "author": "Thomas Koffel",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Pale beardtongue (Penstemon pallidus)"
+        }
+      ],
+      "notes": [
+        "Suited to rocky or sandy, well-drained ground; avoid persistently wet soil. Allow some seed production for natural renewal.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Rootstock / storage"
+        ],
+        "description": "Missouri Plants describes a small caudex and taproot.",
+        "designNote": "Suited to rocky or sandy, well-drained ground; avoid persistently wet soil. Allow some seed production for natural renewal.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988",
+          "https://missouriplants.com/Penstemon_pallidus_page.html",
+          "https://tnyards.utk.edu/penstemon-pallidus/",
+          "https://www.chicagobotanic.org/plant-information/plant-finder/penstemon-pallidus-pale-beard-tongue"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract bees, hummingbirds and butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988",
+          "https://missouriplants.com/Penstemon_pallidus_page.html",
+          "https://tnyards.utk.edu/penstemon-pallidus/",
+          "https://www.chicagobotanic.org/plant-information/plant-finder/penstemon-pallidus-pale-beard-tongue"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988",
+          "https://missouriplants.com/Penstemon_pallidus_page.html",
+          "https://tnyards.utk.edu/penstemon-pallidus/",
+          "https://www.chicagobotanic.org/plant-information/plant-finder/penstemon-pallidus-pale-beard-tongue"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286988",
+        "https://missouriplants.com/Penstemon_pallidus_page.html",
+        "https://tnyards.utk.edu/penstemon-pallidus/",
+        "https://www.chicagobotanic.org/plant-information/plant-finder/penstemon-pallidus-pale-beard-tongue"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Penstemon pallidus at Babler State Park (p. 12). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "silene-stellata",
+    "name": "Starry campion",
+    "scientific": "Silene stellata",
+    "group": "Seasonal",
+    "role": "Fringed white summer flowers for woodland edges",
+    "bloom": "Jun–Jul",
+    "months": [
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Clump-forming perennial with whorled leaves",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360",
+      "https://www.missouriplants.com/Silene_stellata_page.html",
+      "https://www.illinoiswildflowers.info/plant_insects/plants/silene_stellata.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360",
+        "https://www.missouriplants.com/Silene_stellata_page.html",
+        "https://www.illinoiswildflowers.info/plant_insects/plants/silene_stellata.html"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from documented habit: Clump-forming perennial with whorled leaves",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360",
+        "https://www.missouriplants.com/Silene_stellata_page.html",
+        "https://www.illinoiswildflowers.info/plant_insects/plants/silene_stellata.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Plant in well-drained soil along open woodland edges. Taller stems may need support.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360",
+        "https://www.missouriplants.com/Silene_stellata_page.html",
+        "https://www.illinoiswildflowers.info/plant_insects/plants/silene_stellata.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Fringed white summer flowers for woodland edges"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Silene_stellata_-_Starry_Campion.jpg/960px-Silene_stellata_-_Starry_Campion.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Silene_stellata_-_Starry_Campion.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Starry campion (Silene stellata)"
+        }
+      ],
+      "notes": [
+        "Plant in well-drained soil along open woodland edges. Taller stems may need support.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Missouri Plants describes a thick branched rootstock.",
+        "designNote": "Plant in well-drained soil along open woodland edges. Taller stems may need support.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360",
+          "https://www.missouriplants.com/Silene_stellata_page.html",
+          "https://www.illinoiswildflowers.info/plant_insects/plants/silene_stellata.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Hadena ectypa moth"
+        ],
+        "benefits": [
+          "Flowers and seed capsules support Hadena ectypa larvae"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360",
+          "https://www.missouriplants.com/Silene_stellata_page.html",
+          "https://www.illinoiswildflowers.info/plant_insects/plants/silene_stellata.html"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360",
+          "https://www.missouriplants.com/Silene_stellata_page.html",
+          "https://www.illinoiswildflowers.info/plant_insects/plants/silene_stellata.html"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=m360",
+        "https://www.missouriplants.com/Silene_stellata_page.html",
+        "https://www.illinoiswildflowers.info/plant_insects/plants/silene_stellata.html"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Silene stellata at Babler State Park (p. 15). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
