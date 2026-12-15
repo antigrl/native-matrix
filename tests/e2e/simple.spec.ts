@@ -46,7 +46,8 @@ test('expanded catalog, photos and plant details remain accessible',async({page}
 test('mobile layout stays within viewport and browser scan checks main controls',async({page},info)=>{
  await page.setViewportSize({width:375,height:812});
  await page.getByLabel('Search plants').fill('Lobelia cardinalis');
- await expect.poll(async()=>page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth)).toBeLessThanOrEqual(1);
+ const overflow=await page.evaluate(()=>({width:document.documentElement.scrollWidth-window.innerWidth,items:[...document.querySelectorAll('body *')].filter(el=>{const r=el.getBoundingClientRect();return r.width>0&&r.right>window.innerWidth+1&&!el.closest('.layout-scroll,.table-scroll,.bloom-calendar')}).slice(0,15).map(el=>({tag:el.tagName,cls:el.getAttribute('class'),right:Math.round(el.getBoundingClientRect().right)}))}));
+ expect(overflow.width,JSON.stringify(overflow)).toBeLessThanOrEqual(1);
  const result=await new AxeBuilder({page}).include('#planner').withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
  await info.attach('axe-results',{body:JSON.stringify(result,null,2),contentType:'application/json'});
  expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);
