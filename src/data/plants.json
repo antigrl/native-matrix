@@ -28490,5 +28490,1081 @@
         "checked": "2026-12-15"
       }
     }
+  },
+  {
+    "id": "rudbeckia-triloba",
+    "name": "Brown-eyed Susan",
+    "scientific": "Rudbeckia triloba",
+    "group": "Seasonal",
+    "role": "Long-flowering woodland-edge and meadow forb",
+    "bloom": "Jun–Nov",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Bushy, branching short-lived perennial or biennial that self-seeds",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/",
+      "https://mdc.mo.gov/discover-nature/field-guide/brown-eyed-susan",
+      "https://missouriplants.com/Rudbeckia_triloba_page.html"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/",
+        "https://mdc.mo.gov/discover-nature/field-guide/brown-eyed-susan",
+        "https://missouriplants.com/Rudbeckia_triloba_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Bushy, branching short-lived perennial or biennial that self-seeds",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/",
+        "https://mdc.mo.gov/discover-nature/field-guide/brown-eyed-susan",
+        "https://missouriplants.com/Rudbeckia_triloba_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Allow some seed heads to ripen to renew short-lived plants; thin seedlings if necessary. Missouri bloom may continue until frost.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/",
+        "https://mdc.mo.gov/discover-nature/field-guide/brown-eyed-susan",
+        "https://missouriplants.com/Rudbeckia_triloba_page.html"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Long-flowering woodland-edge and meadow forb",
+        "Short-lived perennial / biennial"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          5
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rudbeckia_triloba.JPG/1280px-Rudbeckia_triloba.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Rudbeckia_triloba.JPG",
+          "author": "Cody Hough",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Brown-eyed Susan (Rudbeckia triloba)"
+        }
+      ],
+      "notes": [
+        "Allow some seed heads to ripen to renew short-lived plants; thin seedlings if necessary. Missouri bloom may continue until frost.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Missouri Plants describes fibrous roots and rhizomes; persistence also depends on reseeding.",
+        "designNote": "Allow some seed heads to ripen to renew short-lived plants; thin seedlings if necessary. Missouri bloom may continue until frost.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/",
+          "https://mdc.mo.gov/discover-nature/field-guide/brown-eyed-susan",
+          "https://missouriplants.com/Rudbeckia_triloba_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Silvery checkerspot",
+          "Wavy-lined emerald"
+        ],
+        "benefits": [
+          "Nectar and pollen for bees and butterflies",
+          "Seeds feed goldfinches"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/",
+          "https://mdc.mo.gov/discover-nature/field-guide/brown-eyed-susan",
+          "https://missouriplants.com/Rudbeckia_triloba_page.html"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Seed heads",
+        "growthSeason": "Jun–Nov flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/",
+          "https://mdc.mo.gov/discover-nature/field-guide/brown-eyed-susan",
+          "https://missouriplants.com/Rudbeckia_triloba_page.html"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/",
+        "https://mdc.mo.gov/discover-nature/field-guide/brown-eyed-susan",
+        "https://missouriplants.com/Rudbeckia_triloba_page.html"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Rudbeckia triloba at Babler State Park (p. 15, var. triloba). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "ratibida-pinnata",
+    "name": "Gray-headed coneflower",
+    "scientific": "Ratibida pinnata",
+    "group": "Seasonal",
+    "role": "Tall summer prairie flowers for pollinators",
+    "bloom": "May–Sep",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Upright perennial with yellow drooping rays and a short rhizomatous rootstock",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940",
+      "https://plants.ces.ncsu.edu/plants/ratibida-pinnata/",
+      "https://mdc.mo.gov/discover-nature/field-guide/gray-headed-coneflower",
+      "https://www.missouriplants.com/Ratibida_pinnata_page.html",
+      "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=122"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940",
+        "https://plants.ces.ncsu.edu/plants/ratibida-pinnata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/gray-headed-coneflower",
+        "https://www.missouriplants.com/Ratibida_pinnata_page.html",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=122"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Upright perennial with yellow drooping rays and a short rhizomatous rootstock",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940",
+        "https://plants.ces.ncsu.edu/plants/ratibida-pinnata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/gray-headed-coneflower",
+        "https://www.missouriplants.com/Ratibida_pinnata_page.html",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=122"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Best in sunny meadow or prairie; fibrous roots help stabilize upland soil. Avoid prolonged inundation.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940",
+        "https://plants.ces.ncsu.edu/plants/ratibida-pinnata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/gray-headed-coneflower",
+        "https://www.missouriplants.com/Ratibida_pinnata_page.html",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=122"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Tall summer prairie flowers for pollinators"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          5
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ratibida_pinnata_%281%29.jpg/1280px-Ratibida_pinnata_%281%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ratibida_pinnata_(1).jpg",
+          "author": "Frank Mayfield",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "alt": "Gray-headed coneflower (Ratibida pinnata)"
+        }
+      ],
+      "notes": [
+        "Best in sunny meadow or prairie; fibrous roots help stabilize upland soil. Avoid prolonged inundation.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous",
+          "Rootstock / storage"
+        ],
+        "description": "Missouri Plants documents fibrous roots and horizontal rootstock, often a short rhizome.",
+        "designNote": "Best in sunny meadow or prairie; fibrous roots help stabilize upland soil. Avoid prolonged inundation.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940",
+          "https://plants.ces.ncsu.edu/plants/ratibida-pinnata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/gray-headed-coneflower",
+          "https://www.missouriplants.com/Ratibida_pinnata_page.html",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=122"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Silvery checkerspot"
+        ],
+        "benefits": [
+          "Flowers support bees and butterflies",
+          "Goldfinches consume seeds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940",
+          "https://plants.ces.ncsu.edu/plants/ratibida-pinnata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/gray-headed-coneflower",
+          "https://www.missouriplants.com/Ratibida_pinnata_page.html",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=122"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Seed heads",
+        "growthSeason": "May–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940",
+          "https://plants.ces.ncsu.edu/plants/ratibida-pinnata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/gray-headed-coneflower",
+          "https://www.missouriplants.com/Ratibida_pinnata_page.html",
+          "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=122"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l940",
+        "https://plants.ces.ncsu.edu/plants/ratibida-pinnata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/gray-headed-coneflower",
+        "https://www.missouriplants.com/Ratibida_pinnata_page.html",
+        "https://www.nrcs.usda.gov/sites/default/files/2022-09/Native%20Plant%20Guide.pdf#page=122"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Ratibida pinnata at Babler State Park (p. 14). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "rudbeckia-laciniata",
+    "name": "Cutleaf coneflower",
+    "scientific": "Rudbeckia laciniata",
+    "group": "Structure",
+    "role": "Tall moisture-loving creekside and meadow structure",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Tall perennial with lobed leaves and spreading rhizomes",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/",
+      "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277226",
+      "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=206"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277226",
+        "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=206"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from documented habit: Tall perennial with lobed leaves and spreading rhizomes",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277226",
+        "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=206"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Use in roomy moist sites; monitor colony expansion and support tall stems if needed.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277226",
+        "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=206"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall moisture-loving creekside and meadow structure"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          10
+        ],
+        "spread": [
+          1.5,
+          3
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/"
+      },
+      "spacingFt": [
+        1.5,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Rudbeckia_laciniata_%284746240218%29_%282%29.jpg/960px-Rudbeckia_laciniata_%284746240218%29_%282%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Rudbeckia_laciniata_(4746240218)_(2).jpg",
+          "author": "Krzysztof Dobrzański",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Cutleaf coneflower (Rudbeckia laciniata)"
+        }
+      ],
+      "notes": [
+        "Use in roomy moist sites; monitor colony expansion and support tall stems if needed.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Spreads by rhizomes, sometimes forming large colonies.",
+        "designNote": "Use in roomy moist sites; monitor colony expansion and support tall stems if needed.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277226",
+          "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=206"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Wavy-lined emerald"
+        ],
+        "benefits": [
+          "Nectar and pollen for pollinators",
+          "Goldfinches eat seeds",
+          "Dead stems provide nesting sites for bees"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277226",
+          "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=206"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Standing stems and seed heads",
+        "growthSeason": "Jul–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277226",
+          "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=206"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/rudbeckia-laciniata/",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&taxonid=277226",
+        "https://nenativeplants.psla.uconn.edu/wp-content/uploads/sites/3415/2022/08/netcr97_09-2.pdf#page=206"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Rudbeckia laciniata at Babler State Park (p. 15, var. laciniata). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "solidago-nemoralis",
+    "name": "Gray goldenrod",
+    "scientific": "Solidago nemoralis",
+    "group": "Seasonal",
+    "role": "Low late-summer and fall pollinator forb for dry sunny sites",
+    "bloom": "Aug–Sep",
+    "months": [
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Low perennial goldenrod that colonizes through creeping rhizomes and seed",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240",
+      "https://plants.ces.ncsu.edu/plants/solidago-nemoralis/",
+      "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240",
+        "https://plants.ces.ncsu.edu/plants/solidago-nemoralis/",
+        "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Low perennial goldenrod that colonizes through creeping rhizomes and seed",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240",
+        "https://plants.ces.ncsu.edu/plants/solidago-nemoralis/",
+        "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Not documented",
+      "notes": "Prefers dry, lean rocky or sandy soils; tolerates light shade. Monitor spread in a formal bed; reserve some seed for wildlife.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240",
+        "https://plants.ces.ncsu.edu/plants/solidago-nemoralis/",
+        "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Low late-summer and fall pollinator forb for dry sunny sites"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          2
+        ],
+        "spread": [
+          0.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240"
+      },
+      "spacingFt": [
+        0.5,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Solidago_nemoralis_whole_plant.jpg/1280px-Solidago_nemoralis_whole_plant.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Solidago_nemoralis_whole_plant.jpg",
+          "author": "Daniel McClosky",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Gray goldenrod (Solidago nemoralis)"
+        }
+      ],
+      "notes": [
+        "Prefers dry, lean rocky or sandy soils; tolerates light shade. Monitor spread in a formal bed; reserve some seed for wildlife.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Creeping rhizomes expand colonies; seed also disperses.",
+        "designNote": "Prefers dry, lean rocky or sandy soils; tolerates light shade. Monitor spread in a formal bed; reserve some seed for wildlife.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240",
+          "https://plants.ces.ncsu.edu/plants/solidago-nemoralis/",
+          "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Wavy-lined emerald"
+        ],
+        "benefits": [
+          "Late-season flowers attract native bees and butterflies",
+          "Songbirds eat seeds"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240",
+          "https://plants.ces.ncsu.edu/plants/solidago-nemoralis/",
+          "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Dry seed heads",
+        "growthSeason": "Aug–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240",
+          "https://plants.ces.ncsu.edu/plants/solidago-nemoralis/",
+          "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&isprofile=0&taxonid=277240",
+        "https://plants.ces.ncsu.edu/plants/solidago-nemoralis/",
+        "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Solidago nemoralis at Babler State Park (p. 16, ssp. decemflora, ssp. nemoralis and var. undetermined). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "rhus-aromatica",
+    "name": "Fragrant sumac",
+    "scientific": "Rhus aromatica",
+    "group": "Shrub",
+    "role": "Low spreading slope-stabilizing shrub",
+    "bloom": "Mar–Apr",
+    "months": [
+      3,
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous colony-forming shrub that spreads by suckers and rooting stems",
+    "layer": "Shrub",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/rhus-aromatica/",
+      "https://mdc.mo.gov/discover-nature/field-guide/fragrant-sumac"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rhus-aromatica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/fragrant-sumac"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from documented habit: Deciduous colony-forming shrub that spreads by suckers and rooting stems",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rhus-aromatica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/fragrant-sumac"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Not documented",
+      "notes": "Useful on dry banks and slopes; allow for colony formation. Distinguish from poison ivy: fragrant sumac has red fuzzy fruit and a short or absent terminal leaflet stalk.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/rhus-aromatica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/fragrant-sumac"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Shrub",
+        "Low spreading slope-stabilizing shrub"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          6
+        ],
+        "spread": [
+          6,
+          10
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/rhus-aromatica/"
+      },
+      "spacingFt": [
+        6,
+        10
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rhus_aromatica_kz15.jpg/1280px-Rhus_aromatica_kz15.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Rhus_aromatica_kz15.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Fragrant sumac (Rhus aromatica)"
+        }
+      ],
+      "notes": [
+        "Useful on dry banks and slopes; allow for colony formation. Distinguish from poison ivy: fragrant sumac has red fuzzy fruit and a short or absent terminal leaflet stalk.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Root suckering",
+          "Stem rooting",
+          "Woody branching roots"
+        ],
+        "description": "Root suckers and stems that touch the ground establish new growth.",
+        "designNote": "Useful on dry banks and slopes; allow for colony formation. Distinguish from poison ivy: fragrant sumac has red fuzzy fruit and a short or absent terminal leaflet stalk.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rhus-aromatica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/fragrant-sumac"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Early flowers feed insects",
+          "Red berries and thickets support birds and mammals"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rhus-aromatica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/fragrant-sumac"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Mar–Apr flowering",
+        "fallColor": "Orange, red or purple",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/rhus-aromatica/",
+          "https://mdc.mo.gov/discover-nature/field-guide/fragrant-sumac"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/rhus-aromatica/",
+        "https://mdc.mo.gov/discover-nature/field-guide/fragrant-sumac"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Rhus aromatica at Babler State Park (p. 14, var. aromatica and var. undetermined). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=14",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
+    "id": "tilia-americana",
+    "name": "American basswood",
+    "scientific": "Tilia americana",
+    "group": "Tree",
+    "role": "Moist woodland canopy and nectar tree",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Large deciduous tree that can sprout from roots",
+    "layer": "Tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/tilia-americana/",
+      "https://mdc.mo.gov/discover-nature/field-guide/american-basswood-american-linden",
+      "https://research.fs.usda.gov/silvics/american-basswood"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional planning estimate from growth habit and intended planting use.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/tilia-americana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-basswood-american-linden",
+        "https://research.fs.usda.gov/silvics/american-basswood"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from documented habit: Large deciduous tree that can sprout from roots",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/tilia-americana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-basswood-american-linden",
+        "https://research.fs.usda.gov/silvics/american-basswood"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral",
+        "Alkaline"
+      ],
+      "fertility": "Not documented",
+      "notes": "Provide ample canopy and root space; best growth in deep moist soil. Monitor root sprouts if a single-trunk tree is desired.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/tilia-americana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-basswood-american-linden",
+        "https://research.fs.usda.gov/silvics/american-basswood"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-15",
+          "note": "Exact species occurs in the bplant EPA 72 native-list results; not county-level evidence.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Moist woodland canopy and nectar tree"
+      ],
+      "dimensionsFt": {
+        "height": [
+          60,
+          80
+        ],
+        "spread": [
+          30,
+          60
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/tilia-americana/"
+      },
+      "spacingFt": [
+        30,
+        60
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from source-reported mature width; not a prescribed installation distance.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tilia_americana.jpg/1280px-Tilia_americana.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tilia_americana.jpg",
+          "author": "Patrick Brown",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "American basswood (Tilia americana)"
+        }
+      ],
+      "notes": [
+        "Provide ample canopy and root space; best growth in deep moist soil. Monitor root sprouts if a single-trunk tree is desired.",
+        "Grouping and spread ranks are provisional garden-use estimates, not published Prairie Up ratings."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot",
+          "Woody branching roots",
+          "Root suckering"
+        ],
+        "description": "US Forest Service describes a seedling taproot replaced by lateral and oblique roots; MDC documents root sprouting.",
+        "designNote": "Provide ample canopy and root space; best growth in deep moist soil. Monitor root sprouts if a single-trunk tree is desired.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/tilia-americana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/american-basswood-american-linden",
+          "https://research.fs.usda.gov/silvics/american-basswood"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Eastern tiger swallowtail"
+        ],
+        "benefits": [
+          "Nectar supports bees",
+          "Fruit feeds birds and rodents",
+          "Older trees provide cavity habitat"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/tilia-americana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/american-basswood-american-linden",
+          "https://research.fs.usda.gov/silvics/american-basswood"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jul flowering",
+        "fallColor": "Yellow",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/tilia-americana/",
+          "https://mdc.mo.gov/discover-nature/field-guide/american-basswood-american-linden",
+          "https://research.fs.usda.gov/silvics/american-basswood"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/tilia-americana/",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-basswood-american-linden",
+        "https://research.fs.usda.gov/silvics/american-basswood"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Tilia americana at Babler State Park (p. 17, var. undetermined). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-15"
+      }
+    }
   }
 ]
