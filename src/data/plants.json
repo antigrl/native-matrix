@@ -5153,7 +5153,16 @@
         1.5
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Cunila_origanoides.jpg/500px-Cunila_origanoides.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cunila_origanoides.jpg",
+          "author": "Eric Hunt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Common dittany on North Sylamore Creek Trail in Ozark National Forest"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": null,
@@ -5432,7 +5441,16 @@
         2
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Scutellaria_incana_419682630.jpg/500px-Scutellaria_incana_419682630.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Scutellaria_incana_419682630.jpg",
+          "author": "Alex Abair",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Downy skullcap flowering plant habit"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": "Deciduous",
@@ -5718,7 +5736,16 @@
         2
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Early_Meadow-rue_%28Thalictrum_dioicum%29_-_Oakville%2C_Ontario_02.jpg/330px-Early_Meadow-rue_%28Thalictrum_dioicum%29_-_Oakville%2C_Ontario_02.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Early_Meadow-rue_%28Thalictrum_dioicum%29_-_Oakville%2C_Ontario_02.jpg",
+          "author": "Ryan Hodnett",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Early meadow-rue in Oakville, Ontario"
+        }
+      ],
       "notes": [],
       "seasonalProfile": {
         "foliage": null,
@@ -8325,7 +8352,16 @@
         3
       ],
       "spacingBasis": "Indicative center-to-center spacing based on documented mature width, not a source-prescribed installation distance. Adjust for design density and site.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Desmanthus_head.JPG/330px-Desmanthus_head.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Desmanthus_head.JPG",
+          "author": "Dehaan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+          "alt": "Illinois bundleflower flower head"
+        }
+      ],
       "notes": [],
       "rootProfile": {
         "types": [
@@ -9060,7 +9096,16 @@
         2
       ],
       "spacingBasis": "Preliminary spacing based on mature garden breadth; allow room for colony expansion and local conditions.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Saururus_cernuus_-_Lizard_Tail.jpg/330px-Saururus_cernuus_-_Lizard_Tail.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Saururus_cernuus_-_Lizard_Tail.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Lizard’s tail flowering in Great Falls Park, Virginia"
+        }
+      ],
       "notes": [
         "Grouping and spreading ratings are independent Native Matrix estimates, not published numeric ranks.",
         "Regional occurrence does not establish county nativity or tolerance of moving floodwater."
@@ -13512,7 +13557,16 @@
         1.5
       ],
       "spacingBasis": "Indicative garden spread used for planning, not a universal installation prescription; colonies may expand beyond it.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Carex_rosea_kz1.jpg/330px-Carex_rosea_kz1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carex_rosea_kz1.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Rosy sedge at Missouri Botanical Garden in St. Louis"
+        }
+      ],
       "notes": [
         "Use amongst other dry-shade sedges; monitor actual colonization."
       ],
@@ -15408,7 +15462,16 @@
         15
       ],
       "spacingBasis": "Indicative mature spread for planning, not a fixed installation prescription.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lindera_benzoin_627301583.jpg/330px-Lindera_benzoin_627301583.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Lindera_benzoin_627301583.jpg",
+          "author": "Alex Abair",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Northern spicebush flowers"
+        }
+      ],
       "notes": [
         "Useful along moist woodland edges. Separate male and female plants are needed for fruit; caterpillar host value."
       ],
@@ -17032,7 +17095,16 @@
         0.4166666666666667
       ],
       "spacingBasis": "Published corm spacing; Missouri Botanical Garden.",
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Erythronium_albidum_-_White_Trout_Lily.jpg/500px-Erythronium_albidum_-_White_Trout_Lily.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Erythronium_albidum_-_White_Trout_Lily.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "White trout lily flowering in Scotts Run Nature Preserve"
+        }
+      ],
       "notes": [
         "Establish slowly; use nursery-propagated stock and allow a persistent colony to develop."
       ],

@@ -256,3 +256,19 @@ dialog figure{margin:16px 0}dialog figure .plant-photo{display:block;max-width:1
 .obstacle-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
 .obstacle-actions button{min-height:44px}
 .obstacle-editor input{min-width:0;max-width:100%;width:100%}
+
+.measured-layout { min-width:0; }
+.measured-toolbar,.measured-actions,.measured-options,.measured-coordinates { display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-block:10px; }
+.measured-layout button,.measured-layout select,.measured-layout input:not([type=checkbox]),.garden-backup button,.garden-backup summary { min-height:44px; }
+.measured-layout select {max-width:100%;}
+.measured-coordinates label { flex:1 1 90px;min-width:0; }
+.measured-coordinates input {width:100%;}
+.measured-map {display:block;width:100%;max-width:760px;background:#f7f8f3;border:1px solid #a9b4a0;border-radius:8px;touch-action:pan-y;cursor:crosshair;}
+.measured-map.panning {touch-action:none;cursor:grab;}
+.measured-editor {display:grid;gap:8px;min-width:0;}
+.measured-counts {padding-inline-start:20px;}
+.measured-counts li {margin-block:8px;}
+.measured-counts button {margin:4px;}
+.garden-backup {border-top:1px solid #c5cbbf;margin-top:12px;padding-top:8px;}
+.garden-backup summary {cursor:pointer;display:list-item;padding-top:10px;}
+.garden-backup input {max-width:100%;}

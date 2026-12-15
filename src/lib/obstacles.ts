@@ -80,3 +80,13 @@ export function validateObstacles(raw:unknown,width:number,length:number,shape?:
  }
  return {ok:true,obstacles:list};
 }
+export function pointInBed(p:BedPoint,width:number,length:number,shape?:BedShape):boolean {
+ if(!Number.isFinite(p.x)||!Number.isFinite(p.y)||p.x<0||p.y<0||p.x>width||p.y>length)return false;
+ if(shape?.kind==='ellipse')return ((p.x-width/2)/(width/2))**2+((p.y-length/2)/(length/2))**2<=1+EPS;
+ if(shape?.kind==='polygon'){const b=polygonBounds(shape.points);return insidePolygon(p,shape.points.map(v=>({x:v.x-b.minX,y:v.y-b.minY})))}
+ return true;
+}
+export function pointInObstacle(p:BedPoint,o:Obstacle):boolean {
+ if(o.shape==='circle')return Math.hypot(p.x-o.x,p.y-o.y)<=o.radius+EPS;
+ return p.x>=o.x-EPS&&p.x<=o.x+o.width+EPS&&p.y>=o.y-EPS&&p.y<=o.y+o.length+EPS;
+}

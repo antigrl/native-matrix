@@ -6,7 +6,7 @@ import type {Settings} from '../lib/planner';
 type Draft={kind:Obstacle['kind'];shape:Obstacle['shape'];label:string;x:string;y:string;width:string;length:string;radius:string};
 const initial=():Draft=>({kind:'Tree',shape:'circle',label:'',x:'',y:'',width:'',length:'',radius:''});
 const fmt=(n:number)=>new Intl.NumberFormat('en-US',{maximumFractionDigits:2}).format(n);
-export default function ObstacleEditor({settings,onApply}:{settings:Settings;onApply:(obstacles:Obstacle[])=>void}){
+export default function ObstacleEditor({settings,onApply}:{settings:Settings;onApply:(obstacles:Obstacle[])=>boolean}){
  const obstacles=settings.obstacles??[];
  const [draft,setDraft]=useState<Draft>(initial);
  const [editing,setEditing]=useState<string|null>(null);
@@ -23,7 +23,7 @@ export default function ObstacleEditor({settings,onApply}:{settings:Settings;onA
   const candidate:Obstacle=draft.shape==='circle'?{...base,shape:'circle',radius:number(draft.radius)}:{...base,shape:'rectangle',width:number(draft.width),length:number(draft.length)};
   const result=validateObstacles(editing?obstacles.map(o=>o.id===editing?candidate:o):[...obstacles,candidate],settings.width,settings.length,settings.bedShape);
   if(!result.ok){setMessage(result.error);setError(true);return;}
-  onApply(result.obstacles);reset();setMessage(editing?'Obstacle updated.':'Obstacle added.');first.current?.focus();
+  if(!onApply(result.obstacles)){setMessage("Move or remove measured plants before placing this obstacle.");setError(true);return;}reset();setMessage(editing?'Obstacle updated.':'Obstacle added.');first.current?.focus();
  };
  const field=(key:'x'|'y'|'radius'|'width'|'length',label:string)=><div><label for={'obstacle-'+key}>{label}</label><input id={'obstacle-'+key} type="text" inputMode="decimal" value={draft[key]} onInput={e=>change(key,e.currentTarget.value)}/></div>;
  return <fieldset class="bed-editor obstacle-editor" onKeyDown={e=>{if(e.key==='Enter'&&(e.target as HTMLElement).tagName==='INPUT')e.preventDefault()}}>

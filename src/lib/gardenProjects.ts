@@ -9,7 +9,7 @@ export interface GardenProjects { version:2; activeId:string; gardens:GardenProj
 export type WorkspaceLoad={workspace:GardenProjects;status:'fresh'|'loaded'|'migrated'|'unreadable'};
 
 export function clonePlan(plan:SavedPlan):SavedPlan {
-  return {...plan,settings:{...plan.settings,...(plan.settings.obstacles?{obstacles:plan.settings.obstacles.map(o=>({...o}))}:{}),...(plan.settings.bedShape?{bedShape:cloneBedShape(plan.settings.bedShape)}:{})},mix:plan.mix.map(x=>({...x})),manualLayout:plan.manualLayout?{basis:plan.manualLayout.basis,tiles:[...plan.manualLayout.tiles]}:null};
+  return {...plan,...(plan.measuredLayout?{measuredLayout:plan.measuredLayout.map(p=>({...p}))}:{}),settings:{...plan.settings,...(plan.settings.obstacles?{obstacles:plan.settings.obstacles.map(o=>({...o}))}:{}),...(plan.settings.bedShape?{bedShape:cloneBedShape(plan.settings.bedShape)}:{})},mix:plan.mix.map(x=>({...x})),manualLayout:plan.manualLayout?{basis:plan.manualLayout.basis,tiles:[...plan.manualLayout.tiles]}:null};
 }
 export function singleGarden(plan:SavedPlan):GardenProjects {
   return {version:2,activeId:'garden-1',gardens:[{id:'garden-1',plan:clonePlan(plan)}]};
@@ -76,4 +76,28 @@ export function deleteActiveGarden(workspace:GardenProjects):GardenProjects {
   const index=workspace.gardens.findIndex(g=>g.id===workspace.activeId);
   const gardens=workspace.gardens.filter(g=>g.id!==workspace.activeId);
   return {...workspace,gardens,activeId:gardens[Math.min(index,gardens.length-1)].id};
+}
+export function decodeGardenBackup(raw:string,plants:Plant[]):GardenProjects|null {
+ const workspace=decodeProjects(raw,plants);if(workspace)return workspace;
+ try{const x=JSON.parse(raw);if(x.version!==undefined||!x.settings||!Array.isArray(x.mix))return null;const p=decodeSavedPlan(raw,plants);return p?singleGarden(p):null}catch{return null}
+}
+export function mergeGardenBackup(workspace:GardenProjects,current:SavedPlan,backup:GardenProjects){
+ let next=saveActiveGarden(workspace,current);
+ for(const g of backup.gardens){const id=nextId(next),plan=clonePlan(g.plan);plan.settings.name=uniqueName(next,plan.settings.name+' (imported)');next={...next,activeId:g.id===backup.activeId?id:next.activeId,gardens:[...next.gardens,{id,plan}]}}
+ return next;
+}
+export const RECOVERY_PREFIX='native-matrix-recovery-v2-';
+export function recoverUnreadableWorkspace(storage:Pick<Storage,'getItem'|'setItem'>,expectedRaw:string|null,expectedLegacy:string|null,session:GardenProjects,plants:Plant[],stamp:string){
+ try{
+ const raw=storage.getItem(PROJECTS_KEY),legacy=raw===null?storage.getItem(LEGACY_KEY):null;
+ if(raw!==expectedRaw||legacy!==expectedLegacy)return {ok:false as const,error:'Storage changed. Reopen before recovering.'};
+ const original=raw??legacy;if(original===null||(raw!==null?decodeProjects(raw,plants):decodeSavedPlan(original,plants)))return {ok:false as const,error:'No unreadable save to recover.'};
+ const serialized=JSON.stringify(session);if(!decodeProjects(serialized,plants))return {ok:false as const,error:'Current session is invalid.'};
+ let key=RECOVERY_PREFIX+stamp,n=1;while(storage.getItem(key)!==null&&n<=1000)key=RECOVERY_PREFIX+stamp+'-'+n++;
+ if(storage.getItem(key)!==null)return {ok:false as const,error:'No available recovery archive key. Download the original before retrying.'};
+ storage.setItem(key,original);if(storage.getItem(key)!==original)throw Error('Archive verification failed');
+ if(storage.getItem(PROJECTS_KEY)!==raw||(raw===null&&storage.getItem(LEGACY_KEY)!==legacy))return {ok:false as const,error:'Storage changed during recovery.'};
+ storage.setItem(PROJECTS_KEY,serialized);if(storage.getItem(PROJECTS_KEY)!==serialized)throw Error('Save verification failed');
+ return {ok:true as const,key,serialized};
+ }catch{return {ok:false as const,error:'Recovery could not be saved. Download the original before retrying.'}}
 }

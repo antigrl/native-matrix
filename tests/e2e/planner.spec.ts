@@ -33,7 +33,7 @@ test('simplified library exposes only MVP filters and photo browsing', async ({ 
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('89 of 129 species');
+  await expect(page.locator('.result-count')).toHaveText('97 of 129 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -291,7 +291,7 @@ test('progressive plant library renders 12 at a time, moves focus and resets on 
  await scan(page,testInfo,'.library');
  await page.getByRole('checkbox',{name:'With photographs'}).check();
  await expect(cards).toHaveCount(12);
- await expect(page.locator('.result-count')).toHaveText('89 of 129 species');
+ await expect(page.locator('.result-count')).toHaveText('97 of 129 species');
  await page.getByLabel('Search plants').fill('Symphyotrichum oblongifolium');
  await expect(cards).toHaveCount(1);
  await expect(cards.first()).toContainText('stlmark');
@@ -323,7 +323,9 @@ test('height-band arrangement preserves quantities, persists, and carries to the
 
 test('long narrow bed diagram rewraps for print without losing tiles',async({page})=>{
  await page.getByLabel('Width (ft)').fill('1');
+ await page.getByLabel('Width (ft)').press('Tab');
  await page.getByLabel('Length (ft)').fill('500');
+ await page.getByLabel('Length (ft)').press('Tab');
  await page.getByRole('button',{name:'Generate planting mix'}).click();
  const screenCount=await page.locator('#planner .garden-grid .tile').count();
  await page.emulateMedia({media:'print'});
@@ -461,7 +463,30 @@ test('Round 3 applied species-spacing plan warns when later edits exceed area',a
  await page.getByRole('button',{name:'Apply suggested quantities'}).click();
  const input=page.locator('.mix-table input.qty').first();
  await input.fill('1000');await input.press('Tab');
- await expect(page.locator('.notice')).toContainText('exceeds the estimated bed area');
+ await expect(page.locator('.notice')).toContainText('exceeds the estimated plantable area');
  await expect(page.locator('.grid-label')).toContainText('Scaled preview');
  await scan(page,testInfo,'.plan-panel');
+});
+
+test('Round 4 measured placement, batch preview, history and persistence',async({page},testInfo)=>{
+ const measured=page.locator('#measured-layout');
+ await measured.getByLabel('X (ft)',{exact:true}).fill('1');
+ await measured.getByLabel('Y (ft)',{exact:true}).fill('1');
+ await measured.getByRole('button',{name:'Place plant',exact:true}).click();
+ await expect(measured).toContainText('1 /');
+ await measured.getByRole('button',{name:'Undo placement'}).click();
+ await expect(measured).toContainText('0 /');
+ await measured.getByRole('button',{name:'Redo placement'}).click();
+ await expect(measured).toContainText('1 /');
+ await measured.getByRole('button',{name:'Zoom in'}).click();
+ await expect(measured.locator('svg.measured-map')).not.toHaveAttribute('viewBox','0 0 360 230');
+ await measured.getByRole('button',{name:'Fit bed'}).click();
+ await expect(measured.locator('svg.measured-map')).toHaveAttribute('viewBox','0 0 360 230');
+ await measured.getByLabel('Batch placement').check();
+ await expect(measured).toContainText('4 preview points');
+ await expect(measured.getByRole('button',{name:'Place batch'})).toBeDisabled();
+ await expect(page.locator('.save-status')).toHaveText('Saved in this browser');
+ await page.reload();
+ await expect(measured).toContainText('1 /');
+ await scan(page,testInfo,'#measured-layout');
 });

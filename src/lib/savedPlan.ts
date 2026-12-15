@@ -1,3 +1,4 @@
+import {validateMeasuredLayout,type MeasuredPlant} from './measuredLayout.ts';
 import { validateObstacles } from './obstacles.ts';
 import { decodeBedShape } from './bedGeometry.ts';
 import { defaults, normalize, normalizeQuantity, generateMvp, soilTextures, drainageOptions, type MixItem, type Plant, type Settings, type SpacingChoice } from './planner.ts';
@@ -13,6 +14,7 @@ export interface SavedPlan {
   quantityMode:'average'|'species';
   appliedChoice:SpacingChoice;
   manualLayout:ManualLayout|null;
+  measuredLayout?:MeasuredPlant[];
 }
 const object=(value:unknown):Record<string,unknown>|null=>value!==null&&typeof value==='object'&&!Array.isArray(value)?value as Record<string,unknown>:null;
 const finite=(value:unknown,fallback:number)=>typeof value==='number'&&Number.isFinite(value)?value:typeof value==='string'&&value.trim()&&Number.isFinite(Number(value))?Number(value):fallback;
@@ -62,5 +64,6 @@ export function decodeSavedPlan(raw:string,plants:Plant[]):SavedPlan|null {
   const candidate=object(stored.manualLayout);
   const manualLayout=candidate&&typeof candidate.basis==='string'&&candidate.basis.length<=100000&&Array.isArray(candidate.tiles)&&candidate.tiles.length<=192&&candidate.tiles.every(id=>id===null||(typeof id==='string'&&known.has(id)))?{basis:candidate.basis,tiles:candidate.tiles as (string|null)[]}:null;
   const heightBands=stored.heightBands===true;
-  return {settings,mix,seed:typeof stored.seed==='number'&&Number.isSafeInteger(stored.seed)?stored.seed:17,accessible:stored.accessible===true,grouped:!heightBands&&stored.grouped===true,heightBands,quantityMode:stored.quantityMode==='species'?'species':'average',appliedChoice:oneOf(stored.appliedChoice,['close','midpoint','wide'] as const,'midpoint'),manualLayout};
+  const measured=stored.measuredLayout===undefined?null:validateMeasuredLayout(stored.measuredLayout,settings,plants);if(measured&&!measured.ok)return null;
+  return {...(measured?.ok?{measuredLayout:measured.placements}:{}),settings,mix,seed:typeof stored.seed==='number'&&Number.isSafeInteger(stored.seed)?stored.seed:17,accessible:stored.accessible===true,grouped:!heightBands&&stored.grouped===true,heightBands,quantityMode:stored.quantityMode==='species'?'species':'average',appliedChoice:oneOf(stored.appliedChoice,['close','midpoint','wide'] as const,'midpoint'),manualLayout};
 }
