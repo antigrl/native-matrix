@@ -1,3 +1,4 @@
+import {isHerbaceousGroup} from './planner.ts';
 import {validateMeasuredLayout,type MeasuredPlant} from './measuredLayout.ts';
 import { validateObstacles } from './obstacles.ts';
 import { decodeBedShape } from './bedGeometry.ts';
@@ -47,7 +48,7 @@ export function decodeSavedPlan(raw:string,plants:Plant[]):SavedPlan|null {
     structureRatio:finite(s.structureRatio,defaults.structureRatio),
   });
   if(s.obstacles!==undefined){const result=validateObstacles(s.obstacles,settings.width,settings.length,settings.bedShape);if(!result.ok)return null;settings.obstacles=result.obstacles;}
-  const known=new Set(plants.filter(p=>p.group!=='Woody / vine').map(p=>p.id));
+  const known=new Set(plants.filter(p=>isHerbaceousGroup(p.group)).map(p=>p.id));
   const mix:MixItem[]=Array.isArray(stored.mix)?[]:generateMvp(plants,settings);
   if(Array.isArray(stored.mix)){
     const quantities=new Map<string,number>();

@@ -1,11 +1,12 @@
+import {isHerbaceousGroup} from '../src/lib/planner.ts';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { allocate, capacity, defaults, generate, makeGrid, ratios, suitable, matchesRank, matchesSite, soilMatches, soilTextures, exportPlan, readSimpleSave, type Plant } from '../src/lib/simplePlanner.ts';
+import { allocate, distribute, capacity, defaults, generate, makeGrid, ratios, suitable, matchesRank, matchesSite, soilMatches, soilTextures, exportPlan, readSimpleSave, type Plant } from '../src/lib/simplePlanner.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('173 unique plants, valid sources and ratings',()=>{assert.equal(plants.length,173);assert.equal(new Set(plants.map(p=>p.id)).size,173);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
-test('sun and shade mixes match conditions, allocation and rank',()=>{for(const light of ['s','p','h'] as const){const s={...defaults,light};const mix=generate(plants,s);assert.equal(mix.reduce((a,b)=>a+b.qty,0),capacity(s));assert.ok(mix.every(x=>suitable(plants.find(p=>p.id===x.id)!,s)));assert.ok(mix.every(x=>plants.find(p=>p.id===x.id)?.group!=='Woody / vine'))}});
+test('sun and shade mixes match conditions, allocation and rank',()=>{for(const light of ['s','p','h'] as const){const s={...defaults,light};const mix=generate(plants,s);assert.equal(mix.reduce((a,b)=>a+b.qty,0),capacity(s));assert.ok(mix.every(x=>suitable(plants.find(p=>p.id===x.id)!,s)));assert.ok(mix.every(x=>isHerbaceousGroup(plants.find(p=>p.id===x.id)?.group)))}});
 test('grid counts preserve small exact allocation; scale and blank spots',()=>{const mix=[{id:'a',qty:3},{id:'b',qty:2}];const grid=makeGrid(mix,7,17);assert.equal(grid.length,7);assert.equal(grid.filter(x=>x==='a').length,3);assert.equal(grid.filter(x=>x===null).length,2);assert.equal(makeGrid(mix,1000,17).length,192);assert.deepEqual(makeGrid(mix,7,17),grid)});
 test('CSV includes source data and safely quotes formula-like names',()=>{const mix=generate(plants,defaults);const csv=exportPlan(plants,mix,{...defaults,name:'=1+1'});assert.ok(csv.includes("'=1+1"));assert.ok(csv.includes('Published rating'));assert.ok(csv.includes('https://'))});
 
@@ -30,7 +31,7 @@ test('December regional additions are exact listed native species with documente
  const milkweed=plants.find(p=>p.scientific==='Asclepias syriaca')!;
  assert.equal(milkweed.spreading.rank,4);
  assert.ok(milkweed.research.wildlifeProfile?.hosts.includes('Monarch butterfly'));
- for(const n of ['Rhus glabra','Sambucus canadensis'])assert.equal(plants.find(p=>p.scientific===n)?.group,'Woody / vine');
+ for(const n of ['Rhus glabra','Sambucus canadensis'])assert.equal(plants.find(p=>p.scientific===n)?.group,'Shrub');
 });
 
 test('Woodland and creek regional batch is unique and fully credited',()=>{
@@ -49,7 +50,7 @@ test('Woodland and creek regional batch is unique and fully credited',()=>{
  for(const n of ['Claytonia virginica','Cardamine concatenata']){
    const p=plants.find(p=>p.scientific===n)!; assert.equal(p.group,'Seasonal');assert.ok(p.research.functionalRoles.includes('Spring ephemeral'));assert.ok(p.research.seasonalProfile?.dormancy);
  }
- assert.equal(plants.find(p=>p.scientific==='Betula nigra')?.group,'Woody / vine');
+ assert.equal(plants.find(p=>p.scientific==='Betula nigra')?.group,'Tree');
 });
 
 test('December woodland and pollinator additions retain verified evidence, photo credits and safety notes',()=>{
@@ -68,7 +69,7 @@ test('December woodland and pollinator additions retain verified evidence, photo
  assert.equal(milkweed.spreading.rank,4);
  assert.ok(milkweed.research.wildlifeProfile?.hosts.includes('Monarch butterfly'));
  assert.ok(plants.find(p=>p.scientific==='Actaea pachypoda')?.soilProfile.notes.includes('poisonous'));
- assert.equal(plants.find(p=>p.scientific==='Aesculus glabra')?.group,'Woody / vine');
+ assert.equal(plants.find(p=>p.scientific==='Aesculus glabra')?.group,'Tree');
 });
 
 test('Prairie and woodland additions verify species, scope, credits and seasonal traits',()=>{
@@ -85,7 +86,7 @@ test('Prairie and woodland additions verify species, scope, credits and seasonal
  const bulb=plants.find(p=>p.scientific==='Camassia scilloides')!;
  assert.ok(bulb.research.functionalRoles.includes('Spring ephemeral'));assert.ok(bulb.research.seasonalProfile?.dormancy);
  assert.equal(plants.find(p=>p.scientific==='Coreopsis tripteris')?.spreading.rank,4);
- assert.equal(plants.find(p=>p.scientific==='Cornus florida')?.group,'Woody / vine');
+ assert.equal(plants.find(p=>p.scientific==='Cornus florida')?.group,'Tree');
 });
 
 test('Babler County batch has distinct taxa and verified licensed photos without claiming EPA 72 listing',()=>{
@@ -115,4 +116,19 @@ test('Native pollinator and spring woodland batch has county and EPA evidence pl
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
  const pea=plants.find(x=>x.id==='chamaecrista-fasciculata')!;
  assert.ok(pea.research.functionalRoles.includes('Annual'));
+});
+
+test('Tree, shrub and vine groups are separate from the herbaceous mix',()=>{
+ const types=['Tree','Shrub','Vine'] as const;
+ assert.deepEqual(types.map(g=>plants.filter(p=>p.group===g).length),[13,12,3]);
+ assert.equal(plants.filter(p=>!isHerbaceousGroup(p.group)).length,28);
+ assert.equal(plants.find(p=>p.id==='quercus-bicolor')?.group,'Tree');
+ assert.equal(plants.find(p=>p.id==='cephalanthus-occidentalis')?.group,'Shrub');
+ assert.equal(plants.find(p=>p.id==='passiflora-lutea')?.group,'Vine');
+ const excluded=plants.filter(p=>!isHerbaceousGroup(p.group));
+ assert.deepEqual(distribute(plants,excluded.map(p=>p.id),defaults),[]);
+ for(const p of excluded)assert.ok(p.research.functionalRoles.includes(p.group));
+ const valid=plants.find(p=>isHerbaceousGroup(p.group))!;
+ const saved=readSimpleSave(JSON.stringify({settings:defaults,mix:[{id:valid.id,qty:2},...excluded.map(p=>({id:p.id,qty:1}))]}),plants);
+ assert.deepEqual(saved?.mix,[{id:valid.id,qty:2}]);
 });

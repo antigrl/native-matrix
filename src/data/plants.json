@@ -3,7 +3,7 @@
     "id": "callicarpa-americana",
     "name": "American Beautyberry",
     "scientific": "Callicarpa americana",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Woody structure",
     "bloom": "Jun–Jul",
     "months": [
@@ -65,7 +65,8 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -153,7 +154,7 @@
     "id": "staphylea-trifolia",
     "name": "American Bladdernut",
     "scientific": "Staphylea trifolia",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Woody structure",
     "bloom": "Apr–May",
     "months": [
@@ -208,7 +209,8 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -290,7 +292,7 @@
     "id": "sambucus-canadensis",
     "name": "American elderberry",
     "scientific": "Sambucus canadensis",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Moist-site wildlife shrub",
     "bloom": "Jun–Jul",
     "months": [
@@ -368,7 +370,7 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Woody / vine",
+        "Shrub",
         "Moist-site wildlife shrub"
       ],
       "dimensionsFt": {
@@ -452,7 +454,7 @@
     "id": "corylus-americana",
     "name": "American hazelnut",
     "scientific": "Corylus americana",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Woody structure",
     "bloom": "Mar–Apr",
     "months": [
@@ -511,7 +513,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -597,7 +600,7 @@
     "id": "carpinus-caroliniana",
     "name": "American Hornbeam (Musclewood)",
     "scientific": "Carpinus caroliniana",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Apr–May (catkins)",
     "months": [
@@ -654,7 +657,8 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -875,7 +879,7 @@
     "id": "platanus-occidentalis",
     "name": "American sycamore",
     "scientific": "Platanus occidentalis",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Spring",
     "months": [],
@@ -928,7 +932,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -1650,7 +1655,7 @@
     "id": "nyssa-sylvatica",
     "name": "Black gum",
     "scientific": "Nyssa sylvatica",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "May–Jun",
     "months": [
@@ -1708,7 +1713,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -2985,7 +2991,7 @@
     "id": "quercus-macrocarpa",
     "name": "Bur oak",
     "scientific": "Quercus macrocarpa",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Spring",
     "months": [],
@@ -3036,7 +3042,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -3270,7 +3277,7 @@
     "id": "cephalanthus-occidentalis",
     "name": "Buttonbush",
     "scientific": "Cephalanthus occidentalis",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Structural",
     "bloom": "Jun–Aug",
     "months": [
@@ -3328,7 +3335,8 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -4806,7 +4814,7 @@
     "id": "physocarpus-opulifolius",
     "name": "Common ninebark",
     "scientific": "Physocarpus opulifolius",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Woody structure",
     "bloom": "May–Jun",
     "months": [
@@ -4864,7 +4872,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -6200,7 +6209,7 @@
     "id": "amelanchier-arborea",
     "name": "Downy serviceberry",
     "scientific": "Amelanchier arborea",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Spring",
     "months": [],
@@ -6253,7 +6262,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -7083,7 +7093,7 @@
     "id": "cercis-canadensis",
     "name": "Eastern redbud",
     "scientific": "Cercis canadensis",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Mar–May",
     "months": [
@@ -7141,7 +7151,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -7526,7 +7537,7 @@
     "id": "cornus-florida",
     "name": "Flowering dogwood",
     "scientific": "Cornus florida",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Small woodland tree with spring flowers",
     "bloom": "Apr–May",
     "months": [
@@ -7604,7 +7615,7 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Woody / vine",
+        "Tree",
         "Small woodland tree with spring flowers"
       ],
       "dimensionsFt": {
@@ -8728,7 +8739,7 @@
     "id": "cornus-racemosa",
     "name": "Gray Dogwood",
     "scientific": "Cornus racemosa",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Woody structure",
     "bloom": "May–Jun",
     "months": [
@@ -8788,7 +8799,8 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -11878,7 +11890,7 @@
     "id": "ceanothus-americanus",
     "name": "New Jersey tea",
     "scientific": "Ceanothus americanus",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Woody structure",
     "bloom": "Jun–Aug",
     "months": [
@@ -11935,7 +11947,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -12645,7 +12658,7 @@
     "id": "aesculus-glabra",
     "name": "Ohio buckeye",
     "scientific": "Aesculus glabra",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Small to medium woodland tree",
     "bloom": "Apr–May",
     "months": [
@@ -12726,7 +12739,7 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Woody / vine",
+        "Tree",
         "Small to medium woodland tree"
       ],
       "dimensionsFt": {
@@ -13408,7 +13421,7 @@
     "id": "asimina-triloba",
     "name": "Pawpaw",
     "scientific": "Asimina triloba",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Apr–May",
     "months": [
@@ -13462,7 +13475,8 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -15931,7 +15945,7 @@
     "id": "betula-nigra",
     "name": "River birch",
     "scientific": "Betula nigra",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Riparian canopy tree",
     "bloom": "Apr–May",
     "months": [
@@ -16013,7 +16027,7 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Woody / vine",
+        "Tree",
         "Riparian canopy tree"
       ],
       "dimensionsFt": {
@@ -16565,7 +16579,7 @@
     "id": "salix-interior",
     "name": "Sandbar Willow",
     "scientific": "Salix interior",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Woody structure",
     "bloom": "Apr–May (catkins)",
     "months": [
@@ -16618,7 +16632,8 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -16857,7 +16872,7 @@
     "id": "quercus-imbricaria",
     "name": "Shingle oak",
     "scientific": "Quercus imbricaria",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Spring",
     "months": [],
@@ -16911,7 +16926,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -17724,7 +17740,7 @@
     "id": "acer-saccharinum",
     "name": "Silver maple",
     "scientific": "Acer saccharinum",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Early spring",
     "months": [],
@@ -17783,7 +17799,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -18020,7 +18037,7 @@
     "id": "rhus-glabra",
     "name": "Smooth sumac",
     "scientific": "Rhus glabra",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Colonizing shrub for sunny restoration edges",
     "bloom": "May–Jul",
     "months": [
@@ -18103,7 +18120,7 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Woody / vine",
+        "Shrub",
         "Colonizing shrub for sunny restoration edges"
       ],
       "dimensionsFt": {
@@ -18345,7 +18362,7 @@
     "id": "lindera-benzoin",
     "name": "Spicebush",
     "scientific": "Lindera benzoin",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Woody structure",
     "bloom": "Mar",
     "months": [
@@ -18395,7 +18412,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Shrub"
       ],
       "dimensionsFt": {
         "height": [
@@ -19104,7 +19122,7 @@
     "id": "quercus-bicolor",
     "name": "Swamp white oak",
     "scientific": "Quercus bicolor",
-    "group": "Woody / vine",
+    "group": "Tree",
     "role": "Woody structure",
     "bloom": "Spring",
     "months": [],
@@ -19158,7 +19176,8 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Tree"
       ],
       "dimensionsFt": {
         "height": [
@@ -19884,7 +19903,7 @@
     "id": "clematis-virginiana",
     "name": "Virgin's bower",
     "scientific": "Clematis virginiana",
-    "group": "Woody / vine",
+    "group": "Vine",
     "role": "Climbing structure",
     "bloom": "Jul–Sep",
     "months": [
@@ -19936,7 +19955,8 @@
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
         "Structural",
-        "Climber"
+        "Climber",
+        "Vine"
       ],
       "dimensionsFt": {
         "height": [
@@ -20163,7 +20183,7 @@
     "id": "parthenocissus-quinquefolia",
     "name": "Virginia creeper",
     "scientific": "Parthenocissus quinquefolia",
-    "group": "Woody / vine",
+    "group": "Vine",
     "role": "Climbing structure",
     "bloom": "May–Aug",
     "months": [
@@ -20227,7 +20247,8 @@
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
         "Structural",
-        "Climber"
+        "Climber",
+        "Vine"
       ],
       "dimensionsFt": {
         "height": [
@@ -23930,7 +23951,7 @@
     "id": "passiflora-lutea",
     "name": "Yellow Passionflower",
     "scientific": "Passiflora lutea",
-    "group": "Woody / vine",
+    "group": "Vine",
     "role": "Climbing layer",
     "bloom": "May–Jul",
     "months": [
@@ -23984,7 +24005,8 @@
       ],
       "reviewStatus": "legacy",
       "functionalRoles": [
-        "Structural"
+        "Structural",
+        "Vine"
       ],
       "dimensionsFt": {
         "height": [
@@ -24692,7 +24714,7 @@
     "id": "hypericum-prolificum",
     "name": "Shrubby St. John's wort",
     "scientific": "Hypericum prolificum",
-    "group": "Woody / vine",
+    "group": "Shrub",
     "role": "Low flowering shrub for woodland edges",
     "bloom": "Jun–Sep",
     "months": [
@@ -24774,7 +24796,7 @@
       ],
       "reviewStatus": "profile-sourced",
       "functionalRoles": [
-        "Woody / vine",
+        "Shrub",
         "Low flowering shrub for woodland edges"
       ],
       "dimensionsFt": {

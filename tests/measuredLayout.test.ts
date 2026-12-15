@@ -1,3 +1,4 @@
+import {isHerbaceousGroup} from '../src/lib/planner.ts';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -6,7 +7,7 @@ import {validateMeasuredLayout,placementCounts,spacingBetween,measuredSpacingSum
 import {decodeSavedPlan,type SavedPlan} from '../src/lib/savedPlan.ts';
 import {singleGarden,duplicateGarden,activeGarden,decodeProjects,decodeGardenBackup,mergeGardenBackup,recoverUnreadableWorkspace,PROJECTS_KEY,LEGACY_KEY} from '../src/lib/gardenProjects.ts';
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
-const plant=plants.find(p=>p.group!=='Woody / vine'&&p.research.spacingFt?.length===2)!;
+const plant=plants.find(p=>isHerbaceousGroup(p.group)&&p.research.spacingFt?.length===2)!;
 const id=plant.id;
 const p=(x:number,y:number,n=1):MeasuredPlant=>({id:'p'+n,plantId:id,x,y});
 const mix=[{id,qty:300}];

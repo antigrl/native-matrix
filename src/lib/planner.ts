@@ -3,7 +3,9 @@ import { bedArea, polygonBounds, shapeLabel, type BedShape } from './bedGeometry
 export type Light = 's' | 'p' | 'h';
 export type Soil = 'd' | 'm' | 'w';
 export type Group = 'Matrix' | 'Structure' | 'Seasonal';
-export type PlantGroup = Group | 'Woody / vine';
+export const woodyGroups = ['Tree','Shrub','Vine'] as const;
+export type PlantGroup = Group | typeof woodyGroups[number];
+export function isHerbaceousGroup(group:PlantGroup|undefined):group is Group {return group==='Matrix'||group==='Structure'||group==='Seasonal'}
 export type SoilTexture = 'Clay' | 'Loam / silt' | 'Sand' | 'Rocky / gravelly' | 'Organic-rich';
 export const soilTextures: SoilTexture[] = ['Clay','Loam / silt','Sand','Rocky / gravelly','Organic-rich'];
 export interface SoilProfile {texture: SoilTexture[]; preferred: SoilTexture[]; drainage: string[]; ph: string[]; fertility: string; notes: string; sources: string[]}
@@ -83,7 +85,7 @@ export function previewGeometry(tileCount:number,width:number,length:number) {
 export function actualRoleMix(plants:Plant[],mix:MixItem[]) {
  const roles=new Map(plants.map(p=>[p.id,p.group]));
  const counts:Record<Group,number>={Matrix:0,Structure:0,Seasonal:0};
- for(const x of mix){const role=roles.get(x.id);if(role&&role!=='Woody / vine')counts[role]+=normalizeQuantity(x.qty)}
+ for(const x of mix){const role=roles.get(x.id);if(isHerbaceousGroup(role))counts[role]+=normalizeQuantity(x.qty)}
  const total=groups.reduce((sum,group)=>sum+counts[group],0);
  return {total,counts,percentages:groups.map(group=>({group,count:counts[group],percent:total?counts[group]/total*100:0}))};
 }
@@ -97,7 +99,7 @@ export function suitable(p:Plant,s:Settings):boolean {return matchesSite(p,s)&&m
 /** Hamilton apportionment preserves the exact requested integer total. */
 export function allocate(total:number,weights:number[]):number[] {if(!weights.length)return [];total=Math.max(0,Math.floor(total));const w=weights.map(x=>Math.max(0,x));const sum=w.reduce((a,b)=>a+b,0);if(!sum)return w.map(()=>0);const raw=w.map(x=>total*x/sum),out=raw.map(Math.floor);const remainder=total-out.reduce((a,b)=>a+b,0);const order=raw.map((x,i)=>({i,fraction:x-out[i]})).sort((a,b)=>b.fraction-a.fraction||a.i-b.i);for(let k=0;k<remainder;k++)out[order[k].i]++;return out}
 export function selectPlants(plants:Plant[],s:Settings,mode:'research'|'mvp'='research'):string[] {const result:string[]=[];const r=ratios(s);for(const group of groups){if(!r[group])continue;const pool=plants.filter(p=>p.group===group&&(s.includeUnverifiedRegion||regionListed(p))&&(mode==='mvp'?matchesSite(p,s)&&matchesGrouping(p,s):suitable(p,s))&&p.scientific!=='Pedicularis canadensis'&&!p.research.functionalRoles.includes('Spring ephemeral')&&(!p.research.functionalRoles.includes('Persistent moisture specialist')||['Moist','Frequent Standing Water'].includes(normalize(s).drainage))).sort((a,b)=>(mode==='mvp'?0:(a.spreading.rank??2.5)-(b.spreading.rank??2.5))||a.name.localeCompare(b.name));const n=group==='Seasonal'?4:2;const chosen:Plant[]=[];if(group==='Seasonal')for(const window of [[3,4,5],[6,7],[8,9,10,11]]){const p=pool.find(p=>!chosen.includes(p)&&p.months.some(m=>window.includes(m)));if(p)chosen.push(p)}for(const p of pool)if(chosen.length<n&&!chosen.includes(p))chosen.push(p);result.push(...chosen.slice(0,n).map(p=>p.id))}return result}
-export function distribute(plants:Plant[],ids:string[],s:Settings):MixItem[] {const idSet=new Set(ids);const eligible=plants.filter(p=>idSet.has(p.id)&&p.group!=='Woody / vine');const active=groups.filter(g=>eligible.some(p=>p.group===g));const r=ratios(s);const counts=allocate(capacity(s),active.map(g=>r[g]||1));return active.flatMap((g,i)=>{const items=eligible.filter(p=>p.group===g),amounts=allocate(counts[i],items.map(()=>1));return items.map((p,j)=>({id:p.id,qty:amounts[j]}))})}
+export function distribute(plants:Plant[],ids:string[],s:Settings):MixItem[] {const idSet=new Set(ids);const eligible=plants.filter(p=>idSet.has(p.id)&&isHerbaceousGroup(p.group));const active=groups.filter(g=>eligible.some(p=>p.group===g));const r=ratios(s);const counts=allocate(capacity(s),active.map(g=>r[g]||1));return active.flatMap((g,i)=>{const items=eligible.filter(p=>p.group===g),amounts=allocate(counts[i],items.map(()=>1));return items.map((p,j)=>({id:p.id,qty:amounts[j]}))})}
 export function generate(plants:Plant[],s:Settings):MixItem[] {return distribute(plants,selectPlants(plants,s),s)}
 /** Primary MVP selection deliberately ignores deferred research ratings. */
 export function generateMvp(plants:Plant[],s:Settings):MixItem[] {return distribute(plants,selectPlants(plants,s,'mvp'),s)}
@@ -107,7 +109,7 @@ export function formatFeet(range:number[]|undefined):string {return range?.lengt
 export function spacingEstimate(plants:Plant[],mix:MixItem[]) {
  const map=new Map(plants.map(p=>[p.id,p]));let minSqFt=0,maxSqFt=0,knownCount=0,unknownCount=0;
  for(const x of mix){
-  const p=map.get(x.id);if(p?.group==='Woody / vine'||!Number.isFinite(x.qty)||x.qty<=0)continue;
+  const p=map.get(x.id);if((p&&!isHerbaceousGroup(p.group))||!Number.isFinite(x.qty)||x.qty<=0)continue;
   const d=p?.research.spacingFt;
   if(!d||d.length!==2||!d.every(n=>Number.isFinite(n)&&n>0)||d[0]>d[1]){unknownCount+=x.qty;continue}
   knownCount+=x.qty;minSqFt+=x.qty*d[0]**2;maxSqFt+=x.qty*d[1]**2;
@@ -123,7 +125,7 @@ export const spacingChoices:Record<SpacingChoice,string>={close:'closer spacing 
 export function suggestFit(plants:Plant[],mix:MixItem[],s:Settings,choice:SpacingChoice='midpoint') {
  const map=new Map(plants.map(p=>[p.id,p])),c=normalize(s),budget=plantableGardenArea(c);
  const rows=mix.map(x=>{const p=map.get(x.id),d=p?.research.spacingFt;
-  const valid=!!p&&p.group!=='Woody / vine'&&!!d&&d.length===2&&d.every(n=>Number.isFinite(n)&&n>0)&&d[0]<=d[1];
+  const valid=!!p&&isHerbaceousGroup(p.group)&&!!d&&d.length===2&&d.every(n=>Number.isFinite(n)&&n>0)&&d[0]<=d[1];
   return {...x,cost:valid?(choice==='close'?d![0]:choice==='wide'?d![1]:(d![0]+d![1])/2)**2:0};
  });
  if(rows.some(x=>x.qty>0&&(!x.cost||!Number.isInteger(x.qty))))return null;

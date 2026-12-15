@@ -1,3 +1,4 @@
+import {isHerbaceousGroup} from './planner.ts';
 import {pointInBed,pointInObstacle} from './obstacles.ts';
 import type {Plant,Settings,MixItem} from './planner.ts';
 export interface MeasuredPlant {id:string;plantId:string;x:number;y:number}
@@ -14,7 +15,7 @@ export function problem(p:Point,s:Settings,others:Point[]):string|null {
 }
 export function validateMeasuredLayout(raw:unknown,s:Settings,plants:Plant[]):Result {
  if(!Array.isArray(raw)||raw.length>MAX_MEASURED_PLANTS)return fail('Use at most 300 measured plants.');
- const known=new Set(plants.filter(p=>p.group!=='Woody / vine').map(p=>p.id)),ids=new Set<string>(),out:MeasuredPlant[]=[];
+ const known=new Set(plants.filter(p=>isHerbaceousGroup(p.group)).map(p=>p.id)),ids=new Set<string>(),out:MeasuredPlant[]=[];
  for(const p of raw){
   if(!p||typeof p.id!=='string'||!p.id||p.id.length>80||ids.has(p.id)||!known.has(p.plantId)||typeof p.x!=='number'||typeof p.y!=='number')return fail('Invalid measured plant.');
   const error=problem(p,s,out);if(error)return fail(error);

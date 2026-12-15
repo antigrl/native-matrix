@@ -1,3 +1,4 @@
+import {isHerbaceousGroup} from '../src/lib/planner.ts';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -5,7 +6,7 @@ import { generateMvp, exportMvpPlan, formatFeet, spacingEstimate, suggestFit, al
 const plants=JSON.parse(fs.readFileSync(new URL('../src/data/plants.json',import.meta.url),'utf8')) as Plant[];
 test('Unique plants, valid sources and ratings',()=>{assert.ok(plants.length>=54);assert.equal(new Set(plants.map(p=>p.id)).size,plants.length);assert.ok(plants.every(p=>p.rank===null||[1,2,3,4].includes(p.rank)));assert.ok(plants.every(p=>p.sources.every(s=>s.startsWith('https://'))))});
 test('capacity, ratios and exact allocation',()=>{assert.equal(capacity(defaults),96);assert.equal(capacity({...defaults,spacing:24}),24);assert.deepEqual(allocate(96,[60,15,25]),[58,14,24]);assert.deepEqual(ratios({...defaults,matrixRatio:90,structureRatio:30}),{Matrix:90,Structure:10,Seasonal:0})});
-test('sun and shade mixes match conditions, allocation and spread',()=>{for(const light of ['s','p','h'] as const){const s={...defaults,light};const mix=generate(plants,s);assert.equal(mix.reduce((a,b)=>a+b.qty,0),capacity(s));assert.ok(mix.every(x=>suitable(plants.find(p=>p.id===x.id)!,s)));assert.ok(mix.every(x=>plants.find(p=>p.id===x.id)?.group!=='Woody / vine'))}});
+test('sun and shade mixes match conditions, allocation and spread',()=>{for(const light of ['s','p','h'] as const){const s={...defaults,light};const mix=generate(plants,s);assert.equal(mix.reduce((a,b)=>a+b.qty,0),capacity(s));assert.ok(mix.every(x=>suitable(plants.find(p=>p.id===x.id)!,s)));assert.ok(mix.every(x=>isHerbaceousGroup(plants.find(p=>p.id===x.id)?.group)))}});
 test('grid counts preserve small exact allocation; scale and blank spots',()=>{const mix=[{id:'a',qty:3},{id:'b',qty:2}];const grid=makeGrid(mix,7,17);assert.equal(grid.length,7);assert.equal(grid.filter(x=>x==='a').length,3);assert.equal(grid.filter(x=>x===null).length,2);assert.equal(makeGrid(mix,1000,17).length,192);assert.deepEqual(makeGrid(mix,7,17),grid)});
 test('CSV includes source data and safely quotes formula-like names',()=>{const mix=generate(plants,defaults);const csv=exportPlan(plants,mix,{...defaults,name:'=1+1'});assert.ok(csv.includes("'=1+1"));assert.ok(csv.includes('Published rating'));assert.ok(csv.includes('https://'))});
 
@@ -305,7 +306,7 @@ for(const example of gardenExamples){
   const mix=generateMvp(plants,settings);
   assert.ok(mix.length>1);
   assert.equal(mix.reduce((n,x)=>n+x.qty,0),capacity(settings));
-  assert.ok(mix.every(x=>{const p=plants.find(p=>p.id===x.id)!;return matchesSite(p,settings)&&regionListed(p)&&p.group!=='Woody / vine'}));
+  assert.ok(mix.every(x=>{const p=plants.find(p=>p.id===x.id)!;return matchesSite(p,settings)&&regionListed(p)&&isHerbaceousGroup(p.group)}));
   for(const choice of ['close','midpoint','wide'] as const){
    const fit=suggestFit(plants,mix,settings,choice);
    assert.ok(fit&&fit.total>0,example.id+' '+choice);
@@ -343,7 +344,7 @@ test('Bounded preview grid keeps the prior column order and accessible minimum e
  assert.ok(previewGeometry(38,3,20).previewMax<140);
 });
 test('Actual role summary counts selected herbaceous plants independently of target ratios',()=>{
- const matrix=plants.find(p=>p.group==='Matrix')!,structure=plants.find(p=>p.group==='Structure')!,seasonal=plants.find(p=>p.group==='Seasonal')!,woody=plants.find(p=>p.group==='Woody / vine')!;
+ const matrix=plants.find(p=>p.group==='Matrix')!,structure=plants.find(p=>p.group==='Structure')!,seasonal=plants.find(p=>p.group==='Seasonal')!,woody=plants.find(p=>!isHerbaceousGroup(p.group))!;
  const s=actualRoleMix(plants,[{id:matrix.id,qty:7},{id:structure.id,qty:2},{id:seasonal.id,qty:1},{id:woody.id,qty:99},{id:'unknown',qty:10}]);
  assert.equal(s.total,10);assert.deepEqual(s.counts,{Matrix:7,Structure:2,Seasonal:1});
  assert.deepEqual(s.percentages.map(x=>x.percent),[70,20,10]);
@@ -359,7 +360,7 @@ test('Invalid saved plan is recognized without accepting corrupted JSON as a new
  for(const input of ['','no json','null','[]','{}','{"seed":3}','{"settings":null,"mix":null}', '{"mix":[null,{"id":"unknown","qty":3}]}'])assert.equal(decodeSavedPlan(input,plants),null);
 });
 test('Saved garden repair retains valid plants and legacy settings; rejects malformed fields and woody grid items',()=>{
- const a=plants.find(p=>p.group==='Matrix')!,b=plants.find(p=>p.group==='Seasonal')!,woody=plants.find(p=>p.group==='Woody / vine')!;
+ const a=plants.find(p=>p.group==='Matrix')!,b=plants.find(p=>p.group==='Seasonal')!,woody=plants.find(p=>!isHerbaceousGroup(p.group))!;
  const saved=decodeSavedPlan(JSON.stringify({settings:{name:42,width:'3',length:-3,light:'bad',soil:'bad',texture:'bad',matrixRatio:'not-a-number',maxRank:3,allowUnknown:false},mix:[null,{}, {id:a.id,qty:'2'}, {id:a.id,qty:4}, {id:b.id,qty:-5}, {id:woody.id,qty:40},{id:'unknown',qty:4}],heightBands:true,grouped:true,manualLayout:{basis:'a',tiles:[{}]}}),plants)!;
  assert.equal(saved.settings.name,defaults.name);assert.equal(saved.settings.width,3);assert.equal(saved.settings.length,1);
  assert.equal(saved.settings.light,defaults.light);assert.equal(saved.settings.soil,defaults.soil);assert.equal(saved.settings.texture,'any');
