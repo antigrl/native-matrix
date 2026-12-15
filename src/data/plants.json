@@ -1158,6 +1158,174 @@
     }
   },
   {
+    "id": "carex-bicknellii",
+    "name": "Bicknell's sedge",
+    "scientific": "Carex bicknellii",
+    "group": "Matrix",
+    "role": "Prairie ground layer in variable moisture",
+    "bloom": "Apr–Jul",
+    "months": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Bunch-forming sedge with short rhizomes",
+    "layer": "Graminoid",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279729",
+      "https://www.wildflower.org/plants/result.php?id_plant=cabi3",
+      "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/CARBIC_02072025.pdf#page=1",
+      "https://nativeplantsunlimitedshop.com/products/prairie-oval-sedge-carex-bicknellii",
+      "https://npsnj.org/wp-content/uploads/2025/04/Grasses-and-Sedges-Planting-Guide-Booklet-8.pdf#page=13"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279729",
+        "https://www.wildflower.org/plants/result.php?id_plant=cabi3",
+        "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/CARBIC_02072025.pdf#page=1",
+        "https://nativeplantsunlimitedshop.com/products/prairie-oval-sedge-carex-bicknellii",
+        "https://npsnj.org/wp-content/uploads/2025/04/Grasses-and-Sedges-Planting-Guide-Booklet-8.pdf#page=13"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Bunch-forming sedge with short rhizomes",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279729",
+        "https://www.wildflower.org/plants/result.php?id_plant=cabi3",
+        "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/CARBIC_02072025.pdf#page=1",
+        "https://nativeplantsunlimitedshop.com/products/prairie-oval-sedge-carex-bicknellii",
+        "https://npsnj.org/wp-content/uploads/2025/04/Grasses-and-Sedges-Planting-Guide-Booklet-8.pdf#page=13"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Tolerates drier prairie soil than many sedges, also grows in moist or wet meadows; seedheads short-lived.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279729",
+        "https://nativeplantsunlimitedshop.com/products/prairie-oval-sedge-carex-bicknellii"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Prairie ground layer in variable moisture"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          3
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279729"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Carex_bicknellii_-_Botanischer_Garten_M%C3%BCnchen-Nymphenburg_-_DSC07847.JPG/500px-Carex_bicknellii_-_Botanischer_Garten_M%C3%BCnchen-Nymphenburg_-_DSC07847.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Carex_bicknellii_-_Botanischer_Garten_M%C3%BCnchen-Nymphenburg_-_DSC07847.JPG",
+          "author": "Daderot",
+          "license": "Public domain (author dedication)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user",
+          "alt": "Prairie sedge at Munich Botanical Garden"
+        }
+      ],
+      "notes": [
+        "Tolerates drier prairie soil than many sedges, also grows in moist or wet meadows; seedheads short-lived.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and short black rhizomes.",
+        "designNote": "Repeat in bunches in prairie and meadow; foliage may die back during hot dry spells.",
+        "sources": [
+          "https://www.wildflower.org/plants/result.php?id_plant=cabi3",
+          "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/CARBIC_02072025.pdf#page=1"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Seeds provide food for birds and insects"
+        ],
+        "sources": [
+          "https://npsnj.org/wp-content/uploads/2025/04/Grasses-and-Sedges-Planting-Guide-Booklet-8.pdf#page=13"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "May die back in hot dry summers",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279729"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279729",
+        "https://www.wildflower.org/plants/result.php?id_plant=cabi3",
+        "https://tallgrassprairiecenter.org/sites/default/files/inline-uploads/Plant%20Materials/PDF%20Species%20Guides/CARBIC_02072025.pdf#page=1",
+        "https://nativeplantsunlimitedshop.com/products/prairie-oval-sedge-carex-bicknellii",
+        "https://npsnj.org/wp-content/uploads/2025/04/Grasses-and-Sedges-Planting-Guide-Booklet-8.pdf#page=13"
+      ],
+      "localOccurrence": {
+        "status": "state-only",
+        "location": "Missouri",
+        "note": "Missouri native status documented by Missouri Botanical Garden; exact St. Louis County or nearby county occurrence not independently verified in this batch.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279729"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "andropogon-gerardii",
     "name": "Big bluestem",
     "scientific": "Andropogon gerardii",
@@ -5232,6 +5400,168 @@
     }
   },
   {
+    "id": "baptisia-bracteata",
+    "name": "Cream wild indigo",
+    "scientific": "Baptisia bracteata",
+    "group": "Structure",
+    "role": "Low spring-flowering prairie anchor",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Long-lived bushy clumps, slowly establishing",
+    "layer": "Medium herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280585",
+      "https://extension.okstate.edu/programs/plant-id/plant-profiles/plains-wild-indigo",
+      "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=934&PlantTypeID=14",
+      "https://mdc.mo.gov/discover-nature/field-guide/long-bracted-wild-indigo"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280585",
+        "https://extension.okstate.edu/programs/plant-id/plant-profiles/plains-wild-indigo",
+        "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=934&PlantTypeID=14",
+        "https://mdc.mo.gov/discover-nature/field-guide/long-bracted-wild-indigo"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate based on documented habit: Long-lived bushy clumps, slowly establishing",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280585",
+        "https://extension.okstate.edu/programs/plant-id/plant-profiles/plains-wild-indigo",
+        "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=934&PlantTypeID=14",
+        "https://mdc.mo.gov/discover-nature/field-guide/long-bracted-wild-indigo"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [],
+      "fertility": "Average; poor soils tolerated",
+      "notes": "Missouri MDC records April–June bloom; MBG reports May–June. Local checklist identifies var. leucophaea; species-level profile.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280585",
+        "https://extension.okstate.edu/programs/plant-id/plant-profiles/plains-wild-indigo"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Low spring-flowering prairie anchor"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          2.5
+        ],
+        "spread": [
+          2,
+          2.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280585"
+      },
+      "spacingFt": [
+        2,
+        2.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Baptisia_bracteata_var._leucophaea.jpg/330px-Baptisia_bracteata_var._leucophaea.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Baptisia_bracteata_var._leucophaea.jpg",
+          "author": "Eric Hunt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Cream wild indigo, variety leucophaea, in Arkansas"
+        }
+      ],
+      "notes": [
+        "Missouri MDC records April–June bloom; MBG reports May–June. Local checklist identifies var. leucophaea; species-level profile.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Deep taproot, difficult to transplant.",
+        "designNote": "Allow clumps to mature undisturbed; sensitive to black walnut juglone.",
+        "sources": [
+          "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=934&PlantTypeID=14"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280585"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": "Dark dry seed pods give seasonal interest",
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280585",
+          "https://mdc.mo.gov/discover-nature/field-guide/long-bracted-wild-indigo"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280585",
+        "https://extension.okstate.edu/programs/plant-id/plant-profiles/plains-wild-indigo",
+        "https://web.extension.illinois.edu/hortanswers/plantdetail.cfm?PlantID=934&PlantTypeID=14",
+        "https://mdc.mo.gov/discover-nature/field-guide/long-bracted-wild-indigo"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Shaw Nature Reserve lists Baptisia bracteata var. leucophaea (B. leucophaea), supporting species-level occurrence. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "veronicastrum-virginicum",
     "name": "Culver's root",
     "scientific": "Veronicastrum virginicum",
@@ -6152,6 +6482,173 @@
     }
   },
   {
+    "id": "blephilia-ciliata",
+    "name": "Downy wood mint",
+    "scientific": "Blephilia ciliata",
+    "group": "Matrix",
+    "role": "Low pollinator layer for open woods",
+    "bloom": "May–Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Clump-forming short-lived perennial with rhizomes and basal growth",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281528",
+      "https://plants.ces.ncsu.edu/plants/blephilia-ciliata/",
+      "https://missouriplants.com/Blephilia_ciliata_page.html"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281528",
+        "https://plants.ces.ncsu.edu/plants/blephilia-ciliata/",
+        "https://missouriplants.com/Blephilia_ciliata_page.html"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Clump-forming short-lived perennial with rhizomes and basal growth",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281528",
+        "https://plants.ces.ncsu.edu/plants/blephilia-ciliata/",
+        "https://missouriplants.com/Blephilia_ciliata_page.html"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Loam / silt"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Average",
+      "notes": "Basal shoots may remain green in winter. Foliage can become tattered by late summer; mildew possible.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281528",
+        "https://plants.ces.ncsu.edu/plants/blephilia-ciliata/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Low pollinator layer for open woods"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2.5
+        ],
+        "spread": [
+          0.75,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281528"
+      },
+      "spacingFt": [
+        0.75,
+        1.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Blephilia_ciliata.jpg/500px-Blephilia_ciliata.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Blephilia_ciliata.jpg",
+          "author": "Eric in SF",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Downy wood mint flowers"
+        }
+      ],
+      "notes": [
+        "Basal shoots may remain green in winter. Foliage can become tattered by late summer; mildew possible.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Fibrous",
+          "Rhizomatous"
+        ],
+        "description": "Fibrous roots and underground rhizomes.",
+        "designNote": "Use in repeated drifts in well-drained open woodland; avoid waterlogging.",
+        "sources": [
+          "https://missouriplants.com/Blephilia_ciliata_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers provide forage for bees, butterflies, skippers and flower flies"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/blephilia-ciliata/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Small basal leaves and shoots stay green through winter",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281528",
+          "https://plants.ces.ncsu.edu/plants/blephilia-ciliata/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281528",
+        "https://plants.ces.ncsu.edu/plants/blephilia-ciliata/",
+        "https://missouriplants.com/Blephilia_ciliata_page.html"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in Shaw Nature Reserve checklist. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "dicentra-cucullaria",
     "name": "Dutchman's breeches",
     "scientific": "Dicentra cucullaria",
@@ -7023,6 +7520,170 @@
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282418",
         "https://plants.ces.ncsu.edu/plants/maianthemum-racemosum/"
       ]
+    }
+  },
+  {
+    "id": "cornus-florida",
+    "name": "Flowering dogwood",
+    "scientific": "Cornus florida",
+    "group": "Woody / vine",
+    "role": "Small woodland tree with spring flowers",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Deciduous tree with broad rounded crown",
+    "layer": "Understory tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c280",
+      "https://research.fs.usda.gov/feis/species-reviews/corflo",
+      "https://static1.squarespace.com/static/58e25c41e6f2e17ea4cb7766/t/69d421e8dc411e4e1c99b0aa/1775509992408/A%2BGardener%27s%2BGuide%2Bto%2BVirginia%27s%2BRidge%2Band%2BValley%2BNative%2BPlants%2B-%2B2024.pdf#page=107"
+    ],
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c280",
+        "https://research.fs.usda.gov/feis/species-reviews/corflo",
+        "https://static1.squarespace.com/static/58e25c41e6f2e17ea4cb7766/t/69d421e8dc411e4e1c99b0aa/1775509992408/A%2BGardener%27s%2BGuide%2Bto%2BVirginia%27s%2BRidge%2Band%2BValley%2BNative%2BPlants%2B-%2B2024.pdf#page=107"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate based on documented habit: Deciduous tree with broad rounded crown",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c280",
+        "https://research.fs.usda.gov/feis/species-reviews/corflo",
+        "https://static1.squarespace.com/static/58e25c41e6f2e17ea4cb7766/t/69d421e8dc411e4e1c99b0aa/1775509992408/A%2BGardener%27s%2BGuide%2Bto%2BVirginia%27s%2BRidge%2Band%2BValley%2BNative%2BPlants%2B-%2B2024.pdf#page=107"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Rich preferred",
+      "notes": "White bracts surround small flowers; red fruit in fall. Susceptible to dogwood anthracnose; avoid stress and select locally appropriate stock.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c280",
+        "https://static1.squarespace.com/static/58e25c41e6f2e17ea4cb7766/t/69d421e8dc411e4e1c99b0aa/1775509992408/A%2BGardener%27s%2BGuide%2Bto%2BVirginia%27s%2BRidge%2Band%2BValley%2BNative%2BPlants%2B-%2B2024.pdf#page=107"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Woody / vine",
+        "Small woodland tree with spring flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          15,
+          30
+        ],
+        "spread": [
+          15,
+          30
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c280"
+      },
+      "spacingFt": [
+        15,
+        30
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Cornus_florida.jpg/330px-Cornus_florida.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cornus_florida.jpg",
+          "author": "A. Barra",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "alt": "Flowering dogwood in Madrid botanical garden"
+        }
+      ],
+      "notes": [
+        "White bracts surround small flowers; red fruit in fall. Susceptible to dogwood anthracnose; avoid stress and select locally appropriate stock.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Woody branching roots",
+          "Surface / shallow roots"
+        ],
+        "description": "Generally shallow woody root system.",
+        "designNote": "Provide mature crown room and cool moist roots; part shade preferred.",
+        "sources": [
+          "https://research.fs.usda.gov/feis/species-reviews/corflo"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Azure butterfly (species unspecified)"
+        ],
+        "benefits": [
+          "Fruit for songbirds and other wildlife; flowering supports bees and butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c280",
+          "https://static1.squarespace.com/static/58e25c41e6f2e17ea4cb7766/t/69d421e8dc411e4e1c99b0aa/1775509992408/A%2BGardener%27s%2BGuide%2Bto%2BVirginia%27s%2BRidge%2Band%2BValley%2BNative%2BPlants%2B-%2B2024.pdf#page=107"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": "Red-purple fall foliage",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c280"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=c280",
+        "https://research.fs.usda.gov/feis/species-reviews/corflo",
+        "https://static1.squarespace.com/static/58e25c41e6f2e17ea4cb7766/t/69d421e8dc411e4e1c99b0aa/1775509992408/A%2BGardener%27s%2BGuide%2Bto%2BVirginia%27s%2BRidge%2Band%2BValley%2BNative%2BPlants%2B-%2B2024.pdf#page=107"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in Shaw Nature Reserve checklist. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {
@@ -12435,6 +13096,172 @@
           "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
           "https://monativeplants.org/wp-content/uploads/2014/11/Rockwoods-List-1.pdf#page=3",
           "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "arnoglossum-atriplicifolium",
+    "name": "Pale Indian plantain",
+    "scientific": "Arnoglossum atriplicifolium",
+    "group": "Structure",
+    "role": "Tall white summer flowers for woodland and meadow",
+    "bloom": "Jun–Oct",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Tall rigid stalks above large basal leaves; freely self-seeds",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=293225",
+      "https://plants.ces.ncsu.edu/plants/arnoglossum-atriplicifolium/",
+      "https://missouriplants.com/Arnoglossum_atriplicifolium_page.html",
+      "https://mdc.mo.gov/discover-nature/field-guide/pale-indian-plantain"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=293225",
+        "https://plants.ces.ncsu.edu/plants/arnoglossum-atriplicifolium/",
+        "https://missouriplants.com/Arnoglossum_atriplicifolium_page.html",
+        "https://mdc.mo.gov/discover-nature/field-guide/pale-indian-plantain"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate based on documented habit: Tall rigid stalks above large basal leaves; freely self-seeds",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=293225",
+        "https://plants.ces.ncsu.edu/plants/arnoglossum-atriplicifolium/",
+        "https://missouriplants.com/Arnoglossum_atriplicifolium_page.html",
+        "https://mdc.mo.gov/discover-nature/field-guide/pale-indian-plantain"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [
+        "Acid",
+        "Neutral"
+      ],
+      "fertility": "Average",
+      "notes": "MBG reports July–August bloom; MDC documents June–October. Also known as Cacalia atriplicifolia; may take several years to flower from seed.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=293225",
+        "https://plants.ces.ncsu.edu/plants/arnoglossum-atriplicifolium/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall white summer flowers for woodland and meadow"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          6
+        ],
+        "spread": [
+          2,
+          4
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=293225"
+      },
+      "spacingFt": [
+        2,
+        4
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Arnoglossum_atriplicifolium1.jpg/500px-Arnoglossum_atriplicifolium1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Arnoglossum_atriplicifolium1.jpg",
+          "author": "Douglas Goldman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Pale Indian plantain"
+        }
+      ],
+      "notes": [
+        "MBG reports July–August bloom; MDC documents June–October. Also known as Cacalia atriplicifolia; may take several years to flower from seed.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Short persistent caudex with fleshy roots.",
+        "designNote": "Use in naturalized backgrounds, with room for seedlings; keep soil moist.",
+        "sources": [
+          "https://missouriplants.com/Arnoglossum_atriplicifolium_page.html"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers attract wasps, bees, flies, moths and butterflies"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/arnoglossum-atriplicifolium/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=293225",
+          "https://mdc.mo.gov/discover-nature/field-guide/pale-indian-plantain"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=293225",
+        "https://plants.ces.ncsu.edu/plants/arnoglossum-atriplicifolium/",
+        "https://missouriplants.com/Arnoglossum_atriplicifolium_page.html",
+        "https://mdc.mo.gov/discover-nature/field-guide/pale-indian-plantain"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in Shaw Nature Reserve checklist under Arnoglossum atriplicifolium (Cacalia atriplicifolia). Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
         ],
         "checked": "2026-12-14"
       }
@@ -18738,6 +19565,171 @@
     }
   },
   {
+    "id": "coreopsis-tripteris",
+    "name": "Tall tickseed",
+    "scientific": "Coreopsis tripteris",
+    "group": "Structure",
+    "role": "Tall late-season yellow prairie flowers",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Tall rhizomatous colonies; freely self-seeds",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277576",
+      "https://tnyards.utk.edu/coreopsis-tripteris/",
+      "https://mtcubacenter.org/trials/coreopsis/coreopsis-tripteris/"
+    ],
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277576",
+        "https://tnyards.utk.edu/coreopsis-tripteris/",
+        "https://mtcubacenter.org/trials/coreopsis/coreopsis-tripteris/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate based on documented habit: Tall rhizomatous colonies; freely self-seeds",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277576",
+        "https://tnyards.utk.edu/coreopsis-tripteris/",
+        "https://mtcubacenter.org/trials/coreopsis/coreopsis-tripteris/"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Loam / silt",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Average; poor soils tolerated",
+      "notes": "Full sun preferred, tolerates part sun per Tennessee Extension. MBG mature width range reflects variable growing conditions; monitor spread.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277576",
+        "https://tnyards.utk.edu/coreopsis-tripteris/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall late-season yellow prairie flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          8
+        ],
+        "spread": [
+          2,
+          8
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277576"
+      },
+      "spacingFt": [
+        2,
+        8
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Coreopsis_tripteris.jpg/250px-Coreopsis_tripteris.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Coreopsis_tripteris.jpg",
+          "author": "US EPA Great Lakes Image Collection",
+          "license": "Public domain (US government)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-EPA",
+          "alt": "Tall tickseed flowering"
+        }
+      ],
+      "notes": [
+        "Full sun preferred, tolerates part sun per Tennessee Extension. MBG mature width range reflects variable growing conditions; monitor spread.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Creeping rhizomes produce expanding colonies.",
+        "designNote": "Reserve substantial space; may spread vigorously in moist soil.",
+        "sources": [
+          "https://tnyards.utk.edu/coreopsis-tripteris/",
+          "https://mtcubacenter.org/trials/coreopsis/coreopsis-tripteris/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Flowers support bees and butterflies; birds visit plants"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277576",
+          "https://tnyards.utk.edu/coreopsis-tripteris/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277576",
+          "https://tnyards.utk.edu/coreopsis-tripteris/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=277576",
+        "https://tnyards.utk.edu/coreopsis-tripteris/",
+        "https://mtcubacenter.org/trials/coreopsis/coreopsis-tripteris/"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in Shaw Nature Reserve checklist. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "carex-stricta",
     "name": "Tussock sedge",
     "scientific": "Carex stricta",
@@ -20446,6 +21438,171 @@
     }
   },
   {
+    "id": "baptisia-alba",
+    "name": "White wild indigo",
+    "scientific": "Baptisia alba",
+    "group": "Structure",
+    "role": "Upright spring prairie anchor",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Slowly expanding shrubby clumps with deep roots",
+    "layer": "Tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280643",
+      "https://tnyards.utk.edu/baptisia-alba/",
+      "https://extension.msstate.edu/sites/default/files/publications/P3266_web.pdf#page=2",
+      "https://mdc.mo.gov/discover-nature/field-guide/white-wild-indigo"
+    ],
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280643",
+        "https://tnyards.utk.edu/baptisia-alba/",
+        "https://extension.msstate.edu/sites/default/files/publications/P3266_web.pdf#page=2",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-wild-indigo"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate based on documented habit: Slowly expanding shrubby clumps with deep roots",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280643",
+        "https://tnyards.utk.edu/baptisia-alba/",
+        "https://extension.msstate.edu/sites/default/files/publications/P3266_web.pdf#page=2",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-wild-indigo"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Sand",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Average; poor soils tolerated",
+      "notes": "Avoid grazing or consumption; white wild indigo is toxic to livestock. Seed pods provide interest; may flop in shade. Local checklist identifies var. macrophylla.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280643",
+        "https://tnyards.utk.edu/baptisia-alba/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Upright spring prairie anchor"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          2,
+          2.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280643"
+      },
+      "spacingFt": [
+        2,
+        2.5
+      ],
+      "spacingBasis": "Preliminary mature-width spacing estimate; colonies may expand substantially beyond individual width.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Baptisia_alba_260660729.jpg/500px-Baptisia_alba_260660729.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Baptisia_alba_260660729.jpg",
+          "author": "Alex Abair",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "White wild indigo flowering in Florida; species example, not Missouri provenance"
+        }
+      ],
+      "notes": [
+        "Avoid grazing or consumption; white wild indigo is toxic to livestock. Seed pods provide interest; may flop in shade. Local checklist identifies var. macrophylla.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Deep taproot supports established perennial clumps.",
+        "designNote": "Leave established plants undisturbed; allow room for mature foliage.",
+        "sources": [
+          "https://extension.msstate.edu/sites/default/files/publications/P3266_web.pdf#page=2"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Wild indigo duskywing"
+        ],
+        "benefits": [
+          "Flowers attract butterflies and other pollinating insects"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280643",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-wild-indigo"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": null,
+        "dormancy": null,
+        "winter": "Dark seed pods persist if retained",
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280643"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280643",
+        "https://tnyards.utk.edu/baptisia-alba/",
+        "https://extension.msstate.edu/sites/default/files/publications/P3266_web.pdf#page=2",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-wild-indigo"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Shaw Nature Reserve lists Baptisia alba var. macrophylla (B. leucantha), supporting species-level occurrence. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "asclepias-verticillata",
     "name": "Whorled milkweed",
     "scientific": "Asclepias verticillata",
@@ -21226,6 +22383,170 @@
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276757",
         "https://plants.ces.ncsu.edu/plants/asarum-canadense/common-name/common-wild-ginger/"
       ]
+    }
+  },
+  {
+    "id": "camassia-scilloides",
+    "name": "Wild hyacinth",
+    "scientific": "Camassia scilloides",
+    "group": "Seasonal",
+    "role": "Spring bulb for moist prairie and open woodland",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published Prairie Up spread rating verified; design estimates are separate.",
+    "habit": "Bulb-forming spring perennial with summer dormancy",
+    "layer": "Medium herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282045",
+      "https://plants.ces.ncsu.edu/plants/camassia-scilloides/",
+      "https://mdc.mo.gov/discover-nature/field-guide/wild-hyacinth"
+    ],
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping estimate based on mature habit and intended garden use; not a published score.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282045",
+        "https://plants.ces.ncsu.edu/plants/camassia-scilloides/",
+        "https://mdc.mo.gov/discover-nature/field-guide/wild-hyacinth"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate based on documented habit: Bulb-forming spring perennial with summer dormancy",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282045",
+        "https://plants.ces.ncsu.edu/plants/camassia-scilloides/",
+        "https://mdc.mo.gov/discover-nature/field-guide/wild-hyacinth"
+      ]
+    },
+    "soilProfile": {
+      "texture": [
+        "Clay",
+        "Organic-rich",
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [
+        "Organic-rich"
+      ],
+      "drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "ph": [
+        "Acid"
+      ],
+      "fertility": "Fertile preferred",
+      "notes": "Needs spring moisture, tolerates drier soil after bloom. Do not eat bulbs: can be mistaken for poisonous death camas.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282045",
+        "https://plants.ces.ncsu.edu/plants/camassia-scilloides/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-14",
+          "note": "Exact scientific name observed in the native-only Interior River Valleys and Hills list; not an individual county voucher."
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring bulb for moist prairie and open woodland",
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282045"
+      },
+      "spacingFt": [
+        0.5,
+        0.5
+      ],
+      "spacingBasis": "Missouri Botanical Garden recommends spacing bulbs 6 inches apart.",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Liliales_sp._01.jpg/960px-Liliales_sp._01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Liliales_sp._01.jpg",
+          "author": "Fan of Zhirkov",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "alt": "Wild hyacinth flowering"
+        }
+      ],
+      "notes": [
+        "Needs spring moisture, tolerates drier soil after bloom. Do not eat bulbs: can be mistaken for poisonous death camas.",
+        "Grouping and spreading are independent provisional design estimates, not published scores."
+      ],
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Underground bulb persists during seasonal dormancy.",
+        "designNote": "Interplant with later-emerging perennials; plant bulbs 6 inches apart in fall.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282045",
+          "https://plants.ces.ncsu.edu/plants/camassia-scilloides/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Early flowers provide nectar to bees, flies, butterflies and wasps"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/camassia-scilloides/"
+        ]
+      },
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": "Summer dormancy after spring flowering",
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282045",
+          "https://plants.ces.ncsu.edu/plants/camassia-scilloides/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282045",
+        "https://plants.ces.ncsu.edu/plants/camassia-scilloides/",
+        "https://mdc.mo.gov/discover-nature/field-guide/wild-hyacinth"
+      ],
+      "localOccurrence": {
+        "status": "nearby",
+        "location": "Franklin County, Missouri (Shaw Nature Reserve)",
+        "note": "Species listed in Shaw Nature Reserve checklist. Historical checklist evidence, not an individually verified wild voucher or St. Louis County provenance.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/SNR-List-1.pdf"
+        ],
+        "checked": "2026-12-14"
+      }
     }
   },
   {

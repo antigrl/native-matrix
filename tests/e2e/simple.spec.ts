@@ -29,7 +29,7 @@ test('original planner generates a simple rectangular mix and saves it',async({p
 });
 test('expanded catalog, photos and plant details remain accessible',async({page})=>{
  await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
- await expect(page.locator('.result-count')).toHaveText('153 of 153 species');
+ await expect(page.locator('.result-count')).toHaveText('161 of 161 species');
  await page.getByLabel('Search plants').fill('Lobelia cardinalis');
  await expect(page.locator('.plant-card')).toHaveCount(1);
  await expect(page.locator('.plant-card .simple-photo')).toBeVisible();
@@ -89,14 +89,14 @@ test('search submission moves focus and scrolls to filtered results',async({page
  const result=page.locator('.search-results-start');
  await input.fill('Compass plant');
  await input.press('Enter');
- await expect(result).toHaveText('1 of 153 species');
+ await expect(result).toHaveText('1 of 161 species');
  await expect(result).toBeFocused();
  await expect(input).not.toBeFocused();
  await expect(result).toBeInViewport();
  await expect(page.locator('.plant-card')).toHaveCount(1);
  await input.fill('no matching plant xx');
  await page.getByRole('button',{name:'Search',exact:true}).click();
- await expect(result).toHaveText('0 of 153 species');
+ await expect(result).toHaveText('0 of 161 species');
  await expect(result).toBeFocused();
  await expect(result).toBeInViewport();
  await expect(page.getByText('No plants match these filters.')).toBeVisible();
@@ -115,7 +115,7 @@ test('new regional plant profiles appear without changing planner controls',asyn
  await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
  await page.getByLabel('Search plants').fill('Solidago drummondii');
  await page.getByRole('button',{name:'Search',exact:true}).click();
- await expect(page.locator('.result-count')).toHaveText('1 of 153 species');
+ await expect(page.locator('.result-count')).toHaveText('1 of 161 species');
  await expect(page.locator('.plant-card')).toContainText('Cliff goldenrod');
  await expect(page.locator('.plant-card figcaption')).toContainText('Ryan Sorrells');
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
@@ -127,7 +127,7 @@ test('white turtlehead has searchable regional profile and photo attribution',as
  await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
  await page.getByLabel('Search plants').fill('Chelone glabra');
  await page.getByRole('button',{name:'Search',exact:true}).click();
- await expect(page.locator('.result-count')).toHaveText('1 of 153 species');
+ await expect(page.locator('.result-count')).toHaveText('1 of 161 species');
  await expect(page.locator('.plant-card')).toContainText('White turtlehead');
  await expect(page.locator('.plant-card figcaption')).toContainText('Fritzflohrreynolds');
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
@@ -140,11 +140,24 @@ test('yellow giant hyssop appears with credited local photograph and details',as
  await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
  await page.getByLabel('Search plants').fill('Agastache nepetoides');
  await page.getByRole('button',{name:'Search',exact:true}).click();
- await expect(page.locator('.result-count')).toHaveText('1 of 153 species');
+ await expect(page.locator('.result-count')).toHaveText('1 of 161 species');
  await expect(page.locator('.plant-card')).toContainText('Yellow giant hyssop');
  await expect(page.locator('.plant-card figcaption')).toContainText('Krzysztof Ziarnek');
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
  await expect(page.getByRole('dialog',{name:'Yellow giant hyssop'})).toBeVisible();
+ await page.keyboard.press('Escape');
+ await expect(page.getByRole('dialog')).not.toBeVisible();
+});
+
+test('wild hyacinth profile displays credited photograph and closes by Escape',async({page})=>{
+ await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
+ await page.getByLabel('Search plants').fill('Camassia scilloides');
+ await page.getByRole('button',{name:'Search',exact:true}).click();
+ await expect(page.locator('.result-count')).toHaveText('1 of 161 species');
+ await expect(page.locator('.plant-card')).toContainText('Wild hyacinth');
+ await expect(page.locator('.plant-card figcaption')).toContainText('Fan of Zhirkov');
+ await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
+ await expect(page.getByRole('dialog',{name:'Wild hyacinth'})).toBeVisible();
  await page.keyboard.press('Escape');
  await expect(page.getByRole('dialog')).not.toBeVisible();
 });
