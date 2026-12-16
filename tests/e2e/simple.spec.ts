@@ -209,7 +209,7 @@ test('height preview toggles, follows the existing matrix, and saves arrangement
  const toggle=page.getByRole('checkbox',{name:'Show side-view height preview'});
  const grid=panel.locator('.garden-grid .tile');
  const ids=()=>grid.evaluateAll(els=>els.map(el=>el.getAttribute('data-plant-id')));
- const original=await ids(), before=await page.locator('.mix-total').innerText();
+ const original=await ids(), before=await page.locator('.mix-total span').innerText();
  await expect(toggle).not.toBeChecked();
  await expect(panel.locator('.height-preview')).toHaveCount(0);
  await expect(combo.locator('option')).toHaveText(['Random','Graduated','Island','Rolling waves','Emergent']);
@@ -223,7 +223,7 @@ test('height preview toggles, follows the existing matrix, and saves arrangement
  for(const arrangement of ['graduated','island','waves','emergent','random']){
    await combo.selectOption(arrangement);
    expect((await ids()).sort()).toEqual([...original].sort());
-   await expect(page.locator('.mix-total')).toHaveText(before);
+   await expect(page.locator('.mix-total span')).toHaveText(before);
  }
  await combo.selectOption('waves');
  await panel.getByRole('button',{name:'Shuffle layout'}).click();
