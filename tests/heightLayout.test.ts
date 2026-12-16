@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import type {Plant} from '../src/lib/planner.ts';
-import {arrangeByHeight,heightColumns,heightScale,matureHeight,heightArrangements,readHeightArrangement} from '../src/lib/heightLayout.ts';
+import {arrangeByHeight,heightBand,heightDescription,heightBands,matureHeight,heightArrangements,readHeightArrangement} from '../src/lib/heightLayout.ts';
 import {makeGrid,readSimpleSave,defaults} from '../src/lib/simplePlanner.ts';
 
 const fixture=(id:string,height:number|null)=>({id,group:'Matrix',research:{dimensionsFt:height===null?null:{height:[height,height],spread:[1,1],source:'https://example.org'}}} as Plant);
@@ -40,12 +40,16 @@ test('height arrangements support narrow, incomplete, empty, or undocumented lay
   }
  }
 });
-test('height profile projects the tallest documented plant in each column and distinguishes unknowns',()=>{
- const p=heightColumns(['low','high','unknown','mid','low',null],3,byId);
- assert.deepEqual(p,[{id:'mid',height:3,unknownCount:0},{id:'high',height:7,unknownCount:0},{id:null,height:null,unknownCount:1}]);
- assert.equal(matureHeight(byId.get('unknown')),null);
- const axis=heightScale(p);assert.ok(axis.top>=7);assert.equal(axis.ticks[0],0);assert.equal(axis.ticks.at(-1),axis.top);
- assert.equal(heightScale([]).top,1);
+test('height bands have fixed boundaries, use the upper mature height and distinguish unknowns',()=>{
+ for(const [height,id] of [[.1,'ground'],[1,'ground'],[1.01,'low'],[2,'low'],[2.01,'medium'],[3,'medium'],[3.01,'tall'],[5,'tall'],[5.01,'very-tall'],[20,'very-tall']] as const){
+  assert.equal(heightBand(fixture('plant',height)).id,id);
+ }
+ assert.equal(heightBand(byId.get('unknown')).id,'unknown');
+ assert.equal(heightBand(undefined).id,'unknown');
+ assert.equal(heightDescription(byId.get('unknown')),'Height not documented');
+ const p=fixture('range',5);p.research.dimensionsFt!.height=[1,5];
+ assert.equal(heightBand(p).id,'tall');assert.equal(heightDescription(p),'1–5 ft');
+ assert.equal(new Set(heightBands.map(b=>b.color)).size,heightBands.length);
 });
 test('height preferences survive reload and older or invalid saves default to random and off',()=>{
  const plain={settings:defaults,mix:[{id:'low',qty:1}],seed:4,accessible:false};
