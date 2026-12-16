@@ -143,3 +143,19 @@ input::placeholder {color:var(--muted);opacity:1}
 .color-accessible :is(.tile,.legend-key,.height-swatch).height-very-tall{background-image:repeating-linear-gradient(0deg,transparent 0 6px,#41376a30 6px 8px)}
 :is(.tile,.legend-key,.height-swatch).height-unknown{background-image:repeating-linear-gradient(45deg,transparent 0 6px,#77777730 6px 8px)}
 @media(max-width:760px){.height-arrangement-control{max-width:none;width:100%}}
+
+/* Measured plan import: isolated from the standard matrix and its saved garden. */
+.open-measured{margin:14px 0 0 8px}
+.imported-plan-dialog{max-width:min(1260px,95vw);width:calc(100% - 24px);background:var(--surface)}
+.imported-plan-dialog .section-heading{gap:12px}
+.imported-plan-summary{display:flex;flex-wrap:wrap;gap:8px 20px;margin:16px 0;font-size:14px}
+.imported-map-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.imported-map-controls label:last-child{display:flex;align-items:center;gap:8px;font-size:14px}
+.imported-map-controls select{width:auto}
+.imported-map{background:var(--background);border:1px solid var(--line);border-radius:8px}
+.imported-map svg{display:block;height:auto;max-width:none}
+.imported-plan-dialog .table-scroll{margin:18px 0}
+.imported-plan-dialog details{margin:12px 0;font-size:14px}
+.imported-plan-dialog summary{cursor:pointer;font-weight:700}
+.imported-plan-dialog td .legend-key{display:inline-flex;vertical-align:middle}
+@media(max-width:480px){.open-measured{margin-left:0}.imported-plan-dialog{padding:14px}.imported-plan-dialog .table-scroll td{white-space:normal}}
