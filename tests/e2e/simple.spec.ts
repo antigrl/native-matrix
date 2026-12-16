@@ -259,3 +259,24 @@ test('height colors remain within viewport and is accessible on small screens',a
  const result=await new AxeBuilder({page}).include('.plan-panel').withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
  expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);
 });
+
+test('measured plan opens all 580 positions, changes height colors, and persists separately',async({page})=>{
+ const panel=page.locator('.plan-panel'),original=await panel.locator('.garden-grid .tile').evaluateAll(els=>els.map(el=>el.getAttribute('data-plant-id')));
+ const plan={version:1,name:'Example measured bed',width:30,length:20,netArea:500,points:Array.from({length:580},(_,i)=>({id:'p'+i,code:i%2?'WG':'PD',plantId:i%2?'geranium-maculatum':'sporobolus-heterolepis',x:i%30+.25,y:Math.floor(i/30)+.25,status:i<41?'deferred':'new'})),features:[{id:'f',code:'T',label:'Tree',x:0,y:0,radius:2,status:'existing'}],areas:[],notes:['Example note.']};
+ await page.getByRole('button',{name:'Open measured plan'}).click();
+ const dialog=page.getByRole('dialog');
+ await dialog.getByLabel('Measured plan file').setInputFiles({name:'example.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(plan))});
+ await expect(dialog.getByRole('heading',{name:'Example measured bed'})).toBeVisible();
+ await expect(dialog.locator('g[data-plant-id]')).toHaveCount(580);
+ await expect(dialog.locator('g[data-status="deferred"]')).toHaveCount(41);
+ await expect(dialog.locator('g[data-site-feature]')).toHaveCount(1);
+ const first=dialog.locator('g[data-plant-id] circle').first(),fill=await first.getAttribute('fill');
+ await dialog.getByRole('checkbox',{name:'Color-code measured plan by height'}).uncheck();
+ expect(await first.getAttribute('fill')).not.toEqual(fill);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth)).toBeLessThanOrEqual(1);
+ await page.keyboard.press('Escape');
+ expect(await panel.locator('.garden-grid .tile').evaluateAll(els=>els.map(el=>el.getAttribute('data-plant-id')))).toEqual(original);
+ await page.reload();
+ await page.getByRole('button',{name:'Open measured plan'}).click();
+ await expect(page.getByRole('dialog').locator('g[data-plant-id]')).toHaveCount(580);
+});
