@@ -203,22 +203,27 @@ test('Tree, Shrub and Vine filters use distinct categories and exclude woody lay
  }
 });
 
-test('height preview toggles, follows the existing matrix, and saves arrangement choices',async({page})=>{
+test('height colors preserve every planting tile and save arrangement choices',async({page})=>{
  const panel=page.locator('.plan-panel');
  const combo=page.getByLabel('Height arrangement');
- const toggle=page.getByRole('checkbox',{name:'Show side-view height preview'});
+ const toggle=page.getByRole('checkbox',{name:'Color-code matrix by height'});
  const grid=panel.locator('.garden-grid .tile');
  const ids=()=>grid.evaluateAll(els=>els.map(el=>el.getAttribute('data-plant-id')));
  const original=await ids(), before=await page.locator('.mix-total span').innerText();
  await expect(toggle).not.toBeChecked();
- await expect(panel.locator('.height-preview')).toHaveCount(0);
+ await expect(panel.locator('.height-key')).toHaveCount(0);
  await expect(combo.locator('option')).toHaveText(['Random','Graduated','Island','Rolling waves','Emergent']);
+ const oldTiles=await grid.evaluateAll(els=>els.map(el=>({id:el.getAttribute('data-plant-id'),label:el.textContent,color:getComputedStyle(el).backgroundColor})));
+ const oldWidth=(await panel.locator('.garden-grid').boundingBox())!.width;
  await toggle.check();
- await expect(panel.getByRole('heading',{name:'Side view · mature height'})).toBeVisible();
- const top=await panel.locator('.top-view').boundingBox(), side=await panel.locator('.height-preview').boundingBox();
- expect(top).not.toBeNull(); expect(side).not.toBeNull();
- if(page.viewportSize()!.width>1050){expect(side!.x).toBeGreaterThan(top!.x); expect(Math.abs(side!.y-top!.y)).toBeLessThan(2);}
- else{expect(side!.y).toBeGreaterThanOrEqual(top!.y+top!.height);}
+ await expect(panel.getByRole('heading',{name:'Mature height (upper estimate)'})).toBeVisible();
+ await expect(panel.locator('.height-bands span')).toHaveCount(6);
+ const newTiles=await grid.evaluateAll(els=>els.map(el=>({id:el.getAttribute('data-plant-id'),label:el.textContent,color:getComputedStyle(el).backgroundColor})));
+ expect(newTiles.map(({id,label})=>({id,label}))).toEqual(oldTiles.map(({id,label})=>({id,label})));
+ expect(newTiles.some((x,i)=>x.color!==oldTiles[i].color)).toBeTruthy();
+ expect((await panel.locator('.garden-grid').boundingBox())!.width).toBe(oldWidth);
+ await expect(panel.locator('.garden-grid .tile[data-height-band]')).toHaveCount(original.filter(Boolean).length);
+ await expect(panel.locator('.grid-legend .legend-height')).toHaveCount(new Set(original.filter(Boolean)).size);
  expect(await ids()).toEqual(original);
  for(const arrangement of ['graduated','island','waves','emergent','random']){
    await combo.selectOption(arrangement);
@@ -235,19 +240,21 @@ test('height preview toggles, follows the existing matrix, and saves arrangement
  expect(await ids()).toEqual(arranged);
  await page.getByRole('button',{name:'Expand planting layout'}).click();
  const expanded=page.getByRole('dialog',{name:'Illustrative planting layout'});
- await expect(expanded.getByRole('heading',{name:'Side view · mature height'})).toBeVisible();
+ await expect(expanded.getByRole('heading',{name:'Mature height (upper estimate)'})).toBeVisible();
+ await expect(expanded.locator('.garden-grid .tile')).toHaveCount(original.length);
  await page.keyboard.press('Escape');
  await toggle.uncheck();
- await expect(panel.locator('.height-preview')).toHaveCount(0);
+ await expect(panel.locator('.height-key')).toHaveCount(0);
+ await expect(panel.locator('.garden-grid .tile[data-height-band]')).toHaveCount(0);
  expect(await ids()).toEqual(arranged);
 });
 
-test('height profile remains within viewport and is accessible on small screens',async({page})=>{
+test('height colors remain within viewport and is accessible on small screens',async({page})=>{
  await page.setViewportSize({width:375,height:812});
- await page.getByRole('checkbox',{name:'Show side-view height preview'}).check();
+ await page.getByRole('checkbox',{name:'Color-code matrix by height'}).check();
  await page.getByLabel('Height arrangement').selectOption('island');
  const panel=page.locator('.plan-panel');
- await expect(panel.locator('.height-chart')).toBeVisible();
+ await expect(panel.locator('.garden-grid.height-colored')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth)).toBeLessThanOrEqual(1);
  const result=await new AxeBuilder({page}).include('.plan-panel').withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
  expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);
