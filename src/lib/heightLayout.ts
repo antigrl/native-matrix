@@ -81,5 +81,6 @@ export function heightBand(plant:Plant|undefined) {
 export function heightDescription(plant:Plant|undefined):string {
   if(matureHeight(plant)===null)return 'Height not documented';
   const [min,max]=plant!.research.dimensionsFt!.height;
-  return min===max?min+' ft':min+'–'+max+' ft';
+  const format=(n:number)=>Number(n.toFixed(2)).toString();
+  return min===max?format(min)+' ft':format(min)+'–'+format(max)+' ft';
 }
