@@ -65,20 +65,21 @@ export function arrangeByHeight(grid:readonly (string|null)[],cols:number,plants
   return out;
 }
 
-export interface HeightColumn {id:string|null;height:number|null;unknownCount:number}
-export function heightColumns(grid:readonly (string|null)[],cols:number,plants:ReadonlyMap<string,Plant>):HeightColumn[] {
-  const result:HeightColumn[]=Array.from({length:Math.max(1,cols)},()=>({id:null,height:null,unknownCount:0}));
-  grid.forEach((id,i)=>{
-    if(!id)return;
-    const column=result[i%result.length],height=matureHeight(plants.get(id));
-    if(height===null){column.unknownCount++;return;}
-    if(column.height===null||height>=column.height){column.height=height;column.id=id;}
-  });
-  return result;
+/** Fixed height bands keep colors comparable across gardens and shuffles. */
+export const heightBands = [
+  {id:'ground',label:'Up to 1 ft',max:1,color:'#e4edb5',accessible:'#e5edfa'},
+  {id:'low',label:'Over 1–2 ft',max:2,color:'#a9d4ae',accessible:'#abd4f0'},
+  {id:'medium',label:'Over 2–3 ft',max:3,color:'#8bc9cf',accessible:'#83b6e0'},
+  {id:'tall',label:'Over 3–5 ft',max:5,color:'#edba82',accessible:'#ffd08a'},
+  {id:'very-tall',label:'Over 5 ft',max:Infinity,color:'#d4a6c6',accessible:'#e5b1ed'},
+] as const;
+export const unknownHeightBand={id:'unknown',label:'Unknown height',color:'#d8d9d5',accessible:'#d8d9d5'} as const;
+export function heightBand(plant:Plant|undefined) {
+  const height=matureHeight(plant);
+  return height===null?unknownHeightBand:heightBands.find(b=>height<=b.max)!;
 }
-
-export function heightScale(columns:readonly HeightColumn[]) {
-  const max=Math.max(1,...columns.map(c=>c.height??0));
-  const step=Math.max(1,Math.ceil(max/5)),top=Math.ceil(max/step)*step;
-  return {top,ticks:Array.from({length:Math.round(top/step)+1},(_,i)=>i*step)};
+export function heightDescription(plant:Plant|undefined):string {
+  if(matureHeight(plant)===null)return 'Height not documented';
+  const [min,max]=plant!.research.dimensionsFt!.height;
+  return min===max?min+' ft':min+'–'+max+' ft';
 }
