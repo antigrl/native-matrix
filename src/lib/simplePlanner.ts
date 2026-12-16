@@ -1,3 +1,4 @@
+import {readHeightArrangement,type HeightArrangement} from './heightLayout.ts';
 export type Light = 's' | 'p' | 'h';
 export type Soil = 'd' | 'm' | 'w';
 export type Group = 'Matrix' | 'Structure' | 'Seasonal';
@@ -33,7 +34,7 @@ export function csvCell(v:unknown):string {let s=String(v??'');if(/^[=+@\-\t\r]/
 export function exportPlan(plants:Plant[],mix:MixItem[],s:Settings):string {const total=mix.reduce((a,x)=>a+x.qty,0),c=normalize(s),map=new Map(plants.map(p=>[p.id,p]));const rows:unknown[][]=[['Garden',c.name],['Width (ft)',c.width],['Length (ft)',c.length],['Spacing (in)',c.spacing],['Sun',lightNames[c.light]],['Moisture',soilNames[c.soil]],['Soil texture',c.texture],['Estimated planting spots',capacity(s)],[],['Common name','Scientific name','Role','Quantity','Share %','Planning sociability','Published rating','Evidence','Bloom','Growth habit','Documented soil types','Preferred soil types','Soil drainage','Soil pH','Soil fertility','Soil notes','Soil sources','Source links'],...mix.flatMap(x=>{const p=map.get(x.id);return p?[[p.name,p.scientific,p.group,x.qty,total?(100*x.qty/total).toFixed(1):'0',p.rank??'',p.published??'',p.evidence,p.bloom,p.habit,p.soilProfile.texture.join('; '),p.soilProfile.preferred.join('; '),p.soilProfile.drainage.join('; '),p.soilProfile.ph.join('; '),p.soilProfile.fertility,p.soilProfile.notes,p.soilProfile.sources.join(' ; '),p.sources.join(' ; ')]]:[]})];return rows.map(r=>r.map(csvCell).join(',')).join('\r\n')}
 
 export const SIMPLE_SAVE_KEY='native-matrix-simple-v1';
-export interface SimpleSave {settings:Settings;mix:MixItem[];seed:number;accessible:boolean}
+export interface SimpleSave {settings:Settings;mix:MixItem[];seed:number;accessible:boolean;heightArrangement:HeightArrangement;showHeight:boolean}
 export function readSimpleSave(raw:string,plants:Plant[],advanced=false):SimpleSave|null {
  try{
    const parsed=JSON.parse(raw);
@@ -45,6 +46,6 @@ export function readSimpleSave(raw:string,plants:Plant[],advanced=false):SimpleS
    const known=new Set(plants.filter(p=>isHerbaceousGroup(p.group)).map(p=>p.id));const counts=new Map<string,number>();
    for(const row of record.mix)if(row&&known.has(row.id)){counts.set(row.id,clamp((counts.get(row.id)??0)+Math.round(number(row.qty,0)),0,1000000))}
    if(record.mix.length&&!counts.size)return null;
-   return {settings,mix:[...counts].map(([id,qty])=>({id,qty})),seed:Number.isSafeInteger(record.seed)?record.seed:17,accessible:record.accessible===true};
+   return {settings,mix:[...counts].map(([id,qty])=>({id,qty})),seed:Number.isSafeInteger(record.seed)?record.seed:17,accessible:record.accessible===true,heightArrangement:readHeightArrangement(record.heightArrangement),showHeight:record.showHeight===true};
  }catch{return null}
 }
