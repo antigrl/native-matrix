@@ -123,27 +123,23 @@ input::placeholder {color:var(--muted);opacity:1}
 .notice {border-inline-start:3px solid var(--green2)}
 #toast {border:1px solid var(--green)}
 
-/* Optional height arrangement and same-grid mature height profile. */
+/* Optional mature height colors on the existing top-down matrix. */
 .height-controls{display:flex;align-items:flex-start;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin:18px 0 12px}
 .height-arrangement-control{flex:1;min-width:min(100%,190px);max-width:350px}
 .height-arrangement-control label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
 .height-arrangement-control .helper{margin:5px 0 0}
 .height-toggle{min-height:44px;align-items:center!important;margin:0;padding:8px 0}
 .matrix-views{min-width:0}
-.matrix-views.with-height{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
-.matrix-views>*{min-width:0}
-.matrix-views h3{font-size:14px;margin:0 0 8px}
 .matrix-edge{font-size:12px;color:var(--muted);margin:5px 0;text-align:center}
-.height-preview .helper{margin:8px 0 0}
-.height-chart{height:240px;box-sizing:border-box;padding:14px 4px 19px 38px;position:relative;display:flex;align-items:stretch}
-.height-axis{position:absolute;inset:14px auto 19px 0;width:35px;font-size:11px;color:var(--muted)}
-.height-axis span{position:absolute;right:5px;transform:translateY(50%);white-space:nowrap}
-.height-plot{position:relative;flex:1;min-width:0;border-bottom:1px solid var(--text-secondary);border-left:1px solid var(--border)}
-.height-rule{position:absolute;left:0;right:0;border-top:1px dashed var(--border)}
-.height-columns{position:absolute;inset:0;display:grid;gap:3px;align-items:end}
-.height-column{height:100%;min-width:0;position:relative;display:flex;align-items:flex-end;justify-content:center}
-.height-bar{width:85%;border:1px solid #4e5332;border-radius:5px 5px 0 0;display:flex;align-items:flex-start;justify-content:center;overflow:hidden;color:#142719}
-.height-bar span{font-size:10px;font-weight:700;line-height:1.2;padding-top:3px}
-.height-unknown{position:absolute;bottom:-15px;font-size:11px;font-weight:700}
-@media(max-width:1050px){.matrix-views.with-height{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.height-arrangement-control{max-width:none;width:100%}.height-toggle{min-height:44px}.height-chart{height:220px}}
+.height-key{margin:8px 0 12px}
+.height-key h3{font-size:13px;margin:0 0 7px}
+.height-bands{display:flex;flex-wrap:wrap;gap:7px 14px;font-size:12px}
+.height-bands span{display:inline-flex;align-items:center;gap:5px}
+.height-swatch{width:17px;height:17px;flex:none;border-radius:3px;border:1px solid #52604a}
+.legend-height{display:block;color:var(--muted);font-size:12px}
+.color-accessible :is(.tile,.legend-key,.height-swatch).height-low{background-image:repeating-linear-gradient(135deg,transparent 0 7px,#25497124 7px 9px)}
+.color-accessible :is(.tile,.legend-key,.height-swatch).height-medium{background-image:repeating-linear-gradient(90deg,transparent 0 6px,#25497124 6px 8px)}
+.color-accessible :is(.tile,.legend-key,.height-swatch).height-tall{background-image:radial-gradient(#69461740 1px,transparent 1px);background-size:7px 7px}
+.color-accessible :is(.tile,.legend-key,.height-swatch).height-very-tall{background-image:repeating-linear-gradient(0deg,transparent 0 6px,#41376a30 6px 8px)}
+:is(.tile,.legend-key,.height-swatch).height-unknown{background-image:repeating-linear-gradient(45deg,transparent 0 6px,#77777730 6px 8px)}
+@media(max-width:760px){.height-arrangement-control{max-width:none;width:100%}}
