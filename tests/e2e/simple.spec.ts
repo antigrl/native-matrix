@@ -270,6 +270,20 @@ test('measured plan opens all 580 positions, changes height colors, and persists
  await expect(dialog.locator('g[data-plant-id]')).toHaveCount(580);
  await expect(dialog.locator('g[data-status="deferred"]')).toHaveCount(41);
  await expect(dialog.locator('g[data-site-feature]')).toHaveCount(1);
+ // Regression: SVG attributes must use SVG spelling, not React-style names.
+ // Default 16px text and 1px outlines in this tiny coordinate system obscure the entire map.
+ const sizes=await dialog.locator('g[data-plant-id]').first().evaluate(g=>{
+   const label=g.querySelector('text')!,circle=g.querySelector('circle')!;
+   const l=label.getBoundingClientRect(),c=circle.getBoundingClientRect();
+   return {font:parseFloat(getComputedStyle(label).fontSize),stroke:parseFloat(getComputedStyle(circle).strokeWidth),textWidth:l.width,circleWidth:c.width,textHeight:l.height,circleHeight:c.height};
+ });
+ expect(sizes.font).toBeLessThan(.3);
+ expect(sizes.stroke).toBeLessThan(.1);
+ expect(sizes.textWidth).toBeLessThan(sizes.circleWidth);
+ expect(sizes.textHeight).toBeLessThan(sizes.circleHeight);
+ const feature=await dialog.locator('g[data-site-feature] circle').first().evaluate(el=>parseFloat(getComputedStyle(el).strokeWidth));
+ expect(feature).toBeLessThan(.1);
+
  const first=dialog.locator('g[data-plant-id] circle').first(),fill=await first.getAttribute('fill');
  await dialog.getByRole('checkbox',{name:'Color-code measured plan by height'}).uncheck();
  expect(await first.getAttribute('fill')).not.toEqual(fill);
