@@ -76,8 +76,8 @@ test('Ferns are selectable foliage plants and never mistaken for missing bloom d
 });
 
 test('Reviewed regional evidence does not overstate exact listing; auto-selection is opt-in',()=>{
- const reviewed=plants.filter(p=>!regionListed(p));assert.equal(reviewed.length,17);
- assert.equal(reviewed.filter(p=>regionStatus(p)==='not-in-list').length,9);assert.equal(reviewed.filter(p=>regionStatus(p)==='species-level-only').length,1);assert.equal(reviewed.filter(p=>regionStatus(p)==='unverified').length,7);
+ const reviewed=plants.filter(p=>!regionListed(p));assert.equal(reviewed.length,18);
+ assert.equal(reviewed.filter(p=>regionStatus(p)==='not-in-list').length,10);assert.equal(reviewed.filter(p=>regionStatus(p)==='species-level-only').length,1);assert.equal(reviewed.filter(p=>regionStatus(p)==='unverified').length,7);
  for(const p of reviewed){const r=p.research.regions[0];assert.ok(r.note&&r.supplementalSources?.length);assert.ok(r.supplementalSources.every(u=>u.startsWith('https://')))}
  const candidate=reviewed.find(p=>p.scientific==='Conoclinium coelestinum')!;
  const s={...defaults,light:candidate.light[0],soil:candidate.soil[0],maxSpread:0};
@@ -86,7 +86,7 @@ test('Reviewed regional evidence does not overstate exact listing; auto-selectio
  assert.equal(normalize({...defaults,includeUnverifiedRegion:undefined as unknown as boolean}).includeUnverifiedRegion,false)
 });
 test('Root profiles are documented, filterable, and separate from grouping and spreading',()=>{
- const profiles=plants.filter(p=>p.research.rootProfile);assert.equal(profiles.length,217);
+ const profiles=plants.filter(p=>p.research.rootProfile);assert.equal(profiles.length,239);
  for(const p of profiles){const root=p.research.rootProfile!;assert.ok(root.types.length&&root.types.every(t=>rootTypes.includes(t)));assert.ok(root.description&&root.designNote&&root.sources.length&&root.sources.every(u=>u.startsWith('https://')));assert.ok(matchesRoot(p,root.types[0]));assert.ok(!matchesRoot(p,'unknown'))}
  const unknown={...plants[0],research:{...plants[0].research,rootProfile:undefined}};assert.ok(matchesRoot(unknown,'unknown'));assert.ok(!matchesRoot(unknown,'Taproot'));
  const csv=exportPlan(plants,[{id:profiles[0].id,qty:1}],defaults);assert.ok(csv.includes('Root sources')&&csv.includes('Regional evidence')&&csv.includes(profiles[0].research.rootProfile!.description));
@@ -101,7 +101,7 @@ test('Grouping preview preserves scaled counts, blank spots and deterministic se
  assert.ok(indices.every(i=>indices.some(j=>i!==j&&(Math.abs(i-j)===4||Math.floor(i/4)===Math.floor(j/4)&&Math.abs(i-j)===1))));
 });
 
-test('Ecological profile backfill and neighbor screening',()=>{const profiles=plants.filter(p=>p.research.wildlifeProfile);assert.equal(profiles.length,217);assert.equal(plants.filter(p=>p.research.seasonalProfile?.foliage||p.research.seasonalProfile?.dormancy||p.research.seasonalProfile?.winter||p.research.seasonalProfile?.growthSeason||p.research.seasonalProfile?.fallColor).length,217);const a={...plants[0],spreading:{...plants[0].spreading,rank:1}},b={...plants[1],spreading:{...plants[1].spreading,rank:4}};assert.ok(neighborScreen(a,b).some(n=>n.startsWith('Contrasting')));for(const p of plants)assert.ok(p.research.growingResources?.every(u=>u.startsWith('https://')));});
+test('Ecological profile backfill and neighbor screening',()=>{const profiles=plants.filter(p=>p.research.wildlifeProfile);assert.equal(profiles.length,238);assert.equal(plants.filter(p=>p.research.seasonalProfile?.foliage||p.research.seasonalProfile?.dormancy||p.research.seasonalProfile?.winter||p.research.seasonalProfile?.growthSeason||p.research.seasonalProfile?.fallColor).length,255);const a={...plants[0],spreading:{...plants[0].spreading,rank:1}},b={...plants[1],spreading:{...plants[1].spreading,rank:4}};assert.ok(neighborScreen(a,b).some(n=>n.startsWith('Contrasting')));for(const p of plants)assert.ok(p.research.growingResources?.every(u=>u.startsWith('https://')));});
 
  test('Wildlife profiles distinguish documented benefits from named host records',()=>{
  for(const p of plants){const w=p.research.wildlifeProfile;if(!w)continue;assert.ok(w.hosts.length||w.benefits.length);assert.ok(w.sources.length&&w.sources.every(u=>u.startsWith('https://')));}
@@ -133,9 +133,9 @@ test('Ecological filters preserve unknowns and distinguish host evidence from ot
  assert.ok(matchesWildlife(missing,'unknown'));assert.ok(matchesSeasonal(missing,'unknown'));assert.ok(!matchesWildlife(missing,'host'));
 });
 
-test('Research-backed garden grouping is complete; spreading unknowns stay explicit',()=>{
- assert.equal(plants.filter(p=>p.grouping.rank!==null).length,217);
- assert.equal(plants.filter(p=>p.spreading.rank!==null).length,211);
+test('Research-backed garden grouping and spreading preserve explicit unknowns',()=>{
+ assert.equal(plants.filter(p=>p.grouping.rank!==null).length,253);
+ assert.equal(plants.filter(p=>p.spreading.rank!==null).length,239);
  for(const p of plants){assert.ok(p.grouping.basis&&p.grouping.sources.length);if(p.spreading.rank!==null)assert.ok(p.spreading.basis&&p.spreading.sources.length);}
  const tree=plants.find(p=>p.scientific==='Platanus occidentalis')!;
  assert.equal(tree.grouping.rank,1);assert.equal(tree.spreading.rank,3);
@@ -158,8 +158,8 @@ test('Neighbor height screen uses documented size ranges and full-sun-only evide
 test('County evidence has explicit scope and does not promote unmatched regional records',()=>{
  const get=(n:string)=>plants.find(p=>p.scientific===n)!;
  const blue=get('Amsonia illustris'),coneflower=get('Echinacea simulata'),smoke=get('Geum triflorum');
- assert.equal(plants.filter(p=>p.research.localOccurrence).length,200);
- assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'st-louis')).length,127);
+ assert.equal(plants.filter(p=>p.research.localOccurrence).length,238);
+ assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'st-louis')).length,165);
  assert.equal(plants.filter(p=>matchesLocalOccurrence(p,'nearby')).length,60);
  assert.equal(localOccurrenceStatus(blue),'st-louis');assert.equal(regionStatus(blue),'not-in-list');
  assert.equal(localOccurrenceStatus(coneflower),'nearby');assert.equal(localOccurrenceStatus(smoke),'origin-uncertain');
@@ -167,14 +167,14 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,185);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),186);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,212);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),213);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
  const get=(name:string)=>plants.find(p=>p.scientific===name)!;
  const checklist=plants.filter(p=>p.research.localOccurrence?.note.startsWith('Missouri Native Plant Society'));
- assert.equal(checklist.length,154);
+ assert.equal(checklist.length,192);
  for(const plant of checklist){
   assert.ok(plant.research.localOccurrence!.note.includes('not an individually verified voucher'));
   assert.ok(plant.research.localOccurrence!.sources.some(u=>u.includes('Plant-List-Sources-1.pdf')));
@@ -184,7 +184,7 @@ test('Historical field-checklist evidence is distinguishable from voucher eviden
  assert.equal(localOccurrenceStatus(joe),'nearby');
  assert.ok(joe.research.localOccurrence!.note.includes('non-wild origin'));
  assert.equal(localOccurrenceStatus(get('Callirhoe involucrata')),'origin-uncertain');
- assert.equal(plants.filter(p=>regionListed(p)).length,200);
+ assert.equal(plants.filter(p=>regionListed(p)).length,237);
 });
 
 test('MVP generation does not depend on hidden spreading or wildlife research',()=>{
@@ -210,8 +210,8 @@ test('Spacing estimates aggregate documented square-grid footprints, exclude unk
  assert.ok(exportMvpPlan(plants,[{id:cardinal.id,qty:4}],defaults).includes('4–16'));
 });
 test('Practical dimension coverage has source-linked ranges and maintains missing values',()=>{
- assert.equal(plants.filter(p=>p.research.dimensionsFt).length,214);
- assert.equal(plants.filter(p=>p.research.spacingFt).length,212);
+ assert.equal(plants.filter(p=>p.research.dimensionsFt).length,249);
+ assert.equal(plants.filter(p=>p.research.spacingFt).length,246);
  for(const p of plants){const d=p.research.dimensionsFt;if(d){for(const range of [d.height,d.spread]){assert.equal(range.length,2);assert.ok(range[0]>0&&range[1]>=range[0]);}assert.ok(d.source.startsWith('https://'));}}
 });
 
@@ -367,4 +367,17 @@ test('Saved garden repair retains valid plants and legacy settings; rejects malf
  assert.equal(saved.settings.maxSpread,3);assert.equal(saved.settings.allowUnknownSpread,false);
  assert.deepEqual(saved.mix,[{id:a.id,qty:6},{id:b.id,qty:0}]);
  assert.equal(saved.heightBands,true);assert.equal(saved.grouped,false);assert.equal(saved.manualLayout,null);
+});
+
+
+test('St. Louis expansion preserves all 38 distinct locally documented candidates',()=>{
+ const names=["Packera obovata","Podophyllum peltatum","Thalictrum thalictroides","Erigeron pulchellus","Oxalis violacea","Asclepias quadrifolia","Campanula americana","Hydrophyllum canadense","Carex jamesii","Carex frankii","Carex shortiana","Carex davisii","Carex hirsutella","Muhlenbergia sobolifera","Tridens flavus","Bromus pubescens","Allium stellatum","Glandularia canadensis","Solidago missouriensis","Solidago juncea","Tephrosia virginiana","Lithospermum canescens","Mimulus ringens","Mimulus alatus","Ludwigia alternifolia","Boehmeria cylindrica","Ruellia strepens","Penthorum sedoides","Hydrangea arborescens","Symphoricarpos orbiculatus","Cornus obliqua","Rosa carolina","Diospyros virginiana","Ostrya virginiana","Gymnocladus dioicus","Salix nigra","Apios americana","Amphicarpaea bracteata"];
+ const batch=names.map(name=>plants.find(p=>p.scientific===name)!);
+ assert.equal(plants.length,255);assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
+ assert.ok(batch.every(p=>p&&localOccurrenceStatus(p)==='st-louis'&&p.rank===null&&p.published===null&&p.sources.length&&p.soilProfile.notes));
+ assert.equal(batch.filter(regionListed).length,37);
+ assert.equal(regionStatus(batch.find(p=>p.scientific==='Glandularia canadensis')!),'not-in-list');
+ assert.equal(batch.filter(p=>p.group==='Tree').length,4);assert.equal(batch.filter(p=>p.group==='Shrub').length,4);assert.equal(batch.filter(p=>p.group==='Vine').length,2);
+ assert.equal(batch.filter(p=>p.research.photos.length).length,27);
+ assert.ok(batch.filter(p=>!p.research.dimensionsFt).every(p=>p.research.spacingFt===null));
 });
