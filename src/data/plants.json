@@ -40132,5 +40132,4980 @@
         "https://plants.ces.ncsu.edu/plants/wisteria-frutescens/"
       ]
     }
+  },
+  {
+    "id": "packera-obovata",
+    "name": "Round-leaved ragwort",
+    "scientific": "Packera obovata",
+    "group": "Matrix",
+    "role": "Flowering groundcover",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Stolon-spreading perennial; basal foliage persists in mild winters",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397",
+      "https://grownative.org/native_plants/roundleaf-groundsel/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Allow space for colonies; drier shade is possible but growth slows. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397",
+        "https://grownative.org/native_plants/roundleaf-groundsel/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Flowering groundcover"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          1.5
+        ],
+        "spread": [
+          0.5,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397"
+      },
+      "spacingFt": [
+        0.5,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Packera_obovata.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3APackera_obovata.jpg",
+          "author": "James Steakley",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Round-leaved ragwort (Packera obovata)"
+        }
+      ],
+      "notes": [
+        "Allow space for colonies; drier shade is possible but growth slows.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Semi-evergreen",
+        "dormancy": null,
+        "winter": "Basal foliage can persist in mild winter",
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397",
+          "https://grownative.org/native_plants/roundleaf-groundsel/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397",
+        "https://grownative.org/native_plants/roundleaf-groundsel/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Packera obovata at Babler State Park (p. 11). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Stoloniferous"
+        ],
+        "description": "Stolon-spreading perennial; basal foliage persists in mild winters",
+        "designNote": "Allow space for colonies; drier shade is possible but growth slows.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397",
+          "https://grownative.org/native_plants/roundleaf-groundsel/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Northern metalmark butterfly"
+        ],
+        "benefits": [
+          "Butterflies and other flower visitors"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397",
+          "https://grownative.org/native_plants/roundleaf-groundsel/"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397",
+        "https://grownative.org/native_plants/roundleaf-groundsel/"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=e397",
+        "https://grownative.org/native_plants/roundleaf-groundsel/"
+      ]
+    }
+  },
+  {
+    "id": "podophyllum-peltatum",
+    "name": "Mayapple",
+    "scientific": "Podophyllum peltatum",
+    "group": "Seasonal",
+    "role": "Spring ephemeral",
+    "bloom": "Apr",
+    "months": [
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Rhizomatous woodland perennial; foliage disappears in summer",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800",
+      "https://grownative.org/native_plants/mayapple/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Supplement with summer groundcover; do not ingest plant parts. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800",
+        "https://grownative.org/native_plants/mayapple/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring ephemeral",
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          1.5
+        ],
+        "spread": [
+          0.75,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800"
+      },
+      "spacingFt": [
+        0.75,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Podophyllum_peltatum_-_Mayapple.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Podophyllum_peltatum_-_Mayapple.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Mayapple (Podophyllum peltatum)"
+        }
+      ],
+      "notes": [
+        "Supplement with summer groundcover; do not ingest plant parts.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": "Summer dormancy",
+        "winter": null,
+        "growthSeason": "Apr flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800",
+          "https://grownative.org/native_plants/mayapple/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800",
+        "https://grownative.org/native_plants/mayapple/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Podophyllum peltatum at Babler State Park (p. 13). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=13",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomatous woodland perennial; foliage disappears in summer",
+        "designNote": "Supplement with summer groundcover; do not ingest plant parts.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800",
+          "https://grownative.org/native_plants/mayapple/"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Spring pollinators"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800",
+          "https://grownative.org/native_plants/mayapple/"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 4,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800",
+        "https://grownative.org/native_plants/mayapple/"
+      ]
+    },
+    "spreading": {
+      "rank": 4,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=l800",
+        "https://grownative.org/native_plants/mayapple/"
+      ]
+    }
+  },
+  {
+    "id": "thalictrum-thalictroides",
+    "name": "Rue anemone",
+    "scientific": "Thalictrum thalictroides",
+    "group": "Seasonal",
+    "role": "Spring ephemeral",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Small woodland perennial dormant in summer",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=366261"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Use among longer-lived woodland foliage. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=366261"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Spring ephemeral",
+        "Spring ephemeral"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          0.75
+        ],
+        "spread": [
+          0.5,
+          0.75
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=366261"
+      },
+      "spacingFt": [
+        0.5,
+        0.75
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Thalictrum_thalictroides_-_Rue_Anemone.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3AThalictrum_thalictroides_-_Rue_Anemone.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Rue anemone (Thalictrum thalictroides)"
+        }
+      ],
+      "notes": [
+        "Use among longer-lived woodland foliage.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": "Summer dormancy",
+        "winter": null,
+        "growthSeason": "Apr–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=366261"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=366261"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Thalictrum thalictroides at Babler State Park (p. 17). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=366261"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=366261"
+      ]
+    }
+  },
+  {
+    "id": "erigeron-pulchellus",
+    "name": "Robin's plantain",
+    "scientific": "Erigeron pulchellus",
+    "group": "Matrix",
+    "role": "Spring flowering groundcover",
+    "bloom": "Apr–Jun",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Short-lived perennial spreading by stolons and seed",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Avoid rich fertilizer and poorly drained soil. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Spring flowering groundcover"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [],
+      "notes": [
+        "Avoid rich fertilizer and poorly drained soil.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Erigeron pulchellus at Babler State Park (p. 7). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=7",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Stoloniferous"
+        ],
+        "description": "Short-lived perennial spreading by stolons and seed",
+        "designNote": "Avoid rich fertilizer and poorly drained soil.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?ht=2&isprofile=0&st=3&taxonid=277317"
+      ]
+    }
+  },
+  {
+    "id": "oxalis-violacea",
+    "name": "Violet wood sorrel",
+    "scientific": "Oxalis violacea",
+    "group": "Seasonal",
+    "role": "Low spring flowers",
+    "bloom": "May",
+    "months": [
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Bulb-forming perennial with runners",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284822"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "May produce another flush in fall; prefers well-drained soil. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284822"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Low spring flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          0.75
+        ],
+        "spread": [
+          0.5,
+          0.75
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284822"
+      },
+      "spacingFt": [
+        0.5,
+        0.75
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Violet_Wood-Sorrel_-_Oxalis_violacea.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File%3AViolet_Wood-Sorrel_-_Oxalis_violacea.JPG",
+          "author": "Ilona Loser",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Violet wood sorrel (Oxalis violacea)"
+        }
+      ],
+      "notes": [
+        "May produce another flush in fall; prefers well-drained soil.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284822"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284822"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Oxalis violacea at Babler State Park (p. 11). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Bulbs and offsets provide underground storage and vegetative renewal.",
+        "designNote": "May produce another flush in fall; prefers well-drained soil.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284822"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284822"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284822"
+      ]
+    }
+  },
+  {
+    "id": "asclepias-quadrifolia",
+    "name": "Fourleaf milkweed",
+    "scientific": "Asclepias quadrifolia",
+    "group": "Seasonal",
+    "role": "Monarch host and early summer flowers",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Upright perennial with slender rhizomes and wind-borne seed",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Loam / silt",
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Avoid saturated soils; can be difficult to transplant. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Monarch host and early summer flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2.5
+        ],
+        "spread": [
+          0.75,
+          1.5
+        ],
+        "source": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+      },
+      "spacingFt": [
+        0.75,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Asclepias_quadrifolia.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asclepias_quadrifolia.jpg",
+          "author": "Eric Hunt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Fourleaf milkweed (Asclepias quadrifolia)"
+        }
+      ],
+      "notes": [
+        "Avoid saturated soils; can be difficult to transplant.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+        ]
+      },
+      "growingResources": [
+        "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Asclepias quadrifolia at Babler State Park (p. 2). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Upright perennial with slender rhizomes and wind-borne seed",
+        "designNote": "Avoid saturated soils; can be difficult to transplant.",
+        "sources": [
+          "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Monarch butterfly"
+        ],
+        "benefits": [
+          "Adult butterfly nectar"
+        ],
+        "sources": [
+          "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276922"
+      ]
+    }
+  },
+  {
+    "id": "campanula-americana",
+    "name": "Tall bellflower",
+    "scientific": "Campanula americana",
+    "group": "Seasonal",
+    "role": "Tall blue summer flowers",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Annual or biennial; renews from seed",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=278797",
+      "https://plants.ces.ncsu.edu/plants/campanulastrum-americanum/common-name/bellflower/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Synonym Campanulastrum americanum; prefer afternoon shade in Missouri; allow seed to mature. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=278797",
+        "https://plants.ces.ncsu.edu/plants/campanulastrum-americanum/common-name/bellflower/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact taxon listed as Campanulastrum americanum; Plant Finder documents the synonym Campanula americana.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf",
+            "https://plants.ces.ncsu.edu/plants/campanulastrum-americanum/common-name/bellflower/"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Tall blue summer flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          3,
+          6
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=278797"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Campanula_americana_-_Tall_Bellflower.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Campanula_americana_-_Tall_Bellflower.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Tall bellflower (Campanula americana)"
+        }
+      ],
+      "notes": [
+        "Synonym Campanulastrum americanum; prefer afternoon shade in Missouri; allow seed to mature.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Annual or biennial herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=278797",
+          "https://plants.ces.ncsu.edu/plants/campanulastrum-americanum/common-name/bellflower/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=278797",
+        "https://plants.ces.ncsu.edu/plants/campanulastrum-americanum/common-name/bellflower/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Campanula americana at Babler State Park (p. 3). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=278797",
+        "https://plants.ces.ncsu.edu/plants/campanulastrum-americanum/common-name/bellflower/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=278797",
+        "https://plants.ces.ncsu.edu/plants/campanulastrum-americanum/common-name/bellflower/"
+      ]
+    }
+  },
+  {
+    "id": "hydrophyllum-canadense",
+    "name": "Broadleaf waterleaf",
+    "scientific": "Hydrophyllum canadense",
+    "group": "Matrix",
+    "role": "Woodland foliage matrix",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Rhizomatous perennial forming woodland colonies",
+    "layer": "Mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/",
+      "https://flnps.org/plants/hydrophyllum-canadense"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Prefers organic-rich mesic woods. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/",
+        "https://flnps.org/plants/hydrophyllum-canadense"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Creve-Coeur-List-1.pdf#page=2",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Woodland foliage matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.83,
+          2
+        ],
+        "spread": [
+          1,
+          1.33
+        ],
+        "source": "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/"
+      },
+      "spacingFt": [
+        1,
+        1.33
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [],
+      "notes": [
+        "Prefers organic-rich mesic woods.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/",
+          "https://flnps.org/plants/hydrophyllum-canadense"
+        ]
+      },
+      "growingResources": [
+        "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/",
+        "https://flnps.org/plants/hydrophyllum-canadense"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Creve Coeur County Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Hydrophyllum canadense at Creve Coeur County Park (p. 2). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Creve-Coeur-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomatous perennial forming woodland colonies",
+        "designNote": "Prefers organic-rich mesic woods.",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/",
+          "https://flnps.org/plants/hydrophyllum-canadense"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Native bees and bumblebees"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/",
+          "https://flnps.org/plants/hydrophyllum-canadense"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/",
+        "https://flnps.org/plants/hydrophyllum-canadense"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plants.ces.ncsu.edu/plants/hydrophyllum-canadense/",
+        "https://flnps.org/plants/hydrophyllum-canadense"
+      ]
+    }
+  },
+  {
+    "id": "carex-jamesii",
+    "name": "James's sedge",
+    "scientific": "Carex jamesii",
+    "group": "Matrix",
+    "role": "Low shade matrix",
+    "bloom": "Mar–May",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Compact tuft; self-seeds into turf-like patches",
+    "layer": "Low herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/james-sedge/",
+      "https://tnyards.utk.edu/carex-jamesii/",
+      "https://tnyards.utk.edu/carex-jamesii/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Nearly evergreen foliage; watch for rust in late season. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://grownative.org/native_plants/james-sedge/",
+        "https://tnyards.utk.edu/carex-jamesii/",
+        "https://tnyards.utk.edu/carex-jamesii/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Low shade matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          0.83
+        ],
+        "spread": [
+          0.83,
+          1
+        ],
+        "source": "https://grownative.org/native_plants/james-sedge/"
+      },
+      "spacingFt": [
+        0.83,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Carex_jamesii.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACarex_jamesii.jpg",
+          "author": "Jason Sturner",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "James's sedge (Carex jamesii)"
+        }
+      ],
+      "notes": [
+        "Nearly evergreen foliage; watch for rust in late season.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Semi-evergreen",
+        "dormancy": null,
+        "winter": "Basal foliage can persist in mild winter",
+        "growthSeason": "Mar–May flowering",
+        "fallColor": null,
+        "sources": [
+          "https://grownative.org/native_plants/james-sedge/",
+          "https://tnyards.utk.edu/carex-jamesii/",
+          "https://tnyards.utk.edu/carex-jamesii/"
+        ]
+      },
+      "growingResources": [
+        "https://grownative.org/native_plants/james-sedge/",
+        "https://tnyards.utk.edu/carex-jamesii/",
+        "https://tnyards.utk.edu/carex-jamesii/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Carex jamesii at Babler State Park (p. 4). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Songbird seed food"
+        ],
+        "sources": [
+          "https://grownative.org/native_plants/james-sedge/",
+          "https://tnyards.utk.edu/carex-jamesii/",
+          "https://tnyards.utk.edu/carex-jamesii/"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://grownative.org/native_plants/james-sedge/",
+        "https://tnyards.utk.edu/carex-jamesii/",
+        "https://tnyards.utk.edu/carex-jamesii/"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://grownative.org/native_plants/james-sedge/",
+        "https://tnyards.utk.edu/carex-jamesii/",
+        "https://tnyards.utk.edu/carex-jamesii/"
+      ]
+    }
+  },
+  {
+    "id": "carex-frankii",
+    "name": "Frank's sedge",
+    "scientific": "Carex frankii",
+    "group": "Matrix",
+    "role": "Wetland matrix",
+    "bloom": "May–Sep",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Wetland sedge with distinctive spiny seedheads",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=13&taxonid=279718&tt=1"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Wet",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Best in consistently wet soil; not for dry beds. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=13&taxonid=279718&tt=1"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Wetland matrix",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=13&taxonid=279718&tt=1"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Carex_frankii_541895929.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carex_frankii_541895929.jpg",
+          "author": "Alex Abair",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Frank's sedge (Carex frankii)"
+        }
+      ],
+      "notes": [
+        "Best in consistently wet soil; not for dry beds.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=13&taxonid=279718&tt=1"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=13&taxonid=279718&tt=1"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Carex frankii at Babler State Park (p. 4). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Seeds for waterfowl"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=13&taxonid=279718&tt=1"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=13&taxonid=279718&tt=1"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&pt=13&taxonid=279718&tt=1"
+      ]
+    }
+  },
+  {
+    "id": "carex-shortiana",
+    "name": "Short's sedge",
+    "scientific": "Carex shortiana",
+    "group": "Matrix",
+    "role": "Adaptable meadow matrix",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Clump-forming sedge with dark seedheads",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://grownative.org/native_plants/shorts-sedge/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Occasionally Wet",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Avoid rich soil that promotes flopping. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://grownative.org/native_plants/shorts-sedge/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Adaptable meadow matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1.5,
+          2
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://grownative.org/native_plants/shorts-sedge/"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [],
+      "notes": [
+        "Avoid rich soil that promotes flopping.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://grownative.org/native_plants/shorts-sedge/"
+        ]
+      },
+      "growingResources": [
+        "https://grownative.org/native_plants/shorts-sedge/"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Carex shortiana at Babler State Park (p. 4). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Bird seed food"
+        ],
+        "sources": [
+          "https://grownative.org/native_plants/shorts-sedge/"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://grownative.org/native_plants/shorts-sedge/"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://grownative.org/native_plants/shorts-sedge/"
+      ]
+    }
+  },
+  {
+    "id": "carex-davisii",
+    "name": "Davis's sedge",
+    "scientific": "Carex davisii",
+    "group": "Matrix",
+    "role": "Moist woodland matrix",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Tall clump-forming woodland and streamside sedge",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279803"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Wet"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Can go dormant in hot dry summers. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279803"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Moist woodland matrix",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2.5,
+          3
+        ],
+        "spread": [
+          1.5,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279803"
+      },
+      "spacingFt": [
+        1.5,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [],
+      "notes": [
+        "Can go dormant in hot dry summers.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": "May go dormant during hot dry weather",
+        "winter": null,
+        "growthSeason": "May–Jul flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279803"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279803"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Carex davisii at Babler State Park (p. 4). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279803"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Spread rate not sufficiently documented; left unrated.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Carex&isprofile=0&taxonid=279803"
+      ]
+    }
+  },
+  {
+    "id": "carex-hirsutella",
+    "name": "Hairy green sedge",
+    "scientific": "Carex hirsutella",
+    "group": "Matrix",
+    "role": "Fine-textured shade matrix",
+    "bloom": "Apr–May",
+    "months": [
+      4,
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Cool-season sedge for part shade",
+    "layer": "Mid herbaceous",
+    "light": [
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://powo.science.kew.org/taxon/292643-2",
+      "https://www.prairiemoon.com/carex-hirsutella-hairy-green-sedge",
+      "https://www.wildflower.org/plants/result.php?id_plant=CAHI6"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Mature width requires further verification. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/292643-2",
+        "https://www.prairiemoon.com/carex-hirsutella-hairy-green-sedge",
+        "https://www.wildflower.org/plants/result.php?id_plant=CAHI6"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Fine-textured shade matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": [
+        "Mature width requires further verification.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Cool-season",
+        "fallColor": null,
+        "sources": [
+          "https://powo.science.kew.org/taxon/292643-2",
+          "https://www.prairiemoon.com/carex-hirsutella-hairy-green-sedge",
+          "https://www.wildflower.org/plants/result.php?id_plant=CAHI6"
+        ]
+      },
+      "growingResources": [
+        "https://powo.science.kew.org/taxon/292643-2",
+        "https://www.prairiemoon.com/carex-hirsutella-hairy-green-sedge",
+        "https://www.wildflower.org/plants/result.php?id_plant=CAHI6"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Carex hirsutella at Babler State Park (p. 4). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=4",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      }
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Planning grouping pending additional habit evidence.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/292643-2",
+        "https://www.prairiemoon.com/carex-hirsutella-hairy-green-sedge",
+        "https://www.wildflower.org/plants/result.php?id_plant=CAHI6"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Spread rate not sufficiently documented; left unrated.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/292643-2",
+        "https://www.prairiemoon.com/carex-hirsutella-hairy-green-sedge",
+        "https://www.wildflower.org/plants/result.php?id_plant=CAHI6"
+      ]
+    }
+  },
+  {
+    "id": "muhlenbergia-sobolifera",
+    "name": "Rock muhly",
+    "scientific": "Muhlenbergia sobolifera",
+    "group": "Matrix",
+    "role": "Dry woodland grass matrix",
+    "bloom": "Jul–Oct",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Perennial rhizomatous grass of dry woods and rock outcrops",
+    "layer": "Mid herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "d"
+    ],
+    "sources": [
+      "https://powo.science.kew.org/taxon/1014682-2",
+      "https://www.wildflower.org/plants/result.php?id_plant=MUSO"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Reported height up to 3 ft; mature width not verified. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/1014682-2",
+        "https://www.wildflower.org/plants/result.php?id_plant=MUSO"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Dry woodland grass matrix"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [],
+      "notes": [
+        "Reported height up to 3 ft; mature width not verified.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://powo.science.kew.org/taxon/1014682-2",
+          "https://www.wildflower.org/plants/result.php?id_plant=MUSO"
+        ]
+      },
+      "growingResources": [
+        "https://powo.science.kew.org/taxon/1014682-2",
+        "https://www.wildflower.org/plants/result.php?id_plant=MUSO"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Muhlenbergia sobolifera at Babler State Park (p. 11). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Perennial rhizomatous grass of dry woods and rock outcrops",
+        "designNote": "Reported height up to 3 ft; mature width not verified.",
+        "sources": [
+          "https://powo.science.kew.org/taxon/1014682-2",
+          "https://www.wildflower.org/plants/result.php?id_plant=MUSO"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "Planning grouping pending additional habit evidence.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/1014682-2",
+        "https://www.wildflower.org/plants/result.php?id_plant=MUSO"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Spread rate not sufficiently documented; left unrated.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/1014682-2",
+        "https://www.wildflower.org/plants/result.php?id_plant=MUSO"
+      ]
+    }
+  },
+  {
+    "id": "tridens-flavus",
+    "name": "Purpletop grass",
+    "scientific": "Tridens flavus",
+    "group": "Structure",
+    "role": "Tall airy grass structure",
+    "bloom": "Aug–Oct",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Warm-season bunchgrass arising from rhizomatous crown",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf#page=1",
+      "https://www.hummingbirdhillnatives.com/tridens-flavus.html",
+      "https://db.linpi.org/trfl"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Clay",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Leave seedheads for winter interest. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf#page=1",
+        "https://www.hummingbirdhillnatives.com/tridens-flavus.html",
+        "https://db.linpi.org/trfl"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Tall airy grass structure"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          6
+        ],
+        "spread": [
+          1,
+          3
+        ],
+        "source": "https://www.hummingbirdhillnatives.com/tridens-flavus.html"
+      },
+      "spacingFt": [
+        1,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [],
+      "notes": [
+        "Leave seedheads for winter interest.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": "Seedheads",
+        "growthSeason": "Warm-season",
+        "fallColor": null,
+        "sources": [
+          "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf#page=1",
+          "https://www.hummingbirdhillnatives.com/tridens-flavus.html",
+          "https://db.linpi.org/trfl"
+        ]
+      },
+      "growingResources": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf#page=1",
+        "https://www.hummingbirdhillnatives.com/tridens-flavus.html",
+        "https://db.linpi.org/trfl"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Tridens flavus at Babler State Park (p. 17). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Warm-season bunchgrass arising from rhizomatous crown",
+        "designNote": "Leave seedheads for winter interest.",
+        "sources": [
+          "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf#page=1",
+          "https://www.hummingbirdhillnatives.com/tridens-flavus.html",
+          "https://db.linpi.org/trfl"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Seeds for birds; skipper larval habitat"
+        ],
+        "sources": [
+          "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf#page=1",
+          "https://www.hummingbirdhillnatives.com/tridens-flavus.html",
+          "https://db.linpi.org/trfl"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf#page=1",
+        "https://www.hummingbirdhillnatives.com/tridens-flavus.html",
+        "https://db.linpi.org/trfl"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf#page=1",
+        "https://www.hummingbirdhillnatives.com/tridens-flavus.html",
+        "https://db.linpi.org/trfl"
+      ]
+    }
+  },
+  {
+    "id": "bromus-pubescens",
+    "name": "Canada brome",
+    "scientific": "Bromus pubescens",
+    "group": "Matrix",
+    "role": "Woodland grass matrix",
+    "bloom": "May–Jul",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Cool-season tufted perennial with fibrous roots",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/discover-nature/field-guide/canada-brome-hairy-woodland-brome",
+      "https://www.prairiemoon.com/bromus-pubescens-hairy-wood-chess",
+      "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Useful in moist lightly shaded areas. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/canada-brome-hairy-woodland-brome",
+        "https://www.prairiemoon.com/bromus-pubescens-hairy-wood-chess",
+        "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Woodland grass matrix"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          1,
+          1
+        ],
+        "source": "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+      },
+      "spacingFt": [
+        1,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [],
+      "notes": [
+        "Useful in moist lightly shaded areas.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Cool-season",
+        "fallColor": null,
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/canada-brome-hairy-woodland-brome",
+          "https://www.prairiemoon.com/bromus-pubescens-hairy-wood-chess",
+          "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+        ]
+      },
+      "growingResources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/canada-brome-hairy-woodland-brome",
+        "https://www.prairiemoon.com/bromus-pubescens-hairy-wood-chess",
+        "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Bromus pubescens at Babler State Park (p. 3). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Fibrous"
+        ],
+        "description": "Cool-season tufted perennial with fibrous roots",
+        "designNote": "Useful in moist lightly shaded areas.",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/canada-brome-hairy-woodland-brome",
+          "https://www.prairiemoon.com/bromus-pubescens-hairy-wood-chess",
+          "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Seed food for birds and small mammals"
+        ],
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/canada-brome-hairy-woodland-brome",
+          "https://www.prairiemoon.com/bromus-pubescens-hairy-wood-chess",
+          "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/canada-brome-hairy-woodland-brome",
+        "https://www.prairiemoon.com/bromus-pubescens-hairy-wood-chess",
+        "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://mdc.mo.gov/discover-nature/field-guide/canada-brome-hairy-woodland-brome",
+        "https://www.prairiemoon.com/bromus-pubescens-hairy-wood-chess",
+        "https://secure.caes.uga.edu/extension/publications/files/html/B987-4/B987-4-highres.pdf#page=57"
+      ]
+    }
+  },
+  {
+    "id": "allium-stellatum",
+    "name": "Fall glade onion",
+    "scientific": "Allium stellatum",
+    "group": "Seasonal",
+    "role": "Late summer flowers on dry slopes",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Bulb-forming perennial; offsets and self-seeds",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Allium+stellatum&isprofile=1&taxonid=281848"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly",
+        "Sand",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Avoid poor drainage. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Allium+stellatum&isprofile=1&taxonid=281848"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=1",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Late summer flowers on dry slopes"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          1.5
+        ],
+        "spread": [
+          0.5,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Allium+stellatum&isprofile=1&taxonid=281848"
+      },
+      "spacingFt": [
+        0.5,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Allium_stellatum_kz1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3AAllium_stellatum_kz1.jpg",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Fall glade onion (Allium stellatum)"
+        }
+      ],
+      "notes": [
+        "Avoid poor drainage.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Allium+stellatum&isprofile=1&taxonid=281848"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Allium+stellatum&isprofile=1&taxonid=281848"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Allium stellatum at Babler State Park (p. 1). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=1",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Bulbs and offsets provide underground storage and vegetative renewal.",
+        "designNote": "Avoid poor drainage.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Allium+stellatum&isprofile=1&taxonid=281848"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Allium+stellatum&isprofile=1&taxonid=281848"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Allium+stellatum&isprofile=1&taxonid=281848"
+      ]
+    }
+  },
+  {
+    "id": "glandularia-canadensis",
+    "name": "Rose verbena",
+    "scientific": "Glandularia canadensis",
+    "group": "Matrix",
+    "role": "Flowering mat for sunny sites",
+    "bloom": "May–Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Low trailing perennial; roots at stem nodes and reseeds",
+    "layer": "Low herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly",
+        "Sand",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Also known as Verbena canadensis; local checklist confirms occurrence but absent from reviewed EPA list. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?status_filter=1&search=&region_id=131&start=500",
+          "checked": "2026-12-22",
+          "note": "Listed as Glandularia canadensis (Rose Mock Vervain) in the Interior River Valleys and Hills native list.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf",
+            "https://mdc.mo.gov/discover-nature/field-guide/rose-verbena-rose-vervain",
+            "https://bplant.org/plant.php?plant_id=2793"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Matrix",
+        "Flowering mat for sunny sites"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1.5
+        ],
+        "spread": [
+          1,
+          2
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+      },
+      "spacingFt": [
+        1,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Glandularia_canadensis_%281327432220%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3AGlandularia_canadensis_%281327432220%29.jpg",
+          "author": "Carl Lewis",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Rose verbena (Glandularia canadensis)"
+        }
+      ],
+      "notes": [
+        "Also known as Verbena canadensis; local checklist confirms occurrence but absent from reviewed EPA list.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Glandularia canadensis at Babler State Park (p. 8). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Stem rooting"
+        ],
+        "description": "Low trailing perennial; roots at stem nodes and reseeds",
+        "designNote": "Also known as Verbena canadensis; local checklist confirms occurrence but absent from reviewed EPA list.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?gen=Glandularia&isprofile=0&taxonid=287505"
+      ]
+    }
+  },
+  {
+    "id": "solidago-missouriensis",
+    "name": "Missouri goldenrod",
+    "scientific": "Solidago missouriensis",
+    "group": "Seasonal",
+    "role": "Early and late summer golden flowers",
+    "bloom": "Jul–Oct",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Rhizomatous perennial that forms colonies",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d"
+    ],
+    "sources": [
+      "https://mynpn.usanpn.org/npnapps/species/Solidago/missouriensis",
+      "https://research.fs.usda.gov/feis/species-reviews/solmis",
+      "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_somi2.pdf#page=2",
+      "https://coloradoplants.jeffco.us/plant/details/919"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Loam / silt",
+        "Clay",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Plan for lateral spread; dimension source gives approximate maxima rather than full range. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://mynpn.usanpn.org/npnapps/species/Solidago/missouriensis",
+        "https://research.fs.usda.gov/feis/species-reviews/solmis",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_somi2.pdf#page=2",
+        "https://coloradoplants.jeffco.us/plant/details/919"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early and late summer golden flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          2
+        ],
+        "spread": [
+          2,
+          2
+        ],
+        "source": "https://coloradoplants.jeffco.us/plant/details/919"
+      },
+      "spacingFt": [
+        2,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solidago_missouriensis.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3ASolidago_missouriensis.jpg",
+          "author": "Matt Lavin",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Missouri goldenrod (Solidago missouriensis)"
+        }
+      ],
+      "notes": [
+        "Plan for lateral spread; dimension source gives approximate maxima rather than full range.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Oct flowering",
+        "fallColor": null,
+        "sources": [
+          "https://mynpn.usanpn.org/npnapps/species/Solidago/missouriensis",
+          "https://research.fs.usda.gov/feis/species-reviews/solmis",
+          "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_somi2.pdf#page=2",
+          "https://coloradoplants.jeffco.us/plant/details/919"
+        ]
+      },
+      "growingResources": [
+        "https://mynpn.usanpn.org/npnapps/species/Solidago/missouriensis",
+        "https://research.fs.usda.gov/feis/species-reviews/solmis",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_somi2.pdf#page=2",
+        "https://coloradoplants.jeffco.us/plant/details/919"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Solidago missouriensis at Babler State Park (p. 16). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous",
+          "Taproot"
+        ],
+        "description": "Rhizomatous perennial that forms colonies",
+        "designNote": "Plan for lateral spread; dimension source gives approximate maxima rather than full range.",
+        "sources": [
+          "https://mynpn.usanpn.org/npnapps/species/Solidago/missouriensis",
+          "https://research.fs.usda.gov/feis/species-reviews/solmis",
+          "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_somi2.pdf#page=2",
+          "https://coloradoplants.jeffco.us/plant/details/919"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Pollinator pollen and nectar"
+        ],
+        "sources": [
+          "https://mynpn.usanpn.org/npnapps/species/Solidago/missouriensis",
+          "https://research.fs.usda.gov/feis/species-reviews/solmis",
+          "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_somi2.pdf#page=2",
+          "https://coloradoplants.jeffco.us/plant/details/919"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://mynpn.usanpn.org/npnapps/species/Solidago/missouriensis",
+        "https://research.fs.usda.gov/feis/species-reviews/solmis",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_somi2.pdf#page=2",
+        "https://coloradoplants.jeffco.us/plant/details/919"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://mynpn.usanpn.org/npnapps/species/Solidago/missouriensis",
+        "https://research.fs.usda.gov/feis/species-reviews/solmis",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_somi2.pdf#page=2",
+        "https://coloradoplants.jeffco.us/plant/details/919"
+      ]
+    }
+  },
+  {
+    "id": "solidago-juncea",
+    "name": "Early goldenrod",
+    "scientific": "Solidago juncea",
+    "group": "Seasonal",
+    "role": "Early goldenrod bloom",
+    "bloom": "Jul–Aug",
+    "months": [
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Upright perennial for dry open places",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=277238"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly",
+        "Loam / silt",
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Well-drained soil; suitable for sunny meadows. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=277238"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early goldenrod bloom"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          4
+        ],
+        "spread": [
+          2,
+          3
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=277238"
+      },
+      "spacingFt": [
+        2,
+        3
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Solidago_juncea_-_Early_Goldenrod.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Solidago_juncea_-_Early_Goldenrod.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Early goldenrod (Solidago juncea)"
+        }
+      ],
+      "notes": [
+        "Well-drained soil; suitable for sunny meadows.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=277238"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=277238"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Solidago juncea at Babler State Park (p. 16). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=16",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=277238"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=277238"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&n=1&taxonid=277238"
+      ]
+    }
+  },
+  {
+    "id": "tephrosia-virginiana",
+    "name": "Goat's rue",
+    "scientific": "Tephrosia virginiana",
+    "group": "Seasonal",
+    "role": "Dry glade and savanna flowers",
+    "bloom": "May–Aug",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Low bushy perennial; difficult to transplant",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280490"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Prefers acidic sandy soil; avoid disturbing established plants. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280490"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Dry glade and savanna flowers"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          2
+        ],
+        "spread": [
+          0.75,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280490"
+      },
+      "spacingFt": [
+        0.75,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tephrosia_virginiana_-_Goats_Rue.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tephrosia_virginiana_-_Goats_Rue.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Goat's rue (Tephrosia virginiana)"
+        }
+      ],
+      "notes": [
+        "Prefers acidic sandy soil; avoid disturbing established plants.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280490"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280490"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Tephrosia virginiana at Babler State Park (p. 17). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=17",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280490"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280490"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280490"
+      ]
+    }
+  },
+  {
+    "id": "lithospermum-canescens",
+    "name": "Hoary puccoon",
+    "scientific": "Lithospermum canescens",
+    "group": "Seasonal",
+    "role": "Early orange flowers in dry glades",
+    "bloom": "Mar–Jun",
+    "months": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Low perennial with multiple stems",
+    "layer": "Low herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d"
+    ],
+    "sources": [
+      "https://mdc.mo.gov/magazines/missouri-conservationist/2025-05/wild-guide-hoary-puccoon-orange-puccoon",
+      "https://pollinators.psu.edu/field-guides/hoary-puccoon",
+      "https://mdc.mo.gov/discover-nature/field-guide/hoary-puccoon-orange-puccoon"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly",
+        "Sand",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Use in sunny open sites with good drainage. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://mdc.mo.gov/magazines/missouri-conservationist/2025-05/wild-guide-hoary-puccoon-orange-puccoon",
+        "https://pollinators.psu.edu/field-guides/hoary-puccoon",
+        "https://mdc.mo.gov/discover-nature/field-guide/hoary-puccoon-orange-puccoon"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Early orange flowers in dry glades"
+      ],
+      "dimensionsFt": {
+        "height": [
+          0.5,
+          1.5
+        ],
+        "spread": [
+          0.5,
+          0.5
+        ],
+        "source": "https://pollinators.psu.edu/field-guides/hoary-puccoon"
+      },
+      "spacingFt": [
+        0.5,
+        0.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lithospermum_canescens_1_%285097923204%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3ALithospermum_canescens_1_%285097923204%29.jpg",
+          "author": "Superior National Forest",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "alt": "Hoary puccoon (Lithospermum canescens)"
+        }
+      ],
+      "notes": [
+        "Use in sunny open sites with good drainage.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Mar–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://mdc.mo.gov/magazines/missouri-conservationist/2025-05/wild-guide-hoary-puccoon-orange-puccoon",
+          "https://pollinators.psu.edu/field-guides/hoary-puccoon",
+          "https://mdc.mo.gov/discover-nature/field-guide/hoary-puccoon-orange-puccoon"
+        ]
+      },
+      "growingResources": [
+        "https://mdc.mo.gov/magazines/missouri-conservationist/2025-05/wild-guide-hoary-puccoon-orange-puccoon",
+        "https://pollinators.psu.edu/field-guides/hoary-puccoon",
+        "https://mdc.mo.gov/discover-nature/field-guide/hoary-puccoon-orange-puccoon"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Lithospermum canescens at Babler State Park (p. 10). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Bees and butterflies"
+        ],
+        "sources": [
+          "https://mdc.mo.gov/magazines/missouri-conservationist/2025-05/wild-guide-hoary-puccoon-orange-puccoon",
+          "https://pollinators.psu.edu/field-guides/hoary-puccoon",
+          "https://mdc.mo.gov/discover-nature/field-guide/hoary-puccoon-orange-puccoon"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://mdc.mo.gov/magazines/missouri-conservationist/2025-05/wild-guide-hoary-puccoon-orange-puccoon",
+        "https://pollinators.psu.edu/field-guides/hoary-puccoon",
+        "https://mdc.mo.gov/discover-nature/field-guide/hoary-puccoon-orange-puccoon"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://mdc.mo.gov/magazines/missouri-conservationist/2025-05/wild-guide-hoary-puccoon-orange-puccoon",
+        "https://pollinators.psu.edu/field-guides/hoary-puccoon",
+        "https://mdc.mo.gov/discover-nature/field-guide/hoary-puccoon-orange-puccoon"
+      ]
+    }
+  },
+  {
+    "id": "mimulus-ringens",
+    "name": "Allegheny monkeyflower",
+    "scientific": "Mimulus ringens",
+    "group": "Seasonal",
+    "role": "Wetland summer flowers",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Rhizomatous upright perennial; self-seeds",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=z410"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Wet",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Keep the soil moist to wet; do not use in dry beds. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=z410"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Wetland summer flowers",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          0.75,
+          1
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=z410"
+      },
+      "spacingFt": [
+        0.75,
+        1
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mimulus_ringens.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3AMimulus_ringens.jpg",
+          "author": "Jomegat",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Allegheny monkeyflower (Mimulus ringens)"
+        }
+      ],
+      "notes": [
+        "Keep the soil moist to wet; do not use in dry beds.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=z410"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=z410"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Mimulus ringens at Babler State Park (p. 10). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomatous upright perennial; self-seeds",
+        "designNote": "Keep the soil moist to wet; do not use in dry beds.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=z410"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=z410"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=z410"
+      ]
+    }
+  },
+  {
+    "id": "mimulus-alatus",
+    "name": "Winged monkeyflower",
+    "scientific": "Mimulus alatus",
+    "group": "Seasonal",
+    "role": "Shaded wetland flowers",
+    "bloom": "Jun–Sep",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Rhizomatous perennial; spreads by seed",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=287030"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Wet",
+        "Occasional Flooding",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Tolerates occasional flooding; avoid drying. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=287030"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Shaded wetland flowers",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          0.75,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=287030"
+      },
+      "spacingFt": [
+        0.75,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mimulus_alatus_-_Sharpwing_monkey_flower.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3AMimulus_alatus_-_Sharpwing_monkey_flower.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Winged monkeyflower (Mimulus alatus)"
+        }
+      ],
+      "notes": [
+        "Tolerates occasional flooding; avoid drying.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=287030"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=287030"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Mimulus alatus at Babler State Park (p. 10). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Rhizomatous perennial; spreads by seed",
+        "designNote": "Tolerates occasional flooding; avoid drying.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=287030"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=287030"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=287030"
+      ]
+    }
+  },
+  {
+    "id": "ludwigia-alternifolia",
+    "name": "Seedbox",
+    "scientific": "Ludwigia alternifolia",
+    "group": "Seasonal",
+    "role": "Wet meadow flowers and seed capsules",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Branching perennial; self-seeds",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=283014"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Wet",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Consistent moisture; distinctive seed capsules. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=283014"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Wet meadow flowers and seed capsules",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=283014"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Ludwigia_alternifolia_721552654.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ludwigia_alternifolia_721552654.jpg",
+          "author": "Alex Abair",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "alt": "Seedbox (Ludwigia alternifolia)"
+        }
+      ],
+      "notes": [
+        "Consistent moisture; distinctive seed capsules.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=283014"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=283014"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Ludwigia alternifolia at Babler State Park (p. 10). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=10",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=283014"
+      ]
+    },
+    "spreading": {
+      "rank": 2,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=283014"
+      ]
+    }
+  },
+  {
+    "id": "boehmeria-cylindrica",
+    "name": "False nettle",
+    "scientific": "Boehmeria cylindrica",
+    "group": "Structure",
+    "role": "Moist understory foliage",
+    "bloom": "Jul–Aug",
+    "months": [
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Upright wetland perennial",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://www.canr.msu.edu/nativeplants/uploads/files/False_nettle.pdf#page=1",
+      "https://www.prairiemoon.com/boehmeria-cylindrica-smallspike-false-nettle",
+      "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html",
+      "https://www.gardenswithwings.com/plant/false-nettle"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Rocky / gravelly"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Root type from nursery profile; spreading mechanism needs further review. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://www.canr.msu.edu/nativeplants/uploads/files/False_nettle.pdf#page=1",
+        "https://www.prairiemoon.com/boehmeria-cylindrica-smallspike-false-nettle",
+        "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html",
+        "https://www.gardenswithwings.com/plant/false-nettle"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Structure",
+        "Moist understory foliage"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          3
+        ],
+        "spread": [
+          2,
+          2
+        ],
+        "source": "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html"
+      },
+      "spacingFt": [
+        2,
+        2
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Boehmeria_cylindrica.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABoehmeria_cylindrica.jpg",
+          "author": "ChoumX",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "False nettle (Boehmeria cylindrica)"
+        }
+      ],
+      "notes": [
+        "Root type from nursery profile; spreading mechanism needs further review.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://www.canr.msu.edu/nativeplants/uploads/files/False_nettle.pdf#page=1",
+          "https://www.prairiemoon.com/boehmeria-cylindrica-smallspike-false-nettle",
+          "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html",
+          "https://www.gardenswithwings.com/plant/false-nettle"
+        ]
+      },
+      "growingResources": [
+        "https://www.canr.msu.edu/nativeplants/uploads/files/False_nettle.pdf#page=1",
+        "https://www.prairiemoon.com/boehmeria-cylindrica-smallspike-false-nettle",
+        "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html",
+        "https://www.gardenswithwings.com/plant/false-nettle"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Boehmeria cylindrica at Babler State Park (p. 3). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=3",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Taproot"
+        ],
+        "description": "Taproot reported by nursery profile; detailed root architecture not verified.",
+        "designNote": "Root type from nursery profile; spreading mechanism needs further review.",
+        "sources": [
+          "https://www.canr.msu.edu/nativeplants/uploads/files/False_nettle.pdf#page=1",
+          "https://www.prairiemoon.com/boehmeria-cylindrica-smallspike-false-nettle",
+          "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html",
+          "https://www.gardenswithwings.com/plant/false-nettle"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [
+          "Red admiral",
+          "Question mark",
+          "Comma butterflies"
+        ],
+        "benefits": [
+          "Butterfly larval habitat"
+        ],
+        "sources": [
+          "https://www.canr.msu.edu/nativeplants/uploads/files/False_nettle.pdf#page=1",
+          "https://www.prairiemoon.com/boehmeria-cylindrica-smallspike-false-nettle",
+          "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html",
+          "https://www.gardenswithwings.com/plant/false-nettle"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://www.canr.msu.edu/nativeplants/uploads/files/False_nettle.pdf#page=1",
+        "https://www.prairiemoon.com/boehmeria-cylindrica-smallspike-false-nettle",
+        "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html",
+        "https://www.gardenswithwings.com/plant/false-nettle"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Spread rate not sufficiently documented; left unrated.",
+      "sources": [
+        "https://www.canr.msu.edu/nativeplants/uploads/files/False_nettle.pdf#page=1",
+        "https://www.prairiemoon.com/boehmeria-cylindrica-smallspike-false-nettle",
+        "https://www.hummingbirdhillnatives.com/boehmeria-cylindrica.html",
+        "https://www.gardenswithwings.com/plant/false-nettle"
+      ]
+    }
+  },
+  {
+    "id": "ruellia-strepens",
+    "name": "Smooth wild petunia",
+    "scientific": "Ruellia strepens",
+    "group": "Seasonal",
+    "role": "Summer flowers for shade",
+    "bloom": "May–Sep",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Clump-forming perennial of moist woods and stream borders",
+    "layer": "Mid–tall herbaceous",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=275303"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Moist, rich, well-drained soil; tolerates deep shade. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=275303"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Summer flowers for shade"
+      ],
+      "dimensionsFt": {
+        "height": [
+          1,
+          3
+        ],
+        "spread": [
+          1,
+          1.5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=275303"
+      },
+      "spacingFt": [
+        1,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ruellia_strepens_2017-09-26_4972.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3ARuellia_strepens_2017-09-26_4972.jpg",
+          "author": "Salicyna",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Smooth wild petunia (Ruellia strepens)"
+        }
+      ],
+      "notes": [
+        "Moist, rich, well-drained soil; tolerates deep shade.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=275303"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=275303"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Ruellia strepens at Babler State Park (p. 15). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=275303"
+      ]
+    },
+    "spreading": {
+      "rank": 1,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cn=1&isprofile=0&taxonid=275303"
+      ]
+    }
+  },
+  {
+    "id": "penthorum-sedoides",
+    "name": "Ditch stonecrop",
+    "scientific": "Penthorum sedoides",
+    "group": "Seasonal",
+    "role": "Wetland flowers and autumn fruit",
+    "bloom": "Jul–Sep",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Wetland perennial that spreads by rhizomes",
+    "layer": "Mid herbaceous",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://www.canr.msu.edu/nativeplants/uploads/files/Ditch_stonecrop.pdf#page=1",
+      "https://www.prairiemoon.com/penthorum-sedoides-ditch-stonecrop",
+      "https://tnyards.utk.edu/penthorum-sedoides/",
+      "https://catalogue.wildflowerseedlibrary.ca/en/plant-profile-page/51839"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Clay",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Wet",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Persistent moisture; autumn fruit turns reddish. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://www.canr.msu.edu/nativeplants/uploads/files/Ditch_stonecrop.pdf#page=1",
+        "https://www.prairiemoon.com/penthorum-sedoides-ditch-stonecrop",
+        "https://tnyards.utk.edu/penthorum-sedoides/",
+        "https://catalogue.wildflowerseedlibrary.ca/en/plant-profile-page/51839"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Seasonal",
+        "Wetland flowers and autumn fruit",
+        "Persistent moisture specialist"
+      ],
+      "dimensionsFt": {
+        "height": [
+          2,
+          2
+        ],
+        "spread": [
+          1.5,
+          1.5
+        ],
+        "source": "https://catalogue.wildflowerseedlibrary.ca/en/plant-profile-page/51839"
+      },
+      "spacingFt": [
+        1.5,
+        1.5
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Penthorum_sedoides_-_Ditch_Stonecrop.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Penthorum_sedoides_-_Ditch_Stonecrop.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Ditch stonecrop (Penthorum sedoides)"
+        }
+      ],
+      "notes": [
+        "Persistent moisture; autumn fruit turns reddish.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jul–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://www.canr.msu.edu/nativeplants/uploads/files/Ditch_stonecrop.pdf#page=1",
+          "https://www.prairiemoon.com/penthorum-sedoides-ditch-stonecrop",
+          "https://tnyards.utk.edu/penthorum-sedoides/",
+          "https://catalogue.wildflowerseedlibrary.ca/en/plant-profile-page/51839"
+        ]
+      },
+      "growingResources": [
+        "https://www.canr.msu.edu/nativeplants/uploads/files/Ditch_stonecrop.pdf#page=1",
+        "https://www.prairiemoon.com/penthorum-sedoides-ditch-stonecrop",
+        "https://tnyards.utk.edu/penthorum-sedoides/",
+        "https://catalogue.wildflowerseedlibrary.ca/en/plant-profile-page/51839"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Penthorum sedoides at Babler State Park (p. 12). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=12",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rhizomatous"
+        ],
+        "description": "Wetland perennial that spreads by rhizomes",
+        "designNote": "Persistent moisture; autumn fruit turns reddish.",
+        "sources": [
+          "https://www.canr.msu.edu/nativeplants/uploads/files/Ditch_stonecrop.pdf#page=1",
+          "https://www.prairiemoon.com/penthorum-sedoides-ditch-stonecrop",
+          "https://tnyards.utk.edu/penthorum-sedoides/",
+          "https://catalogue.wildflowerseedlibrary.ca/en/plant-profile-page/51839"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 3,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://www.canr.msu.edu/nativeplants/uploads/files/Ditch_stonecrop.pdf#page=1",
+        "https://www.prairiemoon.com/penthorum-sedoides-ditch-stonecrop",
+        "https://tnyards.utk.edu/penthorum-sedoides/",
+        "https://catalogue.wildflowerseedlibrary.ca/en/plant-profile-page/51839"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://www.canr.msu.edu/nativeplants/uploads/files/Ditch_stonecrop.pdf#page=1",
+        "https://www.prairiemoon.com/penthorum-sedoides-ditch-stonecrop",
+        "https://tnyards.utk.edu/penthorum-sedoides/",
+        "https://catalogue.wildflowerseedlibrary.ca/en/plant-profile-page/51839"
+      ]
+    }
+  },
+  {
+    "id": "diospyros-virginiana",
+    "name": "American persimmon",
+    "scientific": "Diospyros virginiana",
+    "group": "Tree",
+    "role": "Canopy and wildlife fruit",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Deciduous tree; can form root suckers",
+    "layer": "Canopy / understory tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Sand",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Large tree; fruit set typically requires both sexes. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Canopy and wildlife fruit"
+      ],
+      "dimensionsFt": {
+        "height": [
+          35,
+          60
+        ],
+        "spread": [
+          25,
+          35
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+      },
+      "spacingFt": [
+        25,
+        35
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Diospyros_virginiana_turkey_lake_fruit.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3ADiospyros_virginiana_turkey_lake_fruit.jpg",
+          "author": "Eric Toensmeier",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "American persimmon (Diospyros virginiana) fruit"
+        }
+      ],
+      "notes": [
+        "Large tree; fruit set typically requires both sexes.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Diospyros virginiana at Babler State Park (p. 6). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=6",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Root suckering"
+        ],
+        "description": "Deciduous tree; can form root suckers",
+        "designNote": "Large tree; fruit set typically requires both sexes.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Birds and fruit-eating wildlife"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?=&chr=26&isprofile=0&taxonid=279917"
+      ]
+    }
+  },
+  {
+    "id": "ostrya-virginiana",
+    "name": "Eastern hophornbeam",
+    "scientific": "Ostrya virginiana",
+    "group": "Tree",
+    "role": "Understory canopy",
+    "bloom": "Apr",
+    "months": [
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Small to medium deciduous woodland tree",
+    "layer": "Canopy / understory tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "d",
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Ostrya+virginiana&isprofile=1&taxonid=277822"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Rocky / gravelly",
+        "Loam / silt",
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Dry",
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Well-drained soil; suited to woodland edges. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Ostrya+virginiana&isprofile=1&taxonid=277822"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Understory canopy"
+      ],
+      "dimensionsFt": {
+        "height": [
+          25,
+          40
+        ],
+        "spread": [
+          20,
+          30
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Ostrya+virginiana&isprofile=1&taxonid=277822"
+      },
+      "spacingFt": [
+        20,
+        30
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ostrya_virginiana_bark.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3AOstrya_virginiana_bark.jpg",
+          "author": "Rob Duval",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "Eastern hophornbeam (Ostrya virginiana) bark"
+        }
+      ],
+      "notes": [
+        "Well-drained soil; suited to woodland edges.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Apr flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Ostrya+virginiana&isprofile=1&taxonid=277822"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Ostrya+virginiana&isprofile=1&taxonid=277822"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Ostrya virginiana at Babler State Park (p. 11). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=11",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      }
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Ostrya+virginiana&isprofile=1&taxonid=277822"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Spread rate not sufficiently documented; left unrated.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=Ostrya+virginiana&isprofile=1&taxonid=277822"
+      ]
+    }
+  },
+  {
+    "id": "gymnocladus-dioicus",
+    "name": "Kentucky coffeetree",
+    "scientific": "Gymnocladus dioicus",
+    "group": "Tree",
+    "role": "Canopy and winter branching",
+    "bloom": "May–Jun",
+    "months": [
+      5,
+      6
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Large deciduous tree; can sucker",
+    "layer": "Canopy / understory tree",
+    "light": [
+      "s"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?hf=31&ht=120&isprofile=0&n=1&pt=14&taxonid=370147"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Allow generous space; avoid heavy clay and ingestion of seeds. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?hf=31&ht=120&isprofile=0&n=1&pt=14&taxonid=370147"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=500&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Canopy and winter branching"
+      ],
+      "dimensionsFt": {
+        "height": [
+          60,
+          80
+        ],
+        "spread": [
+          40,
+          55
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?hf=31&ht=120&isprofile=0&n=1&pt=14&taxonid=370147"
+      },
+      "spacingFt": [
+        40,
+        55
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [],
+      "notes": [
+        "Allow generous space; avoid heavy clay and ingestion of seeds.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "May–Jun flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?hf=31&ht=120&isprofile=0&n=1&pt=14&taxonid=370147"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?hf=31&ht=120&isprofile=0&n=1&pt=14&taxonid=370147"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Gymnocladus dioicus at Babler State Park (p. 8). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=8",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Root suckering"
+        ],
+        "description": "Large deciduous tree; can sucker",
+        "designNote": "Allow generous space; avoid heavy clay and ingestion of seeds.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?hf=31&ht=120&isprofile=0&n=1&pt=14&taxonid=370147"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?hf=31&ht=120&isprofile=0&n=1&pt=14&taxonid=370147"
+      ]
+    },
+    "spreading": {
+      "rank": 3,
+      "basis": "Provisional spread estimate from described habit; not a measured rate.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?hf=31&ht=120&isprofile=0&n=1&pt=14&taxonid=370147"
+      ]
+    }
+  },
+  {
+    "id": "salix-nigra",
+    "name": "Black willow",
+    "scientific": "Salix nigra",
+    "group": "Tree",
+    "role": "Riparian canopy and soil stabilization",
+    "bloom": "Mar–Apr",
+    "months": [
+      3,
+      4
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Fast-growing deciduous floodplain tree",
+    "layer": "Canopy / understory tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g808"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand",
+        "Clay"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Occasionally Wet",
+        "Occasional Flooding",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Spreading roots, flooding tolerance; keep away from infrastructure. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g808"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&search=&sort=scientific_name&start=1000&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Riparian canopy and soil stabilization"
+      ],
+      "dimensionsFt": {
+        "height": [
+          30,
+          60
+        ],
+        "spread": [
+          30,
+          60
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g808"
+      },
+      "spacingFt": [
+        30,
+        60
+      ],
+      "spacingBasis": "Indicative center-to-center spacing from reported width; verify local performance.",
+      "photos": [],
+      "notes": [
+        "Spreading roots, flooding tolerance; keep away from infrastructure.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Mar–Apr flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g808"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g808"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Salix nigra at Babler State Park (p. 15). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=15",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Surface / shallow roots"
+        ],
+        "description": "Shallow spreading root system documented in Plant Finder.",
+        "designNote": "Spreading roots, flooding tolerance; keep away from infrastructure.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g808"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 1,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g808"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Spread rate not sufficiently documented; left unrated.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?kempercode=g808"
+      ]
+    }
+  },
+  {
+    "id": "apios-americana",
+    "name": "American groundnut",
+    "scientific": "Apios americana",
+    "group": "Vine",
+    "role": "Wet woodland vine",
+    "bloom": "Jun–Aug",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Perennial twining vine with underground tubers",
+    "layer": "Climbing layer",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Organic-rich",
+        "Sand",
+        "Rocky / gravelly",
+        "Loam / silt"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Provide climbing support; keep soil evenly moist. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Wet woodland vine"
+      ],
+      "dimensionsFt": {
+        "height": [
+          10,
+          15
+        ],
+        "spread": [
+          2,
+          5
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+      },
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Apios_americana_-_Groundnut.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Apios_americana_-_Groundnut.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "American groundnut (Apios americana)"
+        }
+      ],
+      "notes": [
+        "Provide climbing support; keep soil evenly moist.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Jun–Aug flowering",
+        "fallColor": null,
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Apios americana at Babler State Park (p. 2). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      },
+      "rootProfile": {
+        "types": [
+          "Rootstock / storage"
+        ],
+        "description": "Perennial twining vine with underground tubers",
+        "designNote": "Provide climbing support; keep soil evenly moist.",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+        ]
+      },
+      "wildlifeProfile": {
+        "hosts": [],
+        "benefits": [
+          "Butterflies"
+        ],
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+        ]
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Spread rate not sufficiently documented; left unrated.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=19&isprofile=0&taxonid=369842"
+      ]
+    }
+  },
+  {
+    "id": "amphicarpaea-bracteata",
+    "name": "American hog peanut",
+    "scientific": "Amphicarpaea bracteata",
+    "group": "Vine",
+    "role": "Woodland vine and habitat diversity",
+    "bloom": "Aug–Sep",
+    "months": [
+      8,
+      9
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No independently published legacy sociability value assigned; independent design estimates are provisional.",
+    "habit": "Annual twining vine regenerating from seed",
+    "layer": "Climbing layer",
+    "light": [
+      "p",
+      "h"
+    ],
+    "soil": [
+      "m",
+      "w"
+    ],
+    "sources": [
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A11520-2",
+      "https://illinoiswildflowers.info/savanna/plants/hog_peanut.html",
+      "https://www.chem.uwec.edu/putnam/notes-Amphicarpaea-bracteata.html",
+      "https://www.wildflower.org/plants/result.php?id_plant=AMBRC"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Organic-rich"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Moist",
+        "Occasionally Wet",
+        "Good Drainage"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Reported climbing length 2–8 ft; mature width not documented. Texture categories are provisional habitat-derived candidates where source does not specify particle composition.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A11520-2",
+        "https://illinoiswildflowers.info/savanna/plants/hog_peanut.html",
+        "https://www.chem.uwec.edu/putnam/notes-Amphicarpaea-bracteata.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=AMBRC"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?region_id=131&status_type_id=1",
+          "checked": "2026-12-17",
+          "note": "Exact species appears in the EPA 72 bplant native list. This is not a county-level record.",
+          "supplementalSources": [
+            "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+            "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Vine",
+        "Woodland vine and habitat diversity"
+      ],
+      "dimensionsFt": null,
+      "spacingFt": null,
+      "spacingBasis": null,
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Amphicarpaea_bracteata_-_Hog_Peanut.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File%3AAmphicarpaea_bracteata_-_Hog_Peanut.jpg",
+          "author": "Fritzflohrreynolds",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt": "American hog peanut (Amphicarpaea bracteata)"
+        }
+      ],
+      "notes": [
+        "Reported climbing length 2–8 ft; mature width not documented.",
+        "Design roles, grouping/spread and soil texture candidates are planning estimates where not directly reported; county record is historical, not proof of current occurrence."
+      ],
+      "seasonalProfile": {
+        "foliage": "Annual or biennial herbaceous",
+        "dormancy": null,
+        "winter": null,
+        "growthSeason": "Aug–Sep flowering",
+        "fallColor": null,
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A11520-2",
+          "https://illinoiswildflowers.info/savanna/plants/hog_peanut.html",
+          "https://www.chem.uwec.edu/putnam/notes-Amphicarpaea-bracteata.html",
+          "https://www.wildflower.org/plants/result.php?id_plant=AMBRC"
+        ]
+      },
+      "growingResources": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A11520-2",
+        "https://illinoiswildflowers.info/savanna/plants/hog_peanut.html",
+        "https://www.chem.uwec.edu/putnam/notes-Amphicarpaea-bracteata.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=AMBRC"
+      ],
+      "localOccurrence": {
+        "status": "st-louis",
+        "location": "St. Louis County, Missouri (Babler State Park)",
+        "note": "Missouri Native Plant Society 2017 checklist lists Amphicarpaea bracteata at Babler State Park (p. 2). Historical checklist evidence, not an individually verified voucher or confirmation of a current population.",
+        "sources": [
+          "https://monativeplants.org/wp-content/uploads/2014/11/Babler-List-1.pdf#page=2",
+          "https://monativeplants.org/wp-content/uploads/2014/11/Plant-List-Sources-1.pdf"
+        ],
+        "checked": "2026-12-17"
+      }
+    },
+    "grouping": {
+      "rank": 2,
+      "basis": "Provisional design grouping based on habit and garden role, not a published rating.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A11520-2",
+        "https://illinoiswildflowers.info/savanna/plants/hog_peanut.html",
+        "https://www.chem.uwec.edu/putnam/notes-Amphicarpaea-bracteata.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=AMBRC"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "Spread rate not sufficiently documented; left unrated.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A11520-2",
+        "https://illinoiswildflowers.info/savanna/plants/hog_peanut.html",
+        "https://www.chem.uwec.edu/putnam/notes-Amphicarpaea-bracteata.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=AMBRC"
+      ]
+    }
   }
 ]
