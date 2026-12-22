@@ -45107,5 +45107,127 @@
         "https://www.wildflower.org/plants/result.php?id_plant=AMBRC"
       ]
     }
+  },
+  {
+    "id": "cladrastis-kentukea",
+    "name": "American yellowwood",
+    "scientific": "Cladrastis kentukea",
+    "group": "Tree",
+    "role": "Shade tree",
+    "bloom": "May",
+    "months": [
+      5
+    ],
+    "rank": null,
+    "published": null,
+    "evidence": "No published sociability rating recorded.",
+    "habit": "Deciduous tree with a broad, rounded crown",
+    "layer": "Canopy tree",
+    "light": [
+      "s",
+      "p"
+    ],
+    "soil": [
+      "m"
+    ],
+    "sources": [
+      "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280286&isprofile=1",
+      "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/"
+    ],
+    "soilProfile": {
+      "texture": [
+        "Loam / silt",
+        "Sand"
+      ],
+      "preferred": [],
+      "drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "ph": [],
+      "fertility": "Not documented",
+      "notes": "Grows in moist, well-drained soil. Choose a site sheltered from strong winds.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280286&isprofile=1",
+        "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/"
+      ]
+    },
+    "research": {
+      "regions": [
+        {
+          "regionId": "epa-72",
+          "status": "listed-native",
+          "source": "https://bplant.org/search.php?status_filter=1&search=&region_id=131&start=500",
+          "checked": "2026-12-22",
+          "note": "Listed under Kentucky yellowwood for the Interior River Valleys and Hills. Wild occurrence in St. Louis County is unverified.",
+          "supplementalSources": [
+            "https://bplant.org/plant.php?plant_id=2629"
+          ]
+        }
+      ],
+      "reviewStatus": "profile-sourced",
+      "functionalRoles": [
+        "Tree",
+        "Shade tree"
+      ],
+      "dimensionsFt": {
+        "height": [
+          30,
+          50
+        ],
+        "spread": [
+          40,
+          55
+        ],
+        "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280286&isprofile=1"
+      },
+      "spacingFt": [
+        40,
+        55
+      ],
+      "spacingBasis": "Crown-width estimate for a specimen tree.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kentucky_Yellowwood_(Cladrastis_kentukea)_flowers.jpg/330px-Kentucky_Yellowwood_(Cladrastis_kentukea)_flowers.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Kentucky_Yellowwood_(Cladrastis_kentukea)_flowers.jpg",
+          "author": "Scornwel",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt": "Hanging clusters of white American yellowwood flowers"
+        }
+      ],
+      "notes": [
+        "Also called Kentucky yellowwood. Former scientific name: Cladrastis lutea."
+      ],
+      "seasonalProfile": {
+        "foliage": "Deciduous",
+        "dormancy": null,
+        "winter": "Smooth gray bark",
+        "growthSeason": "White flowers in May",
+        "fallColor": "Yellow to orange",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280286&isprofile=1",
+          "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/"
+        ]
+      },
+      "growingResources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280286&isprofile=1",
+        "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/"
+      ]
+    },
+    "grouping": {
+      "rank": null,
+      "basis": "No documented grouping rank.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280286&isprofile=1"
+      ]
+    },
+    "spreading": {
+      "rank": null,
+      "basis": "No documented spreading rank.",
+      "sources": [
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280286&isprofile=1"
+      ]
+    }
   }
 ]
