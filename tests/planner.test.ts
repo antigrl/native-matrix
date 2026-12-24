@@ -167,8 +167,8 @@ test('County evidence has explicit scope and does not promote unmatched regional
  assert.ok(blue.research.localOccurrence!.note.includes('297129'));
  for(const p of plants.filter(p=>p.research.localOccurrence)){const l=p.research.localOccurrence!;assert.ok(l.location&&l.note&&l.checked&&l.sources.length&&l.sources.every(u=>u.startsWith('https://')))}
  const csv=exportPlan(plants,[{id:blue.id,qty:1}],defaults);assert.ok(csv.includes('Occurrence sources')&&csv.includes('297129')&&csv.includes('St. Louis County evidence'));
- assert.equal(plants.filter(p=>p.research.photos.length).length,258);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),259);
+ assert.equal(plants.filter(p=>p.research.photos.length).length,303);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),303);
 });
 
 test('Historical field-checklist evidence is distinguishable from voucher evidence',()=>{
@@ -378,6 +378,6 @@ test('St. Louis expansion preserves all 38 distinct locally documented candidate
  assert.equal(batch.filter(regionListed).length,38);
  assert.equal(regionStatus(batch.find(p=>p.scientific==='Glandularia canadensis')!),'listed-native');
  assert.equal(batch.filter(p=>p.group==='Tree').length,4);assert.equal(batch.filter(p=>p.group==='Shrub').length,4);assert.equal(batch.filter(p=>p.group==='Vine').length,2);
- assert.equal(batch.filter(p=>p.research.photos.length).length,27);
+ assert.equal(batch.filter(p=>p.research.photos.length).length,38);
  assert.ok(batch.filter(p=>!p.research.dimensionsFt).every(p=>p.research.spacingFt===null));
 });

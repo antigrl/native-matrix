@@ -34,7 +34,7 @@ test('expanded catalog, photos and plant details remain accessible',async({page}
  await expect(page.locator('.plant-card')).toHaveCount(1);
  await expect(page.locator('.plant-card .simple-photo')).toBeVisible();
  await expect(page.locator('.plant-card .simple-photo img, .plant-card .simple-photo .photo-empty')).toHaveCount(1);
- await expect(page.locator('.plant-card figcaption a').first()).toHaveAttribute('href',/commons\.wikimedia\.org/);
+ await expect(page.locator('.plant-card figcaption a').first()).toHaveAttribute('href',"https://commons.wikimedia.org/wiki/File:Lobelia_cardinalis_001.JPG");
  await expect(page.locator('.plant-card figcaption')).toContainText('Photo:');
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
  const dialog=page.getByRole('dialog',{name:'Cardinal Flower'});
@@ -117,7 +117,7 @@ test('new regional plant profiles appear without changing planner controls',asyn
  await page.getByRole('button',{name:'Search',exact:true}).click();
  await expect(page.locator('.result-count')).toHaveText('1 of 303 species');
  await expect(page.locator('.plant-card')).toContainText('Cliff goldenrod');
- await expect(page.locator('.plant-card figcaption')).toContainText('Ryan Sorrells');
+ await expect(page.locator('.plant-card figcaption')).toContainText("Nathan Aaron");
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
  await expect(page.getByRole('dialog',{name:'Cliff goldenrod'})).toBeVisible();
  await expect(page.getByText('Additional plant research')).toBeVisible();
@@ -129,7 +129,7 @@ test('white turtlehead has searchable regional profile and photo attribution',as
  await page.getByRole('button',{name:'Search',exact:true}).click();
  await expect(page.locator('.result-count')).toHaveText('1 of 303 species');
  await expect(page.locator('.plant-card')).toContainText('White turtlehead');
- await expect(page.locator('.plant-card figcaption')).toContainText('Fritzflohrreynolds');
+ await expect(page.locator('.plant-card figcaption')).toContainText("Michael J. Papay");
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
  await expect(page.getByRole('dialog',{name:'White turtlehead'})).toBeVisible();
  await page.keyboard.press('Escape');
@@ -142,7 +142,7 @@ test('yellow giant hyssop appears with credited local photograph and details',as
  await page.getByRole('button',{name:'Search',exact:true}).click();
  await expect(page.locator('.result-count')).toHaveText('1 of 303 species');
  await expect(page.locator('.plant-card')).toContainText('Yellow giant hyssop');
- await expect(page.locator('.plant-card figcaption')).toContainText('Krzysztof Ziarnek');
+ await expect(page.locator('.plant-card figcaption')).toContainText("Bob Schwartz");
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
  await expect(page.getByRole('dialog',{name:'Yellow giant hyssop'})).toBeVisible();
  await page.keyboard.press('Escape');
@@ -155,7 +155,7 @@ test('wild hyacinth profile displays credited photograph and closes by Escape',a
  await page.getByRole('button',{name:'Search',exact:true}).click();
  await expect(page.locator('.result-count')).toHaveText('1 of 303 species');
  await expect(page.locator('.plant-card')).toContainText('Wild hyacinth');
- await expect(page.locator('.plant-card figcaption')).toContainText('Fan of Zhirkov');
+ await expect(page.locator('.plant-card figcaption')).toContainText("Eric Knight");
  await page.locator('.plant-card').getByRole('button',{name:'View sources & details'}).click();
  await expect(page.getByRole('dialog',{name:'Wild hyacinth'})).toBeVisible();
  await page.keyboard.press('Escape');
@@ -168,7 +168,7 @@ test('Babler batch fire pink is searchable with photo credit and accessible deta
  await expect(page.locator('.result-count')).toHaveText('1 of 303 species');
  const card=page.locator('.plant-card');
  await expect(card.getByRole('heading',{name:'Fire pink'})).toBeVisible();
- await expect(card.locator('figcaption')).toContainText('peganum');
+ await expect(card.locator('figcaption')).toContainText("Brandon McCracken");
  await card.getByRole('button',{name:'View sources & details'}).click();
  const details=page.getByRole('dialog',{name:'Fire pink'});
  await expect(details).toBeVisible();
@@ -182,7 +182,7 @@ test('Purple milkweed search displays attributed photograph and details',async({
  await expect(page.locator('.result-count')).toHaveText('1 of 303 species');
  const card=page.locator('.plant-card');
  await expect(card.getByRole('heading',{name:'Purple milkweed'})).toBeVisible();
- await expect(card.locator('figcaption')).toContainText('Katja Schulz');
+ await expect(card.locator('figcaption')).toContainText("Matt Pelikan");
  await card.getByRole('button',{name:'View sources & details'}).click();
  const details=page.getByRole('dialog',{name:'Purple milkweed'});
  await expect(details).toBeVisible();

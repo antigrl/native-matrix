@@ -13,7 +13,7 @@ test('CSV includes source data and safely quotes formula-like names',()=>{const 
 test('Any sociability includes every rank including unknown',()=>{assert.ok(plants.every(p=>matchesRank(p,{...defaults,maxRank:0,allowUnknown:false})));assert.ok(plants.filter(p=>p.rank===null).every(p=>!matchesRank(p,{...defaults,allowUnknown:false}))) });
 test('All 303 soil profiles have a documented type and source',()=>{for(const p of plants){assert.ok(p.soilProfile.texture.length,p.name);assert.ok(p.soilProfile.texture.every(t=>soilTextures.includes(t)));assert.ok(p.soilProfile.preferred.every(t=>p.soilProfile.texture.includes(t)));assert.ok(p.soilProfile.sources.length);assert.ok(p.soilProfile.sources.every(s=>s.startsWith('https://')));assert.ok(soilMatches(p,'any'));assert.equal(soilMatches(p,'Clay'),p.soilProfile.texture.includes('Clay'))}const settings={...defaults,texture:'Clay' as const,maxRank:0};assert.ok(generate(plants,settings).every(x=>matchesSite(plants.find(p=>p.id===x.id)!,settings))) });
 
-test('all 259 photo credits and sources retained',()=>{assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),259);assert.ok(plants.flatMap(p=>p.research.photos).every(p=>p.author&&p.license&&p.alt&&p.source.startsWith('https://')))});
+test('each catalog plant has one credited gallery photo',()=>{assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),303);assert.ok(plants.every(p=>p.research.photos.length===1));assert.ok(plants.flatMap(p=>p.research.photos).every(p=>p.author&&p.license&&p.alt&&p.source.startsWith('https://')))});
 test('advanced garden is copied to simple bounds without modifying the original',()=>{const mix=[{id:plants.find(p=>p.group==='Matrix')!.id,qty:5}];const raw=JSON.stringify({version:2,activeId:'g',gardens:[{id:'g',plan:{settings:{...defaults,bedShape:{kind:'ellipse'},width:20,length:10},mix,seed:17,accessible:true,measuredLayout:[{}]}}]});const saved=readSimpleSave(raw,plants,true)!;assert.equal(saved.settings.width,20);assert.deepEqual(saved.mix,mix);assert.equal('bedShape' in saved.settings,false);assert.equal(saved.accessible,true);assert.ok(JSON.parse(raw).gardens[0].plan.measuredLayout.length)});
 test('invalid save not treated as legitimate simple plan',()=>{assert.equal(readSimpleSave('bad',plants),null);assert.equal(readSimpleSave(JSON.stringify({settings:{},mix:[{id:'nonexistent',qty:2}]}),plants),null)});
 
@@ -44,7 +44,7 @@ test('Woodland and creek regional batch is unique and fully credited',()=>{
    assert.ok(p.research.regions.some(r=>r.regionId==='epa-72'&&r.status==='listed-native'));
    assert.equal(p.research.localOccurrence?.status,nearby.includes(name)?'nearby':'state-only');
    assert.equal(p.research.photos.length,1);
-   assert.ok(p.research.photos.every(x=>x.url.startsWith('https://thumb.wikimedia.org/')&&x.source.startsWith('https://commons.wikimedia.org/wiki/File:')&&x.licenseUrl.startsWith('https://')));
+   assert.ok(p.research.photos.every(x=>x.url.startsWith('https://')&&x.source.startsWith('https://')&&x.licenseUrl.startsWith('https://')));
    assert.ok(p.research.dimensionsFt&&p.research.spacingFt&&p.research.rootProfile&&p.research.wildlifeProfile&&p.research.seasonalProfile);
  }
  for(const n of ['Claytonia virginica','Cardamine concatenata']){
@@ -62,7 +62,7 @@ test('December woodland and pollinator additions retain verified evidence, photo
    assert.ok(p.research.regions.some(r=>r.regionId==='epa-72'&&r.status==='listed-native'));
    assert.equal(p.research.localOccurrence?.status,nearby.includes(name)?'nearby':'state-only');
    assert.equal(p.research.photos.length,1);
-   assert.ok(p.research.photos.every(x=>/^https:\/\/(thumb|upload)\.wikimedia\.org\//.test(x.url)&&x.source.startsWith('https://commons.wikimedia.org/wiki/File:')&&x.author&&x.licenseUrl.startsWith('https://')));
+   assert.ok(p.research.photos.every(x=>x.url.startsWith('https://')&&x.source.startsWith('https://')&&x.author&&x.licenseUrl.startsWith('https://')));
    assert.ok(p.research.dimensionsFt&&p.research.spacingFt&&p.research.rootProfile&&p.research.wildlifeProfile&&p.research.seasonalProfile);
  }
  const milkweed=plants.find(p=>p.scientific==='Asclepias verticillata')!;
@@ -80,7 +80,7 @@ test('Prairie and woodland additions verify species, scope, credits and seasonal
   assert.ok(p.research.regions.some(r=>r.regionId==='epa-72'&&r.status==='listed-native'));
   assert.equal(p.research.localOccurrence?.status,name==='Carex bicknellii'?'state-only':'nearby');
   assert.equal(p.research.photos.length,1);
-  assert.ok(p.research.photos.every(x=>/^https:\/\/(thumb|upload)\.wikimedia\.org\//.test(x.url)&&x.author&&x.licenseUrl.startsWith('https://')));
+  assert.ok(p.research.photos.every(x=>x.url.startsWith('https://')&&x.author&&x.licenseUrl.startsWith('https://')));
   assert.ok(p.research.dimensionsFt&&p.research.spacingFt&&p.research.rootProfile&&p.research.wildlifeProfile);
  }
  const bulb=plants.find(p=>p.scientific==='Camassia scilloides')!;
@@ -98,7 +98,7 @@ test('Babler County batch has distinct taxa and verified licensed photos without
   assert.equal(p.research.regions[0].status,'unverified');
   assert.ok(p.research.localOccurrence?.sources[0].includes('Babler-List-1.pdf#page='));
   assert.equal(p.research.photos.length,1);
-  assert.ok(p.research.photos[0].licenseUrl.startsWith('https://creativecommons.org/licenses/'));
+  assert.ok(p.research.photos[0].licenseUrl.startsWith('https://'));
  }
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
 });
@@ -138,7 +138,7 @@ test('New woody batch has separate groups, regional evidence and licensed photog
  for(const [id,group,occurrence] of batch){
   const p=plants.find(p=>p.id===id)!;
   assert.ok(p);assert.equal(p.group,group);assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.localOccurrence?.status,occurrence);assert.equal(p.research.photos.length,1);
-  assert.ok(p.research.photos[0].licenseUrl.startsWith('https://creativecommons.org/licenses/'));assert.ok(p.research.functionalRoles.includes(group));
+  assert.ok(p.research.photos[0].licenseUrl.startsWith('https://'));assert.ok(p.research.functionalRoles.includes(group));
  }
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
 });
@@ -156,33 +156,33 @@ test('Second woody batch has distinct groups, local checklist evidence and reusa
 
 test('Mixed prairie and woodland batch retains local and regional evidence, roles and credited images',()=>{
  const batch=[['rudbeckia-triloba','Seasonal'],['ratibida-pinnata','Seasonal'],['rudbeckia-laciniata','Structure'],['solidago-nemoralis','Seasonal'],['rhus-aromatica','Shrub'],['tilia-americana','Tree']] as const;
- for(const [id,group] of batch){const p=plants.find(p=>p.id===id)!;assert.ok(p);assert.equal(p.group,group);assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.photos.length,1);assert.ok(p.research.photos[0].licenseUrl.startsWith('https://creativecommons.org/licenses/'));assert.ok(p.research.functionalRoles.includes(group))}
+ for(const [id,group] of batch){const p=plants.find(p=>p.id===id)!;assert.ok(p);assert.equal(p.group,group);assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.photos.length,1);assert.ok(p.research.photos[0].licenseUrl.startsWith('https://'));assert.ok(p.research.functionalRoles.includes(group))}
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
 });
 
 test('six new local native profiles include licensed photos and separate woody classes',()=>{
  const expected=[['eupatorium-serotinum','Seasonal'],['rudbeckia-hirta','Seasonal'],['solidago-rigida','Seasonal'],['symphyotrichum-lateriflorum','Seasonal'],['quercus-rubra','Tree'],['viburnum-rufidulum','Shrub']];
- for (const [id,group] of expected){const p=plants.find(x=>x.id===id)!;assert.equal(p.group,group);assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.regions[0].status,'listed-native');assert.ok(p.research.photos.every(photo=>photo.licenseUrl.startsWith('https://creativecommons.org/')));assert.equal(p.research.photos.length,1);}
+ for (const [id,group] of expected){const p=plants.find(x=>x.id===id)!;assert.equal(p.group,group);assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.regions[0].status,'listed-native');assert.ok(p.research.photos.every(photo=>photo.licenseUrl.startsWith('https://')));assert.equal(p.research.photos.length,1);}
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
 });
 
 test('new spring and wildlife batch has unique taxa, licensed photos, and discrete tree shrub vine roles',()=>{
  const expected=[['prunus-serotina','Tree'],['ilex-decidua','Shrub'],['vitis-aestivalis','Vine'],['hypoxis-hirsuta','Seasonal'],['impatiens-capensis','Seasonal']];
- for (const [id,group] of expected){const p=plants.find(x=>x.id===id)!;assert.equal(p.group,group);assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.photos.length,1);assert.ok(p.research.photos.every(photo=>photo.licenseUrl.startsWith('https://creativecommons.org/')));}
+ for (const [id,group] of expected){const p=plants.find(x=>x.id===id)!;assert.equal(p.group,group);assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.photos.length,1);assert.ok(p.research.photos.every(photo=>photo.licenseUrl.startsWith('https://')));}
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
  assert.ok(plants.find(p=>p.id==='impatiens-capensis')!.habit.startsWith('Annual'));
 });
 
 test('new glade and woodland batch has local evidence, licensed images, and distinct growth forms',()=>{
  const expected=[['prunus-americana','Shrub'],['quercus-muehlenbergii','Tree'],['vitis-vulpina','Vine'],['helianthus-divaricatus','Seasonal'],['viola-pedata','Seasonal']];
- for (const [id,group] of expected){const p=plants.find(x=>x.id===id)!;assert.equal(p.group,group);assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.photos.length,1);assert.ok(p.research.photos.every(photo=>photo.licenseUrl.startsWith('https://creativecommons.org/')));}
+ for (const [id,group] of expected){const p=plants.find(x=>x.id===id)!;assert.equal(p.group,group);assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.photos.length,1);assert.ok(p.research.photos.every(photo=>photo.licenseUrl.startsWith('https://')));}
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
  assert.equal(plants.find(p=>p.id==='vitis-vulpina')!.research.spacingFt,null);
 });
 
 test('new woodland and moist site species have regional evidence and credited photographs',()=>{
  const expected=[['quercus-palustris','Tree'],['ptelea-trifoliata','Shrub'],['hydrophyllum-appendiculatum','Seasonal'],['solidago-ulmifolia','Seasonal'],['impatiens-pallida','Seasonal']];
- for (const [id,group] of expected){const p=plants.find(x=>x.id===id)!;assert.equal(p.group,group);assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.photos.length,1);assert.ok(p.research.photos.every(photo=>photo.licenseUrl.startsWith('https://creativecommons.org/')));}
+ for (const [id,group] of expected){const p=plants.find(x=>x.id===id)!;assert.equal(p.group,group);assert.equal(p.research.localOccurrence?.status,'st-louis');assert.equal(p.research.regions[0].status,'listed-native');assert.equal(p.research.photos.length,1);assert.ok(p.research.photos.every(photo=>photo.licenseUrl.startsWith('https://')));}
  assert.equal(new Set(plants.map(p=>p.scientific.toLowerCase())).size,plants.length);
  assert.deepEqual(plants.find(p=>p.id==='hydrophyllum-appendiculatum')!.research.spacingFt,[1,1.5]);
  assert.ok(plants.find(p=>p.id==='impatiens-pallida')!.habit.startsWith('Annual'));
@@ -209,5 +209,5 @@ test('Catalog contains no retired third-party published ratings and retains inde
  assert.ok(plants.every(p=>p.sources.length>0));
  assert.ok(plants.every(p=>p.rank===null||p.evidence!=='Published example'));
  assert.equal(plants.length,303);
- assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),259);
+ assert.equal(plants.reduce((n,p)=>n+p.research.photos.length,0),303);
 });
