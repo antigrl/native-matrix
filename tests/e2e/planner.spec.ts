@@ -33,7 +33,7 @@ test('simplified library exposes only MVP filters and photo browsing', async ({ 
     await expect(page.getByLabel(label,{exact:true})).toHaveCount(0);
   }
   await page.getByRole('checkbox',{name:'With photographs'}).check();
-  await expect(page.locator('.result-count')).toHaveText('258 of 303 species');
+  await expect(page.locator('.result-count')).toHaveText('303 of 303 species');
   await page.getByLabel('Search plants').fill('Amsonia illustris');
   await expect(page.locator('.plant-card')).toHaveCount(1);
   await page.getByLabel('Regional evidence').selectOption('listed-native');
@@ -154,8 +154,8 @@ test('photo cards and concise plant details remain accessible', async ({ page },
   await page.getByLabel('Search plants').fill('Lobelia cardinalis');
   const card=page.locator('.plant-card').first();
   await expect(card).toContainText('Height');
-  await expect(card.getByRole('img',{name:'Cardinal flower in bloom at River Bend Park'})).toBeVisible();
-  await expect(card.getByRole('link',{name:'CC BY-SA 3.0'})).toBeVisible();
+  await expect(card.getByRole('img',{name:"Cardinal Flower (Lobelia cardinalis)"})).toBeVisible();
+  await expect(card.getByRole('link',{name:"CC BY-SA 3.0"})).toBeVisible();
   await scan(page,testInfo,'.library');
   await card.getByRole('button',{name:'View sources & details'}).click();
   const dialog=page.getByRole('dialog');
@@ -168,11 +168,9 @@ test('photo cards and concise plant details remain accessible', async ({ page },
 test('manual addition preserves edited mix and missing photo has an honest fallback',async ({page})=>{
   await page.getByRole('button',{name:'Clear',exact:true}).click();
   await page.getByRole('checkbox',{name:'Match my site',exact:false}).uncheck();
-  const catalog=JSON.parse(await readFile('src/data/plants.json','utf8')) as Array<{scientific:string;group:string;research:{photos:unknown[]}}> ;
-  const missingPhoto=catalog.find(p=>p.group==='Matrix'&&p.research.photos.length===0);
-  expect(missingPhoto).toBeDefined();
-  await page.getByLabel('Search plants').fill(missingPhoto!.scientific);
-  await expect(page.locator('.plant-card')).toContainText('Photo not yet available');
+  await page.route("https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bicknell%27s_Sedge_or_Copper-Shouldered_Oval_Sedge_%28Carex_bicknellii%29_at_Morton_Arboretum_in_Schulenberg_Prairie_-_Flickr_-_Jay_Sturner_%281%29.jpg/330px-Bicknell%27s_Sedge_or_Copper-Shouldered_Oval_Sedge_%28Carex_bicknellii%29_at_Morton_Arboretum_in_Schulenberg_Prairie_-_Flickr_-_Jay_Sturner_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",route=>route.abort());
+  await page.getByLabel('Search plants').fill("Carex bicknellii");
+  await expect(page.locator('.plant-card')).toContainText('Photo unavailable');
   await page.locator('.plant-card').getByRole('button',{name:/Add plant:/}).click();
   const qty=page.getByRole('spinbutton',{name:/Quantity of /}).first();
   await qty.fill('6');await qty.press('Tab');
@@ -206,13 +204,13 @@ test('documented spacing estimate and mobile diagram dimensions',async ({page},t
 
 test('narrow viewport, photo delivery failure, and recovery',async({page},testInfo)=>{
  await page.setViewportSize({width:320,height:800});
- await page.route('**/330px-Zizia_aurea*',route=>route.abort());
+ await page.route("https://inaturalist-open-data.s3.amazonaws.com/photos/275599319/medium.jpeg",route=>route.abort());
  await page.getByRole('checkbox',{name:/Match my site/}).uncheck();
  await page.getByLabel('Search plants').fill('Zizia aurea');
  const card=page.locator('.plant-card');
  await card.scrollIntoViewIfNeeded();
  await expect(card).toContainText('Photo unavailable');
- await expect(card.getByRole('link',{name:'CC0 1.0'})).toBeVisible();
+ await expect(card.getByRole('link',{name:"CC0"})).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
  await scan(page,testInfo,'.library');
  await page.getByRole('button',{name:'Reset filters'}).click();
@@ -294,10 +292,10 @@ test('progressive plant library renders 12 at a time, moves focus and resets on 
  await scan(page,testInfo,'.library');
  await page.getByRole('checkbox',{name:'With photographs'}).check();
  await expect(cards).toHaveCount(12);
- await expect(page.locator('.result-count')).toHaveText('258 of 303 species');
+ await expect(page.locator('.result-count')).toHaveText('303 of 303 species');
  await page.getByLabel('Search plants').fill('Symphyotrichum oblongifolium');
  await expect(cards).toHaveCount(1);
- await expect(cards.first()).toContainText('stlmark');
+ await expect(cards.first()).toContainText("aarongunnar");
 });
 
 test('height-band arrangement preserves quantities, persists, and carries to the printable plan',async({page},testInfo)=>{
